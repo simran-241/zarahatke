@@ -34,7 +34,7 @@ export default function Page() {
 
         <h2 className="poster mt-14 text-6xl">Lifelines</h2>
         <p className="mt-2">Khel se pehle 6 mein se 3 chuno. Har ek sirf ek baar.</p>
-        <dl className="mt-4 divide-y-2 divide-line/25">{LIFELINES.map(([slug, name, text]) => <div key={slug} className="flex items-center gap-4 py-3.5"><Icon name={LIFELINE_ICON[slug]} size={54} /><div><dt className="font-display text-xl font-extrabold">{name}</dt><dd>{text}</dd></div></div>)}</dl>
+        <dl className="mt-4 divide-y-2 divide-line/25">{LIFELINES.map(([slug, name, text]) => <div key={slug} className="grid grid-cols-[54px_1fr] items-center gap-x-4 py-3.5"><dt className="col-start-2 font-display text-xl font-extrabold">{name}</dt><dd className="contents"><span className="col-start-2">{text}</span><span className="col-start-1 row-span-2 row-start-1"><Icon name={LIFELINE_ICON[slug]} size={54} /></span></dd></div>)}</dl>
 
         <h2 className="poster mt-14 text-6xl">Checkpoint</h2>
         <p className="mt-3">Sawaal 3 aur 7 seedhi ke bade padaav hain. Wahan parda girta hai, taaliyan bajti hain aur tumhari padvi dikhti hai. Points har haal mein tumhare hain: beech mein ruk gaye ya raat 12:30 tak poora nahi hua, tab bhi jitne kamaye utne milenge.</p>

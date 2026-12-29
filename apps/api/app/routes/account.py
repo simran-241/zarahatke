@@ -43,7 +43,7 @@ def set_cookie(response: Response, token: str) -> None:
     )
 
 
-@router.post("/auth/guest", dependencies=[limit("guest", 20, 3600, by="ip")])
+@router.post("/auth/guest", dependencies=[limit("guest", settings().guests_per_ip_hour, 3600, by="ip")])
 async def guest(response: Response, user: MaybeUser):
     if user:
         return profile(user)

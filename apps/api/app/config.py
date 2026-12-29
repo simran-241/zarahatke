@@ -11,6 +11,8 @@ class Settings(BaseSettings):
     environment: str = "development"
     launch_date: date = date(2026, 12, 29)  # the day of challenge number 1
     session_days: int = 180
+    # Mobile networks and hostels put hundreds of players behind one address.
+    guests_per_ip_hour: int = 1000
     trust_proxy: bool = False  # read the client IP from X-Forwarded-For
 
     lead_in_seconds: float = 2.0  # time for the question to appear before the clock starts

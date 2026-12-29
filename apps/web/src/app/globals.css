@@ -12,6 +12,8 @@
   --color-stage: #2d1846;
   --color-stage-deep: #170b26;
   --color-rani: #e23d74;
+  /* Rani behind small cream text. */
+  --color-rani-deep: #c4275c;
   --color-genda: #ff8b3d;
   --color-page: var(--page);
   --color-paper: var(--paper);

@@ -7,7 +7,8 @@ from httpx import ASGITransport, AsyncClient
 
 URL = os.environ.get("TEST_DATABASE_URL", "postgresql://zara:zara@localhost:5432/zara_hatke_test")
 os.environ.update(
-    DATABASE_URL=URL, ADMIN_TOKEN="test-admin", LEAD_IN_SECONDS="0", ENVIRONMENT="test",
+    DATABASE_URL=URL, ADMIN_TOKEN="test-admin", GUESTS_PER_IP_HOUR="20",
+    LEAD_IN_SECONDS="0", ENVIRONMENT="test",
     AI_API_KEY="", AI_MODEL="", SUPABASE_URL="https://demo.supabase.co",
     SUPABASE_JWT_SECRET="test-secret-that-is-long-enough-for-hs256",
 )

@@ -62,7 +62,7 @@ export function ProfileScreen() {
       <Body>
         <div className="grid gap-8 md:grid-cols-[1.1fr_1fr]">
           <section className="border-[3px] border-line bg-paper shadow-hard">
-            <div className="flex items-center justify-between border-b-[3px] border-line bg-rani px-4 py-2 text-cream"><p className="font-display font-extrabold">Khiladi Pehchaan Patra</p><p className="text-sm font-bold">{me.is_guest ? "Mehmaan" : "Pakka member"}</p></div>
+            <div className="flex items-center justify-between border-b-[3px] border-line bg-rani-deep px-4 py-2 text-cream"><p className="font-display font-extrabold">Khiladi Pehchaan Patra</p><p className="text-sm font-bold">{me.is_guest ? "Mehmaan" : "Pakka member"}</p></div>
             <div className="flex gap-4 p-4">
               <div className="grid size-28 shrink-0 place-items-center border-[3px] border-line bg-lavender"><Icon name={me.avatar} size={84} /></div>
               <dl className="grid min-w-0 content-center gap-1.5 text-sm">

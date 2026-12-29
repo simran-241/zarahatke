@@ -374,7 +374,7 @@ function Set() {
     <>
       <mesh position={[0, 3.4, -4]} scale={[wide, 1, 1]}><planeGeometry args={[24, 24]} /><meshToonMaterial map={wall} /></mesh>
       <Arch />
-      <mesh position={[0, -0.42, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[14 * wide, 48]} /><Toon color="#2a1542" /></mesh>
+      <mesh position={[0, -0.42, -0.5]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[80, 7.2]} /><Toon color="#2a1542" /></mesh>
       <group scale={[1.22, 0.8, 1.22]}><Podium radius={2.2} /></group>
       <Pit width={9 * wide} />
     </>

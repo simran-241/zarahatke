@@ -93,7 +93,7 @@ export function QuestionPanel({ game, language, onLanguage, locking, onSubmit, o
           {calling && <Call game={game} token={live.effects.dost!.token} onHangUp={onHangUp} />}
         </div>
       </div>
-      {trouble && <p role="alert" className="mt-2 rounded-lg border-[3px] border-ink bg-rani px-3 py-1.5 text-sm font-bold text-cream">{trouble}</p>}
+      {trouble && <p role="alert" className="mt-2 rounded-lg border-[3px] border-ink bg-rani-deep px-3 py-1.5 text-sm font-bold text-cream">{trouble}</p>}
       <div className="mt-3 flex justify-center gap-3" role="group" aria-label="Lifelines">
         {owned.map((l) => (
           <button key={l.slug} type="button" disabled={l.used || locking || !started} onClick={() => { sound.tap(); setAsking(l.slug); }} aria-label={`${l.name}${l.used ? ", use ho chuki" : ""}`}

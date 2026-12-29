@@ -24,7 +24,8 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
   const [W, H] = CARD_SIZE[format];
   const story = format === "story";
   const display = fontVar("--font-bricolage"), body = fontVar("--font-grotesk");
-  await Promise.all([document.fonts.load(`800 80px ${display}`), document.fonts.load(`700 40px ${body}`)]);
+  // The font stack ends in a metric fallback that needs Arial. Android has none, and then load() rejects.
+  await Promise.allSettled([document.fonts.load(`800 80px ${display}`), document.fonts.load(`700 40px ${body}`)]);
   const used = [...new Set(card.tiles.filter((t) => t !== null))];
   const [host, ...icons] = await Promise.all([
     loadSvg(svgDocument(dabbaSvg(card.score >= 2250 ? "wow" : "happy"), "0 0 224 320", 672, 960)),

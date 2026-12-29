@@ -207,7 +207,7 @@ export function GameClient() {
         )}
         {phase === "reveal" && game?.reveal?.rank_up && (
           <motion.p initial={{ x: "-120%", rotate: -4 }} animate={{ x: ["-120%", "0%", "0%", "130%"] }} transition={{ duration: 3.4, times: [0, 0.16, 0.8, 1], delay: 1.6 }}
-            className="pointer-events-none absolute inset-x-0 top-28 z-30 flex items-center justify-center gap-2 border-y-[3px] border-ink bg-rani py-2 font-display text-xl font-extrabold text-cream"><Icon name="crown" size={34} />Nayi padvi: {game.reveal.rank_up.name}</motion.p>
+            className="pointer-events-none absolute inset-x-0 top-28 z-30 flex items-center justify-center gap-2 border-y-[3px] border-ink bg-rani-deep py-2 font-display text-xl font-extrabold text-cream"><Icon name="crown" size={34} />Nayi padvi: {game.reveal.rank_up.name}</motion.p>
         )}
       </div>
 
