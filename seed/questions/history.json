@@ -1,0 +1,2915 @@
+[
+  {
+    "id": "hist-freedom-fighters",
+    "category": "history",
+    "prompt_en": "Name someone who took part in India's freedom struggle.",
+    "prompt_hinglish": "Bharat ki azaadi ki ladai mein hissa lene wale kisi vyakti ka naam batao.",
+    "prompt_hi": "भारत के स्वतंत्रता संग्राम में भाग लेने वाले किसी व्यक्ति का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Look to the South, the North-East and tribal leaders, and to women who led processions.",
+    "validation_rule": "The answer must be a named person documented as having taken part in the movement against British or other colonial rule in India before 1947 (or before Goa's liberation).",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_independence_activists",
+      "https://en.wikipedia.org/wiki/Revolutionary_movement_for_Indian_independence"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Mahatma Gandhi",
+        "display_hi": "महात्मा गांधी",
+        "aliases": [
+          "महात्मा गांधी",
+          "Gandhi",
+          "Gandhiji",
+          "Bapu",
+          "Mohandas Karamchand Gandhi",
+          "MK Gandhi",
+          "गांधीजी",
+          "बापू"
+        ],
+        "seed_weight": 0.2099
+      },
+      {
+        "canonical": "Bhagat Singh",
+        "display_hi": "भगत सिंह",
+        "aliases": [
+          "भगत सिंह",
+          "Shaheed Bhagat Singh"
+        ],
+        "seed_weight": 0.2004
+      },
+      {
+        "canonical": "Subhas Chandra Bose",
+        "display_hi": "सुभाष चंद्र बोस",
+        "aliases": [
+          "सुभाष चंद्र बोस",
+          "Netaji",
+          "Subhash Chandra Bose",
+          "Bose",
+          "नेताजी"
+        ],
+        "seed_weight": 0.1336
+      },
+      {
+        "canonical": "Chandra Shekhar Azad",
+        "display_hi": "चंद्रशेखर आज़ाद",
+        "aliases": [
+          "चंद्रशेखर आज़ाद",
+          "Azad"
+        ],
+        "seed_weight": 0.0763
+      },
+      {
+        "canonical": "Jawaharlal Nehru",
+        "display_hi": "जवाहरलाल नेहरू",
+        "aliases": [
+          "जवाहरलाल नेहरू",
+          "Nehru",
+          "Pandit Nehru",
+          "Chacha Nehru"
+        ],
+        "seed_weight": 0.0573
+      },
+      {
+        "canonical": "Rani Lakshmibai",
+        "display_hi": "रानी लक्ष्मीबाई",
+        "aliases": [
+          "रानी लक्ष्मीबाई",
+          "Jhansi Ki Rani",
+          "Rani of Jhansi",
+          "Lakshmibai",
+          "Rani Laxmibai",
+          "झाँसी की रानी"
+        ],
+        "seed_weight": 0.0525
+      },
+      {
+        "canonical": "Vallabhbhai Patel",
+        "display_hi": "सरदार वल्लभभाई पटेल",
+        "aliases": [
+          "सरदार वल्लभभाई पटेल",
+          "Sardar Patel",
+          "Patel",
+          "Sardar Vallabhbhai Patel",
+          "सरदार पटेल"
+        ],
+        "seed_weight": 0.0477
+      },
+      {
+        "canonical": "Bal Gangadhar Tilak",
+        "display_hi": "बाल गंगाधर तिलक",
+        "aliases": [
+          "बाल गंगाधर तिलक",
+          "Tilak",
+          "Lokmanya Tilak"
+        ],
+        "seed_weight": 0.0286
+      },
+      {
+        "canonical": "Mangal Pandey",
+        "display_hi": "मंगल पांडे",
+        "aliases": [
+          "मंगल पांडे",
+          "Mangal Pande"
+        ],
+        "seed_weight": 0.0286
+      },
+      {
+        "canonical": "Lala Lajpat Rai",
+        "display_hi": "लाला लाजपत राय",
+        "aliases": [
+          "लाला लाजपत राय",
+          "Lajpat Rai",
+          "Punjab Kesari"
+        ],
+        "seed_weight": 0.021
+      },
+      {
+        "canonical": "Sukhdev Thapar",
+        "display_hi": "सुखदेव",
+        "aliases": [
+          "सुखदेव",
+          "Sukhdev"
+        ],
+        "seed_weight": 0.0143
+      },
+      {
+        "canonical": "Shivaram Rajguru",
+        "display_hi": "राजगुरु",
+        "aliases": [
+          "राजगुरु",
+          "Rajguru",
+          "Shivram Rajguru"
+        ],
+        "seed_weight": 0.0134
+      },
+      {
+        "canonical": "Sarojini Naidu",
+        "display_hi": "सरोजिनी नायडू",
+        "aliases": [
+          "सरोजिनी नायडू",
+          "Sarojini",
+          "Nightingale of India"
+        ],
+        "seed_weight": 0.0134
+      },
+      {
+        "canonical": "Ram Prasad Bismil",
+        "display_hi": "राम प्रसाद बिस्मिल",
+        "aliases": [
+          "राम प्रसाद बिस्मिल",
+          "Bismil"
+        ],
+        "seed_weight": 0.0105
+      },
+      {
+        "canonical": "Ashfaqulla Khan",
+        "display_hi": "अशफ़ाक़ उल्ला ख़ाँ",
+        "aliases": [
+          "अशफ़ाक़ उल्ला ख़ाँ",
+          "Ashfaqullah Khan",
+          "Ashfaq"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Maulana Abul Kalam Azad",
+        "display_hi": "मौलाना अबुल कलाम आज़ाद",
+        "aliases": [
+          "मौलाना अबुल कलाम आज़ाद",
+          "Maulana Azad",
+          "Abul Kalam Azad"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Udham Singh",
+        "display_hi": "ऊधम सिंह",
+        "aliases": [
+          "ऊधम सिंह",
+          "Shaheed Udham Singh",
+          "Sardar Udham Singh"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Khudiram Bose",
+        "display_hi": "खुदीराम बोस",
+        "aliases": [
+          "खुदीराम बोस",
+          "Khudiram"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Bipin Chandra Pal",
+        "display_hi": "बिपिन चंद्र पाल",
+        "aliases": [
+          "बिपिन चंद्र पाल",
+          "BC Pal"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Birsa Munda",
+        "display_hi": "बिरसा मुंडा",
+        "aliases": [
+          "बिरसा मुंडा",
+          "Bhagwan Birsa Munda"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Birsa_Munda"
+      },
+      {
+        "canonical": "Alluri Sitarama Raju",
+        "display_hi": "अल्लूरी सीताराम राजू",
+        "aliases": [
+          "अल्लूरी सीताराम राजू",
+          "Alluri",
+          "Alluri Seetharama Raju"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju"
+      },
+      {
+        "canonical": "Annie Besant",
+        "display_hi": "एनी बेसेंट",
+        "aliases": [
+          "एनी बेसेंट"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Khan Abdul Ghaffar Khan",
+        "display_hi": "ख़ान अब्दुल ग़फ़्फ़ार ख़ान",
+        "aliases": [
+          "ख़ान अब्दुल ग़फ़्फ़ार ख़ान",
+          "Frontier Gandhi",
+          "Bacha Khan",
+          "Badshah Khan",
+          "सीमांत गांधी"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Aruna Asaf Ali",
+        "display_hi": "अरुणा आसफ़ अली",
+        "aliases": [
+          "अरुणा आसफ़ अली"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Batukeshwar Dutt",
+        "display_hi": "बटुकेश्वर दत्त",
+        "aliases": [
+          "बटुकेश्वर दत्त",
+          "BK Dutt"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Subramania Bharati",
+        "display_hi": "सुब्रमण्यम भारती",
+        "aliases": [
+          "सुब्रमण्यम भारती",
+          "Bharathiyar",
+          "Bharati",
+          "Subramania Bharathi"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wikipedia.org/wiki/Subramania_Bharati"
+      },
+      {
+        "canonical": "Madam Bhikaji Cama",
+        "display_hi": "मैडम भीकाजी कामा",
+        "aliases": [
+          "मैडम भीकाजी कामा",
+          "Bhikaiji Cama",
+          "Madam Cama",
+          "Bhikaji Cama"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wikipedia.org/wiki/Bhikaiji_Cama"
+      },
+      {
+        "canonical": "Surya Sen",
+        "display_hi": "सूर्य सेन",
+        "aliases": [
+          "सूर्य सेन",
+          "Masterda",
+          "Masterda Surya Sen"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wikipedia.org/wiki/Surya_Sen"
+      },
+      {
+        "canonical": "V. O. Chidambaram Pillai",
+        "display_hi": "वी.ओ. चिदंबरम पिल्लै",
+        "aliases": [
+          "वी.ओ. चिदंबरम पिल्लै",
+          "VOC",
+          "V O Chidambaranar",
+          "Kappalottiya Tamizhan"
+        ],
+        "seed_weight": 0.0011,
+        "fun_fact": "He launched a Swadeshi shipping company to rival the British.",
+        "source": "https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai"
+      },
+      {
+        "canonical": "Matangini Hazra",
+        "display_hi": "मातंगिनी हाज़रा",
+        "aliases": [
+          "मातंगिनी हाज़रा"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Matangini_Hazra"
+      },
+      {
+        "canonical": "Usha Mehta",
+        "display_hi": "उषा मेहता",
+        "aliases": [
+          "उषा मेहता"
+        ],
+        "seed_weight": 0.0011,
+        "fun_fact": "Usha Mehta ran an underground radio station in 1942.",
+        "source": "https://en.wikipedia.org/wiki/Usha_Mehta"
+      },
+      {
+        "canonical": "Rani Gaidinliu",
+        "display_hi": "रानी गाइदिन्ल्यू",
+        "aliases": [
+          "रानी गाइदिन्ल्यू",
+          "Gaidinliu"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "Gaidinliu joined the resistance at 13 and was jailed for life at 16.",
+        "source": "https://en.wikipedia.org/wiki/Rani_Gaidinliu"
+      },
+      {
+        "canonical": "Pritilata Waddedar",
+        "display_hi": "प्रीतिलता वाद्देदार",
+        "aliases": [
+          "प्रीतिलता वाद्देदार",
+          "Pritilata"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Pritilata_Waddedar"
+      },
+      {
+        "canonical": "Kanaklata Barua",
+        "display_hi": "कनकलता बरुआ",
+        "aliases": [
+          "कनकलता बरुआ"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+      }
+    ]
+  },
+  {
+    "id": "hist-mughal-emperors",
+    "category": "history",
+    "prompt_en": "Name a Mughal emperor.",
+    "prompt_hinglish": "Kisi Mughal badshah ka naam batao.",
+    "prompt_hi": "किसी मुग़ल बादशाह का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "The first six are in every textbook. After 1707 the throne changed hands at dizzying speed.",
+    "validation_rule": "The answer must be a person who ruled or was proclaimed as Mughal emperor between 1526 and 1857.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_emperors_of_the_Mughal_Empire",
+      "https://en.wikipedia.org/wiki/Mughal_dynasty"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Akbar",
+        "display_hi": "अकबर",
+        "aliases": [
+          "अकबर",
+          "Akbar the Great",
+          "Jalaluddin Akbar",
+          "Akbar I",
+          "जलालुद्दीन अकबर"
+        ],
+        "seed_weight": 0.3133
+      },
+      {
+        "canonical": "Shah Jahan",
+        "display_hi": "शाहजहाँ",
+        "aliases": [
+          "शाहजहाँ",
+          "Khurram",
+          "शाहजहां"
+        ],
+        "seed_weight": 0.1664
+      },
+      {
+        "canonical": "Babur",
+        "display_hi": "बाबर",
+        "aliases": [
+          "बाबर",
+          "Babar",
+          "Zahiruddin Babur"
+        ],
+        "seed_weight": 0.1469
+      },
+      {
+        "canonical": "Aurangzeb",
+        "display_hi": "औरंगज़ेब",
+        "aliases": [
+          "औरंगज़ेब",
+          "Alamgir",
+          "Alamgir I",
+          "Aurangzeb Alamgir"
+        ],
+        "seed_weight": 0.1273
+      },
+      {
+        "canonical": "Humayun",
+        "display_hi": "हुमायूँ",
+        "aliases": [
+          "हुमायूँ",
+          "Humayu",
+          "हुमायूं"
+        ],
+        "seed_weight": 0.0685
+      },
+      {
+        "canonical": "Jahangir",
+        "display_hi": "जहाँगीर",
+        "aliases": [
+          "जहाँगीर",
+          "Salim",
+          "Jahangeer",
+          "Prince Salim"
+        ],
+        "seed_weight": 0.0587
+      },
+      {
+        "canonical": "Bahadur Shah Zafar",
+        "display_hi": "बहादुर शाह ज़फ़र",
+        "aliases": [
+          "बहादुर शाह ज़फ़र",
+          "Bahadur Shah II",
+          "Zafar"
+        ],
+        "seed_weight": 0.0352
+      },
+      {
+        "canonical": "Muhammad Shah",
+        "display_hi": "मुहम्मद शाह",
+        "aliases": [
+          "मुहम्मद शाह",
+          "Muhammad Shah Rangila",
+          "Mohammad Shah Rangeela",
+          "Rangila"
+        ],
+        "seed_weight": 0.0117,
+        "fun_fact": "Nadir Shah sacked Delhi during Muhammad Shah's reign, in 1739.",
+        "source": "https://en.wikipedia.org/wiki/Nader_Shah's_invasion_of_India"
+      },
+      {
+        "canonical": "Bahadur Shah I",
+        "display_hi": "बहादुर शाह प्रथम",
+        "aliases": [
+          "बहादुर शाह प्रथम",
+          "Shah Alam I",
+          "Muazzam",
+          "Bahadur Shah 1"
+        ],
+        "seed_weight": 0.0108
+      },
+      {
+        "canonical": "Farrukhsiyar",
+        "display_hi": "फ़र्रुख़सियर",
+        "aliases": [
+          "फ़र्रुख़सियर",
+          "Farukhsiyar"
+        ],
+        "seed_weight": 0.0078
+      },
+      {
+        "canonical": "Shah Alam II",
+        "display_hi": "शाह आलम द्वितीय",
+        "aliases": [
+          "शाह आलम द्वितीय",
+          "Shah Alam 2",
+          "Shah Alam"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Akbar II",
+        "display_hi": "अकबर द्वितीय",
+        "aliases": [
+          "अकबर द्वितीय",
+          "Akbar Shah II",
+          "Akbar 2"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Jahandar Shah",
+        "display_hi": "जहाँदार शाह",
+        "aliases": [
+          "जहाँदार शाह",
+          "Jahandar"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Alamgir II",
+        "display_hi": "आलमगीर द्वितीय",
+        "aliases": [
+          "आलमगीर द्वितीय",
+          "Alamgir 2"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Ahmad Shah Bahadur",
+        "display_hi": "अहमद शाह बहादुर",
+        "aliases": [
+          "अहमद शाह बहादुर",
+          "Ahmad Shah"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Rafi ud-Darajat",
+        "display_hi": "रफ़ी उद-दरजात",
+        "aliases": [
+          "रफ़ी उद-दरजात",
+          "Rafi-ud-Darjat"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Shah Jahan II",
+        "display_hi": "शाहजहाँ द्वितीय",
+        "aliases": [
+          "शाहजहाँ द्वितीय",
+          "Rafi ud-Daulah",
+          "Shah Jahan 2",
+          "Rafi ud Daula"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Shah Jahan III",
+        "display_hi": "शाहजहाँ तृतीय",
+        "aliases": [
+          "शाहजहाँ तृतीय",
+          "Shah Jahan 3"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Muhammad Ibrahim",
+        "display_hi": "मुहम्मद इब्राहीम",
+        "aliases": [
+          "मुहम्मद इब्राहीम",
+          "Ibrahim"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Nikusiyar",
+        "display_hi": "निकूसियर",
+        "aliases": [
+          "निकूसियर",
+          "Neku Siyar"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "hist-governors-general-viceroys",
+    "category": "history",
+    "prompt_en": "Name a Governor-General or Viceroy of India.",
+    "prompt_hinglish": "India ke kisi Governor-General ya Viceroy ka naam batao.",
+    "prompt_hi": "भारत के किसी गवर्नर-जनरल या वायसराय का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Think of hill-station names, Delhi hospitals and roads, and Afghan wars.",
+    "validation_rule": "The answer must be a person who held or acted in the office of Governor-General (of Fort William, of India, or of the Dominion of India) or Viceroy between 1773 and 1950.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_governors-general_of_India",
+      "https://en.wikipedia.org/wiki/Governor-General_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Lord Mountbatten",
+        "display_hi": "लॉर्ड माउंटबेटन",
+        "aliases": [
+          "लॉर्ड माउंटबेटन",
+          "Mountbatten",
+          "Louis Mountbatten",
+          "माउंटबेटन"
+        ],
+        "seed_weight": 0.3022
+      },
+      {
+        "canonical": "Lord Curzon",
+        "display_hi": "लॉर्ड कर्ज़न",
+        "aliases": [
+          "लॉर्ड कर्ज़न",
+          "Curzon",
+          "कर्ज़न"
+        ],
+        "seed_weight": 0.1416
+      },
+      {
+        "canonical": "Lord Dalhousie",
+        "display_hi": "लॉर्ड डलहौज़ी",
+        "aliases": [
+          "लॉर्ड डलहौज़ी",
+          "Dalhousie",
+          "डलहौजी"
+        ],
+        "seed_weight": 0.1133
+      },
+      {
+        "canonical": "Lord Canning",
+        "display_hi": "लॉर्ड कैनिंग",
+        "aliases": [
+          "लॉर्ड कैनिंग",
+          "Canning",
+          "Charles Canning"
+        ],
+        "seed_weight": 0.0661
+      },
+      {
+        "canonical": "Warren Hastings",
+        "display_hi": "वॉरेन हेस्टिंग्स",
+        "aliases": [
+          "वॉरेन हेस्टिंग्स",
+          "Hastings"
+        ],
+        "seed_weight": 0.0614
+      },
+      {
+        "canonical": "Lord Cornwallis",
+        "display_hi": "लॉर्ड कॉर्नवॉलिस",
+        "aliases": [
+          "लॉर्ड कॉर्नवॉलिस",
+          "Cornwallis",
+          "Charles Cornwallis"
+        ],
+        "seed_weight": 0.0425
+      },
+      {
+        "canonical": "C. Rajagopalachari",
+        "display_hi": "सी. राजगोपालाचारी",
+        "aliases": [
+          "सी. राजगोपालाचारी",
+          "Rajagopalachari",
+          "Rajaji"
+        ],
+        "seed_weight": 0.0378
+      },
+      {
+        "canonical": "Lord William Bentinck",
+        "display_hi": "लॉर्ड विलियम बेंटिक",
+        "aliases": [
+          "लॉर्ड विलियम बेंटिक",
+          "Bentinck",
+          "William Bentinck"
+        ],
+        "seed_weight": 0.034
+      },
+      {
+        "canonical": "Lord Ripon",
+        "display_hi": "लॉर्ड रिपन",
+        "aliases": [
+          "लॉर्ड रिपन",
+          "Ripon"
+        ],
+        "seed_weight": 0.0208
+      },
+      {
+        "canonical": "Lord Irwin",
+        "display_hi": "लॉर्ड इरविन",
+        "aliases": [
+          "लॉर्ड इरविन",
+          "Irwin"
+        ],
+        "seed_weight": 0.0208
+      },
+      {
+        "canonical": "Lord Lytton",
+        "display_hi": "लॉर्ड लिटन",
+        "aliases": [
+          "लॉर्ड लिटन",
+          "Lytton"
+        ],
+        "seed_weight": 0.0189
+      },
+      {
+        "canonical": "Lord Wellesley",
+        "display_hi": "लॉर्ड वेलेज़ली",
+        "aliases": [
+          "लॉर्ड वेलेज़ली",
+          "Wellesley",
+          "Richard Wellesley"
+        ],
+        "seed_weight": 0.0189
+      },
+      {
+        "canonical": "Lord Wavell",
+        "display_hi": "लॉर्ड वेवेल",
+        "aliases": [
+          "लॉर्ड वेवेल",
+          "Wavell",
+          "Archibald Wavell"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Lord Hardinge",
+        "display_hi": "लॉर्ड हार्डिंग",
+        "aliases": [
+          "लॉर्ड हार्डिंग",
+          "Hardinge",
+          "Charles Hardinge",
+          "Henry Hardinge"
+        ],
+        "seed_weight": 0.0113
+      },
+      {
+        "canonical": "Lord Linlithgow",
+        "display_hi": "लॉर्ड लिनलिथगो",
+        "aliases": [
+          "लॉर्ड लिनलिथगो",
+          "Linlithgow"
+        ],
+        "seed_weight": 0.0104
+      },
+      {
+        "canonical": "Lord Minto",
+        "display_hi": "लॉर्ड मिंटो",
+        "aliases": [
+          "लॉर्ड मिंटो",
+          "Minto"
+        ],
+        "seed_weight": 0.0085
+      },
+      {
+        "canonical": "Lord Chelmsford",
+        "display_hi": "लॉर्ड चेम्सफ़ोर्ड",
+        "aliases": [
+          "लॉर्ड चेम्सफ़ोर्ड",
+          "Chelmsford"
+        ],
+        "seed_weight": 0.0085
+      },
+      {
+        "canonical": "Lord Mayo",
+        "display_hi": "लॉर्ड मेयो",
+        "aliases": [
+          "लॉर्ड मेयो",
+          "Mayo"
+        ],
+        "seed_weight": 0.0057,
+        "fun_fact": "Lord Mayo was killed in the Andamans in 1872.",
+        "source": "https://en.wikipedia.org/wiki/Richard_Bourke,_6th_Earl_of_Mayo"
+      },
+      {
+        "canonical": "Lord Dufferin",
+        "display_hi": "लॉर्ड डफ़रिन",
+        "aliases": [
+          "लॉर्ड डफ़रिन",
+          "Dufferin"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Lord Reading",
+        "display_hi": "लॉर्ड रीडिंग",
+        "aliases": [
+          "लॉर्ड रीडिंग",
+          "Reading"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Lord Willingdon",
+        "display_hi": "लॉर्ड विलिंगडन",
+        "aliases": [
+          "लॉर्ड विलिंगडन",
+          "Willingdon"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Lord Auckland",
+        "display_hi": "लॉर्ड ऑकलैंड",
+        "aliases": [
+          "लॉर्ड ऑकलैंड",
+          "Auckland"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "John Lawrence",
+        "display_hi": "जॉन लॉरेंस",
+        "aliases": [
+          "जॉन लॉरेंस",
+          "Lord Lawrence",
+          "Sir John Lawrence"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Lord Lansdowne",
+        "display_hi": "लॉर्ड लैंसडाउन",
+        "aliases": [
+          "लॉर्ड लैंसडाउन",
+          "Lansdowne"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Lord Ellenborough",
+        "display_hi": "लॉर्ड एलेनबरो",
+        "aliases": [
+          "लॉर्ड एलेनबरो",
+          "Ellenborough"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Lord Elgin",
+        "display_hi": "लॉर्ड एल्गिन",
+        "aliases": [
+          "लॉर्ड एल्गिन",
+          "Elgin"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Lord Northbrook",
+        "display_hi": "लॉर्ड नॉर्थब्रुक",
+        "aliases": [
+          "लॉर्ड नॉर्थब्रुक",
+          "Northbrook"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Lord Amherst",
+        "display_hi": "लॉर्ड एमहर्स्ट",
+        "aliases": [
+          "लॉर्ड एमहर्स्ट",
+          "Amherst"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Sir John Shore",
+        "display_hi": "सर जॉन शोर",
+        "aliases": [
+          "सर जॉन शोर",
+          "John Shore",
+          "Shore"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Charles Metcalfe",
+        "display_hi": "चार्ल्स मेटकाफ़",
+        "aliases": [
+          "चार्ल्स मेटकाफ़",
+          "Metcalfe"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Sir George Barlow",
+        "display_hi": "सर जॉर्ज बार्लो",
+        "aliases": [
+          "सर जॉर्ज बार्लो",
+          "George Barlow",
+          "Barlow"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "John Macpherson",
+        "display_hi": "जॉन मैकफ़र्सन",
+        "aliases": [
+          "जॉन मैकफ़र्सन",
+          "Macpherson"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "hist-dynasties",
+    "category": "history",
+    "prompt_en": "Name a dynasty that ruled in the Indian subcontinent before 1857.",
+    "prompt_hinglish": "1857 se pehle Indian subcontinent mein raaj karne wale kisi vansh (dynasty) ka naam batao.",
+    "prompt_hi": "1857 से पहले भारतीय उपमहाद्वीप में राज करने वाले किसी राजवंश का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Try the Deccan, Kashmir and Assam. Sultanates each had several ruling houses.",
+    "validation_rule": "The answer must be a ruling dynasty or royal house that governed territory in the Indian subcontinent before 1857.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_monarchs",
+      "https://en.wikipedia.org/wiki/Middle_kingdoms_of_India",
+      "https://en.wikipedia.org/wiki/History_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Mughal",
+        "display_hi": "मुग़ल",
+        "aliases": [
+          "मुग़ल",
+          "Mughals",
+          "Mughal Empire",
+          "Mughal Dynasty"
+        ],
+        "seed_weight": 0.2542
+      },
+      {
+        "canonical": "Maurya",
+        "display_hi": "मौर्य",
+        "aliases": [
+          "मौर्य",
+          "Mauryan",
+          "Maurya Empire",
+          "Mauryan Dynasty",
+          "Mauryas"
+        ],
+        "seed_weight": 0.176
+      },
+      {
+        "canonical": "Gupta",
+        "display_hi": "गुप्त",
+        "aliases": [
+          "गुप्त",
+          "Gupta Empire",
+          "Guptas",
+          "Gupt Vansh"
+        ],
+        "seed_weight": 0.1271
+      },
+      {
+        "canonical": "Chola",
+        "display_hi": "चोल",
+        "aliases": [
+          "चोल",
+          "Cholas",
+          "Chola Dynasty"
+        ],
+        "seed_weight": 0.1075
+      },
+      {
+        "canonical": "Maratha (Bhonsle)",
+        "display_hi": "मराठा",
+        "aliases": [
+          "मराठा",
+          "Maratha",
+          "Marathas",
+          "Bhonsle",
+          "Bhosale",
+          "भोंसले"
+        ],
+        "seed_weight": 0.0587
+      },
+      {
+        "canonical": "Lodi",
+        "display_hi": "लोदी",
+        "aliases": [
+          "लोदी",
+          "Lodhi",
+          "Lodi Dynasty"
+        ],
+        "seed_weight": 0.0293
+      },
+      {
+        "canonical": "Khalji",
+        "display_hi": "ख़िलजी",
+        "aliases": [
+          "ख़िलजी",
+          "Khilji",
+          "Khilji Dynasty"
+        ],
+        "seed_weight": 0.0293
+      },
+      {
+        "canonical": "Tughlaq",
+        "display_hi": "तुग़लक़",
+        "aliases": [
+          "तुग़लक़",
+          "Tughluq",
+          "Tughlak"
+        ],
+        "seed_weight": 0.0235
+      },
+      {
+        "canonical": "Slave (Mamluk)",
+        "display_hi": "ग़ुलाम वंश",
+        "aliases": [
+          "ग़ुलाम वंश",
+          "Slave Dynasty",
+          "Mamluk",
+          "Gulam Vansh",
+          "Ghulam Dynasty",
+          "Slave"
+        ],
+        "seed_weight": 0.0176
+      },
+      {
+        "canonical": "Chalukya",
+        "display_hi": "चालुक्य",
+        "aliases": [
+          "चालुक्य",
+          "Chalukyas"
+        ],
+        "seed_weight": 0.0156
+      },
+      {
+        "canonical": "Pallava",
+        "display_hi": "पल्लव",
+        "aliases": [
+          "पल्लव",
+          "Pallavas"
+        ],
+        "seed_weight": 0.0137
+      },
+      {
+        "canonical": "Pandya",
+        "display_hi": "पांड्य",
+        "aliases": [
+          "पांड्य",
+          "Pandyan",
+          "Pandyas",
+          "Pandyan Dynasty"
+        ],
+        "seed_weight": 0.0117
+      },
+      {
+        "canonical": "Rashtrakuta",
+        "display_hi": "राष्ट्रकूट",
+        "aliases": [
+          "राष्ट्रकूट",
+          "Rashtrakutas"
+        ],
+        "seed_weight": 0.0108
+      },
+      {
+        "canonical": "Kushan",
+        "display_hi": "कुषाण",
+        "aliases": [
+          "कुषाण",
+          "Kushana",
+          "Kushans"
+        ],
+        "seed_weight": 0.0108
+      },
+      {
+        "canonical": "Chera",
+        "display_hi": "चेर",
+        "aliases": [
+          "चेर",
+          "Cheras"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Vijayanagara (Sangama)",
+        "display_hi": "विजयनगर",
+        "aliases": [
+          "विजयनगर",
+          "Vijayanagara",
+          "Vijayanagar",
+          "Sangama",
+          "Tuluva",
+          "संगम"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Satavahana",
+        "display_hi": "सातवाहन",
+        "aliases": [
+          "सातवाहन",
+          "Satavahanas",
+          "Andhra Dynasty"
+        ],
+        "seed_weight": 0.0078
+      },
+      {
+        "canonical": "Nanda",
+        "display_hi": "नंद",
+        "aliases": [
+          "नंद",
+          "Nandas",
+          "Nanda Dynasty"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Sayyid",
+        "display_hi": "सैय्यद",
+        "aliases": [
+          "सैय्यद",
+          "Sayyid Dynasty",
+          "Syed Dynasty"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Sur",
+        "display_hi": "सूर",
+        "aliases": [
+          "सूर",
+          "Suri",
+          "Sur Empire",
+          "Suri Dynasty",
+          "सूरी"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Pala",
+        "display_hi": "पाल",
+        "aliases": [
+          "पाल",
+          "Palas",
+          "Pala Empire"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Haryanka",
+        "display_hi": "हर्यंक",
+        "aliases": [
+          "हर्यंक",
+          "Haryanka Dynasty"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Shunga",
+        "display_hi": "शुंग",
+        "aliases": [
+          "शुंग",
+          "Sunga"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Hoysala",
+        "display_hi": "होयसल",
+        "aliases": [
+          "होयसल",
+          "Hoysalas"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Kakatiya",
+        "display_hi": "काकतीय",
+        "aliases": [
+          "काकतीय",
+          "Kakatiyas"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Pratihara",
+        "display_hi": "प्रतिहार",
+        "aliases": [
+          "प्रतिहार",
+          "Gurjara Pratihara",
+          "Gurjar Pratihar"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Ahom",
+        "display_hi": "अहोम",
+        "aliases": [
+          "अहोम",
+          "Ahoms",
+          "Ahom Kingdom"
+        ],
+        "seed_weight": 0.0027,
+        "fun_fact": "The Ahoms ruled Assam for almost 600 years.",
+        "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+      },
+      {
+        "canonical": "Chandela",
+        "display_hi": "चंदेल",
+        "aliases": [
+          "चंदेल",
+          "Chandel",
+          "Chandelas"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Bahmani",
+        "display_hi": "बहमनी",
+        "aliases": [
+          "बहमनी",
+          "Bahmani Sultanate",
+          "Bahmanis"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Vakataka",
+        "display_hi": "वाकाटक",
+        "aliases": [
+          "वाकाटक",
+          "Vakatakas"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Adil Shahi",
+        "display_hi": "आदिलशाही",
+        "aliases": [
+          "आदिलशाही",
+          "Adil Shah",
+          "Bijapur Sultanate"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Qutb Shahi",
+        "display_hi": "क़ुतुबशाही",
+        "aliases": [
+          "क़ुतुबशाही",
+          "Qutub Shahi",
+          "Golconda Sultanate"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Kadamba",
+        "display_hi": "कदंब",
+        "aliases": [
+          "कदंब",
+          "Kadambas"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Shishunaga",
+        "display_hi": "शिशुनाग",
+        "aliases": [
+          "शिशुनाग",
+          "Shishunag"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Kanva",
+        "display_hi": "कण्व",
+        "aliases": [
+          "कण्व",
+          "Kanva Dynasty"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Karkota",
+        "display_hi": "कर्कोटक",
+        "aliases": [
+          "कर्कोटक",
+          "Karkota Dynasty",
+          "Karkotaka"
+        ],
+        "seed_weight": 0.0006
+      }
+    ]
+  },
+  {
+    "id": "hist-forts",
+    "category": "history",
+    "prompt_en": "Name a fort in India.",
+    "prompt_hinglish": "India ke kisi qile (fort) ka naam batao.",
+    "prompt_hi": "भारत के किसी क़िले का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Rajasthan is crowded. Try sea forts of the Konkan, Bidar and Gulbarga, or Ladakh and Jharkhand.",
+    "validation_rule": "The answer must be a named fort or fortified palace complex located in India.",
+    "round_types": [
+      "janta-ka-jawab",
+      "picture-pandit",
+      "jaldi-bol"
+    ],
+    "picture": {
+      "brief": "Silhouette skyline in flat ink layers: a ramped gateway with spikes, a round bastion on a cliff and a wall running into the sea at sunset, with no real fort copied.",
+      "alt_en": "Silhouettes of a hill bastion, a spiked gate and a sea wall at sunset",
+      "alt_hi": "सूर्यास्त में पहाड़ी बुर्ज, काँटेदार दरवाज़े और समुद्री दीवार की छायाएँ"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_forts_in_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Red Fort",
+        "display_hi": "लाल किला",
+        "aliases": [
+          "लाल किला",
+          "Lal Qila",
+          "Lal Kila"
+        ],
+        "seed_weight": 0.3185
+      },
+      {
+        "canonical": "Agra Fort",
+        "display_hi": "आगरा का किला",
+        "aliases": [
+          "आगरा का किला",
+          "Agra Qila",
+          "Agra ka Kila"
+        ],
+        "seed_weight": 0.1351
+      },
+      {
+        "canonical": "Amber Fort",
+        "display_hi": "आमेर का किला",
+        "aliases": [
+          "आमेर का किला",
+          "Amer Fort",
+          "Amer",
+          "Amer Palace"
+        ],
+        "seed_weight": 0.1062
+      },
+      {
+        "canonical": "Mehrangarh",
+        "display_hi": "मेहरानगढ़",
+        "aliases": [
+          "मेहरानगढ़",
+          "Mehrangarh Fort",
+          "Jodhpur Fort"
+        ],
+        "seed_weight": 0.0676
+      },
+      {
+        "canonical": "Chittorgarh Fort",
+        "display_hi": "चित्तौड़गढ़ का किला",
+        "aliases": [
+          "चित्तौड़गढ़ का किला",
+          "Chittor Fort",
+          "Chittorgarh",
+          "Chittaurgarh"
+        ],
+        "seed_weight": 0.0676
+      },
+      {
+        "canonical": "Jaisalmer Fort",
+        "display_hi": "जैसलमेर का किला",
+        "aliases": [
+          "जैसलमेर का किला",
+          "Sonar Quila",
+          "Sonar Kella",
+          "Golden Fort"
+        ],
+        "seed_weight": 0.0386
+      },
+      {
+        "canonical": "Gwalior Fort",
+        "display_hi": "ग्वालियर का किला",
+        "aliases": [
+          "ग्वालियर का किला",
+          "Gwalior ka Kila"
+        ],
+        "seed_weight": 0.0386
+      },
+      {
+        "canonical": "Golconda Fort",
+        "display_hi": "गोलकुंडा का किला",
+        "aliases": [
+          "गोलकुंडा का किला",
+          "Golkonda",
+          "Golconda",
+          "Golkonda Fort"
+        ],
+        "seed_weight": 0.0347
+      },
+      {
+        "canonical": "Raigad Fort",
+        "display_hi": "रायगढ़ का किला",
+        "aliases": [
+          "रायगढ़ का किला",
+          "Raigad",
+          "Raigarh",
+          "रायगड"
+        ],
+        "seed_weight": 0.0251
+      },
+      {
+        "canonical": "Kumbhalgarh",
+        "display_hi": "कुंभलगढ़",
+        "aliases": [
+          "कुंभलगढ़",
+          "Kumbhalgarh Fort"
+        ],
+        "seed_weight": 0.0174
+      },
+      {
+        "canonical": "Jhansi Fort",
+        "display_hi": "झाँसी का किला",
+        "aliases": [
+          "झाँसी का किला",
+          "Jhansi ka Kila"
+        ],
+        "seed_weight": 0.0174
+      },
+      {
+        "canonical": "Sinhagad",
+        "display_hi": "सिंहगढ़",
+        "aliases": [
+          "सिंहगढ़",
+          "Sinhagad Fort",
+          "Kondhana",
+          "सिंहगड"
+        ],
+        "seed_weight": 0.0116
+      },
+      {
+        "canonical": "Nahargarh",
+        "display_hi": "नाहरगढ़",
+        "aliases": [
+          "नाहरगढ़",
+          "Nahargarh Fort"
+        ],
+        "seed_weight": 0.0116
+      },
+      {
+        "canonical": "Old Fort",
+        "display_hi": "पुराना किला",
+        "aliases": [
+          "पुराना किला",
+          "Purana Qila",
+          "Purana Kila"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Jaigarh",
+        "display_hi": "जयगढ़",
+        "aliases": [
+          "जयगढ़",
+          "Jaigarh Fort"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Aguada Fort",
+        "display_hi": "अगुआडा किला",
+        "aliases": [
+          "अगुआडा किला",
+          "Fort Aguada",
+          "Aguada"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Ranthambore Fort",
+        "display_hi": "रणथंभौर का किला",
+        "aliases": [
+          "रणथंभौर का किला",
+          "Ranthambhore Fort"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Daulatabad Fort",
+        "display_hi": "दौलताबाद का किला",
+        "aliases": [
+          "दौलताबाद का किला",
+          "Devgiri Fort",
+          "Daulatabad",
+          "Deogiri"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Murud-Janjira",
+        "display_hi": "मुरुड जंजीरा",
+        "aliases": [
+          "मुरुड जंजीरा",
+          "Janjira",
+          "Janjira Fort",
+          "Murud Janjira Fort"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Shivneri",
+        "display_hi": "शिवनेरी",
+        "aliases": [
+          "शिवनेरी",
+          "Shivneri Fort"
+        ],
+        "seed_weight": 0.0058,
+        "fun_fact": "Shivaji was born at Shivneri in 1630.",
+        "source": "https://en.wikipedia.org/wiki/Shivneri_Fort"
+      },
+      {
+        "canonical": "Pratapgad",
+        "display_hi": "प्रतापगढ़",
+        "aliases": [
+          "प्रतापगढ़",
+          "Pratapgad Fort",
+          "Pratapgarh Fort"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Fort St. George",
+        "display_hi": "फ़ोर्ट सेंट जॉर्ज",
+        "aliases": [
+          "फ़ोर्ट सेंट जॉर्ज",
+          "Saint George Fort"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Fort William",
+        "display_hi": "फ़ोर्ट विलियम",
+        "aliases": [
+          "फ़ोर्ट विलियम"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Sindhudurg Fort",
+        "display_hi": "सिंधुदुर्ग किला",
+        "aliases": [
+          "सिंधुदुर्ग किला",
+          "Sindhudurg"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Bekal Fort",
+        "display_hi": "बेकल किला",
+        "aliases": [
+          "बेकल किला",
+          "Bekal"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Panhala Fort",
+        "display_hi": "पन्हाला किला",
+        "aliases": [
+          "पन्हाला किला",
+          "Panhala",
+          "Panhalgad"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Lohagad",
+        "display_hi": "लोहागढ़",
+        "aliases": [
+          "लोहागढ़",
+          "Lohagad Fort",
+          "Lohagarh Fort"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Bidar Fort",
+        "display_hi": "बीदर का किला",
+        "aliases": [
+          "बीदर का किला",
+          "Bidar"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Vellore Fort",
+        "display_hi": "वेल्लोर का किला",
+        "aliases": [
+          "वेल्लोर का किला",
+          "Vellore"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Kangra Fort",
+        "display_hi": "काँगड़ा का किला",
+        "aliases": [
+          "काँगड़ा का किला",
+          "Kangra",
+          "Nagarkot"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Chitradurga Fort",
+        "display_hi": "चित्रदुर्ग का किला",
+        "aliases": [
+          "चित्रदुर्ग का किला",
+          "Chitradurga"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Gulbarga Fort",
+        "display_hi": "गुलबर्गा का किला",
+        "aliases": [
+          "गुलबर्गा का किला",
+          "Kalaburagi Fort"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Barabati Fort",
+        "display_hi": "बाराबती किला",
+        "aliases": [
+          "बाराबती किला",
+          "Barabati"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Palamu Fort",
+        "display_hi": "पलामू का किला",
+        "aliases": [
+          "पलामू का किला",
+          "Palamau Fort",
+          "Palamu"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Palamu_Fort"
+      }
+    ]
+  },
+  {
+    "id": "hist-battles",
+    "category": "history",
+    "prompt_en": "Name a battle fought in the Indian subcontinent before 1947.",
+    "prompt_hinglish": "1947 se pehle Indian subcontinent mein ladi gayi kisi ladai (battle) ka naam batao.",
+    "prompt_hi": "1947 से पहले भारतीय उपमहाद्वीप में लड़ी गई किसी लड़ाई का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Karnatic, Anglo-Sikh and Ahom conflicts each gave us several names.",
+    "validation_rule": "The answer must be a named historical battle or siege fought in the Indian subcontinent before 15 August 1947; epic wars such as Kurukshetra do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_wars_involving_India",
+      "https://en.wikipedia.org/wiki/History_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Battle of Panipat",
+        "display_hi": "पानीपत की लड़ाई",
+        "aliases": [
+          "पानीपत की लड़ाई",
+          "Panipat",
+          "First Battle of Panipat",
+          "Third Battle of Panipat",
+          "Second Battle of Panipat",
+          "Panipat Ki Ladai",
+          "पानीपत का युद्ध"
+        ],
+        "seed_weight": 0.3243,
+        "source": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      },
+      {
+        "canonical": "Battle of Plassey",
+        "display_hi": "प्लासी का युद्ध",
+        "aliases": [
+          "प्लासी का युद्ध",
+          "Plassey",
+          "Palashi",
+          "Plassey Ka Yudh",
+          "Palasi"
+        ],
+        "seed_weight": 0.1769,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Plassey"
+      },
+      {
+        "canonical": "Battle of Haldighati",
+        "display_hi": "हल्दीघाटी का युद्ध",
+        "aliases": [
+          "हल्दीघाटी का युद्ध",
+          "Haldighati",
+          "Haldighati Ka Yudh"
+        ],
+        "seed_weight": 0.1474,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Haldighati"
+      },
+      {
+        "canonical": "Battle of Buxar",
+        "display_hi": "बक्सर का युद्ध",
+        "aliases": [
+          "बक्सर का युद्ध",
+          "Buxar",
+          "Baksar"
+        ],
+        "seed_weight": 0.0885,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+      },
+      {
+        "canonical": "Kalinga War",
+        "display_hi": "कलिंग युद्ध",
+        "aliases": [
+          "कलिंग युद्ध",
+          "Kalinga",
+          "Kalinga Yudh",
+          "Battle of Kalinga"
+        ],
+        "seed_weight": 0.0786,
+        "source": "https://en.wikipedia.org/wiki/Kalinga_War"
+      },
+      {
+        "canonical": "Battle of Tarain",
+        "display_hi": "तराइन का युद्ध",
+        "aliases": [
+          "तराइन का युद्ध",
+          "Tarain",
+          "Tarain Ka Yudh",
+          "First Battle of Tarain",
+          "Second Battle of Tarain"
+        ],
+        "seed_weight": 0.0442,
+        "source": "https://en.wikipedia.org/wiki/Battles_of_Tarain"
+      },
+      {
+        "canonical": "Battle of Khanwa",
+        "display_hi": "खानवा का युद्ध",
+        "aliases": [
+          "खानवा का युद्ध",
+          "Khanwa",
+          "Khanua"
+        ],
+        "seed_weight": 0.0216,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Khanwa"
+      },
+      {
+        "canonical": "Battle of Saragarhi",
+        "display_hi": "सारागढ़ी का युद्ध",
+        "aliases": [
+          "सारागढ़ी का युद्ध",
+          "Saragarhi"
+        ],
+        "seed_weight": 0.0177,
+        "fun_fact": "21 Sikh soldiers made the stand at Saragarhi in 1897.",
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Saragarhi"
+      },
+      {
+        "canonical": "Battle of the Hydaspes",
+        "display_hi": "झेलम का युद्ध",
+        "aliases": [
+          "झेलम का युद्ध",
+          "Hydaspes",
+          "Battle of Jhelum",
+          "Jhelum"
+        ],
+        "seed_weight": 0.0157,
+        "fun_fact": "Porus faced Alexander at the Hydaspes, today's Jhelum, in 326 BCE.",
+        "source": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes"
+      },
+      {
+        "canonical": "Battle of Talikota",
+        "display_hi": "तालीकोटा का युद्ध",
+        "aliases": [
+          "तालीकोटा का युद्ध",
+          "Talikota",
+          "Tallikota",
+          "Rakshasa Tangadi"
+        ],
+        "seed_weight": 0.0088,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+      },
+      {
+        "canonical": "Battle of Wandiwash",
+        "display_hi": "वांडीवाश का युद्ध",
+        "aliases": [
+          "वांडीवाश का युद्ध",
+          "Wandiwash",
+          "Vandavasi"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Wandiwash"
+      },
+      {
+        "canonical": "Battle of Pratapgad",
+        "display_hi": "प्रतापगढ़ का युद्ध",
+        "aliases": [
+          "प्रतापगढ़ का युद्ध",
+          "Pratapgad"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Pratapgarh"
+      },
+      {
+        "canonical": "Battle of Chausa",
+        "display_hi": "चौसा का युद्ध",
+        "aliases": [
+          "चौसा का युद्ध",
+          "Chausa"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Chausa"
+      },
+      {
+        "canonical": "Battle of Chamkaur",
+        "display_hi": "चमकौर का युद्ध",
+        "aliases": [
+          "चमकौर का युद्ध",
+          "Chamkaur"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Second_Battle_of_Chamkaur"
+      },
+      {
+        "canonical": "Battle of Saraighat",
+        "display_hi": "सरायघाट का युद्ध",
+        "aliases": [
+          "सरायघाट का युद्ध",
+          "Saraighat"
+        ],
+        "seed_weight": 0.0039,
+        "fun_fact": "Lachit Borphukan led the Ahoms at Saraighat in 1671.",
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      },
+      {
+        "canonical": "Siege of Srirangapatna",
+        "display_hi": "श्रीरंगपट्टनम की घेराबंदी",
+        "aliases": [
+          "श्रीरंगपट्टनम की घेराबंदी",
+          "Seringapatam",
+          "Siege of Seringapatam",
+          "Srirangapatna"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Siege_of_Seringapatam_(1799)"
+      },
+      {
+        "canonical": "Battle of Kannauj",
+        "display_hi": "कन्नौज का युद्ध",
+        "aliases": [
+          "कन्नौज का युद्ध",
+          "Kannauj",
+          "Bilgram",
+          "Battle of Bilgram"
+        ],
+        "seed_weight": 0.0029,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Kannauj"
+      },
+      {
+        "canonical": "Battle of Karnal",
+        "display_hi": "करनाल का युद्ध",
+        "aliases": [
+          "करनाल का युद्ध",
+          "Karnal"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Karnal"
+      },
+      {
+        "canonical": "Battle of Kohima",
+        "display_hi": "कोहिमा का युद्ध",
+        "aliases": [
+          "कोहिमा का युद्ध",
+          "Kohima"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Kohima"
+      },
+      {
+        "canonical": "Battle of Imphal",
+        "display_hi": "इंफाल का युद्ध",
+        "aliases": [
+          "इंफाल का युद्ध",
+          "Imphal"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Imphal"
+      },
+      {
+        "canonical": "Battle of Colachel",
+        "display_hi": "कोलाचेल का युद्ध",
+        "aliases": [
+          "कोलाचेल का युद्ध",
+          "Colachel",
+          "Kolachel"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "Travancore beat the Dutch East India Company at Colachel in 1741.",
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Colachel"
+      },
+      {
+        "canonical": "Battle of Sobraon",
+        "display_hi": "सोबराँव का युद्ध",
+        "aliases": [
+          "सोबराँव का युद्ध",
+          "Sobraon"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Sobraon"
+      },
+      {
+        "canonical": "Battle of Chillianwala",
+        "display_hi": "चिलियाँवाला का युद्ध",
+        "aliases": [
+          "चिलियाँवाला का युद्ध",
+          "Chillianwala",
+          "Chillianwalla"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Chillianwala"
+      },
+      {
+        "canonical": "Battle of Assaye",
+        "display_hi": "असाये का युद्ध",
+        "aliases": [
+          "असाये का युद्ध",
+          "Assaye"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Assaye"
+      },
+      {
+        "canonical": "Battle of Samugarh",
+        "display_hi": "सामूगढ़ का युद्ध",
+        "aliases": [
+          "सामूगढ़ का युद्ध",
+          "Samugarh"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Aurangzeb defeated his brother Dara Shikoh at Samugarh.",
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Samugarh"
+      },
+      {
+        "canonical": "Battle of Ambur",
+        "display_hi": "आम्बूर का युद्ध",
+        "aliases": [
+          "आम्बूर का युद्ध",
+          "Ambur"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Battle_of_Ambur"
+      }
+    ]
+  },
+  {
+    "id": "hist-bharat-ratna",
+    "category": "history",
+    "prompt_en": "Name a recipient of the Bharat Ratna.",
+    "prompt_hinglish": "Bharat Ratna paane wale kisi vyakti ka naam batao.",
+    "prompt_hi": "भारत रत्न पाने वाले किसी व्यक्ति का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Scientists, social workers and educators from the 1950s and 1960s are often forgotten.",
+    "validation_rule": "The answer must be a person who has been officially awarded the Bharat Ratna, posthumous awards included.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bharat_Ratna_recipients",
+      "https://en.wikipedia.org/wiki/Bharat_Ratna"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Sachin Tendulkar",
+        "display_hi": "सचिन तेंदुलकर",
+        "aliases": [
+          "सचिन तेंदुलकर",
+          "Sachin",
+          "Tendulkar",
+          "सचिन"
+        ],
+        "seed_weight": 0.2318
+      },
+      {
+        "canonical": "A. P. J. Abdul Kalam",
+        "display_hi": "ए.पी.जे. अब्दुल कलाम",
+        "aliases": [
+          "ए.पी.जे. अब्दुल कलाम",
+          "Abdul Kalam",
+          "Kalam",
+          "Dr Kalam"
+        ],
+        "seed_weight": 0.1576
+      },
+      {
+        "canonical": "Lata Mangeshkar",
+        "display_hi": "लता मंगेशकर",
+        "aliases": [
+          "लता मंगेशकर",
+          "Lata",
+          "Lata Didi"
+        ],
+        "seed_weight": 0.1113
+      },
+      {
+        "canonical": "B. R. Ambedkar",
+        "display_hi": "भीमराव आंबेडकर",
+        "aliases": [
+          "भीमराव आंबेडकर",
+          "Ambedkar",
+          "Babasaheb Ambedkar",
+          "Dr Ambedkar",
+          "अंबेडकर"
+        ],
+        "seed_weight": 0.0742
+      },
+      {
+        "canonical": "Atal Bihari Vajpayee",
+        "display_hi": "अटल बिहारी वाजपेयी",
+        "aliases": [
+          "अटल बिहारी वाजपेयी",
+          "Vajpayee",
+          "Atal Ji",
+          "Atal"
+        ],
+        "seed_weight": 0.0556
+      },
+      {
+        "canonical": "Jawaharlal Nehru",
+        "display_hi": "जवाहरलाल नेहरू",
+        "aliases": [
+          "जवाहरलाल नेहरू",
+          "Nehru"
+        ],
+        "seed_weight": 0.0371
+      },
+      {
+        "canonical": "Indira Gandhi",
+        "display_hi": "इंदिरा गांधी",
+        "aliases": [
+          "इंदिरा गांधी",
+          "Indira"
+        ],
+        "seed_weight": 0.0371
+      },
+      {
+        "canonical": "Mother Teresa",
+        "display_hi": "मदर टेरेसा",
+        "aliases": [
+          "मदर टेरेसा"
+        ],
+        "seed_weight": 0.0371
+      },
+      {
+        "canonical": "Vallabhbhai Patel",
+        "display_hi": "सरदार वल्लभभाई पटेल",
+        "aliases": [
+          "सरदार वल्लभभाई पटेल",
+          "Sardar Patel",
+          "Sardar Vallabhbhai Patel"
+        ],
+        "seed_weight": 0.0223
+      },
+      {
+        "canonical": "C. V. Raman",
+        "display_hi": "सी.वी. रमन",
+        "aliases": [
+          "सी.वी. रमन",
+          "Raman"
+        ],
+        "seed_weight": 0.0185
+      },
+      {
+        "canonical": "Lal Bahadur Shastri",
+        "display_hi": "लाल बहादुर शास्त्री",
+        "aliases": [
+          "लाल बहादुर शास्त्री",
+          "Shastri",
+          "LB Shastri"
+        ],
+        "seed_weight": 0.0167
+      },
+      {
+        "canonical": "Rajiv Gandhi",
+        "display_hi": "राजीव गांधी",
+        "aliases": [
+          "राजीव गांधी"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Sarvepalli Radhakrishnan",
+        "display_hi": "सर्वपल्ली राधाकृष्णन",
+        "aliases": [
+          "सर्वपल्ली राधाकृष्णन",
+          "Radhakrishnan",
+          "S Radhakrishnan",
+          "Dr Radhakrishnan"
+        ],
+        "seed_weight": 0.0111
+      },
+      {
+        "canonical": "Pranab Mukherjee",
+        "display_hi": "प्रणब मुखर्जी",
+        "aliases": [
+          "प्रणब मुखर्जी"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "L. K. Advani",
+        "display_hi": "लालकृष्ण आडवाणी",
+        "aliases": [
+          "लालकृष्ण आडवाणी",
+          "Advani",
+          "Lal Krishna Advani"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "M. S. Swaminathan",
+        "display_hi": "एम.एस. स्वामीनाथन",
+        "aliases": [
+          "एम.एस. स्वामीनाथन",
+          "Swaminathan"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Bismillah Khan",
+        "display_hi": "बिस्मिल्लाह ख़ाँ",
+        "aliases": [
+          "बिस्मिल्लाह ख़ाँ",
+          "Ustad Bismillah Khan"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "J. R. D. Tata",
+        "display_hi": "जे.आर.डी. टाटा",
+        "aliases": [
+          "जे.आर.डी. टाटा",
+          "JRD"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Nelson Mandela",
+        "display_hi": "नेल्सन मंडेला",
+        "aliases": [
+          "नेल्सन मंडेला",
+          "Mandela"
+        ],
+        "seed_weight": 0.0083,
+        "fun_fact": "Mandela is one of two foreign citizens to have received it.",
+        "source": "https://en.wikipedia.org/wiki/Bharat_Ratna"
+      },
+      {
+        "canonical": "Rajendra Prasad",
+        "display_hi": "राजेंद्र प्रसाद",
+        "aliases": [
+          "राजेंद्र प्रसाद",
+          "Dr Rajendra Prasad"
+        ],
+        "seed_weight": 0.0074
+      },
+      {
+        "canonical": "Ravi Shankar",
+        "display_hi": "रवि शंकर",
+        "aliases": [
+          "रवि शंकर",
+          "Pandit Ravi Shankar"
+        ],
+        "seed_weight": 0.0074
+      },
+      {
+        "canonical": "Amartya Sen",
+        "display_hi": "अमर्त्य सेन",
+        "aliases": [
+          "अमर्त्य सेन"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Satyajit Ray",
+        "display_hi": "सत्यजित राय",
+        "aliases": [
+          "सत्यजित राय",
+          "Satyajit Rai"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "C. N. R. Rao",
+        "display_hi": "सी.एन.आर. राव",
+        "aliases": [
+          "सी.एन.आर. राव"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Bhimsen Joshi",
+        "display_hi": "भीमसेन जोशी",
+        "aliases": [
+          "भीमसेन जोशी",
+          "Pandit Bhimsen Joshi"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "M. Visvesvaraya",
+        "display_hi": "एम. विश्वेश्वरैया",
+        "aliases": [
+          "एम. विश्वेश्वरैया",
+          "Visvesvaraya",
+          "Vishweshwaraya",
+          "Mokshagundam Visvesvaraya"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "M. S. Subbulakshmi",
+        "display_hi": "एम.एस. सुब्बुलक्ष्मी",
+        "aliases": [
+          "एम.एस. सुब्बुलक्ष्मी",
+          "Subbulakshmi"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Karpoori Thakur",
+        "display_hi": "कर्पूरी ठाकुर",
+        "aliases": [
+          "कर्पूरी ठाकुर"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "M. G. Ramachandran",
+        "display_hi": "एम.जी. रामचंद्रन",
+        "aliases": [
+          "एम.जी. रामचंद्रन",
+          "MGR"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Chaudhary Charan Singh",
+        "display_hi": "चौधरी चरण सिंह",
+        "aliases": [
+          "चौधरी चरण सिंह",
+          "Charan Singh"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "P. V. Narasimha Rao",
+        "display_hi": "पी.वी. नरसिम्हा राव",
+        "aliases": [
+          "पी.वी. नरसिम्हा राव",
+          "Narasimha Rao"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Madan Mohan Malaviya",
+        "display_hi": "मदन मोहन मालवीय",
+        "aliases": [
+          "मदन मोहन मालवीय",
+          "Malaviya"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Bhupen Hazarika",
+        "display_hi": "भूपेन हज़ारिका",
+        "aliases": [
+          "भूपेन हज़ारिका"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Khan Abdul Ghaffar Khan",
+        "display_hi": "ख़ान अब्दुल ग़फ़्फ़ार ख़ान",
+        "aliases": [
+          "ख़ान अब्दुल ग़फ़्फ़ार ख़ान",
+          "Frontier Gandhi",
+          "Bacha Khan"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Nanaji Deshmukh",
+        "display_hi": "नानाजी देशमुख",
+        "aliases": [
+          "नानाजी देशमुख"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Bidhan Chandra Roy",
+        "display_hi": "बिधान चंद्र रॉय",
+        "aliases": [
+          "बिधान चंद्र रॉय",
+          "BC Roy",
+          "Dr BC Roy"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "K. Kamaraj",
+        "display_hi": "के. कामराज",
+        "aliases": [
+          "के. कामराज",
+          "Kamaraj"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Vinoba Bhave",
+        "display_hi": "विनोबा भावे",
+        "aliases": [
+          "विनोबा भावे",
+          "Acharya Vinoba Bhave"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Dhondo Keshav Karve",
+        "display_hi": "धोंडो केशव कर्वे",
+        "aliases": [
+          "धोंडो केशव कर्वे",
+          "DK Karve",
+          "Maharshi Karve",
+          "Karve"
+        ],
+        "seed_weight": 0.0011,
+        "fun_fact": "Karve received the award in 1958, the year he turned 100.",
+        "source": "https://en.wikipedia.org/wiki/Dhondo_Keshav_Karve"
+      },
+      {
+        "canonical": "Gopinath Bordoloi",
+        "display_hi": "गोपीनाथ बोरदोलोई",
+        "aliases": [
+          "गोपीनाथ बोरदोलोई",
+          "Bordoloi"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Purushottam Das Tandon",
+        "display_hi": "पुरुषोत्तम दास टंडन",
+        "aliases": [
+          "पुरुषोत्तम दास टंडन",
+          "PD Tandon"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Bhagwan Das",
+        "display_hi": "भगवान दास",
+        "aliases": [
+          "भगवान दास",
+          "Dr Bhagwan Das"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Pandurang Vaman Kane",
+        "display_hi": "पांडुरंग वामन काणे",
+        "aliases": [
+          "पांडुरंग वामन काणे",
+          "PV Kane"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "hist-indus-valley-sites",
+    "category": "history",
+    "prompt_en": "Name an archaeological site of the Indus Valley (Harappan) Civilisation.",
+    "prompt_hinglish": "Sindhu Ghati Sabhyata (Indus Valley) ki kisi site ka naam batao.",
+    "prompt_hi": "सिंधु घाटी सभ्यता के किसी पुरातात्विक स्थल का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Dig through Gujarat, Haryana and Balochistan. One site even lies in Afghanistan.",
+    "validation_rule": "The answer must be an archaeological site with remains of the Early, Mature or Late Harappan phases of the Indus Valley Civilisation.",
+    "round_types": [
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indus_Valley_Civilisation_sites",
+      "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Harappa",
+        "display_hi": "हड़प्पा",
+        "aliases": [
+          "हड़प्पा",
+          "Hadappa",
+          "Harrapa"
+        ],
+        "seed_weight": 0.3532
+      },
+      {
+        "canonical": "Mohenjo-daro",
+        "display_hi": "मोहनजोदड़ो",
+        "aliases": [
+          "मोहनजोदड़ो",
+          "Mohanjodaro"
+        ],
+        "seed_weight": 0.3041
+      },
+      {
+        "canonical": "Lothal",
+        "display_hi": "लोथल",
+        "aliases": [
+          "लोथल"
+        ],
+        "seed_weight": 0.0981,
+        "fun_fact": "Lothal has what is often described as an ancient dockyard.",
+        "source": "https://en.wikipedia.org/wiki/Lothal"
+      },
+      {
+        "canonical": "Dholavira",
+        "display_hi": "धोलावीरा",
+        "aliases": [
+          "धोलावीरा"
+        ],
+        "seed_weight": 0.0638
+      },
+      {
+        "canonical": "Kalibangan",
+        "display_hi": "कालीबंगा",
+        "aliases": [
+          "कालीबंगा",
+          "Kalibanga"
+        ],
+        "seed_weight": 0.049
+      },
+      {
+        "canonical": "Rakhigarhi",
+        "display_hi": "राखीगढ़ी",
+        "aliases": [
+          "राखीगढ़ी"
+        ],
+        "seed_weight": 0.0392
+      },
+      {
+        "canonical": "Banawali",
+        "display_hi": "बनावली",
+        "aliases": [
+          "बनावली",
+          "Banwali"
+        ],
+        "seed_weight": 0.0137
+      },
+      {
+        "canonical": "Chanhudaro",
+        "display_hi": "चन्हुदड़ो",
+        "aliases": [
+          "चन्हुदड़ो"
+        ],
+        "seed_weight": 0.0137
+      },
+      {
+        "canonical": "Ropar",
+        "display_hi": "रोपड़",
+        "aliases": [
+          "रोपड़",
+          "Rupnagar",
+          "Rupar"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Surkotada",
+        "display_hi": "सुरकोटदा",
+        "aliases": [
+          "सुरकोटदा",
+          "Surkotda"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Alamgirpur",
+        "display_hi": "आलमगीरपुर",
+        "aliases": [
+          "आलमगीरपुर"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Kot Diji",
+        "display_hi": "कोट दीजी",
+        "aliases": [
+          "कोट दीजी",
+          "Kot Diji Fort Site"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Sutkagan Dor",
+        "display_hi": "सुत्कागेंडोर",
+        "aliases": [
+          "सुत्कागेंडोर",
+          "Sutkagen Dor"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Daimabad",
+        "display_hi": "दैमाबाद",
+        "aliases": [
+          "दैमाबाद",
+          "Daimabad Maharashtra"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Daimabad"
+      },
+      {
+        "canonical": "Rangpur",
+        "display_hi": "रंगपुर",
+        "aliases": [
+          "रंगपुर",
+          "Rangpur Gujarat"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Bhirrana",
+        "display_hi": "भिरड़ाना",
+        "aliases": [
+          "भिरड़ाना",
+          "Bhirrana Haryana",
+          "Birhana"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Shortugai",
+        "display_hi": "शोर्तुगई",
+        "aliases": [
+          "शोर्तुगई",
+          "Shortughai"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Shortugai, in Afghanistan, was a Harappan trading outpost.",
+        "source": "https://en.wikipedia.org/wiki/Shortugai"
+      },
+      {
+        "canonical": "Ganweriwala",
+        "display_hi": "गँवेरीवाला",
+        "aliases": [
+          "गँवेरीवाला",
+          "Ganeriwala",
+          "Ganweriwal"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Manda",
+        "display_hi": "मांडा",
+        "aliases": [
+          "मांडा",
+          "Manda Jammu"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Farmana",
+        "display_hi": "फरमाना",
+        "aliases": [
+          "फरमाना"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Kuntasi",
+        "display_hi": "कुंतासी",
+        "aliases": [
+          "कुंतासी"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Loteshwar",
+        "display_hi": "लोटेश्वर",
+        "aliases": [
+          "लोटेश्वर"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Babar Kot",
+        "display_hi": "बाबरकोट",
+        "aliases": [
+          "बाबरकोट"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "hist-1857-figures",
+    "category": "history",
+    "prompt_en": "Name an Indian who led or joined the revolt of 1857.",
+    "prompt_hinglish": "1857 ki kranti mein hissa lene wale kisi Bharatiya ka naam batao.",
+    "prompt_hi": "1857 की क्रांति में भाग लेने वाले किसी भारतीय का नाम बताइए।",
+    "difficulty": 3,
+    "hint": "Each centre had its own leader: Bareilly, Faizabad, Haryana, Gondwana and Assam among them.",
+    "validation_rule": "The answer must be a named Indian documented as having led, joined or been executed for the uprising of 1857-58.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+      "https://en.wikipedia.org/wiki/List_of_Indian_independence_activists"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Mangal Pandey",
+        "display_hi": "मंगल पांडे",
+        "aliases": [
+          "मंगल पांडे",
+          "Mangal Pande"
+        ],
+        "seed_weight": 0.3354,
+        "source": "https://en.wikipedia.org/wiki/Mangal_Pandey"
+      },
+      {
+        "canonical": "Rani Lakshmibai",
+        "display_hi": "रानी लक्ष्मीबाई",
+        "aliases": [
+          "रानी लक्ष्मीबाई",
+          "Jhansi Ki Rani",
+          "Rani of Jhansi",
+          "Rani Laxmibai",
+          "Lakshmibai",
+          "Manikarnika",
+          "झाँसी की रानी"
+        ],
+        "seed_weight": 0.3058,
+        "source": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      },
+      {
+        "canonical": "Tatya Tope",
+        "display_hi": "तात्या टोपे",
+        "aliases": [
+          "तात्या टोपे",
+          "Tantia Tope",
+          "Tatya Tope Senapati",
+          "Tantya Tope"
+        ],
+        "seed_weight": 0.0888,
+        "source": "https://en.wikipedia.org/wiki/Tatya_Tope"
+      },
+      {
+        "canonical": "Bahadur Shah Zafar",
+        "display_hi": "बहादुर शाह ज़फ़र",
+        "aliases": [
+          "बहादुर शाह ज़फ़र",
+          "Bahadur Shah II",
+          "Zafar"
+        ],
+        "seed_weight": 0.0641,
+        "source": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar"
+      },
+      {
+        "canonical": "Nana Saheb",
+        "display_hi": "नाना साहेब",
+        "aliases": [
+          "नाना साहेब",
+          "Nana Sahib",
+          "Nana Saheb Peshwa",
+          "Dhondu Pant"
+        ],
+        "seed_weight": 0.0543,
+        "source": "https://en.wikipedia.org/wiki/Nana_Saheb_Peshwa_II"
+      },
+      {
+        "canonical": "Begum Hazrat Mahal",
+        "display_hi": "बेगम हज़रत महल",
+        "aliases": [
+          "बेगम हज़रत महल",
+          "Hazrat Mahal"
+        ],
+        "seed_weight": 0.0355,
+        "source": "https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal"
+      },
+      {
+        "canonical": "Kunwar Singh",
+        "display_hi": "कुँवर सिंह",
+        "aliases": [
+          "कुँवर सिंह",
+          "Veer Kunwar Singh",
+          "Babu Kunwar Singh",
+          "Kuer Singh"
+        ],
+        "seed_weight": 0.0296,
+        "fun_fact": "Kunwar Singh of Jagdishpur took command when he was about 80.",
+        "source": "https://en.wikipedia.org/wiki/Kunwar_Singh"
+      },
+      {
+        "canonical": "Jhalkari Bai",
+        "display_hi": "झलकारी बाई",
+        "aliases": [
+          "झलकारी बाई"
+        ],
+        "seed_weight": 0.0128,
+        "source": "https://en.wikipedia.org/wiki/Jhalkaribai"
+      },
+      {
+        "canonical": "Bakht Khan",
+        "display_hi": "बख़्त ख़ान",
+        "aliases": [
+          "बख़्त ख़ान",
+          "General Bakht Khan"
+        ],
+        "seed_weight": 0.0079,
+        "source": "https://en.wikipedia.org/wiki/Bakht_Khan"
+      },
+      {
+        "canonical": "Azimullah Khan",
+        "display_hi": "अज़ीमुल्लाह ख़ान",
+        "aliases": [
+          "अज़ीमुल्लाह ख़ान",
+          "Azimulla Khan"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Azimullah_Khan"
+      },
+      {
+        "canonical": "Khan Bahadur Khan",
+        "display_hi": "ख़ान बहादुर ख़ान",
+        "aliases": [
+          "ख़ान बहादुर ख़ान",
+          "Khan Bahadur Khan Rohilla"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Khan_Bahadur_Khan_Rohilla"
+      },
+      {
+        "canonical": "Maulvi Ahmadullah Shah",
+        "display_hi": "मौलवी अहमदुल्लाह शाह",
+        "aliases": [
+          "मौलवी अहमदुल्लाह शाह",
+          "Ahmadullah Shah",
+          "Maulavi Ahmadullah",
+          "Ahmadullah Shah Faizabad"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Ahmadullah_Shah"
+      },
+      {
+        "canonical": "Rao Tula Ram",
+        "display_hi": "राव तुला राम",
+        "aliases": [
+          "राव तुला राम",
+          "Raja Rao Tula Ram"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Rao_Tula_Ram"
+      },
+      {
+        "canonical": "Avantibai Lodhi",
+        "display_hi": "रानी अवंतीबाई",
+        "aliases": [
+          "रानी अवंतीबाई",
+          "Rani Avantibai",
+          "Avantibai"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Avantibai"
+      },
+      {
+        "canonical": "Uda Devi",
+        "display_hi": "ऊदा देवी",
+        "aliases": [
+          "ऊदा देवी"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Uda_Devi"
+      },
+      {
+        "canonical": "Narayan Singh",
+        "display_hi": "वीर नारायण सिंह",
+        "aliases": [
+          "वीर नारायण सिंह",
+          "Veer Narayan Singh",
+          "Vir Narayan Singh"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Veer_Narayan_Singh"
+      },
+      {
+        "canonical": "Dhan Singh Gurjar",
+        "display_hi": "धन सिंह गुर्जर",
+        "aliases": [
+          "धन सिंह गुर्जर",
+          "Dhan Singh Kotwal",
+          "Kotwal Dhan Singh"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Dhan_Singh_Gurjar"
+      },
+      {
+        "canonical": "Surendra Sai",
+        "display_hi": "सुरेंद्र साय",
+        "aliases": [
+          "सुरेंद्र साय",
+          "Veer Surendra Sai",
+          "Vir Surendra Sai"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Surendra_Sai"
+      },
+      {
+        "canonical": "Nahar Singh",
+        "display_hi": "राजा नाहर सिंह",
+        "aliases": [
+          "राजा नाहर सिंह",
+          "Raja Nahar Singh"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Nahar_Singh"
+      },
+      {
+        "canonical": "Maniram Dewan",
+        "display_hi": "मनीराम दीवान",
+        "aliases": [
+          "मनीराम दीवान",
+          "Maniram Dutta Baruah"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Maniram Dewan was also among the first Indian tea planters in Assam.",
+        "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+      },
+      {
+        "canonical": "Birjis Qadr",
+        "display_hi": "बिरजिस क़द्र",
+        "aliases": [
+          "बिरजिस क़द्र",
+          "Birjis Qadar"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Birjis_Qadr"
+      },
+      {
+        "canonical": "Shah Mal",
+        "display_hi": "शाहमल",
+        "aliases": [
+          "शाहमल",
+          "Baba Shah Mal",
+          "Sah Mal",
+          "Shah Mal Tomar"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Sah_Mal"
+      },
+      {
+        "canonical": "Liaquat Ali",
+        "display_hi": "मौलवी लियाक़त अली",
+        "aliases": [
+          "मौलवी लियाक़त अली",
+          "Maulvi Liaquat Ali",
+          "Liaqat Ali"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Maulvi_Liaquat_Ali"
+      },
+      {
+        "canonical": "Raja Shankar Shah",
+        "display_hi": "राजा शंकर शाह",
+        "aliases": [
+          "राजा शंकर शाह",
+          "Shankar Shah",
+          "Raghunath Shah"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Shankar_Shah"
+      }
+    ]
+  }
+]

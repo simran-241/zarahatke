@@ -37,7 +37,8 @@ state and never computes a score, a deadline or a rarity.
 Points are never taken away for a wrong answer in the daily challenge: a wrong answer scores zero.
 Points after the last checkpoint (questions 3 and 7) are *unbanked*. Leaving early, or not
 finishing before the day closes, pays only what was banked. The rule is a per-mode setting
-(`game_modes.config.drop_on`), so Kaun Hai Hatke can use the harsher `miss` rule later.
+(`game_modes.config`): Kaun Hai Hatke sets `miss_ends_run`, so there a miss ends the run on the
+last checkpoint.
 
 ### Answer engine
 
@@ -82,7 +83,10 @@ play happens inside, on a dark stage. The host is **Dabba Ji**, a CRT television
   Noto Sans Devanagari for Hindi.
 - **Wordmark** the letters stand in a queue and one steps out of line: *hatke*.
 - **3D** cel-shaded with inverted-hull ink outlines, so models look printed like the interface.
-- **Motion** snappy springs. Suspense is the exception: the lock is slow on purpose.
+- **Motion** Framer Motion springs for the interface; GSAP timelines for the stage (curtains, lock,
+  reveals). Suspense is the exception to snappy: the lock is slow on purpose.
+- **Home to stage** `components/home-world.tsx` is the mounting point for the opening world. It gets
+  `launching` when the player starts and calls `onArrived` when its transition is over.
 
 | Tier | Colour | Stage event | Line |
 | --- | --- | --- | --- |

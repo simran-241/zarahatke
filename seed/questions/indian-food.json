@@ -1,0 +1,2750 @@
+[
+  {
+    "id": "food-indian-sweets",
+    "category": "indian-food",
+    "prompt_en": "Name an Indian sweet (mithai).",
+    "prompt_hinglish": "Kisi Indian mithai ka naam batao.",
+    "prompt_hi": "किसी भारतीय मिठाई का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Diwali boxes are full of the obvious ones. Think Odisha, Goa, Kerala or Rajasthan.",
+    "validation_rule": "The answer must be a named sweet dish traditionally made in India; brand names and generic words such as mithai do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit",
+      "bachpan-ki-yaadein"
+    ],
+    "picture": {
+      "brief": "Original pop-art halwai counter: brass trays piled with round, square, spiral and diamond shapes in flat colours, a weighing scale and a blank price board.",
+      "alt_en": "A sweet shop counter with trays of differently shaped mithai",
+      "alt_hi": "अलग-अलग आकार की मिठाइयों से भरा हलवाई का काउंटर"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_sweets_and_desserts",
+      "https://en.wikipedia.org/wiki/List_of_Indian_dishes"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Gulab Jamun",
+        "display_hi": "गुलाब जामुन",
+        "aliases": [
+          "गुलाब जामुन",
+          "Gulab Jaman"
+        ],
+        "seed_weight": 0.2199
+      },
+      {
+        "canonical": "Jalebi",
+        "display_hi": "जलेबी",
+        "aliases": [
+          "जलेबी",
+          "Jilebi"
+        ],
+        "seed_weight": 0.1374
+      },
+      {
+        "canonical": "Rasgulla",
+        "display_hi": "रसगुल्ला",
+        "aliases": [
+          "रसगुल्ला",
+          "Rosogolla",
+          "Rasagola",
+          "Roshogolla"
+        ],
+        "seed_weight": 0.1283
+      },
+      {
+        "canonical": "Laddu",
+        "display_hi": "लड्डू",
+        "aliases": [
+          "लड्डू",
+          "Ladoo",
+          "Laddoo",
+          "Boondi Laddu",
+          "Besan Laddu",
+          "Motichoor Laddu",
+          "मोतीचूर लड्डू"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Kaju Katli",
+        "display_hi": "काजू कतली",
+        "aliases": [
+          "काजू कतली",
+          "Kaju Barfi",
+          "Kaju Katri"
+        ],
+        "seed_weight": 0.0825
+      },
+      {
+        "canonical": "Barfi",
+        "display_hi": "बर्फी",
+        "aliases": [
+          "बर्फी",
+          "Burfi"
+        ],
+        "seed_weight": 0.0458
+      },
+      {
+        "canonical": "Rasmalai",
+        "display_hi": "रसमलाई",
+        "aliases": [
+          "रसमलाई",
+          "Rasamalai"
+        ],
+        "seed_weight": 0.0458,
+        "source": "https://en.wikipedia.org/wiki/Ras_malai"
+      },
+      {
+        "canonical": "Halwa",
+        "display_hi": "हलवा",
+        "aliases": [
+          "हलवा",
+          "Halva",
+          "Gajar Ka Halwa",
+          "Sooji Halwa",
+          "गाजर का हलवा",
+          "Moong Dal Halwa"
+        ],
+        "seed_weight": 0.0412
+      },
+      {
+        "canonical": "Peda",
+        "display_hi": "पेड़ा",
+        "aliases": [
+          "पेड़ा",
+          "Pedha",
+          "Mathura Peda",
+          "Penda"
+        ],
+        "seed_weight": 0.0238
+      },
+      {
+        "canonical": "Kheer",
+        "display_hi": "खीर",
+        "aliases": [
+          "खीर",
+          "Payasam",
+          "Payesh"
+        ],
+        "seed_weight": 0.0202
+      },
+      {
+        "canonical": "Soan Papdi",
+        "display_hi": "सोन पापड़ी",
+        "aliases": [
+          "सोन पापड़ी",
+          "Son Papdi",
+          "Sohan Papdi",
+          "Patisa"
+        ],
+        "seed_weight": 0.0183
+      },
+      {
+        "canonical": "Mysore Pak",
+        "display_hi": "मैसूर पाक",
+        "aliases": [
+          "मैसूर पाक",
+          "Mysore Paak"
+        ],
+        "seed_weight": 0.0165
+      },
+      {
+        "canonical": "Rabri",
+        "display_hi": "रबड़ी",
+        "aliases": [
+          "रबड़ी",
+          "Rabdi"
+        ],
+        "seed_weight": 0.0092
+      },
+      {
+        "canonical": "Sandesh",
+        "display_hi": "संदेश",
+        "aliases": [
+          "संदेश",
+          "Sondesh"
+        ],
+        "seed_weight": 0.0092
+      },
+      {
+        "canonical": "Ghevar",
+        "display_hi": "घेवर",
+        "aliases": [
+          "घेवर"
+        ],
+        "seed_weight": 0.0073
+      },
+      {
+        "canonical": "Modak",
+        "display_hi": "मोदक",
+        "aliases": [
+          "मोदक",
+          "Ukadiche Modak"
+        ],
+        "seed_weight": 0.0073
+      },
+      {
+        "canonical": "Petha",
+        "display_hi": "पेठा",
+        "aliases": [
+          "पेठा",
+          "Agra Petha"
+        ],
+        "seed_weight": 0.0055
+      },
+      {
+        "canonical": "Imarti",
+        "display_hi": "इमरती",
+        "aliases": [
+          "इमरती",
+          "Amriti",
+          "Jangiri"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Malpua",
+        "display_hi": "मालपुआ",
+        "aliases": [
+          "मालपुआ",
+          "Malpoa"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Shrikhand",
+        "display_hi": "श्रीखंड",
+        "aliases": [
+          "श्रीखंड"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Kalakand",
+        "display_hi": "कलाकंद",
+        "aliases": [
+          "कलाकंद",
+          "Milk Cake"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Puran Poli",
+        "display_hi": "पूरन पोली",
+        "aliases": [
+          "पूरन पोली",
+          "Obbattu",
+          "Holige",
+          "Bobbatlu"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Mishti Doi",
+        "display_hi": "मिष्टी दोई",
+        "aliases": [
+          "मिष्टी दोई",
+          "Mishti Dahi"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Cham Cham",
+        "display_hi": "चमचम",
+        "aliases": [
+          "चमचम",
+          "Chomchom"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Basundi",
+        "display_hi": "बासुंदी",
+        "aliases": [
+          "बासुंदी"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Sheer Korma",
+        "display_hi": "शीर खुरमा",
+        "aliases": [
+          "शीर खुरमा",
+          "Sheer Khurma",
+          "Seviyan"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Balushahi",
+        "display_hi": "बालूशाही",
+        "aliases": [
+          "बालूशाही",
+          "Badusha",
+          "Balusaahi"
+        ],
+        "seed_weight": 0.0023,
+        "source": "https://en.wikipedia.org/wiki/Makhan_Bada"
+      },
+      {
+        "canonical": "Chhena Poda",
+        "display_hi": "छेना पोड़ा",
+        "aliases": [
+          "छेना पोड़ा",
+          "Chena Poda"
+        ],
+        "seed_weight": 0.0018,
+        "fun_fact": "Chhena poda means burnt cheese in Odia.",
+        "source": "https://en.wikipedia.org/wiki/Chhena_poda"
+      },
+      {
+        "canonical": "Khaja",
+        "display_hi": "खाजा",
+        "aliases": [
+          "खाजा",
+          "Silao Khaja"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Bebinca",
+        "display_hi": "बेबिन्का",
+        "aliases": [
+          "बेबिन्का",
+          "Bebinka",
+          "Bibik"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Bebinca"
+      },
+      {
+        "canonical": "Adhirasam",
+        "display_hi": "अधिरसम",
+        "aliases": [
+          "अधिरसम",
+          "Ariselu",
+          "Anarsa",
+          "अनरसा"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Pootharekulu",
+        "display_hi": "पूतरेकुलु",
+        "aliases": [
+          "पूतरेकुलु",
+          "Putharekulu",
+          "Paper Sweet"
+        ],
+        "seed_weight": 0.0009,
+        "fun_fact": "This Andhra sweet comes wrapped in edible rice-paper sheets.",
+        "source": "https://en.wikipedia.org/wiki/Pootharekulu"
+      },
+      {
+        "canonical": "Unni Appam",
+        "display_hi": "उन्नी अप्पम",
+        "aliases": [
+          "उन्नी अप्पम",
+          "Unniyappam"
+        ],
+        "seed_weight": 0.0007
+      }
+    ]
+  },
+  {
+    "id": "food-indian-breads",
+    "category": "indian-food",
+    "prompt_en": "Name an Indian bread (roti, paratha and the rest of the family).",
+    "prompt_hinglish": "Kisi Indian roti ya bread ka naam batao.",
+    "prompt_hi": "किसी भारतीय रोटी या ब्रेड का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Tandoor breads are obvious. Remember coastal rice breads, Kashmiri bakeries and millet rotis.",
+    "validation_rule": "The answer must be a named bread, flatbread or fried bread traditionally made in India.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_breads",
+      "https://en.wikipedia.org/wiki/List_of_Indian_dishes"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Naan",
+        "display_hi": "नान",
+        "aliases": [
+          "नान",
+          "Nan",
+          "Butter Naan",
+          "Garlic Naan"
+        ],
+        "seed_weight": 0.2103
+      },
+      {
+        "canonical": "Roti",
+        "display_hi": "रोटी",
+        "aliases": [
+          "रोटी",
+          "Chapati",
+          "Phulka",
+          "चपाती",
+          "फुल्का",
+          "Chapatti"
+        ],
+        "seed_weight": 0.1816
+      },
+      {
+        "canonical": "Paratha",
+        "display_hi": "पराठा",
+        "aliases": [
+          "पराठा",
+          "Parantha",
+          "Parotta",
+          "Aloo Paratha",
+          "Malabar Parotta",
+          "Prantha",
+          "परांठा"
+        ],
+        "seed_weight": 0.1625
+      },
+      {
+        "canonical": "Kulcha",
+        "display_hi": "कुलचा",
+        "aliases": [
+          "कुलचा",
+          "Amritsari Kulcha"
+        ],
+        "seed_weight": 0.0669
+      },
+      {
+        "canonical": "Puri",
+        "display_hi": "पूरी",
+        "aliases": [
+          "पूरी",
+          "Poori",
+          "Luchi"
+        ],
+        "seed_weight": 0.0621
+      },
+      {
+        "canonical": "Bhatura",
+        "display_hi": "भटूरा",
+        "aliases": [
+          "भटूरा",
+          "Bhature",
+          "Bhatoora"
+        ],
+        "seed_weight": 0.0574
+      },
+      {
+        "canonical": "Rumali Roti",
+        "display_hi": "रुमाली रोटी",
+        "aliases": [
+          "रुमाली रोटी",
+          "Roomali Roti",
+          "Rumali"
+        ],
+        "seed_weight": 0.0344
+      },
+      {
+        "canonical": "Tandoori Roti",
+        "display_hi": "तंदूरी रोटी",
+        "aliases": [
+          "तंदूरी रोटी"
+        ],
+        "seed_weight": 0.0325
+      },
+      {
+        "canonical": "Makki Ki Roti",
+        "display_hi": "मक्की की रोटी",
+        "aliases": [
+          "मक्की की रोटी",
+          "Makke Ki Roti",
+          "Makki Roti"
+        ],
+        "seed_weight": 0.0287
+      },
+      {
+        "canonical": "Bajra Roti",
+        "display_hi": "बाजरे की रोटी",
+        "aliases": [
+          "बाजरे की रोटी",
+          "Bajre Ki Roti",
+          "Bhakri",
+          "भाकरी",
+          "Jowar Roti",
+          "Rotla",
+          "Jolada Rotti"
+        ],
+        "seed_weight": 0.0249
+      },
+      {
+        "canonical": "Missi Roti",
+        "display_hi": "मिस्सी रोटी",
+        "aliases": [
+          "मिस्सी रोटी",
+          "Missi"
+        ],
+        "seed_weight": 0.0172
+      },
+      {
+        "canonical": "Dosa",
+        "display_hi": "डोसा",
+        "aliases": [
+          "डोसा",
+          "Dosai"
+        ],
+        "seed_weight": 0.0143
+      },
+      {
+        "canonical": "Thepla",
+        "display_hi": "थेपला",
+        "aliases": [
+          "थेपला",
+          "Methi Thepla"
+        ],
+        "seed_weight": 0.0134
+      },
+      {
+        "canonical": "Pav",
+        "display_hi": "पाव",
+        "aliases": [
+          "पाव",
+          "Pao",
+          "Ladi Pav"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Baati",
+        "display_hi": "बाटी",
+        "aliases": [
+          "बाटी",
+          "Bati",
+          "Bafla"
+        ],
+        "seed_weight": 0.0086
+      },
+      {
+        "canonical": "Litti",
+        "display_hi": "लिट्टी",
+        "aliases": [
+          "लिट्टी"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Appam",
+        "display_hi": "अप्पम",
+        "aliases": [
+          "अप्पम",
+          "Aappam",
+          "Hoppers"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Uttapam",
+        "display_hi": "उत्तपम",
+        "aliases": [
+          "उत्तपम",
+          "Uthappam"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Puran Poli",
+        "display_hi": "पूरन पोली",
+        "aliases": [
+          "पूरन पोली",
+          "Obbattu",
+          "Holige"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Khakhra",
+        "display_hi": "खाखरा",
+        "aliases": [
+          "खाखरा",
+          "Khakra"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Sheermal",
+        "display_hi": "शीरमाल",
+        "aliases": [
+          "शीरमाल",
+          "Shirmal"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Thalipeeth",
+        "display_hi": "थालीपीठ",
+        "aliases": [
+          "थालीपीठ",
+          "Thalipith"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Akki Rotti",
+        "display_hi": "अक्की रोटी",
+        "aliases": [
+          "अक्की रोटी",
+          "Akki Roti"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Bakarkhani",
+        "display_hi": "बाकरखानी",
+        "aliases": [
+          "बाकरखानी",
+          "Baqarkhani",
+          "Bakarkhani Roti"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Pesarattu",
+        "display_hi": "पेसरट्टू",
+        "aliases": [
+          "पेसरट्टू"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Pathiri",
+        "display_hi": "पथिरी",
+        "aliases": [
+          "पथिरी",
+          "Pathiri Roti"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Taftan",
+        "display_hi": "ताफ़तान",
+        "aliases": [
+          "ताफ़तान",
+          "Taftoon"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Girda",
+        "display_hi": "गिरदा",
+        "aliases": [
+          "गिरदा",
+          "Tsot",
+          "Czot",
+          "Girdeh"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/List_of_Kashmiri_dishes"
+      }
+    ]
+  },
+  {
+    "id": "food-mango-varieties",
+    "category": "indian-food",
+    "prompt_en": "Name a mango variety grown in India.",
+    "prompt_hinglish": "India mein ugne wale aam ki koi variety batao.",
+    "prompt_hi": "भारत में उगने वाले आम की कोई किस्म बताइए।",
+    "difficulty": 1,
+    "hint": "Alphonso gets the fame. Bengal, Karnataka and Uttar Pradesh orchards have shyer stars.",
+    "validation_rule": "The answer must be a named mango cultivar grown in India.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit",
+      "bachpan-ki-yaadein"
+    ],
+    "picture": {
+      "brief": "Block-printed fruit crate spilling mangoes of different sizes, reds, greens and yellows, with blank paper stickers on each and a summer sun behind.",
+      "alt_en": "Crate of assorted mangoes with blank stickers",
+      "alt_hi": "बिना नाम के स्टिकर वाले तरह-तरह के आमों की पेटी"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_mango_cultivars",
+      "https://en.wikipedia.org/wiki/Mango"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Alphonso",
+        "display_hi": "अल्फांसो",
+        "aliases": [
+          "अल्फांसो",
+          "Hapus",
+          "Haapus",
+          "हापुस",
+          "Alfonso",
+          "Ratnagiri Hapus"
+        ],
+        "seed_weight": 0.2777
+      },
+      {
+        "canonical": "Dasheri",
+        "display_hi": "दशहरी",
+        "aliases": [
+          "दशहरी",
+          "Dussehri",
+          "Dashehari",
+          "Dasheri Aam"
+        ],
+        "seed_weight": 0.1785
+      },
+      {
+        "canonical": "Langra",
+        "display_hi": "लंगड़ा",
+        "aliases": [
+          "लंगड़ा",
+          "Langda",
+          "Banarasi Langra"
+        ],
+        "seed_weight": 0.1488
+      },
+      {
+        "canonical": "Chaunsa",
+        "display_hi": "चौसा",
+        "aliases": [
+          "चौसा",
+          "Chausa",
+          "Chousa"
+        ],
+        "seed_weight": 0.0893
+      },
+      {
+        "canonical": "Kesar",
+        "display_hi": "केसर",
+        "aliases": [
+          "केसर",
+          "Gir Kesar",
+          "Kesar Mango"
+        ],
+        "seed_weight": 0.0793
+      },
+      {
+        "canonical": "Safeda",
+        "display_hi": "सफ़ेदा",
+        "aliases": [
+          "सफ़ेदा",
+          "Banganapalli",
+          "Baiganpalli",
+          "Benishan",
+          "बंगनपल्ली",
+          "Banginapalli"
+        ],
+        "seed_weight": 0.0645
+      },
+      {
+        "canonical": "Totapuri",
+        "display_hi": "तोतापुरी",
+        "aliases": [
+          "तोतापुरी",
+          "Bangalora",
+          "Kili Mooku",
+          "Ginimoothi"
+        ],
+        "seed_weight": 0.0446
+      },
+      {
+        "canonical": "Badami",
+        "display_hi": "बादामी",
+        "aliases": [
+          "बादामी"
+        ],
+        "seed_weight": 0.0179
+      },
+      {
+        "canonical": "Himsagar",
+        "display_hi": "हिमसागर",
+        "aliases": [
+          "हिमसागर",
+          "Khirsapati",
+          "Khirsapat"
+        ],
+        "seed_weight": 0.0159
+      },
+      {
+        "canonical": "Neelam",
+        "display_hi": "नीलम",
+        "aliases": [
+          "नीलम",
+          "Neelum"
+        ],
+        "seed_weight": 0.0099
+      },
+      {
+        "canonical": "Raspuri",
+        "display_hi": "रसपुरी",
+        "aliases": [
+          "रसपुरी"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Amrapali",
+        "display_hi": "आम्रपाली",
+        "aliases": [
+          "आम्रपाली"
+        ],
+        "seed_weight": 0.006,
+        "fun_fact": "Amrapali is a cross between Dasheri and Neelum.",
+        "source": "https://en.wikipedia.org/wiki/Amrapali_(mango)"
+      },
+      {
+        "canonical": "Malda",
+        "display_hi": "मालदा",
+        "aliases": [
+          "मालदा",
+          "Maldah",
+          "Dudhiya Malda",
+          "Digha Malda",
+          "दूधिया मालदा"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Mallika",
+        "display_hi": "मल्लिका",
+        "aliases": [
+          "मल्लिका"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Pairi",
+        "display_hi": "पायरी",
+        "aliases": [
+          "पायरी",
+          "Payri",
+          "Paheri"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Imam Pasand",
+        "display_hi": "इमाम पसंद",
+        "aliases": [
+          "इमाम पसंद",
+          "Himayat",
+          "Himam Pasand",
+          "Humayun Pasand",
+          "Himayath"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Fazli",
+        "display_hi": "फ़ज़ली",
+        "aliases": [
+          "फ़ज़ली",
+          "Fazli Mango",
+          "Fajli"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Mulgoba",
+        "display_hi": "मलगोवा",
+        "aliases": [
+          "मलगोवा",
+          "Malgova",
+          "Mulgoa",
+          "Malgoa"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Lakshmanbhog",
+        "display_hi": "लक्ष्मणभोग",
+        "aliases": [
+          "लक्ष्मणभोग",
+          "Laxmanbhog"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Gulab Khas",
+        "display_hi": "गुलाब ख़ास",
+        "aliases": [
+          "गुलाब ख़ास"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Bombay Green",
+        "display_hi": "बॉम्बे ग्रीन",
+        "aliases": [
+          "बॉम्बे ग्रीन",
+          "Bombay Green Mango"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Mankurad",
+        "display_hi": "मानकुराद",
+        "aliases": [
+          "मानकुराद",
+          "Mankurad Goa",
+          "Malcorada"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Rataul",
+        "display_hi": "रटौल",
+        "aliases": [
+          "रटौल",
+          "Ratol",
+          "Rataul Mango",
+          "Anwar Rataul",
+          "Anwar Ratol"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Cheruku Rasalu",
+        "display_hi": "चेरुकु रसालु",
+        "aliases": [
+          "चेरुकु रसालु",
+          "Rasalu"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Vanraj",
+        "display_hi": "वनराज",
+        "aliases": [
+          "वनराज"
+        ],
+        "seed_weight": 0.0006
+      }
+    ]
+  },
+  {
+    "id": "food-gi-tagged",
+    "category": "indian-food",
+    "prompt_en": "Name an Indian food, drink or crop that has a GI (Geographical Indication) tag.",
+    "prompt_hinglish": "India ki koi khane-peene ki cheez ya fasal batao jise GI tag mila ho.",
+    "prompt_hi": "खाने-पीने की ऐसी भारतीय चीज़ या फ़सल बताइए जिसे जीआई टैग मिला हो।",
+    "difficulty": 3,
+    "hint": "Teas and sweets come first. Fruits, chillies, bananas and rice from small districts are quieter.",
+    "validation_rule": "The answer must be a food, drink or agricultural product registered as a Geographical Indication in India.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_geographical_indications_in_India",
+      "https://en.wikipedia.org/wiki/Geographical_indications_in_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Darjeeling Tea",
+        "display_hi": "दार्जिलिंग चाय",
+        "aliases": [
+          "दार्जिलिंग चाय",
+          "Darjeeling",
+          "Darjeeling Chai"
+        ],
+        "seed_weight": 0.2304,
+        "fun_fact": "Darjeeling tea was India's first GI-tagged product.",
+        "source": "https://en.wikipedia.org/wiki/Darjeeling_tea"
+      },
+      {
+        "canonical": "Alphonso Mango",
+        "display_hi": "हापुस आम",
+        "aliases": [
+          "हापुस आम",
+          "Hapus",
+          "Alphonso",
+          "Ratnagiri Alphonso",
+          "अल्फांसो आम"
+        ],
+        "seed_weight": 0.144
+      },
+      {
+        "canonical": "Banglar Rasogolla",
+        "display_hi": "बंगाल का रसगुल्ला",
+        "aliases": [
+          "बंगाल का रसगुल्ला",
+          "Rasgulla",
+          "Rosogolla",
+          "Bengali Rasgulla",
+          "रसगुल्ला",
+          "Odisha Rasagola"
+        ],
+        "seed_weight": 0.1152
+      },
+      {
+        "canonical": "Basmati Rice",
+        "display_hi": "बासमती चावल",
+        "aliases": [
+          "बासमती चावल",
+          "Basmati",
+          "बासमती"
+        ],
+        "seed_weight": 0.1056
+      },
+      {
+        "canonical": "Tirupati Laddu",
+        "display_hi": "तिरुपति लड्डू",
+        "aliases": [
+          "तिरुपति लड्डू",
+          "Tirumala Laddu",
+          "Tirupati Ladoo",
+          "Tirupathi Laddu"
+        ],
+        "seed_weight": 0.0672
+      },
+      {
+        "canonical": "Bikaneri Bhujia",
+        "display_hi": "बीकानेरी भुजिया",
+        "aliases": [
+          "बीकानेरी भुजिया",
+          "Bikaner Bhujia",
+          "Bhujia"
+        ],
+        "seed_weight": 0.0576
+      },
+      {
+        "canonical": "Nagpur Orange",
+        "display_hi": "नागपुर संतरा",
+        "aliases": [
+          "नागपुर संतरा",
+          "Nagpur Santra",
+          "Nagpur Oranges"
+        ],
+        "seed_weight": 0.0384
+      },
+      {
+        "canonical": "Hyderabadi Haleem",
+        "display_hi": "हैदराबादी हलीम",
+        "aliases": [
+          "हैदराबादी हलीम",
+          "Haleem",
+          "Hyderabad Haleem"
+        ],
+        "seed_weight": 0.0326
+      },
+      {
+        "canonical": "Assam Tea",
+        "display_hi": "असम चाय",
+        "aliases": [
+          "असम चाय",
+          "Assam Orthodox Tea",
+          "Assam Chai",
+          "Assam Orthodox"
+        ],
+        "seed_weight": 0.0288,
+        "source": "https://en.wikipedia.org/wiki/List_of_geographical_indications_in_India"
+      },
+      {
+        "canonical": "Kashmir Saffron",
+        "display_hi": "कश्मीरी केसर",
+        "aliases": [
+          "कश्मीरी केसर",
+          "Kashmiri Kesar",
+          "Kesar",
+          "Saffron"
+        ],
+        "seed_weight": 0.0288
+      },
+      {
+        "canonical": "Ratlami Sev",
+        "display_hi": "रतलामी सेव",
+        "aliases": [
+          "रतलामी सेव",
+          "Ratlam Sev"
+        ],
+        "seed_weight": 0.0173
+      },
+      {
+        "canonical": "Dharwad Pedha",
+        "display_hi": "धारवाड़ पेड़ा",
+        "aliases": [
+          "धारवाड़ पेड़ा",
+          "Dharwad Peda"
+        ],
+        "seed_weight": 0.0125
+      },
+      {
+        "canonical": "Shahi Litchi of Muzaffarpur",
+        "display_hi": "मुज़फ़्फ़रपुर की शाही लीची",
+        "aliases": [
+          "मुज़फ़्फ़रपुर की शाही लीची",
+          "Shahi Litchi",
+          "Muzaffarpur Litchi",
+          "Muzaffarpur Lychee"
+        ],
+        "seed_weight": 0.0106
+      },
+      {
+        "canonical": "Feni",
+        "display_hi": "फेनी",
+        "aliases": [
+          "फेनी",
+          "Goa Feni",
+          "Cashew Feni"
+        ],
+        "seed_weight": 0.0106
+      },
+      {
+        "canonical": "Mithila Makhana",
+        "display_hi": "मिथिला मखाना",
+        "aliases": [
+          "मिथिला मखाना",
+          "Makhana",
+          "Bihar Makhana"
+        ],
+        "seed_weight": 0.0086
+      },
+      {
+        "canonical": "Silao Khaja",
+        "display_hi": "सिलाव खाजा",
+        "aliases": [
+          "सिलाव खाजा",
+          "Khaja"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Kadaknath Chicken",
+        "display_hi": "कड़कनाथ मुर्गा",
+        "aliases": [
+          "कड़कनाथ मुर्गा",
+          "Kadaknath",
+          "Jhabua Kadaknath"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Gir Kesar Mango",
+        "display_hi": "गिर केसर आम",
+        "aliases": [
+          "गिर केसर आम",
+          "Kesar Mango",
+          "Gir Kesar"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Malabar Pepper",
+        "display_hi": "मालाबार काली मिर्च",
+        "aliases": [
+          "मालाबार काली मिर्च",
+          "Malabar Black Pepper"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Bhut Jolokia",
+        "display_hi": "भूत जोलोकिया",
+        "aliases": [
+          "भूत जोलोकिया",
+          "Naga Mircha",
+          "Ghost Pepper",
+          "Naga King Chilli",
+          "Raja Mircha"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Araku Valley Coffee",
+        "display_hi": "अराकू कॉफ़ी",
+        "aliases": [
+          "अराकू कॉफ़ी",
+          "Araku Coffee",
+          "Araku Valley Arabica Coffee"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Guntur Sannam Chilli",
+        "display_hi": "गुंटूर मिर्च",
+        "aliases": [
+          "गुंटूर मिर्च",
+          "Guntur Chilli",
+          "Guntur Mirchi"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Bardhaman Sitabhog",
+        "display_hi": "सीताभोग",
+        "aliases": [
+          "सीताभोग",
+          "Sitabhog",
+          "Mihidana",
+          "Bardhaman Mihidana",
+          "Burdwan Mihidana"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Kandhamal Haladi",
+        "display_hi": "कंधमाल हल्दी",
+        "aliases": [
+          "कंधमाल हल्दी",
+          "Kandhamal Haldi",
+          "Kandhamal Turmeric"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Coorg Orange",
+        "display_hi": "कूर्ग संतरा",
+        "aliases": [
+          "कूर्ग संतरा",
+          "Kodagu Orange"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Joynagarer Moa",
+        "display_hi": "जयनगर मोआ",
+        "aliases": [
+          "जयनगर मोआ",
+          "Joynagar Moa",
+          "Jaynagarer Moa"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Byadagi Chilli",
+        "display_hi": "ब्याडगी मिर्च",
+        "aliases": [
+          "ब्याडगी मिर्च",
+          "Byadgi Chilli",
+          "Byadagi Mirchi"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Queen Pineapple of Tripura",
+        "display_hi": "त्रिपुरा क्वीन अनानास",
+        "aliases": [
+          "त्रिपुरा क्वीन अनानास",
+          "Tripura Queen Pineapple",
+          "Queen Pineapple"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Navara Rice",
+        "display_hi": "नवारा चावल",
+        "aliases": [
+          "नवारा चावल",
+          "Navara"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Kaji Nemu",
+        "display_hi": "काजी नेमू",
+        "aliases": [
+          "काजी नेमू",
+          "Assam Lemon",
+          "Kaji Nimbu"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Kovilpatti Kadalai Mittai",
+        "display_hi": "कोविलपट्टी कडलै मिठाई",
+        "aliases": [
+          "कोविलपट्टी कडलै मिठाई",
+          "Kadalai Mittai"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "It is a peanut-and-jaggery chikki from Tamil Nadu.",
+        "source": "https://en.wikipedia.org/wiki/List_of_Indian_sweets_and_desserts"
+      },
+      {
+        "canonical": "Virupakshi Hill Banana",
+        "display_hi": "विरुपाक्षी केला",
+        "aliases": [
+          "विरुपाक्षी केला",
+          "Virupakshi Banana"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Kaipad Rice",
+        "display_hi": "कैपाड चावल",
+        "aliases": [
+          "कैपाड चावल",
+          "Kaipad"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "food-spices",
+    "category": "indian-food",
+    "prompt_en": "Name a spice used in Indian cooking.",
+    "prompt_hinglish": "Indian khane mein dalne wala koi masala (spice) batao.",
+    "prompt_hi": "भारतीय खाने में इस्तेमाल होने वाला कोई मसाला बताइए।",
+    "difficulty": 1,
+    "hint": "Skip the masala dabba. Think of whole spices in biryani, Bengal's five-spice mix and Goan kitchens.",
+    "validation_rule": "The answer must be a single plant-derived spice or dried seasoning used in Indian cooking; blends such as garam masala do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_spices",
+      "https://en.wikipedia.org/wiki/Spice"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Turmeric",
+        "display_hi": "हल्दी",
+        "aliases": [
+          "हल्दी",
+          "Haldi"
+        ],
+        "seed_weight": 0.1961
+      },
+      {
+        "canonical": "Cumin",
+        "display_hi": "जीरा",
+        "aliases": [
+          "जीरा",
+          "Jeera",
+          "Zeera"
+        ],
+        "seed_weight": 0.1308
+      },
+      {
+        "canonical": "Red Chilli",
+        "display_hi": "लाल मिर्च",
+        "aliases": [
+          "लाल मिर्च",
+          "Lal Mirch",
+          "Chilli",
+          "Mirchi",
+          "Chili",
+          "Mirch",
+          "मिर्च"
+        ],
+        "seed_weight": 0.1214
+      },
+      {
+        "canonical": "Coriander",
+        "display_hi": "धनिया",
+        "aliases": [
+          "धनिया",
+          "Dhania",
+          "Dhaniya",
+          "Coriander Seed"
+        ],
+        "seed_weight": 0.0841
+      },
+      {
+        "canonical": "Cardamom",
+        "display_hi": "इलायची",
+        "aliases": [
+          "इलायची",
+          "Elaichi",
+          "Elachi",
+          "Green Cardamom",
+          "Ilaichi"
+        ],
+        "seed_weight": 0.0841
+      },
+      {
+        "canonical": "Black Pepper",
+        "display_hi": "काली मिर्च",
+        "aliases": [
+          "काली मिर्च",
+          "Kali Mirch",
+          "Pepper"
+        ],
+        "seed_weight": 0.056
+      },
+      {
+        "canonical": "Clove",
+        "display_hi": "लौंग",
+        "aliases": [
+          "लौंग",
+          "Laung",
+          "Cloves",
+          "Long"
+        ],
+        "seed_weight": 0.0514
+      },
+      {
+        "canonical": "Cinnamon",
+        "display_hi": "दालचीनी",
+        "aliases": [
+          "दालचीनी",
+          "Dalchini"
+        ],
+        "seed_weight": 0.0514
+      },
+      {
+        "canonical": "Mustard Seed",
+        "display_hi": "राई",
+        "aliases": [
+          "राई",
+          "Rai",
+          "Sarson",
+          "Mustard",
+          "Mustard Seeds",
+          "सरसों"
+        ],
+        "seed_weight": 0.028
+      },
+      {
+        "canonical": "Asafoetida",
+        "display_hi": "हींग",
+        "aliases": [
+          "हींग",
+          "Hing",
+          "Heeng"
+        ],
+        "seed_weight": 0.028
+      },
+      {
+        "canonical": "Saffron",
+        "display_hi": "केसर",
+        "aliases": [
+          "केसर",
+          "Kesar",
+          "Zafran"
+        ],
+        "seed_weight": 0.0187
+      },
+      {
+        "canonical": "Bay Leaf",
+        "display_hi": "तेज पत्ता",
+        "aliases": [
+          "तेज पत्ता",
+          "Tej Patta"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Fennel",
+        "display_hi": "सौंफ",
+        "aliases": [
+          "सौंफ",
+          "Saunf",
+          "Sauf"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Carom Seeds",
+        "display_hi": "अजवाइन",
+        "aliases": [
+          "अजवाइन",
+          "Ajwain",
+          "Ajwain Seeds",
+          "Carom"
+        ],
+        "seed_weight": 0.0131
+      },
+      {
+        "canonical": "Fenugreek",
+        "display_hi": "मेथी",
+        "aliases": [
+          "मेथी",
+          "Methi",
+          "Methi Dana",
+          "Kasuri Methi"
+        ],
+        "seed_weight": 0.0112
+      },
+      {
+        "canonical": "Star Anise",
+        "display_hi": "चक्र फूल",
+        "aliases": [
+          "चक्र फूल",
+          "Chakri Phool",
+          "Chakra Phool"
+        ],
+        "seed_weight": 0.0103
+      },
+      {
+        "canonical": "Nutmeg",
+        "display_hi": "जायफल",
+        "aliases": [
+          "जायफल",
+          "Jaiphal"
+        ],
+        "seed_weight": 0.0084
+      },
+      {
+        "canonical": "Mace",
+        "display_hi": "जावित्री",
+        "aliases": [
+          "जावित्री",
+          "Javitri"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Amchur",
+        "display_hi": "अमचूर",
+        "aliases": [
+          "अमचूर",
+          "Dry Mango Powder",
+          "Aamchoor",
+          "Mango Powder"
+        ],
+        "seed_weight": 0.0065,
+        "source": "https://en.wikipedia.org/wiki/Amchoor"
+      },
+      {
+        "canonical": "Nigella",
+        "display_hi": "कलौंजी",
+        "aliases": [
+          "कलौंजी",
+          "Kalonji",
+          "Onion Seed",
+          "Nigella Seeds"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Black Cardamom",
+        "display_hi": "बड़ी इलायची",
+        "aliases": [
+          "बड़ी इलायची",
+          "Badi Elaichi",
+          "Moti Elaichi"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Dry Ginger",
+        "display_hi": "सोंठ",
+        "aliases": [
+          "सोंठ",
+          "Sonth",
+          "Saunth",
+          "Ginger",
+          "अदरक",
+          "Adrak"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Poppy Seeds",
+        "display_hi": "खसखस",
+        "aliases": [
+          "खसखस",
+          "Khus Khus",
+          "Posto",
+          "Poppy Seed"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Kokum",
+        "display_hi": "कोकम",
+        "aliases": [
+          "कोकम",
+          "Kokam",
+          "Garcinia Indica"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Caraway",
+        "display_hi": "शाही जीरा",
+        "aliases": [
+          "शाही जीरा",
+          "Shahi Jeera",
+          "Shah Jeera",
+          "Black Cumin"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Pomegranate Seeds",
+        "display_hi": "अनारदाना",
+        "aliases": [
+          "अनारदाना",
+          "Anardana"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Stone Flower",
+        "display_hi": "दगड़ फूल",
+        "aliases": [
+          "दगड़ फूल",
+          "Dagad Phool",
+          "Pathar Phool",
+          "Patthar Ke Phool",
+          "Kalpasi"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "Stone flower is a lichen, not a flower.",
+        "source": "https://en.wikipedia.org/wiki/Parmotrema_perlatum"
+      },
+      {
+        "canonical": "Long Pepper",
+        "display_hi": "पिप्पली",
+        "aliases": [
+          "पिप्पली",
+          "Pipli",
+          "Pippali"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Sichuan Pepper (Tirphal)",
+        "display_hi": "तिरफल",
+        "aliases": [
+          "तिरफल",
+          "Tirphal",
+          "Teppal",
+          "Timur",
+          "Triphal"
+        ],
+        "seed_weight": 0.0009,
+        "source": "https://en.wikipedia.org/wiki/Zanthoxylum_rhetsa"
+      },
+      {
+        "canonical": "Cobra's Saffron",
+        "display_hi": "नागकेसर",
+        "aliases": [
+          "नागकेसर",
+          "Nagkesar"
+        ],
+        "seed_weight": 0.0007,
+        "source": "https://en.wikipedia.org/wiki/Mesua_ferrea"
+      },
+      {
+        "canonical": "Radhuni",
+        "display_hi": "राधुनी",
+        "aliases": [
+          "राधुनी",
+          "Wild Celery",
+          "Randhuni"
+        ],
+        "seed_weight": 0.0006
+      }
+    ]
+  },
+  {
+    "id": "food-biryani-types",
+    "category": "indian-food",
+    "prompt_en": "Name a regional or named style of biryani from the Indian subcontinent.",
+    "prompt_hinglish": "Biryani ka koi regional ya naam wala style batao.",
+    "prompt_hi": "भारतीय उपमहाद्वीप की बिरयानी का कोई क्षेत्रीय या नामवाला प्रकार बताइए।",
+    "difficulty": 2,
+    "hint": "Follow the Tamil Nadu highway towns, the Karnataka coast and the Memon and Bohra kitchens.",
+    "validation_rule": "The answer must be a named regional, community or preparation style of biryani from the Indian subcontinent; plain ingredient labels such as chicken biryani do not count.",
+    "round_types": [
+      "janta-ka-jawab"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Varieties_of_biryani",
+      "https://en.wikipedia.org/wiki/Biryani"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Hyderabadi Biryani",
+        "display_hi": "हैदराबादी बिरयानी",
+        "aliases": [
+          "हैदराबादी बिरयानी",
+          "Hyderabadi",
+          "Hyderabad Biryani",
+          "Kacchi Biryani",
+          "हैदराबादी",
+          "Kachi Biryani"
+        ],
+        "seed_weight": 0.3447
+      },
+      {
+        "canonical": "Lucknowi Biryani",
+        "display_hi": "लखनवी बिरयानी",
+        "aliases": [
+          "लखनवी बिरयानी",
+          "Lucknowi",
+          "Awadhi Biryani",
+          "Lucknow Biryani",
+          "Awadhi",
+          "लखनवी"
+        ],
+        "seed_weight": 0.1871
+      },
+      {
+        "canonical": "Kolkata Biryani",
+        "display_hi": "कोलकाता बिरयानी",
+        "aliases": [
+          "कोलकाता बिरयानी",
+          "Kolkata",
+          "Calcutta Biryani",
+          "Bengali Biryani"
+        ],
+        "seed_weight": 0.128,
+        "fun_fact": "A potato in the pot is the signature of Kolkata biryani.",
+        "source": "https://en.wikipedia.org/wiki/Biryani"
+      },
+      {
+        "canonical": "Thalassery Biryani",
+        "display_hi": "थालास्सेरी बिरयानी",
+        "aliases": [
+          "थालास्सेरी बिरयानी",
+          "Malabar Biryani",
+          "Thalassery",
+          "Kozhikode Biryani",
+          "Tellicherry Biryani",
+          "Kerala Biryani",
+          "मालाबार बिरयानी"
+        ],
+        "seed_weight": 0.0689
+      },
+      {
+        "canonical": "Ambur Biryani",
+        "display_hi": "आम्बूर बिरयानी",
+        "aliases": [
+          "आम्बूर बिरयानी",
+          "Ambur",
+          "Vaniyambadi Biryani",
+          "Arcot Biryani"
+        ],
+        "seed_weight": 0.0443
+      },
+      {
+        "canonical": "Dindigul Biryani",
+        "display_hi": "डिंडीगुल बिरयानी",
+        "aliases": [
+          "डिंडीगुल बिरयानी",
+          "Dindigul",
+          "Thalappakatti Biryani",
+          "Dindigul Thalappakatti"
+        ],
+        "seed_weight": 0.0443
+      },
+      {
+        "canonical": "Sindhi Biryani",
+        "display_hi": "सिंधी बिरयानी",
+        "aliases": [
+          "सिंधी बिरयानी",
+          "Sindhi"
+        ],
+        "seed_weight": 0.0335
+      },
+      {
+        "canonical": "Bombay Biryani",
+        "display_hi": "बॉम्बे बिरयानी",
+        "aliases": [
+          "बॉम्बे बिरयानी",
+          "Mumbai Biryani",
+          "Bombay"
+        ],
+        "seed_weight": 0.0295
+      },
+      {
+        "canonical": "Moradabadi Biryani",
+        "display_hi": "मुरादाबादी बिरयानी",
+        "aliases": [
+          "मुरादाबादी बिरयानी",
+          "Moradabadi",
+          "Muradabadi"
+        ],
+        "seed_weight": 0.0177,
+        "source": "https://en.wikipedia.org/wiki/Moradabad"
+      },
+      {
+        "canonical": "Delhi Biryani",
+        "display_hi": "दिल्ली बिरयानी",
+        "aliases": [
+          "दिल्ली बिरयानी",
+          "Delhi",
+          "Dilli Biryani",
+          "Old Delhi Biryani",
+          "Nizamuddin Biryani"
+        ],
+        "seed_weight": 0.0138
+      },
+      {
+        "canonical": "Donne Biryani",
+        "display_hi": "डोन्ने बिरयानी",
+        "aliases": [
+          "डोन्ने बिरयानी",
+          "Donne",
+          "Bangalore Donne Biryani"
+        ],
+        "seed_weight": 0.0138,
+        "fun_fact": "Donne biryani is named after the leaf cup it is served in.",
+        "source": "https://en.wikipedia.org/wiki/Varieties_of_biryani"
+      },
+      {
+        "canonical": "Tehari",
+        "display_hi": "तहरी",
+        "aliases": [
+          "तहरी",
+          "Tahari",
+          "Tehri",
+          "Tahri"
+        ],
+        "seed_weight": 0.0118,
+        "source": "https://en.wikipedia.org/wiki/Tehri_(dish)"
+      },
+      {
+        "canonical": "Memoni Biryani",
+        "display_hi": "मेमनी बिरयानी",
+        "aliases": [
+          "मेमनी बिरयानी",
+          "Memoni",
+          "Memon Biryani",
+          "Kutchi Biryani"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Dhakaiya Biryani",
+        "display_hi": "ढाकाई बिरयानी",
+        "aliases": [
+          "ढाकाई बिरयानी",
+          "Dhaka Biryani",
+          "Dhakaiya",
+          "Dhakaiya Kacchi"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Bhatkali Biryani",
+        "display_hi": "भटकली बिरयानी",
+        "aliases": [
+          "भटकली बिरयानी",
+          "Bhatkali",
+          "Bhatkal Biryani",
+          "Navayathi Biryani",
+          "Nawayathi"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Chettinad Biryani",
+        "display_hi": "चेट्टिनाड बिरयानी",
+        "aliases": [
+          "चेट्टिनाड बिरयानी",
+          "Chettinad"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Bohri Biryani",
+        "display_hi": "बोहरी बिरयानी",
+        "aliases": [
+          "बोहरी बिरयानी",
+          "Bohri",
+          "Bohra Biryani"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Kalyani Biryani",
+        "display_hi": "कल्याणी बिरयानी",
+        "aliases": [
+          "कल्याणी बिरयानी",
+          "Kalyani"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Potlam Biryani",
+        "display_hi": "पोटलम बिरयानी",
+        "aliases": [
+          "पोटलम बिरयानी",
+          "MLA Potlam Biryani",
+          "Potlam"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Travancore Biryani",
+        "display_hi": "त्रावणकोर बिरयानी",
+        "aliases": [
+          "त्रावणकोर बिरयानी",
+          "Travancore"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Sofiyani Biryani",
+        "display_hi": "सूफ़ियानी बिरयानी",
+        "aliases": [
+          "सूफ़ियानी बिरयानी",
+          "Sofiyani",
+          "Sufiyani Biryani",
+          "Sofyani Biryani"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Kizhi Biryani",
+        "display_hi": "किझी बिरयानी",
+        "aliases": [
+          "किझी बिरयानी",
+          "Kizhi",
+          "Kizhi Biriyani"
+        ],
+        "seed_weight": 0.0008
+      }
+    ]
+  },
+  {
+    "id": "food-indian-drinks",
+    "category": "indian-food",
+    "prompt_en": "Name a traditional Indian drink, hot or cold.",
+    "prompt_hinglish": "Koi traditional Indian drink batao, garam ho ya thanda.",
+    "prompt_hi": "कोई पारंपरिक भारतीय पेय बताइए, गर्म हो या ठंडा।",
+    "difficulty": 1,
+    "hint": "Every region has its own: Himalayan salted brews, Konkan digestives, tribal rice beers.",
+    "validation_rule": "The answer must be a named drink traditionally prepared or brewed in India; company brands do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit",
+      "bachpan-ki-yaadein"
+    ],
+    "picture": {
+      "brief": "Row of original illustrated drink vessels: clay kulhad, steel davara-tumbler, tall lassi glass, coconut with a straw and a copper mug, all with steam or ice but no labels.",
+      "alt_en": "Kulhad, steel tumbler, lassi glass, coconut and copper mug in a row",
+      "alt_hi": "कुल्हड़, स्टील का टंबलर, लस्सी का गिलास, नारियल और ताँबे का मग"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_drinks",
+      "https://en.wikipedia.org/wiki/List_of_Indian_dishes"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Chai",
+        "display_hi": "चाय",
+        "aliases": [
+          "चाय",
+          "Tea",
+          "Masala Chai",
+          "Cutting Chai",
+          "मसाला चाय"
+        ],
+        "seed_weight": 0.2406
+      },
+      {
+        "canonical": "Lassi",
+        "display_hi": "लस्सी",
+        "aliases": [
+          "लस्सी",
+          "Lassi Punjabi",
+          "Sweet Lassi"
+        ],
+        "seed_weight": 0.2214
+      },
+      {
+        "canonical": "Chaas",
+        "display_hi": "छाछ",
+        "aliases": [
+          "छाछ",
+          "Buttermilk",
+          "Mattha",
+          "Chhachh",
+          "मट्ठा",
+          "Moru",
+          "Majjige"
+        ],
+        "seed_weight": 0.0963
+      },
+      {
+        "canonical": "Nimbu Pani",
+        "display_hi": "नींबू पानी",
+        "aliases": [
+          "नींबू पानी",
+          "Shikanji",
+          "Lemonade",
+          "Nimbu Paani",
+          "Shikanjvi",
+          "शिकंजी"
+        ],
+        "seed_weight": 0.077
+      },
+      {
+        "canonical": "Thandai",
+        "display_hi": "ठंडाई",
+        "aliases": [
+          "ठंडाई",
+          "Bhang Thandai",
+          "Bhang",
+          "भांग"
+        ],
+        "seed_weight": 0.0578
+      },
+      {
+        "canonical": "Aam Panna",
+        "display_hi": "आम पन्ना",
+        "aliases": [
+          "आम पन्ना",
+          "Panna",
+          "Aam Pana",
+          "Kairi Panha"
+        ],
+        "seed_weight": 0.0481
+      },
+      {
+        "canonical": "Jaljeera",
+        "display_hi": "जलजीरा",
+        "aliases": [
+          "जलजीरा",
+          "Jal Jira"
+        ],
+        "seed_weight": 0.0385,
+        "source": "https://en.wikipedia.org/wiki/Jal-jeera"
+      },
+      {
+        "canonical": "Sugarcane Juice",
+        "display_hi": "गन्ने का रस",
+        "aliases": [
+          "गन्ने का रस",
+          "Ganne Ka Ras",
+          "Ganna Juice",
+          "Ganne Ka Juice"
+        ],
+        "seed_weight": 0.0327
+      },
+      {
+        "canonical": "Filter Coffee",
+        "display_hi": "फ़िल्टर कॉफ़ी",
+        "aliases": [
+          "फ़िल्टर कॉफ़ी",
+          "Kaapi",
+          "Filter Kaapi",
+          "South Indian Coffee",
+          "कापी"
+        ],
+        "seed_weight": 0.0308
+      },
+      {
+        "canonical": "Coconut Water",
+        "display_hi": "नारियल पानी",
+        "aliases": [
+          "नारियल पानी",
+          "Nariyal Pani",
+          "Elaneer",
+          "Nariyal Paani"
+        ],
+        "seed_weight": 0.0212
+      },
+      {
+        "canonical": "Haldi Doodh",
+        "display_hi": "हल्दी दूध",
+        "aliases": [
+          "हल्दी दूध",
+          "Haldi Milk",
+          "Turmeric Milk",
+          "Golden Milk"
+        ],
+        "seed_weight": 0.0125
+      },
+      {
+        "canonical": "Sol Kadhi",
+        "display_hi": "सोल कढ़ी",
+        "aliases": [
+          "सोल कढ़ी",
+          "Kokum Sharbat",
+          "कोकम शरबत",
+          "Kokum"
+        ],
+        "seed_weight": 0.0116
+      },
+      {
+        "canonical": "Badam Milk",
+        "display_hi": "बादाम दूध",
+        "aliases": [
+          "बादाम दूध",
+          "Badam Doodh",
+          "Badam Sharbat"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Sattu Sharbat",
+        "display_hi": "सत्तू शरबत",
+        "aliases": [
+          "सत्तू शरबत",
+          "Sattu",
+          "Sattu Drink"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Rose Sharbat",
+        "display_hi": "गुलाब शरबत",
+        "aliases": [
+          "गुलाब शरबत",
+          "Sharbat",
+          "शरबत",
+          "Gulab Sharbat"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Toddy",
+        "display_hi": "ताड़ी",
+        "aliases": [
+          "ताड़ी",
+          "Tadi",
+          "Kallu",
+          "Palm Wine",
+          "Tari"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Kahwa",
+        "display_hi": "कहवा",
+        "aliases": [
+          "कहवा",
+          "Kashmiri Kahwa",
+          "Kehwa"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Bael Sharbat",
+        "display_hi": "बेल का शरबत",
+        "aliases": [
+          "बेल का शरबत",
+          "Bel Sharbat",
+          "Bel Ka Sharbat",
+          "Bael Ka Sharbat"
+        ],
+        "seed_weight": 0.0058,
+        "source": "https://en.wikipedia.org/wiki/List_of_culinary_fruits"
+      },
+      {
+        "canonical": "Kanji",
+        "display_hi": "कांजी",
+        "aliases": [
+          "कांजी",
+          "Kaanji",
+          "Gajar Kanji"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Feni",
+        "display_hi": "फेनी",
+        "aliases": [
+          "फेनी",
+          "Fenny"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Mahua",
+        "display_hi": "महुआ",
+        "aliases": [
+          "महुआ",
+          "Mahuwa",
+          "Mahua Daru"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Noon Chai",
+        "display_hi": "नून चाय",
+        "aliases": [
+          "नून चाय",
+          "Sheer Chai",
+          "Pink Tea",
+          "Gulabi Chai",
+          "Kashmiri Chai"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Panakam",
+        "display_hi": "पानकम",
+        "aliases": [
+          "पानकम",
+          "Panagam",
+          "Panaka",
+          "Panakam Drink"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Jigarthanda",
+        "display_hi": "जिगरथंडा",
+        "aliases": [
+          "जिगरथंडा",
+          "Jil Jil Jigarthanda"
+        ],
+        "seed_weight": 0.0027,
+        "fun_fact": "Jigarthanda, literally 'cool heart', is a Madurai speciality.",
+        "source": "https://en.wikipedia.org/wiki/Jigarthanda_(drink)"
+      },
+      {
+        "canonical": "Neera",
+        "display_hi": "नीरा",
+        "aliases": [
+          "नीरा",
+          "Padaneer",
+          "Neera Drink"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Butter Tea",
+        "display_hi": "मक्खन चाय",
+        "aliases": [
+          "मक्खन चाय",
+          "Gur Gur Chai",
+          "Po Cha",
+          "Cha Suma"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Handia",
+        "display_hi": "हंडिया",
+        "aliases": [
+          "हंडिया",
+          "Handiya",
+          "Hadiya"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Chhaang",
+        "display_hi": "छांग",
+        "aliases": [
+          "छांग",
+          "Chhang",
+          "Chang"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Tongba",
+        "display_hi": "तोंगबा",
+        "aliases": [
+          "तोंगबा",
+          "Thumba"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Apong",
+        "display_hi": "अपोंग",
+        "aliases": [
+          "अपोंग",
+          "Apo"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Zutho",
+        "display_hi": "जुथो",
+        "aliases": [
+          "जुथो",
+          "Zu"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "Zutho is a rice beer brewed by the Angami of Nagaland.",
+        "source": "https://en.wikipedia.org/wiki/Zutho"
+      }
+    ]
+  },
+  {
+    "id": "food-besan-dishes",
+    "category": "indian-food",
+    "prompt_en": "Name an Indian dish or snack made mainly from besan (gram flour).",
+    "prompt_hinglish": "Besan se banne wali koi Indian dish ya snack batao.",
+    "prompt_hi": "मुख्य रूप से बेसन से बनने वाला कोई भारतीय व्यंजन या नाश्ता बताइए।",
+    "difficulty": 2,
+    "hint": "Gujarat and Rajasthan have solved this one in dozens of ways, both crunchy and steamed.",
+    "validation_rule": "The answer must be a named Indian dish, snack or sweet in which gram flour is the main flour or the essential coating.",
+    "round_types": [
+      "eklauta"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gram_flour",
+      "https://en.wikipedia.org/wiki/List_of_Indian_snack_foods"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Pakora",
+        "display_hi": "पकौड़ा",
+        "aliases": [
+          "पकौड़ा",
+          "Pakoda",
+          "Pakore",
+          "Bhajiya",
+          "Bhaji",
+          "Bhajji",
+          "पकोड़े",
+          "भजिया",
+          "Pakoras"
+        ],
+        "seed_weight": 0.2646
+      },
+      {
+        "canonical": "Besan Chilla",
+        "display_hi": "बेसन चीला",
+        "aliases": [
+          "बेसन चीला",
+          "Chilla",
+          "Cheela",
+          "Chila",
+          "Puda",
+          "चीला"
+        ],
+        "seed_weight": 0.1274
+      },
+      {
+        "canonical": "Besan Laddu",
+        "display_hi": "बेसन लड्डू",
+        "aliases": [
+          "बेसन लड्डू",
+          "Besan Ladoo",
+          "Besan Ke Laddu",
+          "Laddu"
+        ],
+        "seed_weight": 0.1274
+      },
+      {
+        "canonical": "Kadhi",
+        "display_hi": "कढ़ी",
+        "aliases": [
+          "कढ़ी",
+          "Kadhi Chawal",
+          "Kadhi Pakora"
+        ],
+        "seed_weight": 0.1078
+      },
+      {
+        "canonical": "Dhokla",
+        "display_hi": "ढोकला",
+        "aliases": [
+          "ढोकला",
+          "Khaman",
+          "Khaman Dhokla",
+          "खमण"
+        ],
+        "seed_weight": 0.1078
+      },
+      {
+        "canonical": "Sev",
+        "display_hi": "सेव",
+        "aliases": [
+          "सेव",
+          "Bhujia",
+          "Bhujiya",
+          "भुजिया",
+          "Ratlami Sev"
+        ],
+        "seed_weight": 0.0588
+      },
+      {
+        "canonical": "Boondi",
+        "display_hi": "बूंदी",
+        "aliases": [
+          "बूंदी",
+          "Bundi",
+          "Boondi Laddu"
+        ],
+        "seed_weight": 0.0314
+      },
+      {
+        "canonical": "Mysore Pak",
+        "display_hi": "मैसूर पाक",
+        "aliases": [
+          "मैसूर पाक"
+        ],
+        "seed_weight": 0.0294
+      },
+      {
+        "canonical": "Gatte Ki Sabzi",
+        "display_hi": "गट्टे की सब्ज़ी",
+        "aliases": [
+          "गट्टे की सब्ज़ी",
+          "Gatte",
+          "Gatta Curry",
+          "Gatte Ki Sabji"
+        ],
+        "seed_weight": 0.0216,
+        "source": "https://en.wikipedia.org/wiki/Rajasthani_cuisine"
+      },
+      {
+        "canonical": "Fafda",
+        "display_hi": "फाफड़ा",
+        "aliases": [
+          "फाफड़ा",
+          "Fafada",
+          "Fafra"
+        ],
+        "seed_weight": 0.0176
+      },
+      {
+        "canonical": "Besan Barfi",
+        "display_hi": "बेसन बर्फी",
+        "aliases": [
+          "बेसन बर्फी",
+          "Besan Burfi",
+          "Besan Katli",
+          "Besan Chakki"
+        ],
+        "seed_weight": 0.0157,
+        "source": "https://en.wikipedia.org/wiki/Besan_chakki"
+      },
+      {
+        "canonical": "Khandvi",
+        "display_hi": "खांडवी",
+        "aliases": [
+          "खांडवी",
+          "Patuli",
+          "Suralichi Vadi",
+          "Khandavi"
+        ],
+        "seed_weight": 0.0157
+      },
+      {
+        "canonical": "Batata Vada",
+        "display_hi": "बटाटा वड़ा",
+        "aliases": [
+          "बटाटा वड़ा",
+          "Vada Pav",
+          "Aloo Bonda",
+          "Bonda"
+        ],
+        "seed_weight": 0.0098
+      },
+      {
+        "canonical": "Gathiya",
+        "display_hi": "गाठिया",
+        "aliases": [
+          "गाठिया",
+          "Ganthiya",
+          "Gathia"
+        ],
+        "seed_weight": 0.0078
+      },
+      {
+        "canonical": "Soan Papdi",
+        "display_hi": "सोन पापड़ी",
+        "aliases": [
+          "सोन पापड़ी",
+          "Son Papdi",
+          "Sohan Papdi"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Mirchi Bajji",
+        "display_hi": "मिर्ची बज्जी",
+        "aliases": [
+          "मिर्ची बज्जी",
+          "Mirchi Bhajji",
+          "Mirchi Vada",
+          "Mirapakaya Bajji"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Pitla",
+        "display_hi": "पिठला",
+        "aliases": [
+          "पिठला",
+          "Zunka",
+          "Pithla",
+          "Jhunka",
+          "झुणका"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Zunka"
+      },
+      {
+        "canonical": "Papdi",
+        "display_hi": "पापड़ी",
+        "aliases": [
+          "पापड़ी",
+          "Papadi"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Patra",
+        "display_hi": "पात्रा",
+        "aliases": [
+          "पात्रा",
+          "Alu Vadi",
+          "Patrode"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Patrode"
+      },
+      {
+        "canonical": "Mohanthal",
+        "display_hi": "मोहनथाल",
+        "aliases": [
+          "मोहनथाल"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Mohanthal"
+      },
+      {
+        "canonical": "Beguni",
+        "display_hi": "बेगुनी",
+        "aliases": [
+          "बेगुनी",
+          "Baingan Pakora"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Beguni is Bengal's batter-fried aubergine slice.",
+        "source": "https://en.wikipedia.org/wiki/Beguni"
+      }
+    ]
+  },
+  {
+    "id": "food-pulses",
+    "category": "indian-food",
+    "prompt_en": "Name a dal, bean or pulse eaten in India.",
+    "prompt_hinglish": "India mein khayi jaane wali koi daal, beans ya dalhan batao.",
+    "prompt_hi": "भारत में खाई जाने वाली कोई दाल, बीन या दलहन बताइए।",
+    "difficulty": 2,
+    "hint": "Beyond the yellow and black ones, hill and coastal farmers grow several lesser-known beans.",
+    "validation_rule": "The answer must be an edible pulse crop (lentil, pea or bean eaten as a dried seed) used in Indian cooking, by its English or Indian-language name.",
+    "round_types": [
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dal",
+      "https://en.wikipedia.org/wiki/Pulse_(legume)",
+      "https://en.wikipedia.org/wiki/List_of_Indian_dishes"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Toor Dal",
+        "display_hi": "तूर दाल",
+        "aliases": [
+          "तूर दाल",
+          "Arhar",
+          "Arhar Dal",
+          "Tur Dal",
+          "Pigeon Pea",
+          "अरहर दाल",
+          "अरहर",
+          "Toor",
+          "Tuvar Dal"
+        ],
+        "seed_weight": 0.2231
+      },
+      {
+        "canonical": "Moong Dal",
+        "display_hi": "मूंग दाल",
+        "aliases": [
+          "मूंग दाल",
+          "Moong",
+          "Mung",
+          "Green Gram",
+          "Mung Bean",
+          "मूंग"
+        ],
+        "seed_weight": 0.194
+      },
+      {
+        "canonical": "Chana Dal",
+        "display_hi": "चना दाल",
+        "aliases": [
+          "चना दाल",
+          "Chana",
+          "Bengal Gram",
+          "Kala Chana",
+          "चना",
+          "Chickpea",
+          "Chole",
+          "Kabuli Chana",
+          "छोले"
+        ],
+        "seed_weight": 0.1649
+      },
+      {
+        "canonical": "Masoor Dal",
+        "display_hi": "मसूर दाल",
+        "aliases": [
+          "मसूर दाल",
+          "Masoor",
+          "Red Lentil",
+          "Masur",
+          "मसूर",
+          "Lentil"
+        ],
+        "seed_weight": 0.1358
+      },
+      {
+        "canonical": "Rajma",
+        "display_hi": "राजमा",
+        "aliases": [
+          "राजमा",
+          "Kidney Bean",
+          "Kidney Beans"
+        ],
+        "seed_weight": 0.0873
+      },
+      {
+        "canonical": "Urad Dal",
+        "display_hi": "उड़द दाल",
+        "aliases": [
+          "उड़द दाल",
+          "Urad",
+          "Black Gram",
+          "Kali Dal",
+          "Maa Ki Dal",
+          "उड़द",
+          "Udad"
+        ],
+        "seed_weight": 0.0776
+      },
+      {
+        "canonical": "Lobia",
+        "display_hi": "लोबिया",
+        "aliases": [
+          "लोबिया",
+          "Black Eyed Pea",
+          "Black Eyed Beans",
+          "Chawli",
+          "Chawli Dal",
+          "Cowpea",
+          "Raungi"
+        ],
+        "seed_weight": 0.0369
+      },
+      {
+        "canonical": "Soybean",
+        "display_hi": "सोयाबीन",
+        "aliases": [
+          "सोयाबीन",
+          "Soya",
+          "Soyabean"
+        ],
+        "seed_weight": 0.0136
+      },
+      {
+        "canonical": "Matar",
+        "display_hi": "मटर",
+        "aliases": [
+          "मटर",
+          "Peas",
+          "Vatana",
+          "Dry Peas",
+          "White Peas",
+          "सूखा मटर"
+        ],
+        "seed_weight": 0.0136
+      },
+      {
+        "canonical": "Moth Bean",
+        "display_hi": "मोठ",
+        "aliases": [
+          "मोठ",
+          "Matki",
+          "Moth",
+          "Moth Dal",
+          "मटकी"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Kulthi",
+        "display_hi": "कुलथी",
+        "aliases": [
+          "कुलथी",
+          "Horse Gram",
+          "Gahat",
+          "Kollu",
+          "Hurali",
+          "Ulavalu"
+        ],
+        "seed_weight": 0.0058,
+        "source": "https://en.wikipedia.org/wiki/Macrotyloma_uniflorum"
+      },
+      {
+        "canonical": "Val",
+        "display_hi": "वाल",
+        "aliases": [
+          "वाल",
+          "Field Bean",
+          "Hyacinth Bean",
+          "Lablab",
+          "Sem",
+          "Vaal"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Hyacinth_bean"
+      },
+      {
+        "canonical": "Khesari",
+        "display_hi": "खेसारी",
+        "aliases": [
+          "खेसारी",
+          "Khesari Dal",
+          "Lathyrus",
+          "Grass Pea",
+          "Lakhodi"
+        ],
+        "seed_weight": 0.0024,
+        "fun_fact": "Khesari dal is a very hardy crop, but eating it as a staple can cause a paralysing illness.",
+        "source": "https://en.wikipedia.org/wiki/Lathyrus_sativus"
+      },
+      {
+        "canonical": "Bhatt",
+        "display_hi": "भट्ट",
+        "aliases": [
+          "भट्ट",
+          "Black Soybean",
+          "Bhatt Ki Dal",
+          "Kala Bhatt"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Kumauni_cuisine"
+      },
+      {
+        "canonical": "Broad Bean",
+        "display_hi": "बाकला",
+        "aliases": [
+          "बाकला",
+          "Bakla",
+          "Fava Bean",
+          "Faba Bean"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Rice Bean",
+        "display_hi": "राइस बीन",
+        "aliases": [
+          "राइस बीन",
+          "Vigna Umbellata"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Vigna_umbellata"
+      }
+    ]
+  }
+]

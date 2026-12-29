@@ -1,0 +1,48 @@
+import type { Metadata } from "next";
+import { Icon } from "@/components/art";
+import { RarityDemo } from "@/components/rarity-demo";
+import { LinkBtn, PageHead } from "@/components/ui";
+import { LIFELINE_ICON } from "@/lib/art";
+import { LOOKS, TIER_ORDER } from "@/lib/tiers";
+
+export const metadata: Metadata = { title: "Kaise khelein", description: "Zara Hatke! ke niyam: rarity, points, lifelines, checkpoints aur scoring." };
+
+const POINTS = [100, 250, 500, 750, 1000, 2000];
+const LIFELINES: [string, string, string][] = [
+  ["janta", "Janta Janardhan", "Sabse popular jawab dikhte hain, taaki tum unse bacho."],
+  ["dost", "Dost Ko Pucho", "Ghadi 45 second tak rukti hai. Dost ko link bhejo, uska jawab screen par aayega."],
+  ["ishara", "Thoda Ishara", "Kam log jo sochte hain, us taraf ek hint."],
+  ["palat", "Palat Do", "Naya sawaal, nayi 30 second ki ghadi."],
+  ["ruko", "Ruko Zara", "15 second aur."],
+  ["double", "Double Dhamaka", "Jawab Hatke ya usse upar nikla toh points double."],
+];
+
+export default function Page() {
+  return (
+    <>
+      <PageHead title="Kaise khelein" hindi="नियम और शर्तें" tone="bg-yellow" />
+      <div className="mx-auto max-w-3xl px-5 py-10">
+        <p className="font-display text-2xl font-extrabold leading-snug">Roz 10 sawaal. Har sawaal ke kai sahi jawab. Tumhe woh dhoondhna hai jo sahi bhi ho aur kam logon ke dimaag mein aaye.</p>
+        <div className="mt-6"><RarityDemo /></div>
+
+        <h2 className="poster mt-14 text-6xl">Rarity ki seedhi</h2>
+        <ul className="mt-5 border-[3px] border-line">
+          {TIER_ORDER.map((t, i) => <li key={t} className="flex items-center gap-4 border-b-[3px] border-line px-4 py-3 text-ink last:border-0" style={{ background: LOOKS[t].color, paddingLeft: `${1 + i * 0.6}rem` }}><Icon name={LOOKS[t].icon} size={46} /><span className="flex-1"><b className="poster block text-3xl">{LOOKS[t].name}</b><span className="text-sm font-medium">{LOOKS[t].meaning}</span></span><b className="font-display text-2xl">{POINTS[i].toLocaleString("en-IN")}</b></li>)}
+        </ul>
+        <p className="mt-3 text-soft">Galat jawab ya time khatam: zero points. Pehle ke points nahi katenge.</p>
+
+        <h2 className="poster mt-14 text-6xl">Lifelines</h2>
+        <p className="mt-2">Khel se pehle 6 mein se 3 chuno. Har ek sirf ek baar.</p>
+        <dl className="mt-4 divide-y-2 divide-line/25">{LIFELINES.map(([slug, name, text]) => <div key={slug} className="flex items-center gap-4 py-3.5"><Icon name={LIFELINE_ICON[slug]} size={54} /><div><dt className="font-display text-xl font-extrabold">{name}</dt><dd>{text}</dd></div></div>)}</dl>
+
+        <h2 className="poster mt-14 text-6xl">Checkpoint</h2>
+        <p className="mt-3">Sawaal 3 aur 7 ke baad tumhare points pakke ho jaate hain. Beech mein game chhod diya ya raat 12:30 tak poora nahi kiya, toh sirf pakke points milenge. Poora khel liya toh saare points tumhare.</p>
+
+        <h2 className="poster mt-14 text-6xl">Percentage kahan se aata hai?</h2>
+        <p className="mt-3">Shuru mein har percentage hamara <b>andaza</b> hota hai, aur uspar &quot;Andaza&quot; likha hota hai. Jab kisi sawaal par kaafi log khel lete hain, tab unke asli jawab ginti mein aate hain. Ek din ki rarity show shuru hote hi lock ho jaati hai, taaki subah aur raat ke khiladi ko barabar points milein.</p>
+        <p className="mt-3">Agar tumhara jawab hamari list mein nahi hai par sahi lagta hai, hum use check karte hain. Sahi nikla toh points baad mein judenge.</p>
+        <LinkBtn href="/play" big className="mt-10 w-full">Samajh gaya, khelo!</LinkBtn>
+      </div>
+    </>
+  );
+}

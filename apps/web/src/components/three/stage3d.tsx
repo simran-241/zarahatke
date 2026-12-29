@@ -18,7 +18,7 @@ export function Stage3D({ children, bare, ...props }: CanvasProps & { children: 
       <Canvas dpr={Math.min(dpr, typeof window === "undefined" ? 1 : window.devicePixelRatio)} frameloop={visible ? "always" : "never"} flat
         gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }} {...props}>
         <PerformanceMonitor onDecline={() => setDpr((d) => Math.max(0.75, d - 0.25))} />
-        {!bare && <><ambientLight intensity={1.5} /><directionalLight position={[3, 6, 6]} intensity={2.1} /></>}
+        {!bare && <><ambientLight intensity={1.1} /><directionalLight position={[3, 6, 6]} intensity={2.4} /></>}
         {children}
       </Canvas>
     </div>

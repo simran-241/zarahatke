@@ -2,7 +2,9 @@
 import type { Mood } from "@/lib/art";
 import type { Outcome } from "@/lib/types";
 import { useFrame, useThree } from "@react-three/fiber";
-import { useMemo, useRef } from "react";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
+import { useMemo, useRef, type RefObject } from "react";
 import {
   AdditiveBlending, AmbientLight, CanvasTexture, Color, DirectionalLight, DoubleSide, Group, MathUtils, Mesh, MeshBasicMaterial,
   PerspectiveCamera, PlaneGeometry, SRGBColorSpace,
@@ -26,24 +28,56 @@ const BEAM: Record<Outcome | "none" | "tense", string> = {
   anmol: "#8ee7f0", lakhon: "#ffcf48", invalid: "#6b5a7c", pending: "#fff5dc", timeout: "#1a1026",
 };
 
+/** Everything the cinematic timelines move that is not a scene object. */
+interface Cues { y: number; size: number; push: number; roll: number; jolt: number; level: number; beam: number; focus: number; flash: number }
+
 /** Frames the host by shifting the projection, so the camera never dips below the stage. */
-function Rig({ frame, shake }: { frame: ShowState["frame"]; shake: boolean }) {
-  const now = useRef({ ...frame });
-  const since = useRef(0);
-  useFrame(({ camera, size, clock }, dt) => {
-    const cam = camera as PerspectiveCamera;
-    const k = 1 - Math.exp(-dt * 5);
-    now.current.y += (frame.y - now.current.y) * k;
-    now.current.size += (frame.size - now.current.size) * k;
-    const visible = 3.7 / now.current.size;
+function Rig({ cues }: { cues: RefObject<Cues> }) {
+  useFrame(({ camera, size, clock }) => {
+    const cam = camera as PerspectiveCamera, q = cues.current, t = clock.elapsedTime;
+    const visible = 3.7 / (q.size * (1 + q.push));
     const z = visible / 2 / Math.tan(MathUtils.degToRad(cam.fov / 2));
-    cam.position.set(Math.sin(clock.elapsedTime * 0.25) * 0.35, 2.5, z);
+    cam.position.set(Math.sin(t * 0.25) * 0.35 * (1 - q.focus) + Math.sin(t * 70) * q.jolt, 2.5 - q.focus * 0.7, z);
     cam.lookAt(0, 1.75, 0);
-    if (shake) { since.current += dt; if (since.current < 0.5) cam.position.x += Math.sin(since.current * 70) * 0.12 * (0.5 - since.current); }
-    else since.current = 0;
-    cam.setViewOffset(size.width, size.height, 0, (0.5 - now.current.y) * size.height, size.width, size.height);
+    cam.rotateZ(q.roll + Math.cos(t * 63) * q.jolt * 0.06);
+    cam.setViewOffset(size.width, size.height, 0, (0.5 - q.y) * size.height, size.width, size.height);
   });
   return null;
+}
+
+/** One director for camera, light and suspense. Each change of scene is a GSAP timeline. */
+function useDirector(state: ShowState): RefObject<Cues> {
+  const cues = useRef<Cues>({ ...state.frame, push: 0, roll: 0, jolt: 0, level: 0.15, beam: 0, focus: 0, flash: 0 });
+  const outcome = state.act?.outcome;
+  useGSAP(() => {
+    const q = cues.current;
+    gsap.to(q, { y: state.frame.y, size: state.frame.size, duration: 0.8, ease: "power3.out" });
+    const tl = gsap.timeline();
+    if (state.tense) {
+      // The lock: light drains, beams close in, and the camera creeps forward in heartbeats.
+      tl.to(q, { level: 0.42, beam: 0.36, focus: 1, duration: 0.45, ease: "power2.in" })
+        .to(q, { push: 0.1, duration: 0.16, ease: "power4.out" }, 0.3).to(q, { push: 0.06, duration: 0.3 })
+        .to(q, { push: 0.2, duration: 0.16, ease: "power4.out" }, 0.85).to(q, { push: 0.15, duration: 0.26 })
+        .to(q, { push: 0.3, duration: 0.14, ease: "power4.out" }, 1.3).to(q, { push: 0.42, duration: 0.6, ease: "power1.in" });
+    } else {
+      const slam = (time: number, force = 0.09) => tl.set(q, { jolt: force }, time).to(q, { jolt: 0, duration: 0.45, ease: "power2.out" }, time);
+      tl.to(q, { push: 0, focus: 0, roll: 0, duration: outcome ? 0.35 : 0.7, ease: "back.out(1.6)" }, 0);
+      if (outcome === "timeout") tl.to(q, { level: 0.7, beam: 0.05, duration: 0.05, repeat: 5, yoyo: true }, 0).to(q, { level: 0.05, beam: 0, duration: 0.12 }, 0.32);
+      else if (outcome === "lakhon") {
+        tl.to(q, { level: 0.04, beam: 0, duration: 0.1 }, 0).to(q, { push: 0.14, duration: 0.8, ease: "power1.in" }, 0.1)
+          .to(q, { level: 1.15, beam: 0.34, flash: 3, duration: 0.09 }, 0.95).to(q, { flash: 0, push: 0, duration: 0.8, ease: "power2.out" }, 1.05);
+        slam(0.95, 0.14);
+      } else {
+        tl.to(q, { level: 1, beam: 0.22, duration: 0.3 }, 0);
+        if (outcome === "aam") [0.5, 0.72, 0.95].forEach((t) => slam(t, 0.025));
+        if (outcome === "hatke") { tl.to(q, { roll: 0.035, duration: 0.5, ease: "power2.in" }, 0.2).to(q, { roll: 0, duration: 0.7, ease: "elastic.out(1, 0.4)" }, 0.9); slam(0.9, 0.07); }
+        if (outcome === "zabardast") { tl.to(q, { flash: 2.6, duration: 0.05, repeat: 5, yoyo: true }, 0.12).set(q, { flash: 0 }); slam(0.15, 0.06); slam(0.9, 0.08); }
+        if (outcome === "anmol") tl.to(q, { push: 0.1, duration: 2.4, ease: "sine.inOut" }, 0.2).to(q, { flash: 1.6, duration: 0.12 }, 0.45).to(q, { flash: 0, duration: 0.9 }, 0.57);
+        if (outcome === "invalid") { slam(0, 0.13); tl.to(q, { level: 0.5, duration: 0.2 }, 0); }
+      }
+    }
+  }, [state.frame.y, state.frame.size, state.tense, outcome, state.act?.key]);
+  return cues;
 }
 
 function wallTexture() {
@@ -79,7 +113,14 @@ function Arch() {
 
 function Curtains({ state }: { state: "closed" | "open" }) {
   const left = useRef<Mesh>(null), right = useRef<Mesh>(null), top = useRef<Group>(null);
-  const open = useRef(0);
+  const cloth = useRef({ open: 0, sway: 0 });
+  useGSAP(() => {
+    const c = cloth.current;
+    gsap.timeline()
+      .to(c, state === "open" ? { open: -0.03, duration: 0.18, ease: "power2.out" } : { open: 0.95, duration: 0.05 })
+      .to(c, { open: state === "open" ? 1 : 0, duration: state === "open" ? 1.35 : 0.95, ease: state === "open" ? "power3.inOut" : "bounce.out" })
+      .fromTo(c, { sway: 1 }, { sway: 0, duration: 1.6, ease: "elastic.out(1, 0.25)" }, "<0.5");
+  }, [state]);
   const geometry = useMemo(() => {
     const g = new PlaneGeometry(1, 16, 60, 1);
     const p = g.attributes.position;
@@ -87,16 +128,16 @@ function Curtains({ state }: { state: "closed" | "open" }) {
     g.computeVertexNormals();
     return g;
   }, []);
-  useFrame(({ camera, size }, dt) => {
-    open.current += ((state === "open" ? 1 : 0) - open.current) * (1 - Math.exp(-dt * 2.6));
+  useFrame(({ camera, size }) => {
+    const { open, sway } = cloth.current;
     const cam = camera as PerspectiveCamera;
     const half = Math.tan(MathUtils.degToRad(cam.fov / 2)) * (cam.position.z - 2.2) * (size.width / size.height);
     const gathered = Math.min(0.13, 0.9 / half) * 1.1;
-    const width = half * MathUtils.lerp(1.06, gathered * 1.3, open.current);
+    const width = half * MathUtils.lerp(1.06, gathered * 1.3, open);
     for (const [mesh, side] of [[left.current!, -1], [right.current!, 1]] as const) {
       mesh.scale.x = width;
       mesh.position.x = side * (half - width / 2 + 0.05);
-      mesh.rotation.z = side * -0.012 * open.current;
+      mesh.rotation.z = side * (-0.012 * open + sway * 0.05);
     }
     top.current!.scale.x = half / 5;
   });
@@ -122,28 +163,22 @@ function beamTexture() {
   return new CanvasTexture(canvas);
 }
 
-function Lights({ mode, outcome }: { mode: "none" | "tense" | Outcome; outcome?: Outcome }) {
+function Lights({ mode, cues }: { mode: "none" | "tense" | Outcome; cues: RefObject<Cues> }) {
   const beams = useRef<Group>(null);
   const amb = useRef<AmbientLight>(null), key = useRef<DirectionalLight>(null);
   const map = useMemo(beamTexture, []);
   const tint = useMemo(() => new Color(), []);
-  const since = useRef(0);
-  const last = useRef(mode);
-  useFrame(({ clock }, dt) => {
-    if (last.current !== mode) { last.current = mode; since.current = 0; }
-    since.current += dt;
-    const t = clock.elapsedTime;
-    const dark = outcome === "timeout" || (outcome === "lakhon" && since.current < 0.9);
-    const flash = outcome === "zabardast" && since.current < 0.5 ? Math.abs(Math.sin(since.current * 30)) * 3 : 0;
-    const level = dark ? 0.06 : mode === "tense" ? 0.5 : 1;
-    amb.current!.intensity += (level * 1.3 + flash - amb.current!.intensity) * 0.2;
-    key.current!.intensity += (level * 1.9 - key.current!.intensity) * 0.2;
+  useFrame(({ clock }) => {
+    const q = cues.current, t = clock.elapsedTime;
+    amb.current!.intensity = q.level * 1.15 + q.flash;
+    key.current!.intensity = q.level * 2.1;
     tint.set(BEAM[mode]);
     beams.current!.children.forEach((b, i) => {
       const m = (b as Mesh).material as MeshBasicMaterial;
-      m.color.lerp(tint, 0.1);
-      m.opacity += ((dark ? 0 : mode === "tense" ? 0.3 : 0.2) - m.opacity) * 0.15;
-      b.rotation.z = mode === "tense" ? (i - 1) * 0.16 : (i - 1) * 0.34 + Math.sin(t * 0.7 + i * 2) * (outcome ? 0.28 : 0.12);
+      m.color.lerp(tint, 0.12);
+      m.opacity = q.beam;
+      const wander = (i - 1) * 0.34 + Math.sin(t * 0.7 + i * 2) * 0.2;
+      b.rotation.z = MathUtils.lerp(wander, (i - 1) * 0.17, q.focus);
     });
   });
   return (
@@ -162,114 +197,121 @@ function Lights({ mode, outcome }: { mode: "none" | "tense" | Outcome; outcome?:
   );
 }
 
-const ease = (x: number) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
-const spring = (x: number) => (x <= 0 ? 0 : 1 - Math.exp(-5 * x) * Math.cos(9 * x));
-
-function useAct(fn: (t: number, group: Group, dt: number) => void) {
+/** Plays a GSAP timeline on a group for as long as the act is on stage. */
+function useAct(build: (group: Group, tl: gsap.core.Timeline) => void) {
   const ref = useRef<Group>(null);
-  const start = useRef(-1);
-  useFrame(({ clock }, dt) => {
-    if (start.current < 0) start.current = clock.elapsedTime;
-    fn(clock.elapsedTime - start.current, ref.current!, dt);
-  });
+  useGSAP(() => { build(ref.current!, gsap.timeline()); }, []);
   return ref;
 }
 
 function MangoFall() {
-  const drops = useMemo(() => Array.from({ length: 11 }, (_, i) => ({ x: ((i * 0.618) % 1 - 0.5) * 4.6, z: 0.9 + (i % 3) * 0.35, wait: i * 0.09, y: 7, v: 0, spin: i })), []);
-  const ref = useAct((t, group, rawDt) => {
-    const dt = Math.min(rawDt, 0.05);
-    drops.forEach((d, i) => {
-      if (t < d.wait) return;
-      d.v -= 16 * dt; d.y += d.v * dt;
-      if (d.y < 0.36) { d.y = 0.36; d.v = Math.abs(d.v) > 1.4 ? -d.v * 0.48 : 0; }
-      if (d.v) d.spin += dt * 4;
-      group.children[i].position.set(d.x, d.y, d.z);
-      group.children[i].rotation.set(0.3, d.spin, Math.sin(d.spin) * 1.3);
-    });
-  });
-  return <group ref={ref}>{drops.map((d, i) => <group key={i} position={[d.x, 9, d.z]} scale={i % 4 ? 0.62 : 0.85}><Mango /></group>)}</group>;
+  const drops = useMemo(() => Array.from({ length: 11 }, (_, i) => ({ x: ((i * 0.618) % 1 - 0.5) * 4.6, z: 0.9 + (i % 3) * 0.35, size: i % 4 ? 0.62 : 0.85 })), []);
+  const ref = useAct((g, tl) => g.children.forEach((m, i) => {
+    tl.fromTo(m.position, { y: 8 }, { y: 0.4 * drops[i].size + 0.08, duration: 1.15, ease: "bounce.out" }, i * 0.085)
+      .fromTo(m.rotation, { z: i, x: 0.3 }, { z: i % 2 ? 1.25 : -1.25, duration: 1.3, ease: "power2.out" }, i * 0.085)
+      .fromTo(m.scale, { y: drops[i].size * 1.25 }, { y: drops[i].size, duration: 0.7, ease: "elastic.out(1, 0.3)" }, i * 0.085 + 0.42);
+  }));
+  return <><group ref={ref}>{drops.map((d, i) => <group key={i} position={[d.x, 9, d.z]} scale={d.size}><Mango /></group>)}</group>
+    <Particles kind="burst" count={36} colors={["#7ac74f", "#ff8b3d"]} at={[0, 0.4, 1.3]} delay={0.5} life={0.9} size={0.08} /></>;
 }
 
 function KulhadRise() {
-  const ref = useAct((t, g) => { const s = spring(t * 0.9); g.position.y = -1.3 + s * 2.3; g.rotation.y = t * 0.9; g.rotation.z = Math.sin(t * 2) * 0.08; g.scale.setScalar(0.4 + s * 1.05); });
-  return <><group ref={ref} position={[0.95, 0, 1.5]}><Kulhad /></group><Particles kind="fountain" count={26} colors={["#bba0ff", "#fff5dc"]} at={[0.95, 0.2, 1.4]} size={0.07} life={1.3} /></>;
+  const ref = useAct((g, tl) => {
+    tl.fromTo(g.position, { y: -1.6 }, { y: 1.02, duration: 1.1, ease: "elastic.out(1, 0.55)" }, 0.05)
+      .fromTo(g.scale, { x: 0.5, y: 0.5, z: 0.5 }, { x: 1.45, y: 1.45, z: 1.45, duration: 0.9, ease: "back.out(2)" }, 0.05)
+      .to(g.rotation, { y: Math.PI * 2, duration: 7, ease: "none", repeat: -1 }, 0).to(g.rotation, { z: 0.09, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: -1 }, 0);
+  });
+  return <><group ref={ref} position={[0.95, -1.6, 1.5]}><Kulhad /></group><Particles kind="fountain" count={34} colors={["#bba0ff", "#fff5dc"]} at={[0.95, 0.2, 1.4]} size={0.07} life={1.3} /></>;
 }
 
 function RickshawDrive() {
-  const ref = useAct((t, g) => {
-    const p = ease(t / 1.15);
-    g.position.x = -7 + p * 7.5;
-    g.rotation.z = Math.max(0, Math.sin(Math.min(1, Math.max(0, (t - 0.6) / 0.95)) * Math.PI)) * 0.42; // a small wheelie as it brakes
-    g.rotation.y = -0.42 + Math.sin(t * 1.6) * 0.06;
-    g.position.y = 0.02 + Math.abs(Math.sin(t * 9)) * (t < 1.2 ? 0.05 : 0.02);
+  const ref = useAct((g, tl) => {
+    tl.fromTo(g.position, { x: -7 }, { x: 0.35, duration: 1.05, ease: "power3.out" }, 0)
+      .to(g.rotation, { z: 0.46, duration: 0.3, ease: "power2.out" }, 0.5).to(g.rotation, { z: 0, duration: 0.55, ease: "bounce.out" }, 0.82)
+      .fromTo(g.rotation, { y: 0.1 }, { y: -0.46, duration: 0.7, ease: "back.out(2.5)" }, 0.55)
+      .to(g.position, { y: 0.05, duration: 0.07, yoyo: true, repeat: -1, ease: "sine.inOut" }, 0);
   });
-  return <><group ref={ref} position={[-7, 0, 1.6]} scale={1.18}><Rickshaw moving /></group><Particles kind="burst" count={46} colors={["#d4f66b", "#fff5dc", "#ffcf48"]} at={[0, 1.8, 1.6]} delay={0.95} life={1.4} /></>;
+  return <><group ref={ref} position={[-7, 0, 1.6]} scale={1.18}><Rickshaw moving /></group>
+    <Particles kind="burst" count={40} colors={["#c9b6de", "#fff5dc"]} at={[-0.9, 0.2, 1.7]} delay={0.6} life={0.9} size={0.12} />
+    <Particles kind="burst" count={60} colors={["#d4f66b", "#fff5dc", "#ffcf48"]} at={[0, 1.9, 1.6]} delay={0.88} life={1.5} /></>;
 }
 
 function AnaarBlast() {
+  const ref = useAct((g, tl) => g.children.forEach((pot, i) => {
+    tl.from(pot.position, { y: 4, duration: 0.35, ease: "bounce.out" }, 0).to(pot.scale, { x: 1.06, y: 0.9, z: 1.06, duration: 0.06, yoyo: true, repeat: 40 }, 0.2 + i * 0.18);
+  }));
   return (
     <>
-      {[-1.5, 1.5].map((x, i) => (
-        <group key={x}>
-          <group position={[x, 0, 1.3]} scale={0.95}><Anaar /></group>
-          <Particles kind="fountain" count={85} colors={["#ff9bc5", "#ffcf48", "#e23d74", "#fff5dc"]} at={[x, 0.8, 1.3]} delay={0.15 + i * 0.18} size={0.085} />
-        </group>
-      ))}
-      <Particles kind="burst" count={70} at={[0, 4.3, 0]} delay={0.9} life={1.7} />
+      <group ref={ref}>{[-1.5, 1.5].map((x) => <group key={x} position={[x, 0, 1.3]} scale={0.95}><Anaar /></group>)}</group>
+      {[-1.5, 1.5].map((x, i) => <Particles key={x} kind="fountain" count={95} colors={["#ff9bc5", "#ffcf48", "#e23d74", "#fff5dc"]} at={[x, 0.8, 1.3]} delay={0.2 + i * 0.18} size={0.085} />)}
+      <Particles kind="burst" count={80} at={[0, 4.3, 0]} delay={0.9} life={1.7} />
     </>
   );
 }
 
 function GemRise() {
   const rays = useRef<Group>(null);
-  const ref = useAct((t, g) => {
-    const s = spring(t * 0.75);
-    g.position.y = -0.8 + s * 2.5 + Math.sin(t * 2) * 0.06;
-    g.children[0].rotation.y = t * 1.5; g.children[0].rotation.z = 0.16;
-    g.scale.setScalar(0.2 + s * 0.95);
-    rays.current!.rotation.z = t * 0.35; rays.current!.scale.setScalar(s * 1.6);
+  const ref = useAct((g, tl) => {
+    tl.fromTo(g.position, { y: -1 }, { y: 1.72, duration: 1.3, ease: "elastic.out(1, 0.6)" }, 0.1)
+      .fromTo(g.scale, { x: 0.15, y: 0.15, z: 0.15 }, { x: 1.12, y: 1.12, z: 1.12, duration: 1, ease: "back.out(1.8)" }, 0.1)
+      .fromTo(g.children[0].rotation, { y: -9 }, { y: 0, duration: 1.6, ease: "power3.out" }, 0.1)
+      .to(g.children[0].rotation, { y: Math.PI * 2, duration: 4.5, ease: "none", repeat: -1 }, 1.7)
+      .fromTo(rays.current!.scale, { x: 0, y: 0 }, { x: 1.6, y: 1.6, duration: 0.8, ease: "expo.out" }, 0.4)
+      .to(rays.current!.rotation, { z: Math.PI * 2, duration: 18, ease: "none", repeat: -1 }, 0)
+      .to(g.position, { y: 1.84, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: -1 }, 1.4);
   });
   return (
     <>
-      <group ref={ref} position={[0, 0, 1.9]}>
-        <group><Gem /></group>
+      <group ref={ref} position={[0, -1, 1.9]}>
+        <group rotation={[0, 0, 0.16]}><Gem /></group>
         <group ref={rays} position={[0, 0, -0.9]}>
           {Array.from({ length: 10 }, (_, i) => <mesh key={i} rotation={[0, 0, (i / 10) * Math.PI * 2]}><circleGeometry args={[3, 1, -0.13, 0.26]} /><meshBasicMaterial color={i % 2 ? "#8ee7f0" : "#fff5dc"} transparent opacity={0.42} blending={AdditiveBlending} depthWrite={false} side={DoubleSide} /></mesh>)}
         </group>
       </group>
-      <Particles kind="burst" count={60} colors={["#8ee7f0", "#fff5dc", "#bba0ff"]} at={[0, 2, 1.9]} delay={0.35} life={1.6} size={0.07} />
-      <Particles kind="rain" count={40} colors={["#8ee7f0", "#fff5dc"]} size={0.055} />
+      <Particles kind="burst" count={70} colors={["#8ee7f0", "#fff5dc", "#bba0ff"]} at={[0, 2, 1.9]} delay={0.45} life={1.6} size={0.07} />
+      <Particles kind="rain" count={46} colors={["#8ee7f0", "#fff5dc"]} size={0.055} />
     </>
   );
 }
 
 function GoldenTicket() {
-  const ref = useAct((t, g) => {
-    const s = spring((t - 0.95) * 0.8);
-    g.visible = t > 0.95;
-    g.position.y = 5.5 - s * 4.55;
-    g.rotation.y = Math.max(0, 1 - (t - 0.95) / 1.5) ** 2 * 14 + Math.sin(t * 1.4) * 0.3;
-    g.rotation.z = Math.sin(t * 1.1) * 0.06;
+  const ref = useAct((g, tl) => {
+    tl.set(g, { visible: false }, 0).set(g, { visible: true }, 0.95)
+      .fromTo(g.position, { y: 6 }, { y: 0.95, duration: 1.3, ease: "elastic.out(1, 0.6)" }, 0.95)
+      .fromTo(g.rotation, { y: 16 }, { y: 0, duration: 1.7, ease: "power3.out" }, 0.95)
+      .to(g.rotation, { y: 0.32, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: -1 }, 2.7)
+      .to(g.rotation, { z: 0.06, duration: 1.5, ease: "sine.inOut", yoyo: true, repeat: -1 }, 2.7);
   });
   return (
     <>
       <group ref={ref} position={[0, 6, 2]} scale={1.25}><Ticket gold text={["LAKHON", "MEIN EK"]} /></group>
-      <Particles kind="rain" count={120} colors={["#ffcf48", "#fff5dc", "#ff8b3d"]} delay={1} size={0.085} />
+      <Particles kind="rain" count={130} colors={["#ffcf48", "#fff5dc", "#ff8b3d"]} delay={1} size={0.085} />
       {([[-1.7, 4.4], [1.8, 4.9], [0, 5.3], [-1, 3.7], [1.3, 3.9]] as const).map(([x, y], i) => (
-        <Particles key={i} kind="burst" count={56} colors={[["#ffcf48", "#fff5dc"], ["#ff9bc5", "#e23d74"], ["#d4f66b", "#fff5dc"]][i % 3]} at={[x, y, -0.8]} delay={1.1 + i * 0.55} life={1.7} />
+        <Particles key={i} kind="burst" count={60} colors={[["#ffcf48", "#fff5dc"], ["#ff9bc5", "#e23d74"], ["#d4f66b", "#fff5dc"]][i % 3]} at={[x, y, -0.8]} delay={1.1 + i * 0.55} life={1.7} />
       ))}
     </>
   );
 }
 
 function TicketCheck() {
-  const ref = useAct((t, g) => { const s = spring(t); g.position.y = 4 - s * 3.1; g.rotation.y = Math.sin(t * 1.5) * 0.35; });
-  return <group ref={ref} position={[0, 4, 1.8]} scale={0.95}><Ticket text={["JAANCH", "MEIN"]} /></group>;
+  const ref = useAct((g, tl) => {
+    tl.fromTo(g.position, { y: 5 }, { y: 0.95, duration: 0.9, ease: "back.out(1.5)" }).fromTo(g.rotation, { y: -0.4 }, { y: 0.4, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1 }, 0);
+  });
+  return <><group ref={ref} position={[0, 5, 1.8]} scale={0.95}><Ticket text={["JAANCH", "MEIN"]} /></group><Particles kind="burst" count={26} colors={["#fff5dc", "#ff9bc5"]} at={[0, 1.4, 1.6]} delay={0.35} life={1} /></>;
+}
+
+/** Television snow falling out of the set. */
+function Snow() {
+  return <Particles kind="burst" count={80} colors={["#fff5dc", "#6b5a7c", "#21172b"]} at={[0, 2.2, 0.8]} delay={0.02} life={1.1} size={0.08} />;
+}
+
+/** Sparks from the fuse box, then darkness. */
+function Fuse() {
+  return <Particles kind="burst" count={34} colors={["#ffcf48", "#fff5dc"]} at={[1.6, 3.4, 0.4]} delay={0.05} life={1} size={0.05} />;
 }
 
 const ACTS: Partial<Record<Outcome, () => React.ReactNode>> = {
-  aam: MangoFall, khaas: KulhadRise, hatke: RickshawDrive, zabardast: AnaarBlast, anmol: GemRise, lakhon: GoldenTicket, pending: TicketCheck,
+  aam: MangoFall, khaas: KulhadRise, hatke: RickshawDrive, zabardast: AnaarBlast, anmol: GemRise, lakhon: GoldenTicket, pending: TicketCheck, invalid: Snow, timeout: Fuse,
 };
 /** Some props share the floor with the host, so he steps aside or back. */
 const HOST: Partial<Record<Outcome, [number, number, number]>> = { khaas: [-0.8, 0, 0], hatke: [0, 0, -0.9], anmol: [0, 0, -1.2], lakhon: [0, 0, -0.7] };
@@ -300,17 +342,26 @@ function Set() {
 }
 
 export default function ShowScene({ state }: { state: ShowState }) {
-  const outcome = state.act?.outcome;
-  const Act = outcome ? ACTS[outcome] : undefined;
   return (
     <Stage3D bare camera={{ position: [0, 2.5, 18], fov: 30, near: 0.5, far: 80 }}>
       <color attach="background" args={["#170b26"]} />
-      <Rig frame={state.frame} shake={outcome === "invalid"} />
-      <Lights mode={outcome ?? (state.tense ? "tense" : "none")} outcome={outcome} />
+      <Show state={state} />
+    </Stage3D>
+  );
+}
+
+function Show({ state }: { state: ShowState }) {
+  const cues = useDirector(state);
+  const outcome = state.act?.outcome;
+  const Act = outcome ? ACTS[outcome] : undefined;
+  return (
+    <>
+      <Rig cues={cues} />
+      <Lights mode={outcome ?? (state.tense ? "tense" : "none")} cues={cues} />
       <Set />
       <Host state={state} />
       {Act && <Act key={state.act!.key} />}
       <Curtains state={state.curtain} />
-    </Stage3D>
+    </>
   );
 }

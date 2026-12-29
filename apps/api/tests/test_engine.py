@@ -86,11 +86,11 @@ CONFIG = {
     "prior_strength": 60, "min_sample": 30, "real_sample": 600, "unseen_share": 0.02,
     "provisional_cap": "hatke",
     "tiers": [
-        {"tier": "aam", "min_share": 0.12, "points": 100},
-        {"tier": "khaas", "min_share": 0.06, "points": 250},
-        {"tier": "hatke", "min_share": 0.03, "points": 500},
-        {"tier": "zabardast", "min_share": 0.01, "points": 750},
-        {"tier": "anmol", "min_share": 0.003, "points": 1000},
+        {"tier": "aam", "min_share": 0.25, "points": 100},
+        {"tier": "khaas", "min_share": 0.15, "points": 250},
+        {"tier": "hatke", "min_share": 0.07, "points": 500},
+        {"tier": "zabardast", "min_share": 0.03, "points": 750},
+        {"tier": "anmol", "min_share": 0.01, "points": 1000},
         {"tier": "lakhon", "min_share": 0, "points": 2000},
     ],
 }
@@ -98,12 +98,12 @@ CONFIG = {
 
 def test_tier_boundaries():
     config = ScoringConfig.parse(CONFIG)
-    assert config.tier_for(0.12) == ("aam", 100)
-    assert config.tier_for(0.1199) == ("khaas", 250)
-    assert config.tier_for(0.03) == ("hatke", 500)
-    assert config.tier_for(0.01) == ("zabardast", 750)
-    assert config.tier_for(0.003) == ("anmol", 1000)
-    assert config.tier_for(0.0) == ("lakhon", 2000)
+    expected = [
+        (0.25, "aam"), (0.2499, "khaas"), (0.15, "khaas"), (0.1499, "hatke"), (0.07, "hatke"),
+        (0.0699, "zabardast"), (0.03, "zabardast"), (0.0299, "anmol"), (0.01, "anmol"),
+        (0.0099, "lakhon"), (0.0, "lakhon"),
+    ]
+    assert [config.tier_for(share)[0] for share, _ in expected] == [tier for _, tier in expected]
 
 
 def test_small_samples_do_not_move_rarity():

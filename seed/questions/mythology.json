@@ -1,0 +1,3043 @@
+[
+  {
+    "id": "myth-kurukshetra-warriors",
+    "category": "mythology",
+    "prompt_en": "Name someone who fought in the Kurukshetra war of the Mahabharata.",
+    "prompt_hinglish": "Mahabharat ke Kurukshetra yuddh mein ladne wale kisi yoddha ka naam batao.",
+    "prompt_hi": "महाभारत के कुरुक्षेत्र युद्ध में लड़ने वाले किसी योद्धा का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Look past the Pandavas and the best-known Kauravas. Allied kings and warriors' sons fought too.",
+    "validation_rule": "The answer must be a named character who took the field as a combatant or charioteer in the Kurukshetra war according to the Mahabharata.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kurukshetra_War",
+      "https://en.wikipedia.org/wiki/List_of_characters_in_the_Mahabharata"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Arjuna",
+        "display_hi": "अर्जुन",
+        "aliases": [
+          "अर्जुन",
+          "Arjun",
+          "Partha",
+          "Dhananjaya",
+          "पार्थ"
+        ],
+        "seed_weight": 0.2253
+      },
+      {
+        "canonical": "Karna",
+        "display_hi": "कर्ण",
+        "aliases": [
+          "कर्ण",
+          "Karn",
+          "Radheya",
+          "Suryaputra Karna",
+          "Angaraj"
+        ],
+        "seed_weight": 0.1502
+      },
+      {
+        "canonical": "Bhima",
+        "display_hi": "भीम",
+        "aliases": [
+          "भीम",
+          "Bheem",
+          "Bhim",
+          "Bhimsen",
+          "Bheema"
+        ],
+        "seed_weight": 0.1033
+      },
+      {
+        "canonical": "Bhishma",
+        "display_hi": "भीष्म",
+        "aliases": [
+          "भीष्म",
+          "Bhishm",
+          "Bhishma Pitamah",
+          "Devavrata",
+          "Bheeshma",
+          "भीष्म पितामह"
+        ],
+        "seed_weight": 0.0845
+      },
+      {
+        "canonical": "Duryodhana",
+        "display_hi": "दुर्योधन",
+        "aliases": [
+          "दुर्योधन",
+          "Duryodhan",
+          "Suyodhana"
+        ],
+        "seed_weight": 0.0845
+      },
+      {
+        "canonical": "Abhimanyu",
+        "display_hi": "अभिमन्यु",
+        "aliases": [
+          "अभिमन्यु"
+        ],
+        "seed_weight": 0.061
+      },
+      {
+        "canonical": "Krishna",
+        "display_hi": "कृष्ण",
+        "aliases": [
+          "कृष्ण",
+          "Shri Krishna",
+          "Krishn",
+          "श्रीकृष्ण",
+          "Shree Krishna"
+        ],
+        "seed_weight": 0.0563,
+        "fun_fact": "Krishna drove Arjuna's chariot and had vowed not to take up arms.",
+        "source": "https://en.wikipedia.org/wiki/Kurukshetra_War"
+      },
+      {
+        "canonical": "Drona",
+        "display_hi": "द्रोण",
+        "aliases": [
+          "द्रोण",
+          "Dronacharya",
+          "Dronacharya Guru",
+          "द्रोणाचार्य"
+        ],
+        "seed_weight": 0.03
+      },
+      {
+        "canonical": "Yudhishthira",
+        "display_hi": "युधिष्ठिर",
+        "aliases": [
+          "युधिष्ठिर",
+          "Yudhishthir",
+          "Yudhisthira",
+          "Dharmaraj"
+        ],
+        "seed_weight": 0.0282
+      },
+      {
+        "canonical": "Ashwatthama",
+        "display_hi": "अश्वत्थामा",
+        "aliases": [
+          "अश्वत्थामा",
+          "Ashwathama",
+          "Aswatthama"
+        ],
+        "seed_weight": 0.0282
+      },
+      {
+        "canonical": "Dushasana",
+        "display_hi": "दुःशासन",
+        "aliases": [
+          "दुःशासन",
+          "Dushasan",
+          "Dushshasana",
+          "दुशासन"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Shakuni",
+        "display_hi": "शकुनि",
+        "aliases": [
+          "शकुनि",
+          "Shakuni Mama",
+          "Saubala"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Ghatotkacha",
+        "display_hi": "घटोत्कच",
+        "aliases": [
+          "घटोत्कच",
+          "Ghatotkach"
+        ],
+        "seed_weight": 0.0141
+      },
+      {
+        "canonical": "Nakula",
+        "display_hi": "नकुल",
+        "aliases": [
+          "नकुल",
+          "Nakul"
+        ],
+        "seed_weight": 0.0103
+      },
+      {
+        "canonical": "Sahadeva",
+        "display_hi": "सहदेव",
+        "aliases": [
+          "सहदेव",
+          "Sahadev",
+          "Sehdev"
+        ],
+        "seed_weight": 0.0103
+      },
+      {
+        "canonical": "Shikhandi",
+        "display_hi": "शिखंडी",
+        "aliases": [
+          "शिखंडी",
+          "Shikhandin"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Jayadratha",
+        "display_hi": "जयद्रथ",
+        "aliases": [
+          "जयद्रथ",
+          "Jaydrath",
+          "Jayadrath"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Dhrishtadyumna",
+        "display_hi": "धृष्टद्युम्न",
+        "aliases": [
+          "धृष्टद्युम्न",
+          "Drishtadyumna",
+          "Dhristadyumna"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Kripacharya",
+        "display_hi": "कृपाचार्य",
+        "aliases": [
+          "कृपाचार्य",
+          "Kripa",
+          "Kripacharya Guru"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Shalya",
+        "display_hi": "शल्य",
+        "aliases": [
+          "शल्य",
+          "Shalya Raja"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Drupada",
+        "display_hi": "द्रुपद",
+        "aliases": [
+          "द्रुपद",
+          "Drupad"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Virata",
+        "display_hi": "विराट",
+        "aliases": [
+          "विराट",
+          "Raja Virat",
+          "King Virata",
+          "Virat"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Satyaki",
+        "display_hi": "सात्यकि",
+        "aliases": [
+          "सात्यकि",
+          "Yuyudhana"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Vikarna",
+        "display_hi": "विकर्ण",
+        "aliases": [
+          "विकर्ण",
+          "Vikarn"
+        ],
+        "seed_weight": 0.0026,
+        "fun_fact": "Among the Kauravas, Vikarna spoke up against Draupadi's humiliation.",
+        "source": "https://en.wikipedia.org/wiki/Vikarna"
+      },
+      {
+        "canonical": "Kritavarma",
+        "display_hi": "कृतवर्मा",
+        "aliases": [
+          "कृतवर्मा",
+          "Kritvarma",
+          "Kritavarman"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Yuyutsu",
+        "display_hi": "युयुत्सु",
+        "aliases": [
+          "युयुत्सु"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "Yuyutsu, a son of Dhritarashtra, fought on the Pandava side.",
+        "source": "https://en.wikipedia.org/wiki/Yuyutsu"
+      },
+      {
+        "canonical": "Iravan",
+        "display_hi": "इरावान",
+        "aliases": [
+          "इरावान",
+          "Aravan",
+          "Iravat",
+          "Iravana"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Bhagadatta",
+        "display_hi": "भगदत्त",
+        "aliases": [
+          "भगदत्त",
+          "Bhagdatta"
+        ],
+        "seed_weight": 0.0014,
+        "fun_fact": "Bhagadatta fought from the back of his elephant Supratika.",
+        "source": "https://en.wikipedia.org/wiki/Bhagadatta"
+      },
+      {
+        "canonical": "Bhurishravas",
+        "display_hi": "भूरिश्रवा",
+        "aliases": [
+          "भूरिश्रवा",
+          "Bhurishrava",
+          "Bhurisravas"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Uttara",
+        "display_hi": "उत्तर",
+        "aliases": [
+          "उत्तर",
+          "Uttar Kumar",
+          "Prince Uttara",
+          "Uttara Kumara"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Uttara_(Mahabharata)"
+      },
+      {
+        "canonical": "Vrishasena",
+        "display_hi": "वृषसेन",
+        "aliases": [
+          "वृषसेन",
+          "Vrishsen"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Vrishasena"
+      },
+      {
+        "canonical": "Susharma",
+        "display_hi": "सुशर्मा",
+        "aliases": [
+          "सुशर्मा",
+          "Susharman"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Alambusha",
+        "display_hi": "अलंबुष",
+        "aliases": [
+          "अलंबुष",
+          "Alambusa"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Mahabharata"
+      }
+    ]
+  },
+  {
+    "id": "myth-vishnu-avatars",
+    "category": "mythology",
+    "prompt_en": "Name an avatar of Lord Vishnu.",
+    "prompt_hinglish": "Bhagwan Vishnu ke kisi avatar ka naam batao.",
+    "prompt_hi": "भगवान विष्णु के किसी अवतार का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "The famous ten are only one list. The Bhagavata Purana names more than twenty.",
+    "validation_rule": "The answer must be a figure described as an avatar of Vishnu in a recognised Hindu text or regional tradition, including lists such as the Dashavatara and the Bhagavata Purana.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dashavatara",
+      "https://en.wikipedia.org/wiki/Avatar",
+      "https://en.wikipedia.org/wiki/Vishnu"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Rama",
+        "display_hi": "राम",
+        "aliases": [
+          "राम",
+          "Shri Ram",
+          "Ram",
+          "Lord Rama",
+          "श्रीराम",
+          "Ramchandra",
+          "Bhagwan Ram"
+        ],
+        "seed_weight": 0.2409
+      },
+      {
+        "canonical": "Krishna",
+        "display_hi": "कृष्ण",
+        "aliases": [
+          "कृष्ण",
+          "Shri Krishna",
+          "Krishn",
+          "श्रीकृष्ण",
+          "Lord Krishna",
+          "Kanha"
+        ],
+        "seed_weight": 0.2409
+      },
+      {
+        "canonical": "Narasimha",
+        "display_hi": "नरसिंह",
+        "aliases": [
+          "नरसिंह",
+          "Narsimha",
+          "Narsingh",
+          "Narasimha Avatar",
+          "नृसिंह",
+          "Nrisimha"
+        ],
+        "seed_weight": 0.1205
+      },
+      {
+        "canonical": "Vamana",
+        "display_hi": "वामन",
+        "aliases": [
+          "वामन",
+          "Vaman",
+          "Trivikrama"
+        ],
+        "seed_weight": 0.0649
+      },
+      {
+        "canonical": "Parashurama",
+        "display_hi": "परशुराम",
+        "aliases": [
+          "परशुराम",
+          "Parshuram",
+          "Parasurama"
+        ],
+        "seed_weight": 0.0602
+      },
+      {
+        "canonical": "Matsya",
+        "display_hi": "मत्स्य",
+        "aliases": [
+          "मत्स्य",
+          "Matsya Avatar",
+          "Fish"
+        ],
+        "seed_weight": 0.0556
+      },
+      {
+        "canonical": "Kalki",
+        "display_hi": "कल्कि",
+        "aliases": [
+          "कल्कि",
+          "Kalki Avatar"
+        ],
+        "seed_weight": 0.0463,
+        "fun_fact": "Kalki is the avatar still to come, at the end of the present age.",
+        "source": "https://en.wikipedia.org/wiki/Kalki"
+      },
+      {
+        "canonical": "Varaha",
+        "display_hi": "वराह",
+        "aliases": [
+          "वराह",
+          "Varah",
+          "Varaha Avatar",
+          "Boar"
+        ],
+        "seed_weight": 0.0371
+      },
+      {
+        "canonical": "Kurma",
+        "display_hi": "कूर्म",
+        "aliases": [
+          "कूर्म",
+          "Kurma Avatar",
+          "Kachhap",
+          "Koorma",
+          "Tortoise"
+        ],
+        "seed_weight": 0.0315
+      },
+      {
+        "canonical": "Buddha",
+        "display_hi": "बुद्ध",
+        "aliases": [
+          "बुद्ध",
+          "Gautam Buddha",
+          "Gautama Buddha"
+        ],
+        "seed_weight": 0.0185,
+        "fun_fact": "Some lists of the ten include the Buddha; others have Balarama instead.",
+        "source": "https://en.wikipedia.org/wiki/Dashavatara"
+      },
+      {
+        "canonical": "Mohini",
+        "display_hi": "मोहिनी",
+        "aliases": [
+          "मोहिनी"
+        ],
+        "seed_weight": 0.0102,
+        "fun_fact": "Mohini shares out the amrita after the churning of the ocean.",
+        "source": "https://en.wikipedia.org/wiki/Mohini"
+      },
+      {
+        "canonical": "Balarama",
+        "display_hi": "बलराम",
+        "aliases": [
+          "बलराम",
+          "Balram",
+          "Haldhar"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Dhanvantari",
+        "display_hi": "धन्वंतरि",
+        "aliases": [
+          "धन्वंतरि",
+          "Dhanwantari",
+          "Dhanvantri"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Dattatreya",
+        "display_hi": "दत्तात्रेय",
+        "aliases": [
+          "दत्तात्रेय",
+          "Datta",
+          "Dattatrey"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Hayagriva",
+        "display_hi": "हयग्रीव",
+        "aliases": [
+          "हयग्रीव",
+          "Hayagreeva"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Jagannath",
+        "display_hi": "जगन्नाथ",
+        "aliases": [
+          "जगन्नाथ",
+          "Lord Jagannath"
+        ],
+        "seed_weight": 0.0037,
+        "source": "https://en.wikipedia.org/wiki/Dashavatara"
+      },
+      {
+        "canonical": "Vithoba",
+        "display_hi": "विठोबा",
+        "aliases": [
+          "विठोबा",
+          "Vitthal",
+          "Panduranga",
+          "Vithal",
+          "विट्ठल"
+        ],
+        "seed_weight": 0.0026,
+        "source": "https://en.wikipedia.org/wiki/Dashavatara"
+      },
+      {
+        "canonical": "Narada",
+        "display_hi": "नारद",
+        "aliases": [
+          "नारद",
+          "Narad Muni",
+          "Narad",
+          "नारद मुनि"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Vyasa",
+        "display_hi": "व्यास",
+        "aliases": [
+          "व्यास",
+          "Ved Vyas",
+          "Veda Vyasa",
+          "वेदव्यास",
+          "Vyas"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Nara-Narayana",
+        "display_hi": "नर-नारायण",
+        "aliases": [
+          "नर-नारायण",
+          "Nar Narayan",
+          "Nara",
+          "Narayana",
+          "नारायण"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Kapila",
+        "display_hi": "कपिल",
+        "aliases": [
+          "कपिल",
+          "Kapil Muni",
+          "Kapila Muni"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Rishabha",
+        "display_hi": "ऋषभ",
+        "aliases": [
+          "ऋषभ",
+          "Rishabhadeva",
+          "Rishabhdev",
+          "ऋषभदेव"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Prithu",
+        "display_hi": "पृथु",
+        "aliases": [
+          "पृथु",
+          "Raja Prithu",
+          "King Prithu"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "The Four Kumaras",
+        "display_hi": "सनत्कुमार",
+        "aliases": [
+          "सनत्कुमार",
+          "Sanat Kumara",
+          "Four Kumaras",
+          "Sanaka",
+          "Chatursana"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Hamsa",
+        "display_hi": "हंस",
+        "aliases": [
+          "हंस",
+          "Hansa",
+          "Hans Avatar"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Yajna",
+        "display_hi": "यज्ञ",
+        "aliases": [
+          "यज्ञ",
+          "Yagya",
+          "Suyajna",
+          "Yajna Avatar"
+        ],
+        "seed_weight": 0.0007
+      }
+    ]
+  },
+  {
+    "id": "myth-vahanas",
+    "category": "mythology",
+    "prompt_en": "Name a creature that serves as the vahana (mount) of a Hindu deity.",
+    "prompt_hinglish": "Aisa pashu ya pakshi batao jo kisi Hindu devi-devta ka vahan ho.",
+    "prompt_hi": "ऐसा पशु या पक्षी बताइए जो किसी हिंदू देवी-देवता का वाहन हो।",
+    "difficulty": 1,
+    "hint": "The planets (Navagraha), river goddesses and guardians of the directions ride less familiar animals.",
+    "validation_rule": "The answer must be a species of animal, bird or mythical creature (or its proper name, such as Nandi) described as the vahana of a Hindu deity in text or iconography.",
+    "round_types": [
+      "jaldi-bol",
+      "picture-pandit",
+      "janta-ka-jawab"
+    ],
+    "picture": {
+      "brief": "Whimsical original parade seen from behind: empty decorated saddles of many sizes lined up outside a temple stable, with paw prints, hoof prints and feathers on the ground. No deity depicted.",
+      "alt_en": "Empty decorated saddles in a row with paw prints and feathers on the ground",
+      "alt_hi": "सजी हुई ख़ाली काठियाँ, ज़मीन पर पंजों के निशान और पंख"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vahana",
+      "https://en.wikipedia.org/wiki/Navagraha"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Mouse",
+        "display_hi": "चूहा",
+        "aliases": [
+          "चूहा",
+          "Rat",
+          "Mushak",
+          "Mooshak",
+          "Chuha",
+          "मूषक",
+          "Mushika"
+        ],
+        "seed_weight": 0.1769
+      },
+      {
+        "canonical": "Bull",
+        "display_hi": "बैल",
+        "aliases": [
+          "बैल",
+          "Nandi",
+          "Nandi Bail",
+          "नंदी",
+          "Bail",
+          "Ox"
+        ],
+        "seed_weight": 0.1676
+      },
+      {
+        "canonical": "Lion",
+        "display_hi": "शेर",
+        "aliases": [
+          "शेर",
+          "Sher",
+          "Singh",
+          "सिंह",
+          "Simha"
+        ],
+        "seed_weight": 0.1583
+      },
+      {
+        "canonical": "Peacock",
+        "display_hi": "मोर",
+        "aliases": [
+          "मोर",
+          "Mor",
+          "Mayur",
+          "मयूर"
+        ],
+        "seed_weight": 0.1024
+      },
+      {
+        "canonical": "Garuda (Eagle)",
+        "display_hi": "गरुड़",
+        "aliases": [
+          "गरुड़",
+          "Garuda",
+          "Garud",
+          "Eagle"
+        ],
+        "seed_weight": 0.0745
+      },
+      {
+        "canonical": "Tiger",
+        "display_hi": "बाघ",
+        "aliases": [
+          "बाघ",
+          "Bagh"
+        ],
+        "seed_weight": 0.0652
+      },
+      {
+        "canonical": "Owl",
+        "display_hi": "उल्लू",
+        "aliases": [
+          "उल्लू",
+          "Ullu"
+        ],
+        "seed_weight": 0.0466
+      },
+      {
+        "canonical": "Swan",
+        "display_hi": "हंस",
+        "aliases": [
+          "हंस",
+          "Hans",
+          "Hamsa",
+          "Goose",
+          "राजहंस"
+        ],
+        "seed_weight": 0.0466
+      },
+      {
+        "canonical": "Elephant",
+        "display_hi": "हाथी",
+        "aliases": [
+          "हाथी",
+          "Airavat",
+          "Airavata",
+          "Hathi",
+          "ऐरावत",
+          "Haathi"
+        ],
+        "seed_weight": 0.0279
+      },
+      {
+        "canonical": "Buffalo",
+        "display_hi": "भैंसा",
+        "aliases": [
+          "भैंसा",
+          "Bhainsa",
+          "Mahish",
+          "Bhains"
+        ],
+        "seed_weight": 0.0223
+      },
+      {
+        "canonical": "Horse",
+        "display_hi": "घोड़ा",
+        "aliases": [
+          "घोड़ा",
+          "Ghoda",
+          "Ashva",
+          "Seven Horses",
+          "अश्व"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Crocodile",
+        "display_hi": "मगरमच्छ",
+        "aliases": [
+          "मगरमच्छ",
+          "Magarmachh",
+          "Magar",
+          "Makara",
+          "Makar",
+          "मकर"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Crow",
+        "display_hi": "कौआ",
+        "aliases": [
+          "कौआ",
+          "Kauwa",
+          "Kaag",
+          "कौवा",
+          "Raven"
+        ],
+        "seed_weight": 0.0102
+      },
+      {
+        "canonical": "Dog",
+        "display_hi": "कुत्ता",
+        "aliases": [
+          "कुत्ता",
+          "Kutta",
+          "Shwan",
+          "श्वान"
+        ],
+        "seed_weight": 0.0084,
+        "fun_fact": "The dog is the mount of Bhairava.",
+        "source": "https://en.wikipedia.org/wiki/Vahana"
+      },
+      {
+        "canonical": "Serpent",
+        "display_hi": "साँप",
+        "aliases": [
+          "साँप",
+          "Snake",
+          "Sheshnag",
+          "Sarp",
+          "Saanp",
+          "नाग",
+          "Naga",
+          "Nag"
+        ],
+        "seed_weight": 0.0074
+      },
+      {
+        "canonical": "Donkey",
+        "display_hi": "गधा",
+        "aliases": [
+          "गधा",
+          "Gadha",
+          "Ass",
+          "Gardabh"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Cow",
+        "display_hi": "गाय",
+        "aliases": [
+          "गाय",
+          "Gaay",
+          "Gai"
+        ],
+        "seed_weight": 0.0047,
+        "source": "https://en.wikipedia.org/wiki/Vahana"
+      },
+      {
+        "canonical": "Tortoise",
+        "display_hi": "कछुआ",
+        "aliases": [
+          "कछुआ",
+          "Kachhua",
+          "Turtle",
+          "Kurma"
+        ],
+        "seed_weight": 0.0037,
+        "fun_fact": "The tortoise carries the river goddess Yamuna.",
+        "source": "https://en.wikipedia.org/wiki/Yamuna_in_Hinduism"
+      },
+      {
+        "canonical": "Ram",
+        "display_hi": "मेढ़ा",
+        "aliases": [
+          "मेढ़ा",
+          "Mesha",
+          "Bheda",
+          "Sheep",
+          "Bhed"
+        ],
+        "seed_weight": 0.0037,
+        "fun_fact": "Agni, the god of fire, rides a ram.",
+        "source": "https://en.wikipedia.org/wiki/Agni"
+      },
+      {
+        "canonical": "Parrot",
+        "display_hi": "तोता",
+        "aliases": [
+          "तोता",
+          "Tota",
+          "Shuka"
+        ],
+        "seed_weight": 0.0026,
+        "source": "https://en.wikipedia.org/wiki/Kamadeva"
+      },
+      {
+        "canonical": "Antelope",
+        "display_hi": "हिरण",
+        "aliases": [
+          "हिरण",
+          "Deer",
+          "Hiran",
+          "Mriga",
+          "Gazelle"
+        ],
+        "seed_weight": 0.0023,
+        "source": "https://en.wikipedia.org/wiki/Chandra"
+      },
+      {
+        "canonical": "Vulture",
+        "display_hi": "गिद्ध",
+        "aliases": [
+          "गिद्ध",
+          "Giddh"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Cat",
+        "display_hi": "बिल्ली",
+        "aliases": [
+          "बिल्ली",
+          "Billi",
+          "Marjar"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "The cat is the mount of Shashthi, protector of children.",
+        "source": "https://en.wikipedia.org/wiki/Shashthi"
+      },
+      {
+        "canonical": "Rooster",
+        "display_hi": "मुर्गा",
+        "aliases": [
+          "मुर्गा",
+          "Cockerel",
+          "Cock",
+          "Murga"
+        ],
+        "seed_weight": 0.0014,
+        "fun_fact": "Bahuchara Mata of Gujarat rides a rooster.",
+        "source": "https://en.wikipedia.org/wiki/Vahana"
+      },
+      {
+        "canonical": "Man (Nara)",
+        "display_hi": "नर",
+        "aliases": [
+          "नर",
+          "Nara",
+          "Human",
+          "Man",
+          "Manushya"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Kubera"
+      }
+    ]
+  },
+  {
+    "id": "myth-krishna-names",
+    "category": "mythology",
+    "prompt_en": "Give another name or title of Lord Krishna.",
+    "prompt_hinglish": "Bhagwan Krishna ka koi aur naam batao.",
+    "prompt_hi": "भगवान कृष्ण का कोई और नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Go beyond childhood nicknames. The Gita and regional temples use many formal titles.",
+    "validation_rule": "The answer must be a recognised name, epithet or temple form of the deity Krishna other than Krishna itself.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_titles_and_names_of_Krishna",
+      "https://en.wikipedia.org/wiki/Krishna",
+      "https://en.wikipedia.org/wiki/Vishnu_Sahasranama"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Kanha",
+        "display_hi": "कान्हा",
+        "aliases": [
+          "कान्हा",
+          "Kanhaiya",
+          "Kanhaiyya",
+          "Kanhaiyalal",
+          "कन्हैया",
+          "Kishan Kanhaiya"
+        ],
+        "seed_weight": 0.2512
+      },
+      {
+        "canonical": "Gopal",
+        "display_hi": "गोपाल",
+        "aliases": [
+          "गोपाल",
+          "Gopala",
+          "Bal Gopal",
+          "Laddu Gopal"
+        ],
+        "seed_weight": 0.1302
+      },
+      {
+        "canonical": "Govind",
+        "display_hi": "गोविंद",
+        "aliases": [
+          "गोविंद",
+          "Govinda",
+          "Gobind"
+        ],
+        "seed_weight": 0.1023
+      },
+      {
+        "canonical": "Madhav",
+        "display_hi": "माधव",
+        "aliases": [
+          "माधव",
+          "Madhava",
+          "Madhavan"
+        ],
+        "seed_weight": 0.0744
+      },
+      {
+        "canonical": "Shyam",
+        "display_hi": "श्याम",
+        "aliases": [
+          "श्याम",
+          "Shyama",
+          "Ghanshyam",
+          "Shyamsundar",
+          "घनश्याम"
+        ],
+        "seed_weight": 0.0651
+      },
+      {
+        "canonical": "Murari",
+        "display_hi": "मुरारी",
+        "aliases": [
+          "मुरारी",
+          "Muralidhar",
+          "Murlidhar",
+          "Murali Manohar",
+          "मुरलीधर",
+          "Murli Manohar"
+        ],
+        "seed_weight": 0.0558
+      },
+      {
+        "canonical": "Makhan Chor",
+        "display_hi": "माखन चोर",
+        "aliases": [
+          "माखन चोर",
+          "Navneet Chor",
+          "Navaneeta Chora"
+        ],
+        "seed_weight": 0.0558
+      },
+      {
+        "canonical": "Keshav",
+        "display_hi": "केशव",
+        "aliases": [
+          "केशव",
+          "Keshava",
+          "Kesava"
+        ],
+        "seed_weight": 0.0372
+      },
+      {
+        "canonical": "Mohan",
+        "display_hi": "मोहन",
+        "aliases": [
+          "मोहन",
+          "Madan Mohan",
+          "Manmohan",
+          "मदन मोहन"
+        ],
+        "seed_weight": 0.0372
+      },
+      {
+        "canonical": "Vasudev",
+        "display_hi": "वासुदेव",
+        "aliases": [
+          "वासुदेव",
+          "Vasudeva",
+          "Vaasudev"
+        ],
+        "seed_weight": 0.0279
+      },
+      {
+        "canonical": "Dwarkadhish",
+        "display_hi": "द्वारकाधीश",
+        "aliases": [
+          "द्वारकाधीश",
+          "Dwarkanath",
+          "Dwarakadhish",
+          "Dwarkadheesh"
+        ],
+        "seed_weight": 0.0205
+      },
+      {
+        "canonical": "Nandlal",
+        "display_hi": "नंदलाल",
+        "aliases": [
+          "नंदलाल",
+          "Nandlala",
+          "Nanda Lal",
+          "Nand Kishor",
+          "Nandkishore",
+          "Nandkumar",
+          "Nandakumara",
+          "Nandakumar",
+          "नंदकुमार"
+        ],
+        "seed_weight": 0.0186
+      },
+      {
+        "canonical": "Banke Bihari",
+        "display_hi": "बाँके बिहारी",
+        "aliases": [
+          "बाँके बिहारी",
+          "Bihari",
+          "Bankey Bihari",
+          "Kunj Bihari"
+        ],
+        "seed_weight": 0.0186,
+        "source": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
+      },
+      {
+        "canonical": "Giridhar",
+        "display_hi": "गिरिधर",
+        "aliases": [
+          "गिरिधर",
+          "Girdhar",
+          "Giridhari",
+          "Girdhari",
+          "Govardhandhari"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Hari",
+        "display_hi": "हरि",
+        "aliases": [
+          "हरि",
+          "Shri Hari",
+          "Hare"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Jagannath",
+        "display_hi": "जगन्नाथ",
+        "aliases": [
+          "जगन्नाथ",
+          "Jagannatha"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Devakinandan",
+        "display_hi": "देवकीनंदन",
+        "aliases": [
+          "देवकीनंदन",
+          "Devkinandan",
+          "Yashodanandan",
+          "Devakiputra",
+          "Devakiputhra"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Madhusudan",
+        "display_hi": "मधुसूदन",
+        "aliases": [
+          "मधुसूदन",
+          "Madhusudana"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Parthasarathi",
+        "display_hi": "पार्थसारथी",
+        "aliases": [
+          "पार्थसारथी",
+          "Parthasarathy",
+          "Parth Sarathi"
+        ],
+        "seed_weight": 0.0047,
+        "fun_fact": "It means 'charioteer of Partha', that is, of Arjuna.",
+        "source": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Triplicane"
+      },
+      {
+        "canonical": "Damodar",
+        "display_hi": "दामोदर",
+        "aliases": [
+          "दामोदर",
+          "Damodara"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Yogeshwar",
+        "display_hi": "योगेश्वर",
+        "aliases": [
+          "योगेश्वर",
+          "Yogeshwara",
+          "Yogesh"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Janardan",
+        "display_hi": "जनार्दन",
+        "aliases": [
+          "जनार्दन",
+          "Janardana",
+          "Janardhan"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Hrishikesh",
+        "display_hi": "हृषीकेश",
+        "aliases": [
+          "हृषीकेश",
+          "Hrishikesha",
+          "Rishikesh"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Achyuta",
+        "display_hi": "अच्युत",
+        "aliases": [
+          "अच्युत",
+          "Achyut",
+          "Achyutha"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Ranchhod",
+        "display_hi": "रणछोड़",
+        "aliases": [
+          "रणछोड़",
+          "Ranchhodrai",
+          "Ranchod",
+          "Ranchhodray",
+          "Ranchhodraiji"
+        ],
+        "seed_weight": 0.0026,
+        "fun_fact": "At Dakor in Gujarat he is worshipped as Ranchhod, the one who left the battlefield.",
+        "source": "https://en.wikipedia.org/wiki/Ranchhodraiji_Temple"
+      },
+      {
+        "canonical": "Shrinathji",
+        "display_hi": "श्रीनाथजी",
+        "aliases": [
+          "श्रीनाथजी",
+          "Shreenathji",
+          "Srinathji"
+        ],
+        "seed_weight": 0.0026,
+        "source": "https://en.wikipedia.org/wiki/Shrinathji"
+      },
+      {
+        "canonical": "Jagadish",
+        "display_hi": "जगदीश",
+        "aliases": [
+          "जगदीश",
+          "Jagdish",
+          "Jagadisa",
+          "Jagdeesh"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Purushottam",
+        "display_hi": "पुरुषोत्तम",
+        "aliases": [
+          "पुरुषोत्तम",
+          "Purushottama"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Manohar",
+        "display_hi": "मनोहर",
+        "aliases": [
+          "मनोहर",
+          "Manohara"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Guruvayurappan",
+        "display_hi": "गुरुवायूरप्पन",
+        "aliases": [
+          "गुरुवायूरप्पन",
+          "Guruvayoorappan"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Guruvayurappan"
+      },
+      {
+        "canonical": "Aniruddha",
+        "display_hi": "अनिरुद्ध",
+        "aliases": [
+          "अनिरुद्ध",
+          "Anirudh"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "myth-ramayana-characters",
+    "category": "mythology",
+    "prompt_en": "Name a character from the Ramayana.",
+    "prompt_hinglish": "Ramayan ke kisi paatra (character) ka naam batao.",
+    "prompt_hi": "रामायण के किसी पात्र का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Ayodhya and Lanka's royals are easy. Recall the vanara engineers, sages and Lanka's guards.",
+    "validation_rule": "The answer must be a named character who appears in Valmiki's Ramayana or in a major regional retelling of it.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_characters_in_the_Ramayana",
+      "https://en.wikipedia.org/wiki/Ramayana"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Rama",
+        "display_hi": "राम",
+        "aliases": [
+          "राम",
+          "Ram",
+          "Shri Ram",
+          "श्रीराम",
+          "Lord Rama"
+        ],
+        "seed_weight": 0.2036
+      },
+      {
+        "canonical": "Hanuman",
+        "display_hi": "हनुमान",
+        "aliases": [
+          "हनुमान",
+          "Bajrangbali",
+          "Hanuman Ji",
+          "Anjaneya",
+          "Maruti",
+          "बजरंगबली"
+        ],
+        "seed_weight": 0.1573
+      },
+      {
+        "canonical": "Sita",
+        "display_hi": "सीता",
+        "aliases": [
+          "सीता",
+          "Seeta",
+          "Mata Sita",
+          "Janaki",
+          "Janki",
+          "Vaidehi",
+          "जानकी"
+        ],
+        "seed_weight": 0.1388
+      },
+      {
+        "canonical": "Ravana",
+        "display_hi": "रावण",
+        "aliases": [
+          "रावण",
+          "Ravan",
+          "Raavan",
+          "Dashanan",
+          "Lankesh",
+          "दशानन"
+        ],
+        "seed_weight": 0.1295
+      },
+      {
+        "canonical": "Lakshmana",
+        "display_hi": "लक्ष्मण",
+        "aliases": [
+          "लक्ष्मण",
+          "Lakshman",
+          "Laxman",
+          "Lakhan"
+        ],
+        "seed_weight": 0.0833
+      },
+      {
+        "canonical": "Bharata",
+        "display_hi": "भरत",
+        "aliases": [
+          "भरत",
+          "Bharat"
+        ],
+        "seed_weight": 0.0389
+      },
+      {
+        "canonical": "Kumbhakarna",
+        "display_hi": "कुंभकर्ण",
+        "aliases": [
+          "कुंभकर्ण",
+          "Kumbhkaran",
+          "Kumbhakaran",
+          "Kumbhkarna"
+        ],
+        "seed_weight": 0.0278
+      },
+      {
+        "canonical": "Vibhishana",
+        "display_hi": "विभीषण",
+        "aliases": [
+          "विभीषण",
+          "Vibhishan"
+        ],
+        "seed_weight": 0.0241
+      },
+      {
+        "canonical": "Indrajit",
+        "display_hi": "इंद्रजीत",
+        "aliases": [
+          "इंद्रजीत",
+          "Meghnad",
+          "Meghnath",
+          "Indrajeet",
+          "मेघनाद",
+          "Meghanada"
+        ],
+        "seed_weight": 0.0185
+      },
+      {
+        "canonical": "Jatayu",
+        "display_hi": "जटायु",
+        "aliases": [
+          "जटायु",
+          "Jatayu Pakshi"
+        ],
+        "seed_weight": 0.0157
+      },
+      {
+        "canonical": "Sugriva",
+        "display_hi": "सुग्रीव",
+        "aliases": [
+          "सुग्रीव",
+          "Sugreev",
+          "Sugriv"
+        ],
+        "seed_weight": 0.0148
+      },
+      {
+        "canonical": "Dasharatha",
+        "display_hi": "दशरथ",
+        "aliases": [
+          "दशरथ",
+          "Dashrath",
+          "Dasharath"
+        ],
+        "seed_weight": 0.0148
+      },
+      {
+        "canonical": "Kaikeyi",
+        "display_hi": "कैकेयी",
+        "aliases": [
+          "कैकेयी",
+          "Kaikayi",
+          "Kaikei"
+        ],
+        "seed_weight": 0.0111
+      },
+      {
+        "canonical": "Shatrughna",
+        "display_hi": "शत्रुघ्न",
+        "aliases": [
+          "शत्रुघ्न",
+          "Shatrughan"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Shurpanakha",
+        "display_hi": "शूर्पणखा",
+        "aliases": [
+          "शूर्पणखा",
+          "Surpanakha",
+          "Shoorpnakha",
+          "Shurpnakha"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Vali",
+        "display_hi": "वाली",
+        "aliases": [
+          "वाली",
+          "Bali",
+          "Baali",
+          "बाली"
+        ],
+        "seed_weight": 0.0074
+      },
+      {
+        "canonical": "Manthara",
+        "display_hi": "मंथरा",
+        "aliases": [
+          "मंथरा"
+        ],
+        "seed_weight": 0.0074
+      },
+      {
+        "canonical": "Angada",
+        "display_hi": "अंगद",
+        "aliases": [
+          "अंगद",
+          "Angad"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Shabari",
+        "display_hi": "शबरी",
+        "aliases": [
+          "शबरी",
+          "Sabari"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Mandodari",
+        "display_hi": "मंदोदरी",
+        "aliases": [
+          "मंदोदरी"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Kausalya",
+        "display_hi": "कौशल्या",
+        "aliases": [
+          "कौशल्या",
+          "Kaushalya",
+          "Kousalya"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Jambavan",
+        "display_hi": "जाम्बवंत",
+        "aliases": [
+          "जाम्बवंत",
+          "Jamwant",
+          "Jambavant",
+          "जामवंत",
+          "Jambavantha"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Urmila",
+        "display_hi": "उर्मिला",
+        "aliases": [
+          "उर्मिला"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Maricha",
+        "display_hi": "मारीच",
+        "aliases": [
+          "मारीच",
+          "Marich",
+          "Mareech"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Janaka",
+        "display_hi": "जनक",
+        "aliases": [
+          "जनक",
+          "Janak",
+          "Raja Janak"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Sumitra",
+        "display_hi": "सुमित्रा",
+        "aliases": [
+          "सुमित्रा"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Lava",
+        "display_hi": "लव",
+        "aliases": [
+          "लव",
+          "Luv",
+          "Lav"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Kusha",
+        "display_hi": "कुश",
+        "aliases": [
+          "कुश",
+          "Kush"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Tataka",
+        "display_hi": "ताड़का",
+        "aliases": [
+          "ताड़का",
+          "Tadaka",
+          "Taraka",
+          "Tadka"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Ahalya",
+        "display_hi": "अहल्या",
+        "aliases": [
+          "अहल्या",
+          "Ahilya"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Nala",
+        "display_hi": "नल",
+        "aliases": [
+          "नल",
+          "Nal"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "The bridge to Lanka is credited to the vanara Nala.",
+        "source": "https://en.wikipedia.org/wiki/Nala_(Ramayana)"
+      },
+      {
+        "canonical": "Nila",
+        "display_hi": "नील",
+        "aliases": [
+          "नील",
+          "Neel",
+          "Neela"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Sampati",
+        "display_hi": "संपाती",
+        "aliases": [
+          "संपाती",
+          "Sampaati",
+          "Sampathi"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Trijata",
+        "display_hi": "त्रिजटा",
+        "aliases": [
+          "त्रिजटा"
+        ],
+        "seed_weight": 0.0011,
+        "fun_fact": "Trijata is the kind demoness who comforts Sita in captivity.",
+        "source": "https://en.wikipedia.org/wiki/Trijata"
+      },
+      {
+        "canonical": "Akshayakumara",
+        "display_hi": "अक्षय कुमार",
+        "aliases": [
+          "अक्षय कुमार",
+          "Aksha",
+          "Akshay Kumar"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Kabandha",
+        "display_hi": "कबंध",
+        "aliases": [
+          "कबंध",
+          "Kabandh"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Mainaka",
+        "display_hi": "मैनाक",
+        "aliases": [
+          "मैनाक",
+          "Mainak"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://en.wikipedia.org/wiki/Mainaka"
+      }
+    ]
+  },
+  {
+    "id": "myth-divine-weapons",
+    "category": "mythology",
+    "prompt_en": "Name a divine or legendary weapon from Hindu mythology.",
+    "prompt_hinglish": "Hindu mythology ka koi divya astra ya shastra batao.",
+    "prompt_hi": "हिंदू पौराणिक कथाओं का कोई दिव्य अस्त्र या शस्त्र बताइए।",
+    "difficulty": 2,
+    "hint": "Bows and swords had proper names too. Each deity's astra follows a naming pattern.",
+    "validation_rule": "The answer must be a named or iconic weapon wielded by a deity or hero in Hindu epics or Puranas, including bows, swords, maces and invoked astras.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_mythological_objects_(Hindu_mythology)",
+      "https://en.wikipedia.org/wiki/Astra_(weapon)",
+      "https://en.wikipedia.org/wiki/List_of_magical_weapons"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Brahmastra",
+        "display_hi": "ब्रह्मास्त्र",
+        "aliases": [
+          "ब्रह्मास्त्र",
+          "Brahmashtra",
+          "Brahmastr"
+        ],
+        "seed_weight": 0.2604
+      },
+      {
+        "canonical": "Sudarshana Chakra",
+        "display_hi": "सुदर्शन चक्र",
+        "aliases": [
+          "सुदर्शन चक्र",
+          "Sudarshan Chakra",
+          "Chakra",
+          "Sudarshan"
+        ],
+        "seed_weight": 0.2411
+      },
+      {
+        "canonical": "Trishula",
+        "display_hi": "त्रिशूल",
+        "aliases": [
+          "त्रिशूल",
+          "Trishul",
+          "Trident"
+        ],
+        "seed_weight": 0.1543
+      },
+      {
+        "canonical": "Gandiva",
+        "display_hi": "गांडीव",
+        "aliases": [
+          "गांडीव",
+          "Gandeev",
+          "Gandiv",
+          "Gandeeva"
+        ],
+        "seed_weight": 0.0723
+      },
+      {
+        "canonical": "Vajra",
+        "display_hi": "वज्र",
+        "aliases": [
+          "वज्र",
+          "Vajr",
+          "Thunderbolt"
+        ],
+        "seed_weight": 0.0675
+      },
+      {
+        "canonical": "Pashupatastra",
+        "display_hi": "पाशुपतास्त्र",
+        "aliases": [
+          "पाशुपतास्त्र",
+          "Pashupatashtra",
+          "Pasupatastra"
+        ],
+        "seed_weight": 0.0328
+      },
+      {
+        "canonical": "Hanuman's Gada",
+        "display_hi": "गदा",
+        "aliases": [
+          "गदा",
+          "Gada",
+          "Mace"
+        ],
+        "seed_weight": 0.0289
+      },
+      {
+        "canonical": "Pinaka",
+        "display_hi": "पिनाक",
+        "aliases": [
+          "पिनाक",
+          "Pinak",
+          "Shiv Dhanush",
+          "शिव धनुष",
+          "Shiva Dhanush"
+        ],
+        "seed_weight": 0.0174
+      },
+      {
+        "canonical": "Narayanastra",
+        "display_hi": "नारायणास्त्र",
+        "aliases": [
+          "नारायणास्त्र",
+          "Narayanashtra"
+        ],
+        "seed_weight": 0.0154
+      },
+      {
+        "canonical": "Agneyastra",
+        "display_hi": "आग्नेयास्त्र",
+        "aliases": [
+          "आग्नेयास्त्र",
+          "Agni Astra",
+          "Agneyashtra",
+          "अग्नि अस्त्र"
+        ],
+        "seed_weight": 0.0145
+      },
+      {
+        "canonical": "Varunastra",
+        "display_hi": "वरुणास्त्र",
+        "aliases": [
+          "वरुणास्त्र"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Nagastra",
+        "display_hi": "नागास्त्र",
+        "aliases": [
+          "नागास्त्र",
+          "Naga Astra",
+          "Sarpastra"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Brahmashirsha Astra",
+        "display_hi": "ब्रह्मशिर अस्त्र",
+        "aliases": [
+          "ब्रह्मशिर अस्त्र",
+          "Brahmashira",
+          "Brahmashirsha",
+          "Brahmasirsha Astra"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Nagapasha",
+        "display_hi": "नागपाश",
+        "aliases": [
+          "नागपाश",
+          "Nagpash"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Vasavi Shakti",
+        "display_hi": "वासवी शक्ति",
+        "aliases": [
+          "वासवी शक्ति",
+          "Shakti Astra",
+          "Indra Shakti",
+          "Amogh Shakti",
+          "Vasava Shakti",
+          "Vasavi",
+          "Shakti"
+        ],
+        "seed_weight": 0.0058,
+        "fun_fact": "Karna used Vasavi Shakti on Ghatotkacha.",
+        "source": "https://en.wikipedia.org/wiki/Ghatotkacha"
+      },
+      {
+        "canonical": "Parashu",
+        "display_hi": "परशु",
+        "aliases": [
+          "परशु",
+          "Farsa",
+          "Axe",
+          "Parashurama's Axe",
+          "फरसा"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Kaumodaki",
+        "display_hi": "कौमोदकी",
+        "aliases": [
+          "कौमोदकी",
+          "Kaumodaki Gada"
+        ],
+        "seed_weight": 0.0039,
+        "fun_fact": "Kaumodaki is the mace of Vishnu.",
+        "source": "https://en.wikipedia.org/wiki/Kaumodaki"
+      },
+      {
+        "canonical": "Vijaya",
+        "display_hi": "विजय धनुष",
+        "aliases": [
+          "विजय धनुष",
+          "Vijaya Dhanush",
+          "Vijay Dhanush",
+          "Vijaya Bow"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Vijaya_(bow)"
+      },
+      {
+        "canonical": "Sharanga",
+        "display_hi": "शार्ङ्ग",
+        "aliases": [
+          "शार्ङ्ग",
+          "Sharang",
+          "Saranga",
+          "Sarnga",
+          "Shaarnga",
+          "सारंग धनुष"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Garudastra",
+        "display_hi": "गरुड़ास्त्र",
+        "aliases": [
+          "गरुड़ास्त्र",
+          "Garuda Astra"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Vel",
+        "display_hi": "वेल",
+        "aliases": [
+          "वेल",
+          "Vel of Murugan",
+          "Murugan's Spear"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wikipedia.org/wiki/Vel"
+      },
+      {
+        "canonical": "Chandrahasa",
+        "display_hi": "चंद्रहास",
+        "aliases": [
+          "चंद्रहास",
+          "Chandrahas"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "Shiva gave Ravana the sword Chandrahasa.",
+        "source": "https://en.wikipedia.org/wiki/Chandrahasa_(Hinduism)"
+      },
+      {
+        "canonical": "Nandaka",
+        "display_hi": "नंदक",
+        "aliases": [
+          "नंदक",
+          "Nandak"
+        ],
+        "seed_weight": 0.0014,
+        "fun_fact": "Nandaka is Vishnu's sword.",
+        "source": "https://en.wikipedia.org/wiki/Nandaka"
+      },
+      {
+        "canonical": "Vayavyastra",
+        "display_hi": "वायव्यास्त्र",
+        "aliases": [
+          "वायव्यास्त्र",
+          "Vayu Astra"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Vaishnavastra",
+        "display_hi": "वैष्णवास्त्र",
+        "aliases": [
+          "वैष्णवास्त्र"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Indrastra",
+        "display_hi": "इंद्रास्त्र",
+        "aliases": [
+          "इंद्रास्त्र",
+          "Aindrastra",
+          "Indra Astra"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Kodanda",
+        "display_hi": "कोदंड",
+        "aliases": [
+          "कोदंड",
+          "Kodand",
+          "Ram Dhanush"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Kodanda"
+      },
+      {
+        "canonical": "Halayudha",
+        "display_hi": "हल",
+        "aliases": [
+          "हल",
+          "Hala",
+          "Plough",
+          "Balarama's Plough"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Balarama"
+      },
+      {
+        "canonical": "Sammohanastra",
+        "display_hi": "सम्मोहनास्त्र",
+        "aliases": [
+          "सम्मोहनास्त्र",
+          "Mohini Astra",
+          "Sammohana"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Anjalikastra",
+        "display_hi": "अंजलिकास्त्र",
+        "aliases": [
+          "अंजलिकास्त्र",
+          "Anjalika"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Anjalikastra"
+      }
+    ]
+  },
+  {
+    "id": "myth-asuras-rakshasas",
+    "category": "mythology",
+    "prompt_en": "Name an asura or rakshasa from Hindu mythology.",
+    "prompt_hinglish": "Hindu mythology ke kisi asur ya rakshas ka naam batao.",
+    "prompt_hi": "हिंदू पौराणिक कथाओं के किसी असुर या राक्षस का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Lanka is the easy hunting ground. The Devi Mahatmya and Krishna's childhood tales hold others.",
+    "validation_rule": "The answer must be a named individual described as an asura, daitya, danava or rakshasa in Hindu epics or Puranas.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Asuras",
+      "https://en.wikipedia.org/wiki/Asura",
+      "https://en.wikipedia.org/wiki/Rakshasa",
+      "https://en.wikipedia.org/wiki/Devi_Mahatmya"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Ravana",
+        "display_hi": "रावण",
+        "aliases": [
+          "रावण",
+          "Ravan",
+          "Raavan",
+          "Dashanan"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Mahishasura",
+        "display_hi": "महिषासुर",
+        "aliases": [
+          "महिषासुर",
+          "Mahishasur",
+          "Mahisasur"
+        ],
+        "seed_weight": 0.14
+      },
+      {
+        "canonical": "Kumbhakarna",
+        "display_hi": "कुंभकर्ण",
+        "aliases": [
+          "कुंभकर्ण",
+          "Kumbhkaran",
+          "Kumbhakaran",
+          "Kumbhkarna"
+        ],
+        "seed_weight": 0.1
+      },
+      {
+        "canonical": "Hiranyakashipu",
+        "display_hi": "हिरण्यकशिपु",
+        "aliases": [
+          "हिरण्यकशिपु",
+          "Hiranyakashyap",
+          "Hiranyakashap",
+          "हिरण्यकश्यप",
+          "Hiranyakashyapa"
+        ],
+        "seed_weight": 0.1
+      },
+      {
+        "canonical": "Bhasmasura",
+        "display_hi": "भस्मासुर",
+        "aliases": [
+          "भस्मासुर",
+          "Bhasmasur"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Indrajit",
+        "display_hi": "इंद्रजीत",
+        "aliases": [
+          "इंद्रजीत",
+          "Meghnad",
+          "Meghnath",
+          "मेघनाद",
+          "Indrajeet"
+        ],
+        "seed_weight": 0.04
+      },
+      {
+        "canonical": "Putana",
+        "display_hi": "पूतना",
+        "aliases": [
+          "पूतना",
+          "Pootana",
+          "Putna"
+        ],
+        "seed_weight": 0.032
+      },
+      {
+        "canonical": "Shurpanakha",
+        "display_hi": "शूर्पणखा",
+        "aliases": [
+          "शूर्पणखा",
+          "Surpanakha",
+          "Shurpnakha"
+        ],
+        "seed_weight": 0.03,
+        "source": "https://en.wikipedia.org/wiki/Shurpanakha"
+      },
+      {
+        "canonical": "Hiranyaksha",
+        "display_hi": "हिरण्याक्ष",
+        "aliases": [
+          "हिरण्याक्ष",
+          "Hiranyaksh"
+        ],
+        "seed_weight": 0.024,
+        "source": "https://en.wikipedia.org/wiki/Hiranyaksha"
+      },
+      {
+        "canonical": "Raktabija",
+        "display_hi": "रक्तबीज",
+        "aliases": [
+          "रक्तबीज",
+          "Raktabeej",
+          "Raktabeeja"
+        ],
+        "seed_weight": 0.022,
+        "fun_fact": "Every drop of Raktabija's blood that fell became another demon.",
+        "source": "https://en.wikipedia.org/wiki/Raktab%C4%ABja"
+      },
+      {
+        "canonical": "Holika",
+        "display_hi": "होलिका",
+        "aliases": [
+          "होलिका"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Mahabali",
+        "display_hi": "महाबली",
+        "aliases": [
+          "महाबली",
+          "Bali",
+          "Raja Bali",
+          "राजा बलि",
+          "Maveli",
+          "King Bali"
+        ],
+        "seed_weight": 0.016,
+        "fun_fact": "Kerala's Onam celebrates King Mahabali's yearly return.",
+        "source": "https://en.wikipedia.org/wiki/Mahabali"
+      },
+      {
+        "canonical": "Bakasura",
+        "display_hi": "बकासुर",
+        "aliases": [
+          "बकासुर",
+          "Bakasur"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Narakasura",
+        "display_hi": "नरकासुर",
+        "aliases": [
+          "नरकासुर",
+          "Narakasur",
+          "Narkasur"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Tarakasura",
+        "display_hi": "तारकासुर",
+        "aliases": [
+          "तारकासुर",
+          "Tarakasur",
+          "Tarkasur",
+          "Taraka"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Vritrasura",
+        "display_hi": "वृत्रासुर",
+        "aliases": [
+          "वृत्रासुर",
+          "Vritra",
+          "Vritrasur",
+          "वृत्र"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Vibhishana",
+        "display_hi": "विभीषण",
+        "aliases": [
+          "विभीषण",
+          "Vibhishan"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Shumbha",
+        "display_hi": "शुंभ",
+        "aliases": [
+          "शुंभ",
+          "Shumbh",
+          "Shumbha Nishumbha"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Ghatotkacha",
+        "display_hi": "घटोत्कच",
+        "aliases": [
+          "घटोत्कच",
+          "Ghatotkach"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Hidimba",
+        "display_hi": "हिडिंब",
+        "aliases": [
+          "हिडिंब",
+          "Hidimb",
+          "Hidimbi",
+          "Hidimba Rakshas"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Tataka",
+        "display_hi": "ताड़का",
+        "aliases": [
+          "ताड़का",
+          "Tadaka",
+          "Tadka"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Swarbhanu",
+        "display_hi": "स्वर्भानु",
+        "aliases": [
+          "स्वर्भानु",
+          "Rahu",
+          "Ketu",
+          "Svarbhanu",
+          "राहु"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Prahlada",
+        "display_hi": "प्रह्लाद",
+        "aliases": [
+          "प्रह्लाद",
+          "Prahlad",
+          "Prahalad"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Nishumbha",
+        "display_hi": "निशुंभ",
+        "aliases": [
+          "निशुंभ",
+          "Nishumbh"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Maricha",
+        "display_hi": "मारीच",
+        "aliases": [
+          "मारीच",
+          "Marich",
+          "Mareech"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Chanda",
+        "display_hi": "चंड",
+        "aliases": [
+          "चंड",
+          "Chand",
+          "Chanda Munda"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Jalandhara",
+        "display_hi": "जलंधर",
+        "aliases": [
+          "जलंधर",
+          "Jalandhar",
+          "Jalandhar Asur"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Mayasura",
+        "display_hi": "मयासुर",
+        "aliases": [
+          "मयासुर",
+          "Maya",
+          "Mayasur",
+          "Maya Danava"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "Mayasura is the great architect who built the Pandavas' assembly hall.",
+        "source": "https://en.wikipedia.org/wiki/Mayasura"
+      },
+      {
+        "canonical": "Munda",
+        "display_hi": "मुंड",
+        "aliases": [
+          "मुंड",
+          "Mund"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Andhaka",
+        "display_hi": "अंधक",
+        "aliases": [
+          "अंधक",
+          "Andhakasura",
+          "Andhakasur",
+          "अंधकासुर"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Madhu",
+        "display_hi": "मधु",
+        "aliases": [
+          "मधु",
+          "Madhu Kaitabha"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Kaitabha",
+        "display_hi": "कैटभ",
+        "aliases": [
+          "कैटभ",
+          "Kaitabh"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Banasura",
+        "display_hi": "बाणासुर",
+        "aliases": [
+          "बाणासुर",
+          "Banasur",
+          "Bana"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Aghasura",
+        "display_hi": "अघासुर",
+        "aliases": [
+          "अघासुर",
+          "Aghasur"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Aghasura"
+      },
+      {
+        "canonical": "Gayasura",
+        "display_hi": "गयासुर",
+        "aliases": [
+          "गयासुर",
+          "Gayasur"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Gayasura"
+      }
+    ]
+  },
+  {
+    "id": "myth-samudra-manthan",
+    "category": "mythology",
+    "prompt_en": "Name something or someone that emerged from the Samudra Manthan (churning of the ocean).",
+    "prompt_hinglish": "Samudra Manthan se nikli kisi cheez ya hasti ka naam batao.",
+    "prompt_hi": "समुद्र मंथन से निकली किसी वस्तु या हस्ती का नाम बताइए।",
+    "difficulty": 3,
+    "hint": "Traditional lists have fourteen ratnas and differ slightly. Animals, trees and jewels all came up.",
+    "validation_rule": "The answer must be an object, being or deity that emerges from the churning of the ocean in at least one Purana or epic version.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samudra_Manthana",
+      "https://en.wikipedia.org/wiki/Kalakuta"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Amrita",
+        "display_hi": "अमृत",
+        "aliases": [
+          "अमृत",
+          "Amrit",
+          "Nectar",
+          "Amrut"
+        ],
+        "seed_weight": 0.3121
+      },
+      {
+        "canonical": "Halahala",
+        "display_hi": "हलाहल विष",
+        "aliases": [
+          "हलाहल विष",
+          "Vish",
+          "Poison",
+          "Kalakuta",
+          "Halahal",
+          "विष",
+          "Zeher",
+          "कालकूट"
+        ],
+        "seed_weight": 0.2438
+      },
+      {
+        "canonical": "Lakshmi",
+        "display_hi": "लक्ष्मी",
+        "aliases": [
+          "लक्ष्मी",
+          "Laxmi",
+          "Mata Lakshmi",
+          "Shri",
+          "Goddess Lakshmi"
+        ],
+        "seed_weight": 0.1268
+      },
+      {
+        "canonical": "Kamadhenu",
+        "display_hi": "कामधेनु",
+        "aliases": [
+          "कामधेनु",
+          "Surabhi",
+          "Kamdhenu",
+          "Kamadhenu Cow"
+        ],
+        "seed_weight": 0.078
+      },
+      {
+        "canonical": "Airavata",
+        "display_hi": "ऐरावत",
+        "aliases": [
+          "ऐरावत",
+          "Airavat",
+          "White Elephant",
+          "Airavat Hathi"
+        ],
+        "seed_weight": 0.0683
+      },
+      {
+        "canonical": "Dhanvantari",
+        "display_hi": "धन्वंतरि",
+        "aliases": [
+          "धन्वंतरि",
+          "Dhanwantari",
+          "Dhanvantri"
+        ],
+        "seed_weight": 0.0351,
+        "fun_fact": "Dhanvantari rises last, holding the pot of amrita.",
+        "source": "https://en.wikipedia.org/wiki/Samudra_Manthana"
+      },
+      {
+        "canonical": "Chandra",
+        "display_hi": "चंद्रमा",
+        "aliases": [
+          "चंद्रमा",
+          "Moon",
+          "Chand",
+          "Chandrama",
+          "Soma"
+        ],
+        "seed_weight": 0.0234
+      },
+      {
+        "canonical": "Kalpavriksha",
+        "display_hi": "कल्पवृक्ष",
+        "aliases": [
+          "कल्पवृक्ष",
+          "Kalpavriksh",
+          "Kalpataru"
+        ],
+        "seed_weight": 0.0215
+      },
+      {
+        "canonical": "Apsaras",
+        "display_hi": "अप्सराएँ",
+        "aliases": [
+          "अप्सराएँ",
+          "Apsara",
+          "अप्सरा",
+          "Rambha",
+          "रंभा",
+          "Menaka"
+        ],
+        "seed_weight": 0.0137
+      },
+      {
+        "canonical": "Uchchaihshravas",
+        "display_hi": "उच्चैःश्रवा",
+        "aliases": [
+          "उच्चैःश्रवा",
+          "Uchhaishrava",
+          "Uchchaishravas",
+          "Uchaishrava",
+          "Seven Headed Horse",
+          "Ucchaihshravas"
+        ],
+        "seed_weight": 0.0127,
+        "fun_fact": "Uchchaihshravas is a white horse with seven heads.",
+        "source": "https://en.wikipedia.org/wiki/Uchchaihshravas"
+      },
+      {
+        "canonical": "Kaustubha",
+        "display_hi": "कौस्तुभ मणि",
+        "aliases": [
+          "कौस्तुभ मणि",
+          "Kaustubh",
+          "Kaustubh Mani",
+          "Kaustubha Mani"
+        ],
+        "seed_weight": 0.0107
+      },
+      {
+        "canonical": "Parijata",
+        "display_hi": "पारिजात",
+        "aliases": [
+          "पारिजात",
+          "Parijat",
+          "Parijat Tree",
+          "Harsingar"
+        ],
+        "seed_weight": 0.0078,
+        "source": "https://en.wikipedia.org/wiki/Kalpavriksha"
+      },
+      {
+        "canonical": "Varuni",
+        "display_hi": "वारुणी",
+        "aliases": [
+          "वारुणी",
+          "Sura",
+          "Madira",
+          "Wine",
+          "मदिरा",
+          "Alcohol"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Panchajanya",
+        "display_hi": "पांचजन्य शंख",
+        "aliases": [
+          "पांचजन्य शंख",
+          "Shankha",
+          "Shankh",
+          "Conch",
+          "शंख"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Jyestha",
+        "display_hi": "ज्येष्ठा",
+        "aliases": [
+          "ज्येष्ठा",
+          "Alakshmi",
+          "Jyeshtha",
+          "Nirriti",
+          "अलक्ष्मी"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Jyestha, goddess of misfortune, is often said to rise with the poison, before Lakshmi.",
+        "source": "https://en.wikipedia.org/wiki/Jyestha_(goddess)"
+      },
+      {
+        "canonical": "Varuna's Umbrella",
+        "display_hi": "वरुण का छत्र",
+        "aliases": [
+          "वरुण का छत्र",
+          "Umbrella",
+          "Chhatra",
+          "Chhata",
+          "छत्र",
+          "छाता"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Aditi's Earrings",
+        "display_hi": "अदिति के कुंडल",
+        "aliases": [
+          "अदिति के कुंडल",
+          "Earrings",
+          "Kundal",
+          "कुंडल",
+          "Aditi Ke Kundal"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "myth-rishis",
+    "category": "mythology",
+    "prompt_en": "Name a rishi or sage from Hindu epics and scriptures.",
+    "prompt_hinglish": "Hindu granthon ke kisi rishi ya muni ka naam batao.",
+    "prompt_hi": "हिंदू ग्रंथों के किसी ऋषि या मुनि का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "The Saptarishi lists are a start. Think of the women seers of the Vedas too.",
+    "validation_rule": "The answer must be a named rishi, rishika, muni or sage who appears in the Vedas, Upanishads, epics or Puranas.",
+    "round_types": [
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rishi",
+      "https://en.wikipedia.org/wiki/Saptarishi"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Vishwamitra",
+        "display_hi": "विश्वामित्र",
+        "aliases": [
+          "विश्वामित्र",
+          "Vishvamitra",
+          "Vishwamitr",
+          "Vishvamitr"
+        ],
+        "seed_weight": 0.1784
+      },
+      {
+        "canonical": "Valmiki",
+        "display_hi": "वाल्मीकि",
+        "aliases": [
+          "वाल्मीकि",
+          "Maharishi Valmiki",
+          "Balmiki"
+        ],
+        "seed_weight": 0.1586
+      },
+      {
+        "canonical": "Vyasa",
+        "display_hi": "व्यास",
+        "aliases": [
+          "व्यास",
+          "Ved Vyas",
+          "Veda Vyasa",
+          "वेदव्यास",
+          "Vyas"
+        ],
+        "seed_weight": 0.1289
+      },
+      {
+        "canonical": "Vashishtha",
+        "display_hi": "वशिष्ठ",
+        "aliases": [
+          "वशिष्ठ",
+          "Vasishtha",
+          "Vashisht",
+          "Vasistha",
+          "वसिष्ठ"
+        ],
+        "seed_weight": 0.0991
+      },
+      {
+        "canonical": "Narada",
+        "display_hi": "नारद",
+        "aliases": [
+          "नारद",
+          "Narad Muni",
+          "Narad",
+          "नारद मुनि"
+        ],
+        "seed_weight": 0.0991
+      },
+      {
+        "canonical": "Durvasa",
+        "display_hi": "दुर्वासा",
+        "aliases": [
+          "दुर्वासा",
+          "Durvasa Muni"
+        ],
+        "seed_weight": 0.0793
+      },
+      {
+        "canonical": "Agastya",
+        "display_hi": "अगस्त्य",
+        "aliases": [
+          "अगस्त्य",
+          "Agastya Muni"
+        ],
+        "seed_weight": 0.0446
+      },
+      {
+        "canonical": "Bharadwaja",
+        "display_hi": "भारद्वाज",
+        "aliases": [
+          "भारद्वाज",
+          "Bharadwaj",
+          "Bharadvaja",
+          "Bhardwaj"
+        ],
+        "seed_weight": 0.0317
+      },
+      {
+        "canonical": "Gautama",
+        "display_hi": "गौतम",
+        "aliases": [
+          "गौतम",
+          "Gautam Rishi",
+          "Gotama"
+        ],
+        "seed_weight": 0.0218
+      },
+      {
+        "canonical": "Kashyapa",
+        "display_hi": "कश्यप",
+        "aliases": [
+          "कश्यप",
+          "Kashyap"
+        ],
+        "seed_weight": 0.0178
+      },
+      {
+        "canonical": "Parashurama",
+        "display_hi": "परशुराम",
+        "aliases": [
+          "परशुराम",
+          "Parshuram"
+        ],
+        "seed_weight": 0.0159
+      },
+      {
+        "canonical": "Atri",
+        "display_hi": "अत्रि",
+        "aliases": [
+          "अत्रि",
+          "Atri Muni"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Dadhichi",
+        "display_hi": "दधीचि",
+        "aliases": [
+          "दधीचि",
+          "Dadhich",
+          "Dadheechi"
+        ],
+        "seed_weight": 0.0119,
+        "fun_fact": "Dadhichi gave up his bones so that Indra's weapon could be made.",
+        "source": "https://en.wikipedia.org/wiki/Dadhichi"
+      },
+      {
+        "canonical": "Bhrigu",
+        "display_hi": "भृगु",
+        "aliases": [
+          "भृगु",
+          "Bhrgu"
+        ],
+        "seed_weight": 0.0099
+      },
+      {
+        "canonical": "Jamadagni",
+        "display_hi": "जमदग्नि",
+        "aliases": [
+          "जमदग्नि",
+          "Jamdagni"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Markandeya",
+        "display_hi": "मार्कण्डेय",
+        "aliases": [
+          "मार्कण्डेय",
+          "Markandey"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Kanva",
+        "display_hi": "कण्व",
+        "aliases": [
+          "कण्व",
+          "Kanv"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Gargi",
+        "display_hi": "गार्गी",
+        "aliases": [
+          "गार्गी",
+          "Gargi Vachaknavi"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/G%C4%81rg%C4%AB_V%C4%81chaknav%C4%AB"
+      },
+      {
+        "canonical": "Yajnavalkya",
+        "display_hi": "याज्ञवल्क्य",
+        "aliases": [
+          "याज्ञवल्क्य",
+          "Yagyavalkya"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Chyavana",
+        "display_hi": "च्यवन",
+        "aliases": [
+          "च्यवन",
+          "Chyawan",
+          "Chyavan"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "Chyawanprash takes its name from the sage Chyavana.",
+        "source": "https://en.wikipedia.org/wiki/Chyavanprash"
+      },
+      {
+        "canonical": "Angiras",
+        "display_hi": "अंगिरा",
+        "aliases": [
+          "अंगिरा",
+          "Angira",
+          "Angirasa"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Parashara",
+        "display_hi": "पराशर",
+        "aliases": [
+          "पराशर",
+          "Parashar"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Kapila",
+        "display_hi": "कपिल",
+        "aliases": [
+          "कपिल",
+          "Kapil Muni"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Maitreyi",
+        "display_hi": "मैत्रेयी",
+        "aliases": [
+          "मैत्रेयी"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Maitreyi"
+      },
+      {
+        "canonical": "Pulastya",
+        "display_hi": "पुलस्त्य",
+        "aliases": [
+          "पुलस्त्य",
+          "Pulasti"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Ashtavakra",
+        "display_hi": "अष्टावक्र",
+        "aliases": [
+          "अष्टावक्र"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Marichi",
+        "display_hi": "मरीचि",
+        "aliases": [
+          "मरीचि"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Lopamudra",
+        "display_hi": "लोपामुद्रा",
+        "aliases": [
+          "लोपामुद्रा"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "A hymn of the Rigveda is attributed to Lopamudra, wife of Agastya.",
+        "source": "https://en.wikipedia.org/wiki/Lopamudra"
+      },
+      {
+        "canonical": "Shaunaka",
+        "display_hi": "शौनक",
+        "aliases": [
+          "शौनक",
+          "Shaunak"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Shaunaka"
+      },
+      {
+        "canonical": "Uddalaka Aruni",
+        "display_hi": "उद्दालक",
+        "aliases": [
+          "उद्दालक",
+          "Uddalaka",
+          "Uddalak",
+          "Aruni"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Ghosha",
+        "display_hi": "घोषा",
+        "aliases": [
+          "घोषा"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Apala",
+        "display_hi": "अपाला",
+        "aliases": [
+          "अपाला"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  }
+]

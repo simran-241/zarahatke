@@ -7,6 +7,7 @@ const config: NextConfig = {
   turbopack: { root: path.join(__dirname, "../..") },
   poweredByHeader: false,
   devIndicators: false,
+  agentRules: false,
   allowedDevOrigins: ["127.0.0.1"],
   // Same-origin API: the session cookie stays first-party.
   rewrites: async () => [{ source: "/api/:path*", destination: `${api}/api/:path*` }],

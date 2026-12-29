@@ -21,8 +21,8 @@ from app.migrate import migrate  # noqa: E402
 CATEGORIES = ("bollywood", "cricket", "indian-food", "geography", "mythology", "history",
               "indian-music")
 # One answer per tier, plus a second common one.
-ANSWERS = [("Gulmohar", 0.30), ("Champakali", 0.20), ("Kachnaar", 0.08), ("Moulsari", 0.04),
-           ("Harsingar", 0.02), ("Raatrani", 0.005), ("Brahmakamal", 0.001)]
+ANSWERS = [("Gulmohar", 0.30), ("Champakali", 0.26), ("Kachnaar", 0.18), ("Moulsari", 0.08),
+           ("Harsingar", 0.04), ("Raatrani", 0.02), ("Brahmakamal", 0.005)]
 TIER_OF = {"Gulmohar": "aam", "Champakali": "aam", "Kachnaar": "khaas", "Moulsari": "hatke",
            "Harsingar": "zabardast", "Raatrani": "anmol", "Brahmakamal": "lakhon"}
 
