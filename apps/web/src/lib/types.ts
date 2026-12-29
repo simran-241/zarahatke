@@ -53,7 +53,7 @@ export interface Game {
 }
 export interface Scorecard {
   share_code: string; number: number; play_date: string; name: string; avatar: string; status: string;
-  score: number; rank: Rank; streak: number; place: number; players: number; percentile: number | null;
+  score: number; rank: Rank; streak: number; place: number; players: number; percentile: number | null; percentile_min_players: number;
   tiles: (Outcome | null)[];
 }
 export interface Achievement { slug: string; name: string; description: string; icon: string; earned_at: string | null }

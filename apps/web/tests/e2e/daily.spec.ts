@@ -50,6 +50,8 @@ test.describe("reduced motion", () => {
     await expect(page).toHaveURL(/\/results\//);
     const ticket = page.getByRole("article", { name: /Scorecard/ });
     await expect(ticket).toBeVisible();
+    await expect(ticket).toContainText("Abhi tay nahi");
+    await expect(page.getByText("Percentile 30 khiladiyon ke baad dikhega")).toBeVisible();
     for (const text of given) await expect(ticket).not.toContainText(text);
     for (const [name, size] of [["Instagram Story", [1080, 1920]], ["WhatsApp ticket", [1080, 1080]]] as const) {
       const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name }).click()]);

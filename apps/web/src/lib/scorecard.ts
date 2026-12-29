@@ -1,7 +1,7 @@
 "use client";
 import { dabbaSvg, ICONS, svgDocument } from "./art";
 import { BRAND } from "./brand";
-import { points, showNo } from "./format";
+import { percentileText, points, showNo } from "./format";
 import { LOOKS } from "./tiers";
 import type { Scorecard } from "./types";
 
@@ -134,7 +134,7 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
   });
 
   const facts: [string, string][] = [["STREAK", `${card.streak} din`]];
-  facts.push(card.percentile !== null ? ["PERCENTILE", `Top ${Math.max(1, 100 - card.percentile)}%`] : ["AAJ KA STHAAN", `#${card.place} / ${card.players}`]);
+  facts.push(["PERCENTILE", percentileText(card)]);
   facts.push(["KHILADI", card.name]);
   const fw = (right - pad) / 3, fy = tear + (story ? 82 : 56);
   facts.forEach(([label, value], i) => {

@@ -7,8 +7,6 @@ from ..db import many, one
 from ..engine.rarity import TIERS
 from ..errors import GameError
 
-MIN_PERCENTILE_PLAYERS = 10
-
 
 async def streak(conn, user_id) -> dict:
     row = await one(conn, "select * from streaks where user_id = %s", user_id)
@@ -133,8 +131,10 @@ async def scorecard(conn, share_code: str) -> dict:
     """Safe to publish: no answers, no questions."""
     session = await one(
         conn,
-        "select s.*, u.display_name, u.avatar, c.number, c.play_date from game_sessions s "
-        "join users u on u.id = s.user_id join daily_challenges c on c.id = s.challenge_id "
+        "select s.*, u.display_name, u.avatar, c.number, c.play_date, "
+        "coalesce((m.config->>'percentile_min_players')::int, 30) as needed from game_sessions s "
+        "join game_modes m on m.slug = s.mode_slug join users u on u.id = s.user_id "
+        "join daily_challenges c on c.id = s.challenge_id "
         "where s.share_code = %s and s.status <> 'active'", share_code,
     )
     if not session:
@@ -151,7 +151,10 @@ async def scorecard(conn, share_code: str) -> dict:
         session["score"], session["score"], session["score"], session["answer_ms"],
         session["challenge_id"],
     )
-    enough = field["players"] >= MIN_PERCENTILE_PLAYERS
+    # The share of the other players this score beats, rounded down so that it never overclaims.
+    percentile = None
+    if field["players"] >= max(2, session["needed"]):
+        percentile = 100 * field["below"] // (field["players"] - 1)
     rank = await one(
         conn, "select position, slug, name, min_score from reward_ranks where min_score <= %s "
         "order by min_score desc limit 1", session["score"],
@@ -169,7 +172,8 @@ async def scorecard(conn, share_code: str) -> dict:
         "streak": (await streak(conn, session["user_id"]))["current"],
         "place": field["place"],
         "players": field["players"],
-        "percentile": round(100 * field["below"] / (field["players"] - 1)) if enough else None,
+        "percentile": percentile,
+        "percentile_min_players": session["needed"],
         "tiles": [
             (by_position[i]["tier"] or by_position[i]["verdict"]) if i in by_position else None
             for i in range(1, session["total_questions"] + 1)

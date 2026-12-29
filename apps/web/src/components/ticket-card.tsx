@@ -1,4 +1,4 @@
-import { points, showNo } from "@/lib/format";
+import { percentileText, points, showNo } from "@/lib/format";
 import { LOOKS } from "@/lib/tiers";
 import type { Scorecard } from "@/lib/types";
 import { Icon } from "./art";
@@ -6,7 +6,7 @@ import { Icon } from "./art";
 export function TicketCard({ card }: { card: Scorecard }) {
   const facts = [
     ["Streak", `${card.streak} din`],
-    card.percentile !== null ? ["Percentile", `Top ${Math.max(1, 100 - card.percentile)}%`] : ["Aaj ka sthaan", `#${card.place} / ${card.players}`],
+    ["Percentile", percentileText(card)],
     ["Khiladi", card.name],
   ];
   return (

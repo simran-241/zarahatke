@@ -59,7 +59,9 @@ An answer that is not on a list is not wrong. It waits in the review queue and t
 
 - Below `min_sample` real players the seeded share is used alone and labelled **Andaza** (estimate).
 - Between `min_sample` and `real_sample` the figure is blended and labelled so.
-- Shares map to tiers with the thresholds in `scoring_configs`.
+- Shares map to tiers with the thresholds in `scoring_configs`. Displayed percentages round down, so keep
+  band edges on whole percents (or tenths below 10%) and a figure never contradicts its band.
+- Percentiles appear once `percentile_min_players` (30, in `game_modes.config`) have played that day.
 - The result is frozen in `scoring_snapshots` when the challenge is created, so the first and the
   last player of the day are scored on the same table.
 - Valid answers missing from a snapshot get a provisional tier with a cap, not a jackpot.

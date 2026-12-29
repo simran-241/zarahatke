@@ -1,5 +1,5 @@
 "use client";
-import { percent, points } from "@/lib/format";
+import { percent, percentWords, points } from "@/lib/format";
 import { LOOKS, outcomeOf } from "@/lib/tiers";
 import type { PollAnswer, Reveal } from "@/lib/types";
 import clsx from "clsx";
@@ -57,7 +57,7 @@ export function RevealSheet({ reveal, onNext, busy }: { reveal: Reveal; onNext: 
                 <BasisChip basis={reveal.basis} players={reveal.real_players} />
               </div>
               <div className="mt-2 h-5 overflow-hidden rounded-full border-[3px] border-ink bg-white"><motion.i className="block h-full border-r-[3px] border-ink bg-rani" initial={{ width: "100%" }} animate={{ width: `${Math.max(2, reveal.share * 100)}%` }} transition={{ delay: wait + 0.5, duration: 1, ease: [0.2, 0.8, 0.2, 1] }} /></div>
-              <p className="mt-1.5 text-sm font-bold">{reveal.provisional ? "Naya jawab hai, isliye abhi temporary rarity mili hai." : `${reveal.basis === "seeded" ? "Lagbhag " : ""}${percent(reveal.share)} log yahi bolte hain`}</p>
+              <p className="mt-1.5 text-sm font-bold">{reveal.provisional ? "Naya jawab hai, isliye abhi temporary rarity mili hai." : `${reveal.basis === "seeded" ? "Lagbhag " : ""}${percentWords(reveal.share)} log yahi bolte hain`}</p>
             </div>
           )}
           {reveal.verdict !== "valid" && (

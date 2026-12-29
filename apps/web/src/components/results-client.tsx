@@ -54,6 +54,10 @@ export function ResultsClient({ id }: { id: string }) {
           </div>
           <div className="text-ink lg:pt-28">
             <p className="font-display text-2xl font-extrabold leading-tight">{cut ? `Beech mein ruk gaye, par ${points(card.score)} points tumhare.` : best?.points ? `Sabse bada jawab: ${best.canonical} (+${points(best.points)})` : "Aaj ka din thoda phika tha. Kal phir aana!"}</p>
+            <p className="mt-2 font-medium">
+              Aaj ka number: {points(card.place)} / {points(card.players)}.{" "}
+              {card.percentile === null && `Percentile ${points(card.percentile_min_players)} khiladiyon ke baad dikhega.`}
+            </p>
             <div className="mt-4 grid gap-3">
               <Btn big onClick={share} disabled={!!working}><Share2 strokeWidth={3} />{working === "share" ? "Ruko zara…" : "Dosto ko dikhao"}</Btn>
               <div className="grid grid-cols-2 gap-3">

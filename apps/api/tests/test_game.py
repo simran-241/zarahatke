@@ -56,6 +56,32 @@ async def test_full_challenge(player, db):
     assert stats["best"] == total and stats["tiers"]["lakhon"] == 2
 
 
+async def test_percentile_waits_for_a_real_field(player, db):
+    game = await begin(player)
+    await answer(player, game["id"], 1, "Raatrani")
+    await player.post(f"/api/sessions/{game['id']}/leave")
+
+    def add_players(count: int, score: int) -> None:
+        for _ in range(count):
+            db.execute(
+                "with u as (insert into users (display_name) values ('Bharti') returning id) "
+                "insert into game_sessions (user_id, mode_slug, challenge_id, total_questions, "
+                "share_code, expires_at, status, score) select u.id, 'daily', s.challenge_id, 10, "
+                "substr(md5(u.id::text), 1, 12), s.expires_at, 'completed', %s "
+                "from u, game_sessions s where s.id = %s", (score, game["id"]))
+
+    async def card() -> dict:
+        return (await player.get(f"/api/sessions/{game['id']}/results")).json()["card"]
+
+    add_players(28, 0)
+    waiting = await card()
+    assert waiting["percentile"] is None
+    assert (waiting["players"], waiting["percentile_min_players"]) == (29, 30)
+    add_players(1, 9999)
+    ready = await card()
+    assert ready["players"] == 30 and ready["percentile"] == 96  # beats 28 of 29: 96.55, not 97
+
+
 async def test_public_scorecard_never_leaks_answers(player, make_client):
     game = await begin(player)
     for position in range(1, 11):

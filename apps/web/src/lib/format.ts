@@ -7,11 +7,21 @@ export const points = (n: number) => n.toLocaleString("en-IN");
 
 export const showNo = (n: number) => String(n).padStart(3, "0");
 
+/**
+ * Rounds down: whole numbers from 10%, one decimal below. A share just under a band's edge must not
+ * be shown as the edge itself, so band edges have to be whole percents (or tenths, below 10%).
+ */
 export function percent(share: number): string {
-  const value = share * 100;
-  if (value > 0 && value < 0.1) return "<0.1%";
-  return `${value < 10 ? Number(value.toFixed(1)) : Math.round(value)}%`;
+  const tenths = Math.floor(share * 1000 + 1e-9); // the nudge undoes float noise such as 0.29 * 100
+  if (share > 0 && tenths === 0) return "<0.1%";
+  return `${tenths < 100 ? tenths / 10 : Math.floor(tenths / 10)}%`;
 }
+
+/** The same figure for use inside a sentence. */
+export const percentWords = (share: number) => percent(share).replace(/^<(.*)/, "$1 se kam");
+
+export const percentileText = (card: Pick<Scorecard, "percentile">) =>
+  card.percentile === null ? "Abhi tay nahi" : `${card.percentile}% se aage`;
 
 /** Seeded figures are editorial guesses. Every percentage on screen carries one of these labels. */
 export const basisLabel = (basis: Basis, players: number): { short: string; long: string } => ({
