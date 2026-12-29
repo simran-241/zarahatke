@@ -39,10 +39,11 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
   c.lineJoin = "round";
 
   const text = (value: string, x: number, y: number, size: number, o: { font?: string; weight?: number; color?: string; align?: CanvasTextAlign; stroke?: number; shadow?: number; max?: number; stretch?: CanvasFontStretch } = {}) => {
-    c.font = `${o.weight ?? 800} ${size}px ${o.font ?? display}`;
-    if ("fontStretch" in c) c.fontStretch = o.stretch ?? "normal";
+    // Assigning `font` resets the stretch, so the two are always set together.
+    const set = (px: number) => { c.font = `${o.weight ?? 800} ${px}px ${o.font ?? display}`; if ("fontStretch" in c) c.fontStretch = o.stretch ?? "normal"; };
+    set(size);
     c.textAlign = o.align ?? "left"; c.textBaseline = "alphabetic";
-    if (o.max) { const w = c.measureText(value).width; if (w > o.max) c.font = `${o.weight ?? 800} ${(size * o.max) / w}px ${o.font ?? display}`; }
+    if (o.max) { const w = c.measureText(value).width; if (w > o.max) set((size * o.max) / w); }
     if (o.stroke) {
       c.strokeStyle = INK; c.lineWidth = o.stroke;
       if (o.shadow) { c.fillStyle = INK; c.strokeText(value, x + o.shadow, y + o.shadow); c.fillText(value, x + o.shadow, y + o.shadow); }
@@ -116,7 +117,7 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
 
   const scoreY = ty + (story ? 330 : 226);
   text(points(card.score), pad - 4, scoreY, story ? 226 : 158, { color: YELLOW, stroke: story ? 20 : 15, shadow: story ? 9 : 7, stretch: "condensed", max: 560 });
-  text("points", pad + 4, scoreY + (story ? 58 : 42), story ? 40 : 30, { font: body, weight: 700 });
+  text("points", pad + 4, scoreY + (story ? 76 : 55), story ? 40 : 30, { font: body, weight: 700 });
   c.save(); c.translate(right - (story ? 160 : 150), scoreY - (story ? 70 : 52)); c.rotate(0.07);
   const rw = story ? 350 : 316, rh = story ? 190 : 138;
   box(-rw / 2, -rh / 2, rw, rh, 20, LIME, 7, 8);
@@ -124,7 +125,7 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
   text(card.rank.name, 0, story ? 46 : 32, story ? 62 : 48, { align: "center", stretch: "condensed", max: rw - 40 });
   c.restore();
 
-  const gap = story ? 20 : 14, size = (right - pad - gap * 4) / 5, rowH = story ? size * 0.92 : size * 0.62, gridY = scoreY + (story ? 96 : 66);
+  const gap = story ? 20 : 14, size = (right - pad - gap * 4) / 5, rowH = story ? size * 0.92 : size * 0.58, gridY = scoreY + (story ? 104 : 72);
   card.tiles.forEach((tile, i) => {
     const x = pad + (i % 5) * (size + gap), y = gridY + Math.floor(i / 5) * (rowH + gap);
     const look = tile && LOOKS[tile];

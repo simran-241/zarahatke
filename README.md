@@ -19,7 +19,7 @@ sudo -u postgres psql -c "create role zara login createdb password 'zara'" -c "c
 
 # API, on port 8000
 cd apps/api
-python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
+python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/python -m app.migrate
 .venv/bin/python -m app.importer
 .venv/bin/python -m uvicorn app.main:app --reload

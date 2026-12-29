@@ -6,6 +6,7 @@ import { buzz, sound } from "@/lib/sound";
 import { useStill } from "@/lib/settings";
 import { outcomeOf } from "@/lib/tiers";
 import type { Game, GameConfig, HomeData, Language, LifelineSlug, Me, Outcome } from "@/lib/types";
+import clsx from "clsx";
 import { AnimatePresence, motion } from "framer-motion";
 import { ListOrdered, X } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -164,9 +165,9 @@ export function GameClient() {
             className="press press-sm grid size-11 shrink-0 place-items-center rounded-full border-[3px] border-ink bg-pink text-ink"><X strokeWidth={3} size={20} /></button>
           {game ? <>
             <p className="flex h-11 items-center rounded-full border-[3px] border-ink bg-ink px-3.5 font-display text-2xl font-extrabold leading-none tabular-nums text-yellow"><span className="sr-only">Score </span>{points(game.score)}</p>
-            <button type="button" onClick={() => { sound.tap(); setSheet("ladder"); }} className="press press-sm ml-auto flex min-h-11 items-center gap-1.5 rounded-full border-[3px] border-ink bg-lavender whitespace-nowrap px-3 text-[0.8rem] font-bold text-ink lg:hidden"><ListOrdered size={18} strokeWidth={2.8} />{game.rank.name}</button>
+            <button type="button" onClick={() => { sound.tap(); setSheet("ladder"); }} className="press press-sm ml-auto flex min-h-11 min-w-0 items-center gap-1.5 rounded-full border-[3px] border-ink bg-lavender whitespace-nowrap px-3 text-[0.8rem] font-bold text-ink lg:hidden"><ListOrdered size={18} strokeWidth={2.8} className="shrink-0" /><span className="truncate">{game.rank.name}</span></button>
           </> : <span className="flex-1" />}
-          <SoundToggle className={game ? "lg:ml-auto" : ""} />
+          <SoundToggle className={clsx("shrink-0", game && "lg:ml-auto")} />
         </div>
         {game && <div className="mx-auto mt-2.5 max-w-3xl"><FilmStrip game={game} /></div>}
       </header>
