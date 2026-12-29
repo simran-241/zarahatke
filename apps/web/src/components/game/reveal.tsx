@@ -26,7 +26,7 @@ function Column({ title, rows, tone }: { title: string; rows: PollAnswer[]; tone
   );
 }
 
-export function RevealSheet({ reveal, onNext, busy }: { reveal: Reveal; onNext: () => void; busy: boolean }) {
+export function RevealSheet({ reveal, onNext, busy, trouble }: { reveal: Reveal; onNext: () => void; busy: boolean; trouble: string | null }) {
   const outcome = outcomeOf(reveal), look = LOOKS[outcome], jackpot = outcome === "lakhon";
   const dark = look.text !== "#21172B";
   const wait = jackpot ? 1 : 0.12;
@@ -74,6 +74,7 @@ export function RevealSheet({ reveal, onNext, busy }: { reveal: Reveal; onNext: 
         </div>
       </div>
       <div className="border-x-[3px] border-ink px-4 pb-[max(0.9rem,env(safe-area-inset-bottom))] pt-2 lg:border-0 lg:bg-transparent! lg:pt-4" style={{ background: look.color }}>
+        {trouble && <p role="alert" className="mb-2 rounded-lg border-[3px] border-ink bg-rani-deep px-3 py-1.5 text-sm font-bold text-cream">{trouble}</p>}
         <Btn big tone={outcome === "hatke" ? "yellow" : "lime"} className="w-full" onClick={onNext} disabled={busy} autoFocus>
           {reveal.last ? "Result dekho" : reveal.checkpoint ? <><Flag size={20} strokeWidth={3} />Checkpoint paar!</> : "Agla sawaal"}
         </Btn>

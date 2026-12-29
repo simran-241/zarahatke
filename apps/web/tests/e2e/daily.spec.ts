@@ -66,7 +66,11 @@ test.describe("reduced motion", () => {
     await start(page);
     const q = await known(page);
     await reply(page, q.answers[0].canonical);
+    await page.route("**/api/sessions/*/next", (r) => r.fulfill({ status: 503, json: { code: "question_gone", message: "Thodi der mein phir try karo." } }));
     await page.getByRole("button", { name: "Agla sawaal" }).click({ timeout: 15_000 });
+    await expect(page.getByRole("alert").filter({ hasText: "phir try karo" })).toBeVisible();
+    await page.unroute("**/api/sessions/*/next");
+    await page.getByRole("button", { name: "Agla sawaal" }).click();
     await expect(page.getByText("Sawaal 2 / 10")).toBeVisible();
     await expect(input(page)).toBeVisible();
     const prompt = await page.locator("h1").last().innerText();

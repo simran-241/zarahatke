@@ -187,7 +187,7 @@ export function GameClient() {
               onLanguage={(l) => { setLanguage(l); void api<Me>("/me", { method: "PATCH", body: { preferences: { language: l } } }).then((me) => mutate("/me", me, false)).catch(() => {}); }}
               onSubmit={submit} onLifeline={lifeline} onHangUp={hangUp} />
           )}
-          {phase === "reveal" && game?.reveal && <RevealSheet key={`r-${game.reveal.position}`} reveal={game.reveal} onNext={onward} busy={busy} />}
+          {phase === "reveal" && game?.reveal && <RevealSheet key={`r-${game.reveal.position}`} reveal={game.reveal} onNext={onward} busy={busy} trouble={trouble} />}
           {phase === "milestone" && game && (
             <motion.section key="milestone" initial={{ y: "100%" }} animate={{ y: 0 }} exit={{ y: "100%" }} transition={{ type: "spring", stiffness: 160, damping: 22, delay: 0.35 }}
               className="no-bar absolute inset-x-0 bottom-0 z-20 mx-auto max-h-[70dvh] max-w-md overflow-y-auto px-5 pb-[max(1.2rem,env(safe-area-inset-bottom))]">
