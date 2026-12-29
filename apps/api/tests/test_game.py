@@ -5,8 +5,10 @@ import jwt
 import pytest
 from conftest import PICKS, TIER_OF, answer, begin, rewind
 
+from app.db import one, transaction
 from app.engine.ai import Verdict
 from app.main import app
+from app.services import challenges, play
 
 POINTS = {"aam": 100, "khaas": 250, "hatke": 500, "zabardast": 750, "anmol": 1000, "lakhon": 2000}
 
@@ -353,6 +355,100 @@ async def test_an_unconfident_ai_leaves_it_to_people(player):
     app.state.validator = FakeAI(Verdict("valid", 0.5, "Palash"))
     game = await answer(player, (await begin(player))["id"], 1, "palaash")
     assert game["reveal"]["verdict"] == "pending"
+
+
+# --- a question retired during the day ----------------------------------------------
+
+def day_plan(db, role: str) -> list[str]:
+    return [r[0] for r in db.execute(
+        "select q.prompt_en from daily_challenge_questions dq join questions q "
+        "on q.id = dq.question_id where dq.role = %s order by dq.position", (role,))]
+
+
+def set_status(db, prompt: str, status: str) -> None:
+    db.execute("update questions set status = %s where prompt_en = %s", (status, prompt))
+
+
+async def serve(client, game: dict) -> dict:
+    return (await client.post(f"/api/sessions/{game['id']}/next")).json()
+
+
+async def test_everyone_gets_the_same_replacement(player, make_client, db):
+    game = await begin(player)
+    main, swaps = day_plan(db, "main"), day_plan(db, "swap")
+    others = [make_client() for _ in range(6)]
+    games = []
+    for client in others:
+        await client.post("/api/auth/guest")
+        games.append(await begin(client))
+    set_status(db, main[0], "retired")
+    served = await asyncio.gather(*(serve(c, g) for c, g in zip(others, games, strict=True)))
+    assert {g["live"]["prompt_en"] for g in served} == {swaps[1]}
+    set_status(db, main[0], "active")  # a change of mind must not split the field
+    assert (await serve(player, game))["live"]["prompt_en"] == swaps[1]
+    game = await answer(player, game["id"], 1, "Brahmakamal")
+    assert game["reveal"]["points"] == 2000  # scored on the replacement's own snapshot
+    assert day_plan(db, "main") == [swaps[1], *main[1:]]
+
+
+async def test_a_question_on_screen_survives_retirement(player, make_client, db):
+    game = await serve(player, await begin(player))
+    prompt = game["live"]["prompt_en"]
+    set_status(db, prompt, "retired")
+    assert (await serve(player, game))["live"]["prompt_en"] == prompt
+    late = make_client()
+    await late.post("/api/auth/guest")
+    assert (await serve(late, await begin(late)))["live"]["prompt_en"] != prompt
+    game = await answer(player, game["id"], 1, "Kachnaar")
+    assert game["reveal"]["verdict"] == "valid" and game["score"] == 250
+
+
+async def test_a_replacement_is_never_one_that_palat_already_served(player, db):
+    game = await serve(player, await begin(player, ["palat", "double", "dost"]))
+    main, swaps = day_plan(db, "main"), day_plan(db, "swap")
+    game = await use(player, game["id"], "palat")
+    assert game["live"]["prompt_en"] == swaps[0]
+    await answer(player, game["id"], 1, "Kachnaar")
+    set_status(db, main[1], "retired")
+    assert (await serve(player, game))["live"]["prompt_en"] == swaps[1]
+    await answer(player, game["id"], 2, "Kachnaar")
+
+    # The only swap left has been played, so the show stops with a clear message.
+    set_status(db, main[2], "retired")
+    stuck = await player.post(f"/api/sessions/{game['id']}/next")
+    assert stuck.status_code == 503 and stuck.json()["code"] == "question_gone"
+    game = (await player.get(f"/api/sessions/{game['id']}")).json()
+    assert game["live"] is None and game["score"] == 500 and game["status"] == "active"
+    game = (await player.post(f"/api/sessions/{game['id']}/leave")).json()
+    assert game["status"] == "left" and game["score"] == 500
+
+
+@pytest.mark.parametrize("first", ["palat", "replacement"])
+async def test_palat_and_a_replacement_never_share_a_question(first, player, make_client, db):
+    game = await serve(player, await begin(player, ["palat", "double", "dost"]))
+    main, swaps = day_plan(db, "main"), day_plan(db, "swap")
+    late = make_client()
+    await late.post("/api/auth/guest")
+    waiting = await begin(late)
+    set_status(db, main[0], "retired")
+    set_status(db, swaps[1], "retired")  # one swap left, and both want it
+
+    async with transaction() as conn:  # the first one is still in progress when the second starts
+        if first == "palat":
+            me = {"id": (await player.get("/api/me")).json()["id"]}
+            await play.use_lifeline(conn, await play.locked(conn, game["id"], me), me, "palat")
+            second = asyncio.create_task(late.post(f"/api/sessions/{waiting['id']}/next"))
+        else:
+            challenge = await one(conn, "select id from daily_challenges")
+            await challenges.question_at(conn, challenge["id"], 1)
+            second = asyncio.create_task(
+                player.post(f"/api/sessions/{game['id']}/lifelines/palat"))
+        await asyncio.sleep(0.3)
+        assert not second.done()
+    refused = (await second).json()
+    assert refused["code"] == ("question_gone" if first == "palat" else "no_swap")
+    lifelines = (await player.get(f"/api/sessions/{game['id']}")).json()["lifelines"]
+    assert [x["used"] for x in lifelines if x["slug"] == "palat"] == [first == "palat"]
 
 
 # --- fairness ----------------------------------------------------------------------

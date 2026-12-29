@@ -64,6 +64,9 @@ An answer that is not on a list is not wrong. It waits in the review queue and t
 - Percentiles appear once `percentile_min_players` (30, in `game_modes.config`) have played that day.
 - The result is frozen in `scoring_snapshots` when the challenge is created, so the first and the
   last player of the day are scored on the same table.
+- Each day also freezes two spare questions. Palat Do serves the first; a question retired during the day
+  is replaced by the last unused one (`challenges.question_at`), for everyone who has not reached it yet.
+  With no unused spare left, that slot answers 503 `question_gone` and logs an error.
 - Valid answers missing from a snapshot get a provisional tier with a cap, not a jackpot.
 
 ## Design system

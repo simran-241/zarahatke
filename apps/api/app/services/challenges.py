@@ -1,3 +1,4 @@
+import logging
 from datetime import date
 
 from ..clock import today
@@ -6,6 +7,8 @@ from ..db import many, one
 from ..engine.matcher import AnswerIndex
 from ..engine.rarity import ScoringConfig
 from ..errors import GameError
+
+log = logging.getLogger("zara")
 
 SWAPS = 2  # one is enough for Palat Do; the second covers a question retired during the day
 
@@ -97,6 +100,65 @@ async def ensure_daily(conn, day: date | None = None) -> dict:
                 (challenge["id"], role, position, q["id"], await freeze_snapshot(conn, q["id"])),
             )
     return challenge
+
+
+async def question_at(conn, challenge_id, position: int) -> dict:
+    """The question for a slot. One retired during the day changes places with an unused swap.
+
+    The exchange is stored, so everyone who reaches the slot later gets the same replacement. It
+    takes the last swap because Palat Do takes the first: a swap somebody has already been served
+    cannot be used, or that player would meet it twice.
+    """
+    slot = (
+        "select dq.question_id, dq.snapshot_id, dq.round_type, q.status from "
+        "daily_challenge_questions dq join questions q on q.id = dq.question_id "
+        "where dq.challenge_id = %s and dq.role = 'main' and dq.position = %s"
+    )
+    row = await one(conn, slot, challenge_id, position)
+    if row["status"] == "active":
+        return row
+
+    # Lock first and look again: another player may be replacing it, or using Palat Do, right now.
+    await conn.execute(
+        "select 1 from daily_challenge_questions where challenge_id = %s "
+        "order by role, position for update", (challenge_id,),
+    )
+    row = await one(conn, slot, challenge_id, position)
+    if row["status"] == "active":
+        return row
+    spare = await one(
+        conn,
+        "select dq.position, dq.question_id, dq.snapshot_id, dq.round_type "
+        "from daily_challenge_questions dq join questions q on q.id = dq.question_id "
+        "where dq.challenge_id = %s and dq.role = 'swap' and q.status = 'active' "
+        "and not exists (select 1 from session_questions sq join game_sessions s "
+        "on s.id = sq.session_id where s.challenge_id = dq.challenge_id "
+        "and sq.question_id = dq.question_id) order by dq.position desc limit 1", challenge_id,
+    )
+    if not spare:
+        log.error("challenge %s: question %s is retired and no unused swap is left",
+                  challenge_id, position)
+        raise GameError(
+            "question_gone", "Yeh sawaal hata diya gaya hai aur badle mein doosra nahi bacha. "
+            "Tumhare points safe hain. Thodi der mein phir try karo.", 503)
+    await conn.execute(
+        "delete from daily_challenge_questions "
+        "where challenge_id = %s and role = 'swap' and position = %s",
+        (challenge_id, spare["position"]),
+    )
+    await conn.execute(
+        "update daily_challenge_questions set question_id = %s, snapshot_id = %s, round_type = %s "
+        "where challenge_id = %s and role = 'main' and position = %s",
+        (spare["question_id"], spare["snapshot_id"], spare["round_type"], challenge_id, position),
+    )
+    await conn.execute(
+        "insert into daily_challenge_questions "
+        "(challenge_id, role, position, question_id, snapshot_id, round_type) "
+        "values (%s, 'swap', %s, %s, %s, %s)",
+        (challenge_id, spare["position"], row["question_id"], row["snapshot_id"],
+         row["round_type"]),
+    )
+    return spare
 
 
 async def answer_index(conn, question_id) -> AnswerIndex:

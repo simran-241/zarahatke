@@ -107,12 +107,7 @@ async def next_question(conn, session: dict) -> None:
         return
     done = (await one(
         conn, "select count(*) as n from submissions where session_id = %s", session["id"]))["n"]
-    row = await one(
-        conn,
-        "select question_id, snapshot_id, round_type from daily_challenge_questions "
-        "where challenge_id = %s and role = 'main' and position = %s",
-        session["challenge_id"], done + 1,
-    )
+    row = await challenges.question_at(conn, session["challenge_id"], done + 1)
     await _serve(conn, session, row, done + 1, 1)
 
 
@@ -403,7 +398,10 @@ async def _palat(conn, session, question, config) -> dict:
         "select dq.question_id, dq.snapshot_id, dq.round_type from daily_challenge_questions dq "
         "join questions q on q.id = dq.question_id "
         "where dq.challenge_id = %s and dq.role = 'swap' and q.status = 'active' "
-        "order by dq.position limit 1", session["challenge_id"],
+        "and not exists (select 1 from session_questions sq where sq.session_id = %s "
+        "and sq.question_id = dq.question_id) "
+        "order by dq.position limit 1 for share of dq",  # see challenges.question_at
+        session["challenge_id"], session["id"],
     )
     if not row:
         raise GameError("no_swap", "Badalne ke liye sawaal nahi hai.", 409)
