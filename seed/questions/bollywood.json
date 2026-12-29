@@ -1,0 +1,3184 @@
+[
+  {
+    "id": "bolly-shah-rukh-khan-films",
+    "category": "bollywood",
+    "prompt_en": "Name a film in which Shah Rukh Khan acted, cameos included.",
+    "prompt_hinglish": "Aisi film batao jismein Shah Rukh Khan ne kaam kiya ho. Cameo bhi chalega.",
+    "prompt_hi": "ऐसी फ़िल्म बताइए जिसमें शाहरुख़ ख़ान ने अभिनय किया हो। कैमियो भी चलेगा।",
+    "difficulty": 1,
+    "hint": "Skip the open-arms romances. Think early 1990s box-office misses, or cameos in other stars' films.",
+    "validation_rule": "The answer must be a released feature film or television film in which Shah Rukh Khan appears on screen, in any size of role.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shah_Rukh_Khan_filmography"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Dilwale Dulhania Le Jayenge",
+        "display_hi": "दिलवाले दुल्हनिया ले जायेंगे",
+        "aliases": [
+          "दिलवाले दुल्हनिया ले जायेंगे",
+          "DDLJ",
+          "Dilwale Dulhaniya Le Jayenge",
+          "Dilwale Dulhania"
+        ],
+        "seed_weight": 0.2088
+      },
+      {
+        "canonical": "Pathaan",
+        "display_hi": "पठान",
+        "aliases": [
+          "पठान",
+          "Pathan"
+        ],
+        "seed_weight": 0.0854
+      },
+      {
+        "canonical": "Kuch Kuch Hota Hai",
+        "display_hi": "कुछ कुछ होता है",
+        "aliases": [
+          "कुछ कुछ होता है",
+          "KKHH",
+          "Kuch Kuch Hota Hain"
+        ],
+        "seed_weight": 0.0854
+      },
+      {
+        "canonical": "Jawan",
+        "display_hi": "जवान",
+        "aliases": [
+          "जवान",
+          "Jawaan"
+        ],
+        "seed_weight": 0.0759
+      },
+      {
+        "canonical": "Chak De! India",
+        "display_hi": "चक दे इंडिया",
+        "aliases": [
+          "चक दे इंडिया",
+          "Chak De"
+        ],
+        "seed_weight": 0.0569
+      },
+      {
+        "canonical": "Kabhi Khushi Kabhie Gham",
+        "display_hi": "कभी खुशी कभी ग़म",
+        "aliases": [
+          "कभी खुशी कभी ग़म",
+          "K3G",
+          "KKKG",
+          "Kabhi Khushi Kabhi Gham"
+        ],
+        "seed_weight": 0.0569
+      },
+      {
+        "canonical": "Chennai Express",
+        "display_hi": "चेन्नई एक्सप्रेस",
+        "aliases": [
+          "चेन्नई एक्सप्रेस"
+        ],
+        "seed_weight": 0.0475
+      },
+      {
+        "canonical": "Baazigar",
+        "display_hi": "बाज़ीगर",
+        "aliases": [
+          "बाज़ीगर",
+          "Bazigar"
+        ],
+        "seed_weight": 0.0475
+      },
+      {
+        "canonical": "Om Shanti Om",
+        "display_hi": "ओम शांति ओम",
+        "aliases": [
+          "ओम शांति ओम",
+          "OSO"
+        ],
+        "seed_weight": 0.038
+      },
+      {
+        "canonical": "Devdas",
+        "display_hi": "देवदास",
+        "aliases": [
+          "देवदास"
+        ],
+        "seed_weight": 0.0332
+      },
+      {
+        "canonical": "Darr",
+        "display_hi": "डर",
+        "aliases": [
+          "डर",
+          "Dar"
+        ],
+        "seed_weight": 0.0247
+      },
+      {
+        "canonical": "Don",
+        "display_hi": "डॉन",
+        "aliases": [
+          "डॉन",
+          "Don The Chase Begins Again",
+          "Don 2006"
+        ],
+        "seed_weight": 0.0228
+      },
+      {
+        "canonical": "Swades",
+        "display_hi": "स्वदेस",
+        "aliases": [
+          "स्वदेस",
+          "Swadesh"
+        ],
+        "seed_weight": 0.019
+      },
+      {
+        "canonical": "Kal Ho Naa Ho",
+        "display_hi": "कल हो ना हो",
+        "aliases": [
+          "कल हो ना हो",
+          "KHNH",
+          "Kal Ho Na Ho"
+        ],
+        "seed_weight": 0.019
+      },
+      {
+        "canonical": "Dil To Pagal Hai",
+        "display_hi": "दिल तो पागल है",
+        "aliases": [
+          "दिल तो पागल है",
+          "DTPH"
+        ],
+        "seed_weight": 0.0171
+      },
+      {
+        "canonical": "Main Hoon Na",
+        "display_hi": "मैं हूँ ना",
+        "aliases": [
+          "मैं हूँ ना",
+          "Mai Hoon Na"
+        ],
+        "seed_weight": 0.0161
+      },
+      {
+        "canonical": "Veer-Zaara",
+        "display_hi": "वीर-ज़ारा",
+        "aliases": [
+          "वीर-ज़ारा",
+          "Veer Zara"
+        ],
+        "seed_weight": 0.0123
+      },
+      {
+        "canonical": "Karan Arjun",
+        "display_hi": "करण अर्जुन",
+        "aliases": [
+          "करण अर्जुन"
+        ],
+        "seed_weight": 0.0114
+      },
+      {
+        "canonical": "My Name Is Khan",
+        "display_hi": "माई नेम इज़ ख़ान",
+        "aliases": [
+          "माई नेम इज़ ख़ान",
+          "MNIK"
+        ],
+        "seed_weight": 0.0095
+      },
+      {
+        "canonical": "Mohabbatein",
+        "display_hi": "मोहब्बतें",
+        "aliases": [
+          "मोहब्बतें",
+          "Mohabbatain"
+        ],
+        "seed_weight": 0.0095
+      },
+      {
+        "canonical": "Dunki",
+        "display_hi": "डंकी",
+        "aliases": [
+          "डंकी",
+          "Dunky"
+        ],
+        "seed_weight": 0.0085
+      },
+      {
+        "canonical": "Rab Ne Bana Di Jodi",
+        "display_hi": "रब ने बना दी जोड़ी",
+        "aliases": [
+          "रब ने बना दी जोड़ी",
+          "RNBDJ"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Raees",
+        "display_hi": "रईस",
+        "aliases": [
+          "रईस"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Ra.One",
+        "display_hi": "रा.वन",
+        "aliases": [
+          "रा.वन"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Kabhi Haan Kabhi Naa",
+        "display_hi": "कभी हाँ कभी ना",
+        "aliases": [
+          "कभी हाँ कभी ना",
+          "Kabhi Haan Kabhi Na"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Pardes",
+        "display_hi": "परदेस",
+        "aliases": [
+          "परदेस",
+          "Pardesh"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Dil Se..",
+        "display_hi": "दिल से",
+        "aliases": [
+          "दिल से"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Deewana",
+        "display_hi": "दीवाना",
+        "aliases": [
+          "दीवाना"
+        ],
+        "seed_weight": 0.0047,
+        "fun_fact": "Deewana (1992) was Shah Rukh Khan's first release in cinemas.",
+        "source": "https://en.wikipedia.org/wiki/Deewana_(1992_film)"
+      },
+      {
+        "canonical": "Dear Zindagi",
+        "display_hi": "डियर ज़िंदगी",
+        "aliases": [
+          "डियर ज़िंदगी"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Fan",
+        "display_hi": "फ़ैन",
+        "aliases": [
+          "फ़ैन"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Paheli",
+        "display_hi": "पहेली",
+        "aliases": [
+          "पहेली"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Asoka",
+        "display_hi": "अशोका",
+        "aliases": [
+          "अशोका",
+          "Ashoka",
+          "Ashoka the Great"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Chamatkar",
+        "display_hi": "चमत्कार",
+        "aliases": [
+          "चमत्कार"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Hey Ram",
+        "display_hi": "हे राम",
+        "aliases": [
+          "हे राम"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Maya Memsaab",
+        "display_hi": "माया मेमसाब",
+        "aliases": [
+          "माया मेमसाब",
+          "Maya Memsahib"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Oh Darling! Yeh Hai India!",
+        "display_hi": "ओह डार्लिंग ये है इंडिया",
+        "aliases": [
+          "ओह डार्लिंग ये है इंडिया"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "English Babu Desi Mem",
+        "display_hi": "इंग्लिश बाबू देसी मेम",
+        "aliases": [
+          "इंग्लिश बाबू देसी मेम"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Guddu",
+        "display_hi": "गुड्डू",
+        "aliases": [
+          "गुड्डू"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "In Which Annie Gives It Those Ones",
+        "display_hi": "इन व्हिच एनी गिव्स इट दोज़ वन्स",
+        "aliases": [
+          "इन व्हिच एनी गिव्स इट दोज़ वन्स",
+          "In Which Annie"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "Before stardom, he had a small part in this 1989 TV film written by Arundhati Roy.",
+        "source": "https://en.wikipedia.org/wiki/In_Which_Annie_Gives_It_Those_Ones"
+      }
+    ]
+  },
+  {
+    "id": "bolly-amitabh-before-1990",
+    "category": "bollywood",
+    "prompt_en": "Name an Amitabh Bachchan film released before 1990.",
+    "prompt_hinglish": "Amitabh Bachchan ki koi film batao jo 1990 se pehle aayi ho.",
+    "prompt_hi": "1990 से पहले रिलीज़ हुई अमिताभ बच्चन की कोई फ़िल्म बताइए।",
+    "difficulty": 2,
+    "hint": "Look before his angry-young-man phase, or for gentle comedies directed by Hrishikesh Mukherjee.",
+    "validation_rule": "The answer must be a feature film first released before 1 January 1990 in which Amitabh Bachchan appears on screen.",
+    "round_types": [
+      "janta-ka-jawab",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amitabh_Bachchan_filmography"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Sholay",
+        "display_hi": "शोले",
+        "aliases": [
+          "शोले",
+          "Sholey"
+        ],
+        "seed_weight": 0.2609
+      },
+      {
+        "canonical": "Deewaar",
+        "display_hi": "दीवार",
+        "aliases": [
+          "दीवार",
+          "Deewar",
+          "Diwar"
+        ],
+        "seed_weight": 0.1491
+      },
+      {
+        "canonical": "Zanjeer",
+        "display_hi": "ज़ंजीर",
+        "aliases": [
+          "ज़ंजीर",
+          "Zanjir",
+          "Janjeer"
+        ],
+        "seed_weight": 0.0932
+      },
+      {
+        "canonical": "Don",
+        "display_hi": "डॉन",
+        "aliases": [
+          "डॉन",
+          "Don 1978"
+        ],
+        "seed_weight": 0.0932
+      },
+      {
+        "canonical": "Coolie",
+        "display_hi": "कुली",
+        "aliases": [
+          "कुली",
+          "Kuli"
+        ],
+        "seed_weight": 0.0466
+      },
+      {
+        "canonical": "Amar Akbar Anthony",
+        "display_hi": "अमर अकबर एंथनी",
+        "aliases": [
+          "अमर अकबर एंथनी",
+          "AAA"
+        ],
+        "seed_weight": 0.0466
+      },
+      {
+        "canonical": "Silsila",
+        "display_hi": "सिलसिला",
+        "aliases": [
+          "सिलसिला"
+        ],
+        "seed_weight": 0.0298
+      },
+      {
+        "canonical": "Muqaddar Ka Sikandar",
+        "display_hi": "मुकद्दर का सिकंदर",
+        "aliases": [
+          "मुकद्दर का सिकंदर",
+          "Mukaddar Ka Sikandar"
+        ],
+        "seed_weight": 0.0298
+      },
+      {
+        "canonical": "Shahenshah",
+        "display_hi": "शहंशाह",
+        "aliases": [
+          "शहंशाह",
+          "Shahanshah"
+        ],
+        "seed_weight": 0.028
+      },
+      {
+        "canonical": "Anand",
+        "display_hi": "आनंद",
+        "aliases": [
+          "आनंद",
+          "Aanand"
+        ],
+        "seed_weight": 0.0224
+      },
+      {
+        "canonical": "Namak Halaal",
+        "display_hi": "नमक हलाल",
+        "aliases": [
+          "नमक हलाल",
+          "Namak Halal"
+        ],
+        "seed_weight": 0.0205
+      },
+      {
+        "canonical": "Chupke Chupke",
+        "display_hi": "चुपके चुपके",
+        "aliases": [
+          "चुपके चुपके"
+        ],
+        "seed_weight": 0.0168
+      },
+      {
+        "canonical": "Kabhi Kabhie",
+        "display_hi": "कभी कभी",
+        "aliases": [
+          "कभी कभी",
+          "Kabhi Kabhi"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Abhimaan",
+        "display_hi": "अभिमान",
+        "aliases": [
+          "अभिमान",
+          "Abhiman"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Sharaabi",
+        "display_hi": "शराबी",
+        "aliases": [
+          "शराबी",
+          "Sharabi"
+        ],
+        "seed_weight": 0.0121
+      },
+      {
+        "canonical": "Trishul",
+        "display_hi": "त्रिशूल",
+        "aliases": [
+          "त्रिशूल",
+          "Trishool"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Laawaris",
+        "display_hi": "लावारिस",
+        "aliases": [
+          "लावारिस",
+          "Lawaris"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Satte Pe Satta",
+        "display_hi": "सत्ते पे सत्ता",
+        "aliases": [
+          "सत्ते पे सत्ता"
+        ],
+        "seed_weight": 0.0084
+      },
+      {
+        "canonical": "Kaala Patthar",
+        "display_hi": "काला पत्थर",
+        "aliases": [
+          "काला पत्थर",
+          "Kala Patthar",
+          "Kala Pathar"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Mard",
+        "display_hi": "मर्द",
+        "aliases": [
+          "मर्द"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Shaan",
+        "display_hi": "शान",
+        "aliases": [
+          "शान"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Dostana",
+        "display_hi": "दोस्ताना",
+        "aliases": [
+          "दोस्ताना"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Shakti",
+        "display_hi": "शक्ति",
+        "aliases": [
+          "शक्ति"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Mili",
+        "display_hi": "मिली",
+        "aliases": [
+          "मिली"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Yaarana",
+        "display_hi": "याराना",
+        "aliases": [
+          "याराना",
+          "Yarana"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Mr. Natwarlal",
+        "display_hi": "मिस्टर नटवरलाल",
+        "aliases": [
+          "मिस्टर नटवरलाल",
+          "Mister Natwarlal"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Bombay to Goa",
+        "display_hi": "बॉम्बे टू गोवा",
+        "aliases": [
+          "बॉम्बे टू गोवा"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Namak Haraam",
+        "display_hi": "नमक हराम",
+        "aliases": [
+          "नमक हराम",
+          "Namak Haram"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Saat Hindustani",
+        "display_hi": "सात हिंदुस्तानी",
+        "aliases": [
+          "सात हिंदुस्तानी",
+          "Saat Hindustani 1969"
+        ],
+        "seed_weight": 0.0037,
+        "fun_fact": "Saat Hindustani (1969) was his first film as an actor.",
+        "source": "https://en.wikipedia.org/wiki/Saat_Hindustani"
+      },
+      {
+        "canonical": "Do Anjaane",
+        "display_hi": "दो अनजाने",
+        "aliases": [
+          "दो अनजाने",
+          "Do Anjane"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Manzil",
+        "display_hi": "मंज़िल",
+        "aliases": [
+          "मंज़िल",
+          "Manjil"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Majboor",
+        "display_hi": "मजबूर",
+        "aliases": [
+          "मजबूर"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Reshma Aur Shera",
+        "display_hi": "रेशमा और शेरा",
+        "aliases": [
+          "रेशमा और शेरा"
+        ],
+        "seed_weight": 0.0014,
+        "fun_fact": "In Reshma Aur Shera he played a character who cannot speak.",
+        "source": "https://en.wikipedia.org/wiki/Reshma_Aur_Shera"
+      },
+      {
+        "canonical": "Saudagar",
+        "display_hi": "सौदागर",
+        "aliases": [
+          "सौदागर",
+          "Saudagar 1973"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Alaap",
+        "display_hi": "आलाप",
+        "aliases": [
+          "आलाप",
+          "Alap"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Faraar",
+        "display_hi": "फ़रार",
+        "aliases": [
+          "फ़रार",
+          "Farar"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Bansi Birju",
+        "display_hi": "बंसी बिरजू",
+        "aliases": [
+          "बंसी बिरजू"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Ek Nazar",
+        "display_hi": "एक नज़र",
+        "aliases": [
+          "एक नज़र"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "bolly-filmfare-best-film",
+    "category": "bollywood",
+    "prompt_en": "Name a film that has won the Filmfare Award for Best Film (Hindi).",
+    "prompt_hinglish": "Aisi film batao jisne Filmfare Best Film award jeeta ho.",
+    "prompt_hi": "ऐसी फ़िल्म बताइए जिसने फ़िल्मफ़ेयर सर्वश्रेष्ठ फ़िल्म पुरस्कार जीता हो।",
+    "difficulty": 3,
+    "hint": "The award began in 1954. The 1950s to 1970s winners are the quietest corner.",
+    "validation_rule": "The answer must be a film that won the main Filmfare Award for Best Film at the Hindi-cinema ceremony (critics' and regional awards do not count).",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Film"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Dilwale Dulhania Le Jayenge",
+        "display_hi": "दिलवाले दुल्हनिया ले जायेंगे",
+        "aliases": [
+          "दिलवाले दुल्हनिया ले जायेंगे",
+          "DDLJ",
+          "Dilwale Dulhaniya Le Jayenge"
+        ],
+        "seed_weight": 0.1685
+      },
+      {
+        "canonical": "3 Idiots",
+        "display_hi": "3 इडियट्स",
+        "aliases": [
+          "3 इडियट्स",
+          "Three Idiots",
+          "थ्री इडियट्स"
+        ],
+        "seed_weight": 0.1242
+      },
+      {
+        "canonical": "Lagaan",
+        "display_hi": "लगान",
+        "aliases": [
+          "लगान",
+          "Lagan"
+        ],
+        "seed_weight": 0.0976
+      },
+      {
+        "canonical": "Dangal",
+        "display_hi": "दंगल",
+        "aliases": [
+          "दंगल"
+        ],
+        "seed_weight": 0.071
+      },
+      {
+        "canonical": "Kuch Kuch Hota Hai",
+        "display_hi": "कुछ कुछ होता है",
+        "aliases": [
+          "कुछ कुछ होता है",
+          "KKHH"
+        ],
+        "seed_weight": 0.0532
+      },
+      {
+        "canonical": "Gully Boy",
+        "display_hi": "गली बॉय",
+        "aliases": [
+          "गली बॉय",
+          "Gali Boy"
+        ],
+        "seed_weight": 0.0443
+      },
+      {
+        "canonical": "Mughal-e-Azam",
+        "display_hi": "मुग़ल-ए-आज़म",
+        "aliases": [
+          "मुग़ल-ए-आज़म"
+        ],
+        "seed_weight": 0.0355
+      },
+      {
+        "canonical": "Mother India",
+        "display_hi": "मदर इंडिया",
+        "aliases": [
+          "मदर इंडिया"
+        ],
+        "seed_weight": 0.0355
+      },
+      {
+        "canonical": "Rang De Basanti",
+        "display_hi": "रंग दे बसंती",
+        "aliases": [
+          "रंग दे बसंती",
+          "RDB"
+        ],
+        "seed_weight": 0.0284
+      },
+      {
+        "canonical": "12th Fail",
+        "display_hi": "12वीं फेल",
+        "aliases": [
+          "12वीं फेल",
+          "Twelfth Fail",
+          "12 Fail"
+        ],
+        "seed_weight": 0.0284
+      },
+      {
+        "canonical": "Laapataa Ladies",
+        "display_hi": "लापता लेडीज़",
+        "aliases": [
+          "लापता लेडीज़",
+          "Lapata Ladies"
+        ],
+        "seed_weight": 0.0266
+      },
+      {
+        "canonical": "Devdas",
+        "display_hi": "देवदास",
+        "aliases": [
+          "देवदास"
+        ],
+        "seed_weight": 0.0195
+      },
+      {
+        "canonical": "Hum Aapke Hain Koun..!",
+        "display_hi": "हम आपके हैं कौन",
+        "aliases": [
+          "हम आपके हैं कौन",
+          "HAHK",
+          "Hum Aapke Hain Kaun"
+        ],
+        "seed_weight": 0.0177
+      },
+      {
+        "canonical": "Taare Zameen Par",
+        "display_hi": "तारे ज़मीन पर",
+        "aliases": [
+          "तारे ज़मीन पर",
+          "TZP",
+          "Taare Zamin Par"
+        ],
+        "seed_weight": 0.0177
+      },
+      {
+        "canonical": "Deewaar",
+        "display_hi": "दीवार",
+        "aliases": [
+          "दीवार",
+          "Deewar",
+          "Diwar"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Queen",
+        "display_hi": "क्वीन",
+        "aliases": [
+          "क्वीन"
+        ],
+        "seed_weight": 0.0124
+      },
+      {
+        "canonical": "Bajirao Mastani",
+        "display_hi": "बाजीराव मस्तानी",
+        "aliases": [
+          "बाजीराव मस्तानी"
+        ],
+        "seed_weight": 0.0115
+      },
+      {
+        "canonical": "Shershaah",
+        "display_hi": "शेरशाह",
+        "aliases": [
+          "शेरशाह",
+          "Shershah"
+        ],
+        "seed_weight": 0.0098
+      },
+      {
+        "canonical": "Koi... Mil Gaya",
+        "display_hi": "कोई मिल गया",
+        "aliases": [
+          "कोई मिल गया",
+          "KMG"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Raazi",
+        "display_hi": "राज़ी",
+        "aliases": [
+          "राज़ी",
+          "Raji"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Maine Pyar Kiya",
+        "display_hi": "मैंने प्यार किया",
+        "aliases": [
+          "मैंने प्यार किया",
+          "MPK"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Zindagi Na Milegi Dobara",
+        "display_hi": "ज़िंदगी ना मिलेगी दोबारा",
+        "aliases": [
+          "ज़िंदगी ना मिलेगी दोबारा",
+          "ZNMD"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Veer-Zaara",
+        "display_hi": "वीर-ज़ारा",
+        "aliases": [
+          "वीर-ज़ारा",
+          "Veer Zara"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Barfi!",
+        "display_hi": "बर्फी",
+        "aliases": [
+          "बर्फी"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Bhaag Milkha Bhaag",
+        "display_hi": "भाग मिल्खा भाग",
+        "aliases": [
+          "भाग मिल्खा भाग",
+          "BMB"
+        ],
+        "seed_weight": 0.0071
+      },
+      {
+        "canonical": "Gangubai Kathiawadi",
+        "display_hi": "गंगूबाई काठियावाड़ी",
+        "aliases": [
+          "गंगूबाई काठियावाड़ी",
+          "Gangubai"
+        ],
+        "seed_weight": 0.0071
+      },
+      {
+        "canonical": "Hum Dil De Chuke Sanam",
+        "display_hi": "हम दिल दे चुके सनम",
+        "aliases": [
+          "हम दिल दे चुके सनम",
+          "HDDCS"
+        ],
+        "seed_weight": 0.0062
+      },
+      {
+        "canonical": "Thappad",
+        "display_hi": "थप्पड़",
+        "aliases": [
+          "थप्पड़",
+          "Thappar"
+        ],
+        "seed_weight": 0.0062
+      },
+      {
+        "canonical": "Black",
+        "display_hi": "ब्लैक",
+        "aliases": [
+          "ब्लैक"
+        ],
+        "seed_weight": 0.0062
+      },
+      {
+        "canonical": "Anand",
+        "display_hi": "आनंद",
+        "aliases": [
+          "आनंद",
+          "Aanand"
+        ],
+        "seed_weight": 0.0062
+      },
+      {
+        "canonical": "Raja Hindustani",
+        "display_hi": "राजा हिंदुस्तानी",
+        "aliases": [
+          "राजा हिंदुस्तानी"
+        ],
+        "seed_weight": 0.0053
+      },
+      {
+        "canonical": "Kaho Naa... Pyaar Hai",
+        "display_hi": "कहो ना प्यार है",
+        "aliases": [
+          "कहो ना प्यार है",
+          "Kaho Na Pyaar Hai",
+          "KNPH"
+        ],
+        "seed_weight": 0.0053
+      },
+      {
+        "canonical": "Qayamat Se Qayamat Tak",
+        "display_hi": "क़यामत से क़यामत तक",
+        "aliases": [
+          "क़यामत से क़यामत तक",
+          "QSQT"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Hindi Medium",
+        "display_hi": "हिंदी मीडियम",
+        "aliases": [
+          "हिंदी मीडियम"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Dil To Pagal Hai",
+        "display_hi": "दिल तो पागल है",
+        "aliases": [
+          "दिल तो पागल है",
+          "DTPH"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Jodhaa Akbar",
+        "display_hi": "जोधा अकबर",
+        "aliases": [
+          "जोधा अकबर",
+          "Jodha Akbar"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Guide",
+        "display_hi": "गाइड",
+        "aliases": [
+          "गाइड"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Do Bigha Zamin",
+        "display_hi": "दो बीघा ज़मीन",
+        "aliases": [
+          "दो बीघा ज़मीन",
+          "Do Bigha Zameen"
+        ],
+        "seed_weight": 0.0044,
+        "fun_fact": "Do Bigha Zamin won the very first Filmfare Best Film award in 1954.",
+        "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Film"
+      },
+      {
+        "canonical": "Dabangg",
+        "display_hi": "दबंग",
+        "aliases": [
+          "दबंग",
+          "Dabang"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Ghayal",
+        "display_hi": "घायल",
+        "aliases": [
+          "घायल"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Aradhana",
+        "display_hi": "आराधना",
+        "aliases": [
+          "आराधना"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Madhumati",
+        "display_hi": "मधुमती",
+        "aliases": [
+          "मधुमती"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Hum Hain Rahi Pyar Ke",
+        "display_hi": "हम हैं राही प्यार के",
+        "aliases": [
+          "हम हैं राही प्यार के"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Dosti",
+        "display_hi": "दोस्ती",
+        "aliases": [
+          "दोस्ती"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Boot Polish",
+        "display_hi": "बूट पॉलिश",
+        "aliases": [
+          "बूट पॉलिश"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Brahmachari",
+        "display_hi": "ब्रह्मचारी",
+        "aliases": [
+          "ब्रह्मचारी"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Jagriti",
+        "display_hi": "जागृति",
+        "aliases": [
+          "जागृति"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Rajnigandha",
+        "display_hi": "रजनीगंधा",
+        "aliases": [
+          "रजनीगंधा"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Khubsoorat",
+        "display_hi": "ख़ूबसूरत",
+        "aliases": [
+          "ख़ूबसूरत",
+          "Khoobsurat"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Ardh Satya",
+        "display_hi": "अर्ध सत्य",
+        "aliases": [
+          "अर्ध सत्य"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Bhumika",
+        "display_hi": "भूमिका",
+        "aliases": [
+          "भूमिका"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Junoon",
+        "display_hi": "जुनून",
+        "aliases": [
+          "जुनून"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Kalyug",
+        "display_hi": "कलयुग",
+        "aliases": [
+          "कलयुग"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Chhoti Bahen",
+        "display_hi": "छोटी बहन",
+        "aliases": [
+          "छोटी बहन",
+          "Chhoti Behen",
+          "Choti Bahen"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Be-Imaan",
+        "display_hi": "बेईमान",
+        "aliases": [
+          "बेईमान"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Sparsh",
+        "display_hi": "स्पर्श",
+        "aliases": [
+          "स्पर्श"
+        ],
+        "seed_weight": 0.0004
+      }
+    ]
+  },
+  {
+    "id": "bolly-dil-in-title",
+    "category": "bollywood",
+    "prompt_en": "Name a Hindi film with the word \"Dil\" in its title.",
+    "prompt_hinglish": "Aisi Hindi film batao jiske naam mein \"Dil\" aata ho.",
+    "prompt_hi": "ऐसी हिंदी फ़िल्म बताइए जिसके नाम में \"दिल\" आता हो।",
+    "difficulty": 1,
+    "hint": "The 1990s had plenty. The 1950s and 1960s had even more hearts on their posters.",
+    "validation_rule": "The answer must be a released Hindi-language feature film whose title contains \"Dil\" as a word or as the start of a word such as Dilwale.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dil_(disambiguation)",
+      "https://en.wikipedia.org/wiki/Lists_of_Hindi_films"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Dilwale Dulhania Le Jayenge",
+        "display_hi": "दिलवाले दुल्हनिया ले जायेंगे",
+        "aliases": [
+          "दिलवाले दुल्हनिया ले जायेंगे",
+          "DDLJ",
+          "Dilwale Dulhaniya Le Jayenge"
+        ],
+        "seed_weight": 0.1962,
+        "source": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"
+      },
+      {
+        "canonical": "Dil Chahta Hai",
+        "display_hi": "दिल चाहता है",
+        "aliases": [
+          "दिल चाहता है",
+          "DCH"
+        ],
+        "seed_weight": 0.1864,
+        "source": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai"
+      },
+      {
+        "canonical": "Dil To Pagal Hai",
+        "display_hi": "दिल तो पागल है",
+        "aliases": [
+          "दिल तो पागल है",
+          "DTPH"
+        ],
+        "seed_weight": 0.1275,
+        "source": "https://en.wikipedia.org/wiki/Dil_To_Pagal_Hai"
+      },
+      {
+        "canonical": "Ae Dil Hai Mushkil",
+        "display_hi": "ऐ दिल है मुश्किल",
+        "aliases": [
+          "ऐ दिल है मुश्किल",
+          "ADHM",
+          "Aye Dil Hai Mushkil"
+        ],
+        "seed_weight": 0.0687,
+        "source": "https://en.wikipedia.org/wiki/Ae_Dil_Hai_Mushkil"
+      },
+      {
+        "canonical": "Dil Se..",
+        "display_hi": "दिल से",
+        "aliases": [
+          "दिल से"
+        ],
+        "seed_weight": 0.0589,
+        "source": "https://en.wikipedia.org/wiki/Dil_Se.."
+      },
+      {
+        "canonical": "Hum Dil De Chuke Sanam",
+        "display_hi": "हम दिल दे चुके सनम",
+        "aliases": [
+          "हम दिल दे चुके सनम",
+          "HDDCS"
+        ],
+        "seed_weight": 0.0589,
+        "source": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam"
+      },
+      {
+        "canonical": "Dil Dhadakne Do",
+        "display_hi": "दिल धड़कने दो",
+        "aliases": [
+          "दिल धड़कने दो",
+          "DDD"
+        ],
+        "seed_weight": 0.049,
+        "source": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do"
+      },
+      {
+        "canonical": "Dilwale",
+        "display_hi": "दिलवाले",
+        "aliases": [
+          "दिलवाले"
+        ],
+        "seed_weight": 0.049,
+        "source": "https://en.wikipedia.org/wiki/Dilwale_(2015_film)"
+      },
+      {
+        "canonical": "Dil",
+        "display_hi": "दिल",
+        "aliases": [
+          "दिल",
+          "Dil 1990"
+        ],
+        "seed_weight": 0.0343,
+        "source": "https://en.wikipedia.org/wiki/Dil_(1990_film)"
+      },
+      {
+        "canonical": "Dil Bechara",
+        "display_hi": "दिल बेचारा",
+        "aliases": [
+          "दिल बेचारा"
+        ],
+        "seed_weight": 0.0314,
+        "source": "https://en.wikipedia.org/wiki/Dil_Bechara"
+      },
+      {
+        "canonical": "Dil Hai Ke Manta Nahin",
+        "display_hi": "दिल है के मानता नहीं",
+        "aliases": [
+          "दिल है के मानता नहीं",
+          "Dil Hai Ki Manta Nahi"
+        ],
+        "seed_weight": 0.0177,
+        "source": "https://en.wikipedia.org/wiki/Dil_Hai_Ke_Manta_Nahin"
+      },
+      {
+        "canonical": "Dil Hai Tumhaara",
+        "display_hi": "दिल है तुम्हारा",
+        "aliases": [
+          "दिल है तुम्हारा",
+          "Dil Hai Tumhara"
+        ],
+        "seed_weight": 0.0118,
+        "source": "https://en.wikipedia.org/wiki/Dil_Hai_Tumhaara"
+      },
+      {
+        "canonical": "Dil Bole Hadippa!",
+        "display_hi": "दिल बोले हड़िप्पा",
+        "aliases": [
+          "दिल बोले हड़िप्पा"
+        ],
+        "seed_weight": 0.0118,
+        "source": "https://en.wikipedia.org/wiki/Dil_Bole_Hadippa!"
+      },
+      {
+        "canonical": "Dil Toh Baccha Hai Ji",
+        "display_hi": "दिल तो बच्चा है जी",
+        "aliases": [
+          "दिल तो बच्चा है जी",
+          "Dil To Bachcha Hai Ji"
+        ],
+        "seed_weight": 0.0108,
+        "source": "https://en.wikipedia.org/wiki/Dil_Toh_Baccha_Hai_Ji"
+      },
+      {
+        "canonical": "Har Dil Jo Pyar Karega",
+        "display_hi": "हर दिल जो प्यार करेगा",
+        "aliases": [
+          "हर दिल जो प्यार करेगा",
+          "Har Dil Jo Pyaar Karega"
+        ],
+        "seed_weight": 0.0108,
+        "source": "https://en.wikipedia.org/wiki/Har_Dil_Jo_Pyar_Karega"
+      },
+      {
+        "canonical": "Dil Ka Rishta",
+        "display_hi": "दिल का रिश्ता",
+        "aliases": [
+          "दिल का रिश्ता"
+        ],
+        "seed_weight": 0.0078,
+        "source": "https://en.wikipedia.org/wiki/Dil_Ka_Rishta"
+      },
+      {
+        "canonical": "Dil Maange More",
+        "display_hi": "दिल माँगे मोर",
+        "aliases": [
+          "दिल माँगे मोर",
+          "Dil Mange More"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Dil_Maange_More"
+      },
+      {
+        "canonical": "Dil Vil Pyar Vyar",
+        "display_hi": "दिल विल प्यार व्यार",
+        "aliases": [
+          "दिल विल प्यार व्यार"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Dil_Vil_Pyar_Vyar"
+      },
+      {
+        "canonical": "Dil Deke Dekho",
+        "display_hi": "दिल देके देखो",
+        "aliases": [
+          "दिल देके देखो"
+        ],
+        "seed_weight": 0.0039,
+        "fun_fact": "Asha Parekh's first film as a heroine was Dil Deke Dekho.",
+        "source": "https://en.wikipedia.org/wiki/Dil_Deke_Dekho"
+      },
+      {
+        "canonical": "Dil Ne Jise Apna Kahaa",
+        "display_hi": "दिल ने जिसे अपना कहा",
+        "aliases": [
+          "दिल ने जिसे अपना कहा",
+          "Dil Ne Jise Apna Kaha"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Dil_Ne_Jise_Apna_Kahaa"
+      },
+      {
+        "canonical": "Dil Ek Mandir",
+        "display_hi": "दिल एक मंदिर",
+        "aliases": [
+          "दिल एक मंदिर"
+        ],
+        "seed_weight": 0.0029,
+        "source": "https://en.wikipedia.org/wiki/Dil_Ek_Mandir"
+      },
+      {
+        "canonical": "Dil Apna Aur Preet Parai",
+        "display_hi": "दिल अपना और प्रीत पराई",
+        "aliases": [
+          "दिल अपना और प्रीत पराई"
+        ],
+        "seed_weight": 0.0029,
+        "source": "https://en.wikipedia.org/wiki/Dil_Apna_Aur_Preet_Parai"
+      },
+      {
+        "canonical": "Dil Kabaddi",
+        "display_hi": "दिल कबड्डी",
+        "aliases": [
+          "दिल कबड्डी"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Dil_Kabaddi"
+      },
+      {
+        "canonical": "Dil Tera Diwana",
+        "display_hi": "दिल तेरा दीवाना",
+        "aliases": [
+          "दिल तेरा दीवाना",
+          "Dil Tera Deewana"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Dil_Tera_Diwana"
+      },
+      {
+        "canonical": "Dil Diya Dard Liya",
+        "display_hi": "दिल दिया दर्द लिया",
+        "aliases": [
+          "दिल दिया दर्द लिया"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Dil_Diya_Dard_Liya"
+      },
+      {
+        "canonical": "Dil Aashna Hai",
+        "display_hi": "दिल आशना है",
+        "aliases": [
+          "दिल आशना है"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Dil_Aashna_Hai"
+      },
+      {
+        "canonical": "Dil Pe Mat Le Yaar!!",
+        "display_hi": "दिल पे मत ले यार",
+        "aliases": [
+          "दिल पे मत ले यार"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Dil_Pe_Mat_Le_Yaar!!"
+      },
+      {
+        "canonical": "Dil Kya Kare",
+        "display_hi": "दिल क्या करे",
+        "aliases": [
+          "दिल क्या करे"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Dil_Kya_Kare"
+      },
+      {
+        "canonical": "Dil Hi To Hai",
+        "display_hi": "दिल ही तो है",
+        "aliases": [
+          "दिल ही तो है"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Dil_Hi_To_Hai_(1963_film)"
+      }
+    ]
+  },
+  {
+    "id": "bolly-number-in-title",
+    "category": "bollywood",
+    "prompt_en": "Name a Hindi film with a number in its title, in digits or in words.",
+    "prompt_hinglish": "Aisi Hindi film batao jiske naam mein koi number ho, digit mein ya shabdon mein.",
+    "prompt_hi": "ऐसी हिंदी फ़िल्म बताइए जिसके नाम में कोई संख्या हो, अंकों में या शब्दों में।",
+    "difficulty": 1,
+    "hint": "Hindi number words hide in plenty of old titles. Count do, teen, saat, nau, hazaar.",
+    "validation_rule": "The answer must be a released Hindi-language feature film whose title contains a cardinal or ordinal number written in digits or in Hindi or English words; sequel numbers alone do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lists_of_Hindi_films"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "3 Idiots",
+        "display_hi": "3 इडियट्स",
+        "aliases": [
+          "3 इडियट्स",
+          "Three Idiots",
+          "थ्री इडियट्स"
+        ],
+        "seed_weight": 0.2981,
+        "source": "https://en.wikipedia.org/wiki/3_Idiots"
+      },
+      {
+        "canonical": "2 States",
+        "display_hi": "2 स्टेट्स",
+        "aliases": [
+          "2 स्टेट्स",
+          "Two States",
+          "टू स्टेट्स"
+        ],
+        "seed_weight": 0.0894,
+        "source": "https://en.wikipedia.org/wiki/2_States_(2014_film)"
+      },
+      {
+        "canonical": "12th Fail",
+        "display_hi": "12वीं फेल",
+        "aliases": [
+          "12वीं फेल",
+          "Twelfth Fail",
+          "12 Fail"
+        ],
+        "seed_weight": 0.0894,
+        "source": "https://en.wikipedia.org/wiki/12th_Fail"
+      },
+      {
+        "canonical": "Ek Tha Tiger",
+        "display_hi": "एक था टाइगर",
+        "aliases": [
+          "एक था टाइगर"
+        ],
+        "seed_weight": 0.0795,
+        "source": "https://en.wikipedia.org/wiki/Ek_Tha_Tiger"
+      },
+      {
+        "canonical": "83",
+        "display_hi": "83 (फ़िल्म)",
+        "aliases": [
+          "83 (फ़िल्म)",
+          "Eighty Three",
+          "तिरासी"
+        ],
+        "seed_weight": 0.0596,
+        "source": "https://en.wikipedia.org/wiki/83_(film)"
+      },
+      {
+        "canonical": "Ek Villain",
+        "display_hi": "एक विलेन",
+        "aliases": [
+          "एक विलेन"
+        ],
+        "seed_weight": 0.0397,
+        "source": "https://en.wikipedia.org/wiki/Ek_Villain"
+      },
+      {
+        "canonical": "Satte Pe Satta",
+        "display_hi": "सत्ते पे सत्ता",
+        "aliases": [
+          "सत्ते पे सत्ता"
+        ],
+        "seed_weight": 0.0298,
+        "source": "https://en.wikipedia.org/wiki/Satte_Pe_Satta"
+      },
+      {
+        "canonical": "1920",
+        "display_hi": "1920 (फ़िल्म)",
+        "aliases": [
+          "1920 (फ़िल्म)",
+          "Nineteen Twenty",
+          "उन्नीस सौ बीस"
+        ],
+        "seed_weight": 0.0298,
+        "source": "https://en.wikipedia.org/wiki/1920_(film)"
+      },
+      {
+        "canonical": "Do Bigha Zamin",
+        "display_hi": "दो बीघा ज़मीन",
+        "aliases": [
+          "दो बीघा ज़मीन",
+          "Do Bigha Zameen"
+        ],
+        "seed_weight": 0.0238,
+        "source": "https://en.wikipedia.org/wiki/Do_Bigha_Zamin"
+      },
+      {
+        "canonical": "Coolie No. 1",
+        "display_hi": "कुली नं. 1",
+        "aliases": [
+          "कुली नं. 1",
+          "Coolie Number 1"
+        ],
+        "seed_weight": 0.0238,
+        "source": "https://en.wikipedia.org/wiki/Coolie_No._1_(1995_film)"
+      },
+      {
+        "canonical": "Ek Duuje Ke Liye",
+        "display_hi": "एक दूजे के लिए",
+        "aliases": [
+          "एक दूजे के लिए",
+          "Ek Duje Ke Liye"
+        ],
+        "seed_weight": 0.0219,
+        "source": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye"
+      },
+      {
+        "canonical": "1942: A Love Story",
+        "display_hi": "1942 ए लव स्टोरी",
+        "aliases": [
+          "1942 ए लव स्टोरी",
+          "1942"
+        ],
+        "seed_weight": 0.0199,
+        "source": "https://en.wikipedia.org/wiki/1942:_A_Love_Story"
+      },
+      {
+        "canonical": "Do Aankhen Barah Haath",
+        "display_hi": "दो आँखें बारह हाथ",
+        "aliases": [
+          "दो आँखें बारह हाथ",
+          "Do Ankhen Barah Haath"
+        ],
+        "seed_weight": 0.0179,
+        "source": "https://en.wikipedia.org/wiki/Do_Aankhen_Barah_Haath"
+      },
+      {
+        "canonical": "Hero No. 1",
+        "display_hi": "हीरो नं. 1",
+        "aliases": [
+          "हीरो नं. 1",
+          "Hero Number 1"
+        ],
+        "seed_weight": 0.0179,
+        "source": "https://en.wikipedia.org/wiki/Hero_No._1"
+      },
+      {
+        "canonical": "Ek Main Aur Ekk Tu",
+        "display_hi": "एक मैं और एक तू",
+        "aliases": [
+          "एक मैं और एक तू",
+          "Ek Main Aur Ek Tu"
+        ],
+        "seed_weight": 0.0139,
+        "source": "https://en.wikipedia.org/wiki/Ek_Main_Aur_Ekk_Tu"
+      },
+      {
+        "canonical": "Biwi No.1",
+        "display_hi": "बीवी नं. 1",
+        "aliases": [
+          "बीवी नं. 1",
+          "Biwi Number 1"
+        ],
+        "seed_weight": 0.0139,
+        "source": "https://en.wikipedia.org/wiki/Biwi_No.1"
+      },
+      {
+        "canonical": "7 Khoon Maaf",
+        "display_hi": "7 खून माफ़",
+        "aliases": [
+          "7 खून माफ़",
+          "Saat Khoon Maaf",
+          "सात खून माफ़"
+        ],
+        "seed_weight": 0.0129,
+        "source": "https://en.wikipedia.org/wiki/7_Khoon_Maaf"
+      },
+      {
+        "canonical": "Dus",
+        "display_hi": "दस",
+        "aliases": [
+          "दस",
+          "10"
+        ],
+        "seed_weight": 0.0099,
+        "source": "https://en.wikipedia.org/wiki/Dus"
+      },
+      {
+        "canonical": "Teen Patti",
+        "display_hi": "तीन पत्ती",
+        "aliases": [
+          "तीन पत्ती",
+          "3 Patti"
+        ],
+        "seed_weight": 0.0089,
+        "source": "https://en.wikipedia.org/wiki/Teen_Patti_(film)"
+      },
+      {
+        "canonical": "36 China Town",
+        "display_hi": "36 चाइना टाउन",
+        "aliases": [
+          "36 चाइना टाउन",
+          "Thirty Six China Town"
+        ],
+        "seed_weight": 0.0089,
+        "source": "https://en.wikipedia.org/wiki/36_China_Town"
+      },
+      {
+        "canonical": "Do Dooni Chaar",
+        "display_hi": "दो दूनी चार",
+        "aliases": [
+          "दो दूनी चार",
+          "Do Duni Char"
+        ],
+        "seed_weight": 0.0089,
+        "source": "https://en.wikipedia.org/wiki/Do_Dooni_Chaar"
+      },
+      {
+        "canonical": "Saat Hindustani",
+        "display_hi": "सात हिंदुस्तानी",
+        "aliases": [
+          "सात हिंदुस्तानी",
+          "7 Hindustani"
+        ],
+        "seed_weight": 0.007,
+        "source": "https://en.wikipedia.org/wiki/Saat_Hindustani"
+      },
+      {
+        "canonical": "Do Raaste",
+        "display_hi": "दो रास्ते",
+        "aliases": [
+          "दो रास्ते",
+          "Do Raste"
+        ],
+        "seed_weight": 0.007,
+        "source": "https://en.wikipedia.org/wiki/Do_Raaste"
+      },
+      {
+        "canonical": "Teesri Manzil",
+        "display_hi": "तीसरी मंज़िल",
+        "aliases": [
+          "तीसरी मंज़िल",
+          "Teesri Manjil"
+        ],
+        "seed_weight": 0.007,
+        "source": "https://en.wikipedia.org/wiki/Teesri_Manzil"
+      },
+      {
+        "canonical": "99",
+        "display_hi": "99 (फ़िल्म)",
+        "aliases": [
+          "99 (फ़िल्म)",
+          "Ninety Nine",
+          "निन्यानवे"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/99_(2009_film)"
+      },
+      {
+        "canonical": "13B",
+        "display_hi": "13बी",
+        "aliases": [
+          "13बी"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/13B"
+      },
+      {
+        "canonical": "Nau Do Gyarah",
+        "display_hi": "नौ दो ग्यारह",
+        "aliases": [
+          "नौ दो ग्यारह",
+          "9 2 11"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Nau_Do_Gyarah"
+      },
+      {
+        "canonical": "The Attacks of 26/11",
+        "display_hi": "द अटैक्स ऑफ़ 26/11",
+        "aliases": [
+          "द अटैक्स ऑफ़ 26/11",
+          "26/11"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/The_Attacks_of_26%2F11"
+      },
+      {
+        "canonical": "Do Aur Do Paanch",
+        "display_hi": "दो और दो पाँच",
+        "aliases": [
+          "दो और दो पाँच"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Do_Aur_Do_Paanch"
+      },
+      {
+        "canonical": "Hazaar Chaurasi Ki Maa",
+        "display_hi": "हज़ार चौरासी की माँ",
+        "aliases": [
+          "हज़ार चौरासी की माँ",
+          "1084 Ki Maa"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "In this film, 1084 is the number given to a body in a morgue.",
+        "source": "https://en.wikipedia.org/wiki/Hazaar_Chaurasi_Ki_Maa"
+      },
+      {
+        "canonical": "Ek Doctor Ki Maut",
+        "display_hi": "एक डॉक्टर की मौत",
+        "aliases": [
+          "एक डॉक्टर की मौत"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Ek_Doctor_Ki_Maut"
+      },
+      {
+        "canonical": "Char Dil Char Rahen",
+        "display_hi": "चार दिल चार राहें",
+        "aliases": [
+          "चार दिल चार राहें",
+          "Char Dil Char Raahen"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Char_Dil_Char_Rahen"
+      }
+    ]
+  },
+  {
+    "id": "bolly-sports-films",
+    "category": "bollywood",
+    "prompt_en": "Name a Hindi film whose story centres on a sport or a sportsperson.",
+    "prompt_hinglish": "Aisi Hindi film batao jiski kahani kisi khel ya khiladi ke baare mein ho.",
+    "prompt_hi": "ऐसी हिंदी फ़िल्म बताइए जिसकी कहानी किसी खेल या खिलाड़ी पर हो।",
+    "difficulty": 2,
+    "hint": "Move past cricket and wrestling. Think cycling, boxing, sprinting or a football team abroad.",
+    "validation_rule": "The answer must be a released Hindi-language feature film whose main plot is about playing, coaching or competing in a sport, including biopics of sportspersons.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Retro hand-painted cinema hoarding split into panels: muddy running shoes, a hockey stick, boxing gloves and a wrestling pit, with a blank title strip.",
+      "alt_en": "Painted film hoarding showing running shoes, a hockey stick, boxing gloves and a wrestling pit",
+      "alt_hi": "जूते, हॉकी स्टिक, बॉक्सिंग ग्लव्स और अखाड़े वाला फ़िल्मी पोस्टर"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_sports_films",
+      "https://en.wikipedia.org/wiki/Sports_film"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Dangal",
+        "display_hi": "दंगल",
+        "aliases": [
+          "दंगल"
+        ],
+        "seed_weight": 0.192,
+        "source": "https://en.wikipedia.org/wiki/Dangal_(2016_film)"
+      },
+      {
+        "canonical": "Chak De! India",
+        "display_hi": "चक दे इंडिया",
+        "aliases": [
+          "चक दे इंडिया",
+          "Chak De"
+        ],
+        "seed_weight": 0.1728,
+        "source": "https://en.wikipedia.org/wiki/Chak_De!_India"
+      },
+      {
+        "canonical": "M.S. Dhoni: The Untold Story",
+        "display_hi": "एम.एस. धोनी: द अनटोल्ड स्टोरी",
+        "aliases": [
+          "एम.एस. धोनी: द अनटोल्ड स्टोरी",
+          "MS Dhoni",
+          "Dhoni",
+          "MSD",
+          "धोनी"
+        ],
+        "seed_weight": 0.1248,
+        "source": "https://en.wikipedia.org/wiki/M.S._Dhoni:_The_Untold_Story"
+      },
+      {
+        "canonical": "Lagaan",
+        "display_hi": "लगान",
+        "aliases": [
+          "लगान",
+          "Lagan"
+        ],
+        "seed_weight": 0.1152,
+        "source": "https://en.wikipedia.org/wiki/Lagaan"
+      },
+      {
+        "canonical": "Bhaag Milkha Bhaag",
+        "display_hi": "भाग मिल्खा भाग",
+        "aliases": [
+          "भाग मिल्खा भाग",
+          "BMB"
+        ],
+        "seed_weight": 0.0768,
+        "source": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag"
+      },
+      {
+        "canonical": "Sultan",
+        "display_hi": "सुल्तान",
+        "aliases": [
+          "सुल्तान"
+        ],
+        "seed_weight": 0.0576,
+        "source": "https://en.wikipedia.org/wiki/Sultan_(2016_film)"
+      },
+      {
+        "canonical": "Mary Kom",
+        "display_hi": "मैरी कॉम",
+        "aliases": [
+          "मैरी कॉम"
+        ],
+        "seed_weight": 0.0384,
+        "source": "https://en.wikipedia.org/wiki/Mary_Kom_(film)"
+      },
+      {
+        "canonical": "83",
+        "display_hi": "83 (फ़िल्म)",
+        "aliases": [
+          "83 (फ़िल्म)",
+          "Eighty Three"
+        ],
+        "seed_weight": 0.0346,
+        "source": "https://en.wikipedia.org/wiki/83_(film)"
+      },
+      {
+        "canonical": "Jo Jeeta Wohi Sikandar",
+        "display_hi": "जो जीता वही सिकंदर",
+        "aliases": [
+          "जो जीता वही सिकंदर",
+          "JJWS"
+        ],
+        "seed_weight": 0.0163,
+        "source": "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar"
+      },
+      {
+        "canonical": "Iqbal",
+        "display_hi": "इक़बाल",
+        "aliases": [
+          "इक़बाल"
+        ],
+        "seed_weight": 0.0154,
+        "source": "https://en.wikipedia.org/wiki/Iqbal_(film)"
+      },
+      {
+        "canonical": "Jersey",
+        "display_hi": "जर्सी",
+        "aliases": [
+          "जर्सी"
+        ],
+        "seed_weight": 0.0134,
+        "source": "https://en.wikipedia.org/wiki/Jersey_(2022_film)"
+      },
+      {
+        "canonical": "Maidaan",
+        "display_hi": "मैदान",
+        "aliases": [
+          "मैदान",
+          "Maidan"
+        ],
+        "seed_weight": 0.0115,
+        "source": "https://en.wikipedia.org/wiki/Maidaan"
+      },
+      {
+        "canonical": "Chandu Champion",
+        "display_hi": "चंदू चैंपियन",
+        "aliases": [
+          "चंदू चैंपियन"
+        ],
+        "seed_weight": 0.0115,
+        "source": "https://en.wikipedia.org/wiki/Chandu_Champion"
+      },
+      {
+        "canonical": "Gold",
+        "display_hi": "गोल्ड",
+        "aliases": [
+          "गोल्ड"
+        ],
+        "seed_weight": 0.0106,
+        "source": "https://en.wikipedia.org/wiki/Gold_(2018_film)"
+      },
+      {
+        "canonical": "Soorma",
+        "display_hi": "सूरमा",
+        "aliases": [
+          "सूरमा",
+          "Surma"
+        ],
+        "seed_weight": 0.0086,
+        "source": "https://en.wikipedia.org/wiki/Soorma"
+      },
+      {
+        "canonical": "Paan Singh Tomar",
+        "display_hi": "पान सिंह तोमर",
+        "aliases": [
+          "पान सिंह तोमर"
+        ],
+        "seed_weight": 0.0086,
+        "source": "https://en.wikipedia.org/wiki/Paan_Singh_Tomar_(film)"
+      },
+      {
+        "canonical": "Jhund",
+        "display_hi": "झुंड",
+        "aliases": [
+          "झुंड"
+        ],
+        "seed_weight": 0.0067,
+        "source": "https://en.wikipedia.org/wiki/Jhund_(film)"
+      },
+      {
+        "canonical": "Toofaan",
+        "display_hi": "तूफ़ान",
+        "aliases": [
+          "तूफ़ान",
+          "Toofan"
+        ],
+        "seed_weight": 0.0067,
+        "source": "https://en.wikipedia.org/wiki/Toofaan"
+      },
+      {
+        "canonical": "Panga",
+        "display_hi": "पंगा",
+        "aliases": [
+          "पंगा"
+        ],
+        "seed_weight": 0.0058,
+        "source": "https://en.wikipedia.org/wiki/Panga_(film)"
+      },
+      {
+        "canonical": "Saand Ki Aankh",
+        "display_hi": "साँड की आँख",
+        "aliases": [
+          "साँड की आँख",
+          "Sand Ki Aankh"
+        ],
+        "seed_weight": 0.0058,
+        "source": "https://en.wikipedia.org/wiki/Saand_Ki_Aankh"
+      },
+      {
+        "canonical": "Saala Khadoos",
+        "display_hi": "साला खड़ूस",
+        "aliases": [
+          "साला खड़ूस"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Irudhi_Suttru"
+      },
+      {
+        "canonical": "Shabaash Mithu",
+        "display_hi": "शाबाश मिट्ठू",
+        "aliases": [
+          "शाबाश मिट्ठू",
+          "Shabash Mithu"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Shabaash_Mithu"
+      },
+      {
+        "canonical": "Dil Bole Hadippa!",
+        "display_hi": "दिल बोले हड़िप्पा",
+        "aliases": [
+          "दिल बोले हड़िप्पा"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Dil_Bole_Hadippa!"
+      },
+      {
+        "canonical": "Dhan Dhana Dhan Goal",
+        "display_hi": "धन धना धन गोल",
+        "aliases": [
+          "धन धना धन गोल",
+          "Goal",
+          "Dhana Dhan Goal"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Dhan_Dhana_Dhan_Goal"
+      },
+      {
+        "canonical": "Patiala House",
+        "display_hi": "पटियाला हाउस",
+        "aliases": [
+          "पटियाला हाउस"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/Patiala_House_(film)"
+      },
+      {
+        "canonical": "Ghoomer",
+        "display_hi": "घूमर",
+        "aliases": [
+          "घूमर",
+          "Ghoomar"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/Ghoomer"
+      },
+      {
+        "canonical": "Rashmi Rocket",
+        "display_hi": "रश्मि रॉकेट",
+        "aliases": [
+          "रश्मि रॉकेट"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/Rashmi_Rocket"
+      },
+      {
+        "canonical": "Hip Hip Hurray",
+        "display_hi": "हिप हिप हुर्रे",
+        "aliases": [
+          "हिप हिप हुर्रे"
+        ],
+        "seed_weight": 0.0014,
+        "fun_fact": "Hip Hip Hurray (1984) was Prakash Jha's first feature film as director.",
+        "source": "https://en.wikipedia.org/wiki/Hip_Hip_Hurray_(1984_film)"
+      },
+      {
+        "canonical": "Freaky Ali",
+        "display_hi": "फ्रीकी अली",
+        "aliases": [
+          "फ्रीकी अली"
+        ],
+        "seed_weight": 0.0014,
+        "source": "https://en.wikipedia.org/wiki/Freaky_Ali"
+      },
+      {
+        "canonical": "Boxer",
+        "display_hi": "बॉक्सर",
+        "aliases": [
+          "बॉक्सर"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Boxer_(1984_film)"
+      },
+      {
+        "canonical": "Lahore",
+        "display_hi": "लाहौर",
+        "aliases": [
+          "लाहौर"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Lahore_(2010_film)"
+      },
+      {
+        "canonical": "All Rounder",
+        "display_hi": "ऑल राउंडर",
+        "aliases": [
+          "ऑल राउंडर"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/All_Rounder_(film)"
+      }
+    ]
+  },
+  {
+    "id": "bolly-double-role",
+    "category": "bollywood",
+    "prompt_en": "Name a Hindi film in which one actor plays a double (or triple) role.",
+    "prompt_hinglish": "Aisi Hindi film batao jismein kisi actor ka double role ya triple role ho.",
+    "prompt_hi": "ऐसी हिंदी फ़िल्म बताइए जिसमें किसी कलाकार का डबल या ट्रिपल रोल हो।",
+    "difficulty": 2,
+    "hint": "Twins, lookalikes and father-son pairs all count. Black-and-white cinema had many.",
+    "validation_rule": "The answer must be a released Hindi-language feature film in which at least one actor plays two or more distinct characters.",
+    "round_types": [
+      "janta-ka-jawab"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dual_role",
+      "https://en.wikipedia.org/wiki/Seeta_Aur_Geeta"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Seeta Aur Geeta",
+        "display_hi": "सीता और गीता",
+        "aliases": [
+          "सीता और गीता",
+          "Sita Aur Gita"
+        ],
+        "seed_weight": 0.19,
+        "source": "https://en.wikipedia.org/wiki/Seeta_Aur_Geeta"
+      },
+      {
+        "canonical": "Judwaa",
+        "display_hi": "जुड़वा",
+        "aliases": [
+          "जुड़वा",
+          "Judwa"
+        ],
+        "seed_weight": 0.15,
+        "source": "https://en.wikipedia.org/wiki/Judwaa"
+      },
+      {
+        "canonical": "Don",
+        "display_hi": "डॉन",
+        "aliases": [
+          "डॉन",
+          "Don 1978"
+        ],
+        "seed_weight": 0.1,
+        "source": "https://en.wikipedia.org/wiki/Don_(1978_film)"
+      },
+      {
+        "canonical": "Chaalbaaz",
+        "display_hi": "चालबाज़",
+        "aliases": [
+          "चालबाज़",
+          "Chalbaaz"
+        ],
+        "seed_weight": 0.07,
+        "source": "https://en.wikipedia.org/wiki/ChaalBaaz"
+      },
+      {
+        "canonical": "Ram Aur Shyam",
+        "display_hi": "राम और श्याम",
+        "aliases": [
+          "राम और श्याम"
+        ],
+        "seed_weight": 0.07,
+        "source": "https://en.wikipedia.org/wiki/Ram_Aur_Shyam"
+      },
+      {
+        "canonical": "Jawan",
+        "display_hi": "जवान",
+        "aliases": [
+          "जवान",
+          "Jawaan"
+        ],
+        "seed_weight": 0.06,
+        "source": "https://en.wikipedia.org/wiki/Jawan_(film)"
+      },
+      {
+        "canonical": "Kaho Naa... Pyaar Hai",
+        "display_hi": "कहो ना प्यार है",
+        "aliases": [
+          "कहो ना प्यार है",
+          "Kaho Na Pyaar Hai",
+          "KNPH"
+        ],
+        "seed_weight": 0.04,
+        "source": "https://en.wikipedia.org/wiki/Kaho_Naa..._Pyaar_Hai"
+      },
+      {
+        "canonical": "Om Shanti Om",
+        "display_hi": "ओम शांति ओम",
+        "aliases": [
+          "ओम शांति ओम",
+          "OSO"
+        ],
+        "seed_weight": 0.04,
+        "source": "https://en.wikipedia.org/wiki/Om_Shanti_Om"
+      },
+      {
+        "canonical": "Dhoom 3",
+        "display_hi": "धूम 3",
+        "aliases": [
+          "धूम 3",
+          "Dhoom Three"
+        ],
+        "seed_weight": 0.034,
+        "source": "https://en.wikipedia.org/wiki/Dhoom_3"
+      },
+      {
+        "canonical": "Kishen Kanhaiya",
+        "display_hi": "किशन कन्हैया",
+        "aliases": [
+          "किशन कन्हैया",
+          "Kishan Kanhaiya"
+        ],
+        "seed_weight": 0.03,
+        "source": "https://en.wikipedia.org/wiki/Kishen_Kanhaiya"
+      },
+      {
+        "canonical": "Duplicate",
+        "display_hi": "डुप्लीकेट",
+        "aliases": [
+          "डुप्लीकेट"
+        ],
+        "seed_weight": 0.024,
+        "source": "https://en.wikipedia.org/wiki/Duplicate_(1998_film)"
+      },
+      {
+        "canonical": "Tanu Weds Manu Returns",
+        "display_hi": "तनु वेड्स मनु रिटर्न्स",
+        "aliases": [
+          "तनु वेड्स मनु रिटर्न्स",
+          "Tanu Weds Manu 2"
+        ],
+        "seed_weight": 0.02,
+        "source": "https://en.wikipedia.org/wiki/Tanu_Weds_Manu:_Returns"
+      },
+      {
+        "canonical": "Angoor",
+        "display_hi": "अंगूर",
+        "aliases": [
+          "अंगूर",
+          "Angur"
+        ],
+        "seed_weight": 0.018,
+        "source": "https://en.wikipedia.org/wiki/Angoor_(1982_film)"
+      },
+      {
+        "canonical": "Bade Miyan Chote Miyan",
+        "display_hi": "बड़े मियाँ छोटे मियाँ",
+        "aliases": [
+          "बड़े मियाँ छोटे मियाँ",
+          "BMCM"
+        ],
+        "seed_weight": 0.018,
+        "source": "https://en.wikipedia.org/wiki/Bade_Miyan_Chote_Miyan_(1998_film)"
+      },
+      {
+        "canonical": "Fan",
+        "display_hi": "फ़ैन",
+        "aliases": [
+          "फ़ैन"
+        ],
+        "seed_weight": 0.016,
+        "source": "https://en.wikipedia.org/wiki/Fan_(2016_film)"
+      },
+      {
+        "canonical": "Sooryavansham",
+        "display_hi": "सूर्यवंशम",
+        "aliases": [
+          "सूर्यवंशम"
+        ],
+        "seed_weight": 0.014,
+        "source": "https://en.wikipedia.org/wiki/Sooryavansham"
+      },
+      {
+        "canonical": "Krrish 3",
+        "display_hi": "कृष 3",
+        "aliases": [
+          "कृष 3"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Krrish_3"
+      },
+      {
+        "canonical": "Rowdy Rathore",
+        "display_hi": "राउडी राठौर",
+        "aliases": [
+          "राउडी राठौर"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Rowdy_Rathore"
+      },
+      {
+        "canonical": "Satte Pe Satta",
+        "display_hi": "सत्ते पे सत्ता",
+        "aliases": [
+          "सत्ते पे सत्ता"
+        ],
+        "seed_weight": 0.008,
+        "source": "https://en.wikipedia.org/wiki/Satte_Pe_Satta"
+      },
+      {
+        "canonical": "Hum Dono",
+        "display_hi": "हम दोनों",
+        "aliases": [
+          "हम दोनों"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/Hum_Dono_(1961_film)"
+      },
+      {
+        "canonical": "Aakhree Raasta",
+        "display_hi": "आख़िरी रास्ता",
+        "aliases": [
+          "आख़िरी रास्ता",
+          "Aakhri Raasta"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/Aakhree_Raasta"
+      },
+      {
+        "canonical": "Sharmeelee",
+        "display_hi": "शर्मीली",
+        "aliases": [
+          "शर्मीली",
+          "Sharmilee"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Sharmeelee"
+      },
+      {
+        "canonical": "Aradhana",
+        "display_hi": "आराधना",
+        "aliases": [
+          "आराधना"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)"
+      },
+      {
+        "canonical": "What's Your Raashee?",
+        "display_hi": "व्हाट्स योर राशि",
+        "aliases": [
+          "व्हाट्स योर राशि",
+          "Whats Your Rashee"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "Priyanka Chopra played twelve characters here, one for each zodiac sign.",
+        "source": "https://en.wikipedia.org/wiki/What's_Your_Raashee%3F"
+      },
+      {
+        "canonical": "Mahaan",
+        "display_hi": "महान",
+        "aliases": [
+          "महान",
+          "Mahan"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Mahaan_(1983_film)"
+      },
+      {
+        "canonical": "Haseena Maan Jayegi",
+        "display_hi": "हसीना मान जायेगी",
+        "aliases": [
+          "हसीना मान जायेगी",
+          "Haseena Maan Jaayegi"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Haseena_Maan_Jayegi"
+      },
+      {
+        "canonical": "Naya Din Nai Raat",
+        "display_hi": "नया दिन नई रात",
+        "aliases": [
+          "नया दिन नई रात"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Sanjeev Kumar played nine characters in Naya Din Nai Raat.",
+        "source": "https://en.wikipedia.org/wiki/Naya_Din_Nai_Raat"
+      },
+      {
+        "canonical": "Gora Aur Kala",
+        "display_hi": "गोरा और काला",
+        "aliases": [
+          "गोरा और काला"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Gora_Aur_Kala"
+      },
+      {
+        "canonical": "John Jani Janardhan",
+        "display_hi": "जॉन जानी जनार्दन",
+        "aliases": [
+          "जॉन जानी जनार्दन",
+          "John Jani Janardan"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/John_Jani_Janardhan_(1984_film)"
+      },
+      {
+        "canonical": "Anhonee",
+        "display_hi": "अनहोनी",
+        "aliases": [
+          "अनहोनी"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "Nargis played half-sisters in Anhonee (1952).",
+        "source": "https://en.wikipedia.org/wiki/Anhonee_(1952_film)"
+      },
+      {
+        "canonical": "Afsana",
+        "display_hi": "अफ़साना",
+        "aliases": [
+          "अफ़साना"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Afsana_(1951_film)"
+      }
+    ]
+  },
+  {
+    "id": "bolly-villains",
+    "category": "bollywood",
+    "prompt_en": "Name a villain character from a Hindi film.",
+    "prompt_hinglish": "Kisi Hindi film ke villain (character) ka naam batao.",
+    "prompt_hi": "किसी हिंदी फ़िल्म के खलनायक (किरदार) का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "The famous lines belong to a few. Remember 1990s action films and horror monsters.",
+    "validation_rule": "The answer must be the name of a fictional character who is an antagonist in a released Hindi-language film; the actor's name alone does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "bachpan-ki-yaadein",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Original villain's den in comic style: high-backed chair turned away from us, a gloved hand on the armrest, bubbling acid tank, control panel with one red lever. No recognisable character.",
+      "alt_en": "A villain's lair with a turned chair, a red lever and a bubbling tank",
+      "alt_hi": "खलनायक का अड्डा: मुड़ी हुई कुर्सी, लाल लीवर और उबलता टैंक"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabbar_Singh_(character)",
+      "https://en.wikipedia.org/wiki/Mogambo"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Gabbar Singh",
+        "display_hi": "गब्बर सिंह",
+        "aliases": [
+          "गब्बर सिंह",
+          "Gabbar",
+          "गब्बर"
+        ],
+        "seed_weight": 0.33,
+        "source": "https://en.wikipedia.org/wiki/Gabbar_Singh_(character)"
+      },
+      {
+        "canonical": "Mogambo",
+        "display_hi": "मोगैम्बो",
+        "aliases": [
+          "मोगैम्बो",
+          "मोगाम्बो"
+        ],
+        "seed_weight": 0.24,
+        "source": "https://en.wikipedia.org/wiki/Mogambo"
+      },
+      {
+        "canonical": "Shakaal",
+        "display_hi": "शाकाल",
+        "aliases": [
+          "शाकाल",
+          "Shakal"
+        ],
+        "seed_weight": 0.07,
+        "source": "https://en.wikipedia.org/wiki/Shaan_(1980_film)"
+      },
+      {
+        "canonical": "Crime Master Gogo",
+        "display_hi": "क्राइम मास्टर गोगो",
+        "aliases": [
+          "क्राइम मास्टर गोगो",
+          "Gogo",
+          "गोगो"
+        ],
+        "seed_weight": 0.05,
+        "source": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna"
+      },
+      {
+        "canonical": "Kancha Cheena",
+        "display_hi": "कांचा चीना",
+        "aliases": [
+          "कांचा चीना",
+          "Kancha"
+        ],
+        "seed_weight": 0.045,
+        "source": "https://en.wikipedia.org/wiki/Agneepath_(1990_film)"
+      },
+      {
+        "canonical": "Jaikant Shikre",
+        "display_hi": "जयकांत शिकरे",
+        "aliases": [
+          "जयकांत शिकरे",
+          "Jaykant Shikre"
+        ],
+        "seed_weight": 0.022,
+        "source": "https://en.wikipedia.org/wiki/Singham_(2011_film)"
+      },
+      {
+        "canonical": "Dr. Dang",
+        "display_hi": "डॉक्टर डैंग",
+        "aliases": [
+          "डॉक्टर डैंग",
+          "Doctor Dang",
+          "Michael Dang"
+        ],
+        "seed_weight": 0.02,
+        "source": "https://en.wikipedia.org/wiki/Karma_(1986_film)"
+      },
+      {
+        "canonical": "Langda Tyagi",
+        "display_hi": "लंगड़ा त्यागी",
+        "aliases": [
+          "लंगड़ा त्यागी",
+          "Ishwar Tyagi"
+        ],
+        "seed_weight": 0.016,
+        "source": "https://en.wikipedia.org/wiki/Omkara_(2006_film)"
+      },
+      {
+        "canonical": "Teja",
+        "display_hi": "तेजा",
+        "aliases": [
+          "तेजा",
+          "Shyam Gopal Bajaj"
+        ],
+        "seed_weight": 0.016,
+        "source": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna"
+      },
+      {
+        "canonical": "Ramadhir Singh",
+        "display_hi": "रामाधीर सिंह",
+        "aliases": [
+          "रामाधीर सिंह",
+          "Ramadheer Singh"
+        ],
+        "seed_weight": 0.016,
+        "source": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur"
+      },
+      {
+        "canonical": "Jagira",
+        "display_hi": "जगीरा",
+        "aliases": [
+          "जगीरा",
+          "Jageera"
+        ],
+        "seed_weight": 0.011,
+        "source": "https://en.wikipedia.org/wiki/China_Gate_(1998_film)"
+      },
+      {
+        "canonical": "Lotiya Pathan",
+        "display_hi": "लोटिया पठान",
+        "aliases": [
+          "लोटिया पठान",
+          "Lotia Pathan"
+        ],
+        "seed_weight": 0.01,
+        "source": "https://en.wikipedia.org/wiki/Tezaab"
+      },
+      {
+        "canonical": "Kesariya Vilayati",
+        "display_hi": "केसरिया विलायती",
+        "aliases": [
+          "केसरिया विलायती",
+          "Badman"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Ram_Lakhan"
+      },
+      {
+        "canonical": "Sukhilala",
+        "display_hi": "सुखीलाला",
+        "aliases": [
+          "सुखीलाला",
+          "Lala"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Mother_India"
+      },
+      {
+        "canonical": "Ra.One",
+        "display_hi": "रा.वन",
+        "aliases": [
+          "रा.वन"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Ra.One"
+      },
+      {
+        "canonical": "Kaatya",
+        "display_hi": "कात्या",
+        "aliases": [
+          "कात्या",
+          "Katiya",
+          "Katya"
+        ],
+        "seed_weight": 0.008,
+        "source": "https://en.wikipedia.org/wiki/Ghatak:_Lethal"
+      },
+      {
+        "canonical": "Balwant Rai",
+        "display_hi": "बलवंत राय",
+        "aliases": [
+          "बलवंत राय"
+        ],
+        "seed_weight": 0.008,
+        "source": "https://en.wikipedia.org/wiki/Ghayal_(1990_film)"
+      },
+      {
+        "canonical": "Durjan Singh",
+        "display_hi": "दुर्जन सिंह",
+        "aliases": [
+          "दुर्जन सिंह",
+          "Thakur Durjan Singh"
+        ],
+        "seed_weight": 0.008,
+        "source": "https://en.wikipedia.org/wiki/Karan_Arjun"
+      },
+      {
+        "canonical": "Lajja Shankar Pandey",
+        "display_hi": "लज्जा शंकर पांडे",
+        "aliases": [
+          "लज्जा शंकर पांडे",
+          "Lajja Shankar"
+        ],
+        "seed_weight": 0.007,
+        "source": "https://en.wikipedia.org/wiki/Sangharsh_(1999_film)"
+      },
+      {
+        "canonical": "Maharani",
+        "display_hi": "महारानी",
+        "aliases": [
+          "महारानी"
+        ],
+        "seed_weight": 0.006,
+        "fun_fact": "Sadashiv Amrapurkar won a Filmfare villain award for playing Maharani in Sadak.",
+        "source": "https://en.wikipedia.org/wiki/Sadak"
+      },
+      {
+        "canonical": "Rauf Lala",
+        "display_hi": "रऊफ़ लाला",
+        "aliases": [
+          "रऊफ़ लाला",
+          "Rauf"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Agneepath_(2012_film)"
+      },
+      {
+        "canonical": "Kaal",
+        "display_hi": "काल",
+        "aliases": [
+          "काल"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Krrish_3"
+      },
+      {
+        "canonical": "Gokul Pandit",
+        "display_hi": "गोकुल पंडित",
+        "aliases": [
+          "गोकुल पंडित"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Dushman_(1998_film)"
+      },
+      {
+        "canonical": "Raka",
+        "display_hi": "राका",
+        "aliases": [
+          "राका",
+          "Raaka"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Jis_Desh_Men_Ganga_Behti_Hai"
+      },
+      {
+        "canonical": "Vardhaan",
+        "display_hi": "वर्धान",
+        "aliases": [
+          "वर्धान",
+          "Vardhan"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Don_(2006_Hindi_film)"
+      },
+      {
+        "canonical": "Saamri",
+        "display_hi": "सामरी",
+        "aliases": [
+          "सामरी",
+          "Samri"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Purana_Mandir"
+      },
+      {
+        "canonical": "Lion",
+        "display_hi": "लॉयन",
+        "aliases": [
+          "लॉयन",
+          "Loin"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Kalicharan"
+      },
+      {
+        "canonical": "Jabbar Singh",
+        "display_hi": "जब्बर सिंह",
+        "aliases": [
+          "जब्बर सिंह"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Mera_Gaon_Mera_Desh"
+      },
+      {
+        "canonical": "Dr. Siddhant Arya",
+        "display_hi": "डॉ. सिद्धांत आर्य",
+        "aliases": [
+          "डॉ. सिद्धांत आर्य",
+          "Dr Arya",
+          "Siddhant Arya"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Krrish"
+      },
+      {
+        "canonical": "Bhujang",
+        "display_hi": "भुजंग",
+        "aliases": [
+          "भुजंग",
+          "Bhairav Singh"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Tridev"
+      }
+    ]
+  },
+  {
+    "id": "bolly-place-in-title",
+    "category": "bollywood",
+    "prompt_en": "Name a Hindi film with the name of a real city, state or country in its title.",
+    "prompt_hinglish": "Aisi Hindi film batao jiske naam mein kisi asli sheher, state ya desh ka naam ho.",
+    "prompt_hi": "ऐसी हिंदी फ़िल्म बताइए जिसके नाम में किसी असली शहर, राज्य या देश का नाम हो।",
+    "difficulty": 2,
+    "hint": "1960s heroes loved foreign holidays. Small-town comedies of the 2010s also help.",
+    "validation_rule": "The answer must be a released Hindi-language feature film whose title contains the name of a real city, town, region, state or country.",
+    "round_types": [
+      "jaldi-bol",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Vintage railway departure board in split-flap style with every destination left blank, a coolie's trolley and a film clapperboard below.",
+      "alt_en": "Old railway departure board with blank destinations and a clapperboard",
+      "alt_hi": "ख़ाली गंतव्यों वाला पुराना रेलवे बोर्ड और फ़िल्मी क्लैपबोर्ड"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lists_of_Hindi_films"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Chennai Express",
+        "display_hi": "चेन्नई एक्सप्रेस",
+        "aliases": [
+          "चेन्नई एक्सप्रेस"
+        ],
+        "seed_weight": 0.2066,
+        "source": "https://en.wikipedia.org/wiki/Chennai_Express"
+      },
+      {
+        "canonical": "Gangs of Wasseypur",
+        "display_hi": "गैंग्स ऑफ़ वासेपुर",
+        "aliases": [
+          "गैंग्स ऑफ़ वासेपुर",
+          "GOW",
+          "Gangs of Wasepur"
+        ],
+        "seed_weight": 0.0885,
+        "source": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur"
+      },
+      {
+        "canonical": "Chak De! India",
+        "display_hi": "चक दे इंडिया",
+        "aliases": [
+          "चक दे इंडिया",
+          "Chak De"
+        ],
+        "seed_weight": 0.0787,
+        "source": "https://en.wikipedia.org/wiki/Chak_De!_India"
+      },
+      {
+        "canonical": "Mother India",
+        "display_hi": "मदर इंडिया",
+        "aliases": [
+          "मदर इंडिया"
+        ],
+        "seed_weight": 0.0689,
+        "source": "https://en.wikipedia.org/wiki/Mother_India"
+      },
+      {
+        "canonical": "Mr. India",
+        "display_hi": "मिस्टर इंडिया",
+        "aliases": [
+          "मिस्टर इंडिया",
+          "Mister India"
+        ],
+        "seed_weight": 0.0689,
+        "source": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)"
+      },
+      {
+        "canonical": "Bareilly Ki Barfi",
+        "display_hi": "बरेली की बर्फी",
+        "aliases": [
+          "बरेली की बर्फी",
+          "Bareli Ki Barfi"
+        ],
+        "seed_weight": 0.059,
+        "source": "https://en.wikipedia.org/wiki/Bareilly_Ki_Barfi"
+      },
+      {
+        "canonical": "Bombay to Goa",
+        "display_hi": "बॉम्बे टू गोवा",
+        "aliases": [
+          "बॉम्बे टू गोवा"
+        ],
+        "seed_weight": 0.0492,
+        "source": "https://en.wikipedia.org/wiki/Bombay_to_Goa"
+      },
+      {
+        "canonical": "Delhi-6",
+        "display_hi": "दिल्ली-6",
+        "aliases": [
+          "दिल्ली-6",
+          "Dilli 6"
+        ],
+        "seed_weight": 0.0492,
+        "source": "https://en.wikipedia.org/wiki/Delhi-6"
+      },
+      {
+        "canonical": "Delhi Belly",
+        "display_hi": "देल्ही बेली",
+        "aliases": [
+          "देल्ही बेली"
+        ],
+        "seed_weight": 0.0394,
+        "source": "https://en.wikipedia.org/wiki/Delhi_Belly_(film)"
+      },
+      {
+        "canonical": "Chandni Chowk to China",
+        "display_hi": "चाँदनी चौक टू चाइना",
+        "aliases": [
+          "चाँदनी चौक टू चाइना",
+          "CC2C"
+        ],
+        "seed_weight": 0.0295,
+        "source": "https://en.wikipedia.org/wiki/Chandni_Chowk_to_China"
+      },
+      {
+        "canonical": "Namastey London",
+        "display_hi": "नमस्ते लंदन",
+        "aliases": [
+          "नमस्ते लंदन",
+          "Namaste London"
+        ],
+        "seed_weight": 0.0256,
+        "source": "https://en.wikipedia.org/wiki/Namastey_London"
+      },
+      {
+        "canonical": "Kashmir Ki Kali",
+        "display_hi": "कश्मीर की कली",
+        "aliases": [
+          "कश्मीर की कली"
+        ],
+        "seed_weight": 0.0236,
+        "source": "https://en.wikipedia.org/wiki/Kashmir_Ki_Kali"
+      },
+      {
+        "canonical": "Once Upon a Time in Mumbaai",
+        "display_hi": "वन्स अपॉन ए टाइम इन मुंबई",
+        "aliases": [
+          "वन्स अपॉन ए टाइम इन मुंबई",
+          "OUATIM",
+          "Once Upon a Time in Mumbai"
+        ],
+        "seed_weight": 0.0216,
+        "source": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Mumbaai"
+      },
+      {
+        "canonical": "Love in Tokyo",
+        "display_hi": "लव इन टोक्यो",
+        "aliases": [
+          "लव इन टोक्यो"
+        ],
+        "seed_weight": 0.0197,
+        "source": "https://en.wikipedia.org/wiki/Love_in_Tokyo"
+      },
+      {
+        "canonical": "An Evening in Paris",
+        "display_hi": "एन ईवनिंग इन पेरिस",
+        "aliases": [
+          "एन ईवनिंग इन पेरिस",
+          "Evening in Paris"
+        ],
+        "seed_weight": 0.0177,
+        "source": "https://en.wikipedia.org/wiki/An_Evening_in_Paris"
+      },
+      {
+        "canonical": "Gangubai Kathiawadi",
+        "display_hi": "गंगूबाई काठियावाड़ी",
+        "aliases": [
+          "गंगूबाई काठियावाड़ी",
+          "Gangubai"
+        ],
+        "seed_weight": 0.0138,
+        "source": "https://en.wikipedia.org/wiki/Gangubai_Kathiawadi"
+      },
+      {
+        "canonical": "Mission Kashmir",
+        "display_hi": "मिशन कश्मीर",
+        "aliases": [
+          "मिशन कश्मीर"
+        ],
+        "seed_weight": 0.0128,
+        "source": "https://en.wikipedia.org/wiki/Mission_Kashmir"
+      },
+      {
+        "canonical": "Shootout at Lokhandwala",
+        "display_hi": "शूटआउट एट लोखंडवाला",
+        "aliases": [
+          "शूटआउट एट लोखंडवाला"
+        ],
+        "seed_weight": 0.0118,
+        "source": "https://en.wikipedia.org/wiki/Shootout_at_Lokhandwala"
+      },
+      {
+        "canonical": "Go Goa Gone",
+        "display_hi": "गो गोवा गॉन",
+        "aliases": [
+          "गो गोवा गॉन"
+        ],
+        "seed_weight": 0.0118,
+        "source": "https://en.wikipedia.org/wiki/Go_Goa_Gone"
+      },
+      {
+        "canonical": "Bombay Velvet",
+        "display_hi": "बॉम्बे वेल्वेट",
+        "aliases": [
+          "बॉम्बे वेल्वेट"
+        ],
+        "seed_weight": 0.0108,
+        "source": "https://en.wikipedia.org/wiki/Bombay_Velvet"
+      },
+      {
+        "canonical": "Salaam Bombay!",
+        "display_hi": "सलाम बॉम्बे",
+        "aliases": [
+          "सलाम बॉम्बे"
+        ],
+        "seed_weight": 0.0108,
+        "source": "https://en.wikipedia.org/wiki/Salaam_Bombay!"
+      },
+      {
+        "canonical": "Madras Cafe",
+        "display_hi": "मद्रास कैफ़े",
+        "aliases": [
+          "मद्रास कैफ़े"
+        ],
+        "seed_weight": 0.0098,
+        "source": "https://en.wikipedia.org/wiki/Madras_Cafe"
+      },
+      {
+        "canonical": "Howrah Bridge",
+        "display_hi": "हावड़ा ब्रिज",
+        "aliases": [
+          "हावड़ा ब्रिज"
+        ],
+        "seed_weight": 0.0079,
+        "source": "https://en.wikipedia.org/wiki/Howrah_Bridge_(film)"
+      },
+      {
+        "canonical": "Mumbai Meri Jaan",
+        "display_hi": "मुंबई मेरी जान",
+        "aliases": [
+          "मुंबई मेरी जान"
+        ],
+        "seed_weight": 0.0079,
+        "source": "https://en.wikipedia.org/wiki/Mumbai_Meri_Jaan"
+      },
+      {
+        "canonical": "London Dreams",
+        "display_hi": "लंदन ड्रीम्स",
+        "aliases": [
+          "लंदन ड्रीम्स"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/London_Dreams"
+      },
+      {
+        "canonical": "Kabul Express",
+        "display_hi": "काबुल एक्सप्रेस",
+        "aliases": [
+          "काबुल एक्सप्रेस"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Kabul_Express"
+      },
+      {
+        "canonical": "Shanghai",
+        "display_hi": "शंघाई",
+        "aliases": [
+          "शंघाई"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Shanghai_(2012_film)"
+      },
+      {
+        "canonical": "Jhansi Ki Rani",
+        "display_hi": "झाँसी की रानी",
+        "aliases": [
+          "झाँसी की रानी"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "Sohrab Modi's Jhansi Ki Rani was among India's first Technicolor films.",
+        "source": "https://en.wikipedia.org/wiki/The_Tiger_and_the_Flame"
+      },
+      {
+        "canonical": "Lahore",
+        "display_hi": "लाहौर",
+        "aliases": [
+          "लाहौर"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Lahore_(2010_film)"
+      },
+      {
+        "canonical": "Bhopal Express",
+        "display_hi": "भोपाल एक्सप्रेस",
+        "aliases": [
+          "भोपाल एक्सप्रेस"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Bhopal_Express_(film)"
+      },
+      {
+        "canonical": "New Delhi",
+        "display_hi": "नई दिल्ली",
+        "aliases": [
+          "नई दिल्ली"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/New_Delhi_(1956_film)"
+      },
+      {
+        "canonical": "Singapore",
+        "display_hi": "सिंगापुर",
+        "aliases": [
+          "सिंगापुर"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Singapore_(1960_film)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3007 @@
+[
+  {
+    "id": "geo-state-ut-capitals",
+    "category": "geography",
+    "prompt_en": "Name the capital of any Indian state or union territory.",
+    "prompt_hinglish": "India ke kisi bhi state ya union territory ki capital batao.",
+    "prompt_hi": "भारत के किसी भी राज्य या केंद्र शासित प्रदेश की राजधानी बताइए।",
+    "difficulty": 1,
+    "hint": "Metros are everyone's first thought. Look to the North-East hills and the islands.",
+    "validation_rule": "The answer must be a city or town that is currently an official capital, including a summer, winter or legislative capital, of a state or union territory of India.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Mumbai",
+        "display_hi": "मुंबई",
+        "aliases": [
+          "मुंबई",
+          "Bombay",
+          "मुम्बई",
+          "Bambai"
+        ],
+        "seed_weight": 0.1578,
+        "fun_fact": "Mumbai was officially called Bombay until 1995."
+      },
+      {
+        "canonical": "New Delhi",
+        "display_hi": "नई दिल्ली",
+        "aliases": [
+          "नई दिल्ली",
+          "Delhi",
+          "दिल्ली",
+          "Dilli",
+          "Nai Dilli"
+        ],
+        "seed_weight": 0.1392
+      },
+      {
+        "canonical": "Jaipur",
+        "display_hi": "जयपुर",
+        "aliases": [
+          "जयपुर",
+          "Pink City"
+        ],
+        "seed_weight": 0.0835
+      },
+      {
+        "canonical": "Lucknow",
+        "display_hi": "लखनऊ",
+        "aliases": [
+          "लखनऊ",
+          "Lakhnau"
+        ],
+        "seed_weight": 0.0743
+      },
+      {
+        "canonical": "Bengaluru",
+        "display_hi": "बेंगलुरु",
+        "aliases": [
+          "बेंगलुरु",
+          "Bangalore",
+          "Bengalooru",
+          "बैंगलोर",
+          "बंगलौर",
+          "Blr"
+        ],
+        "seed_weight": 0.0743
+      },
+      {
+        "canonical": "Kolkata",
+        "display_hi": "कोलकाता",
+        "aliases": [
+          "कोलकाता",
+          "Calcutta",
+          "Kalkatta",
+          "कलकत्ता"
+        ],
+        "seed_weight": 0.0557
+      },
+      {
+        "canonical": "Chennai",
+        "display_hi": "चेन्नई",
+        "aliases": [
+          "चेन्नई",
+          "Madras",
+          "मद्रास"
+        ],
+        "seed_weight": 0.0557
+      },
+      {
+        "canonical": "Hyderabad",
+        "display_hi": "हैदराबाद",
+        "aliases": [
+          "हैदराबाद",
+          "Hydrabad",
+          "Hyd"
+        ],
+        "seed_weight": 0.0371
+      },
+      {
+        "canonical": "Patna",
+        "display_hi": "पटना",
+        "aliases": [
+          "पटना",
+          "Pataliputra"
+        ],
+        "seed_weight": 0.0325
+      },
+      {
+        "canonical": "Bhopal",
+        "display_hi": "भोपाल",
+        "aliases": [
+          "भोपाल"
+        ],
+        "seed_weight": 0.0297
+      },
+      {
+        "canonical": "Chandigarh",
+        "display_hi": "चंडीगढ़",
+        "aliases": [
+          "चंडीगढ़",
+          "Chandigadh",
+          "चण्डीगढ़"
+        ],
+        "seed_weight": 0.0278
+      },
+      {
+        "canonical": "Gandhinagar",
+        "display_hi": "गांधीनगर",
+        "aliases": [
+          "गांधीनगर",
+          "गाँधीनगर"
+        ],
+        "seed_weight": 0.0232
+      },
+      {
+        "canonical": "Dehradun",
+        "display_hi": "देहरादून",
+        "aliases": [
+          "देहरादून",
+          "Doon"
+        ],
+        "seed_weight": 0.0167
+      },
+      {
+        "canonical": "Shimla",
+        "display_hi": "शिमला",
+        "aliases": [
+          "शिमला",
+          "Simla"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Ranchi",
+        "display_hi": "रांची",
+        "aliases": [
+          "रांची",
+          "राँची"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Bhubaneswar",
+        "display_hi": "भुवनेश्वर",
+        "aliases": [
+          "भुवनेश्वर",
+          "Bhubaneshwar",
+          "Bhuvaneshwar"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Srinagar",
+        "display_hi": "श्रीनगर",
+        "aliases": [
+          "श्रीनगर",
+          "Shrinagar"
+        ],
+        "seed_weight": 0.0121
+      },
+      {
+        "canonical": "Raipur",
+        "display_hi": "रायपुर",
+        "aliases": [
+          "रायपुर",
+          "Naya Raipur",
+          "Nava Raipur",
+          "Atal Nagar"
+        ],
+        "seed_weight": 0.0111
+      },
+      {
+        "canonical": "Guwahati (Dispur)",
+        "display_hi": "दिसपुर",
+        "aliases": [
+          "दिसपुर",
+          "Dispur",
+          "Guwahati",
+          "Gauhati",
+          "गुवाहाटी"
+        ],
+        "seed_weight": 0.0102,
+        "fun_fact": "Dispur, the seat of Assam's government, is a locality within Guwahati."
+      },
+      {
+        "canonical": "Thiruvananthapuram",
+        "display_hi": "तिरुवनंतपुरम",
+        "aliases": [
+          "तिरुवनंतपुरम",
+          "Trivandrum",
+          "Tiruvananthapuram",
+          "त्रिवेंद्रम"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Panaji",
+        "display_hi": "पणजी",
+        "aliases": [
+          "पणजी",
+          "Panjim",
+          "पंजिम"
+        ],
+        "seed_weight": 0.0084
+      },
+      {
+        "canonical": "Nagpur",
+        "display_hi": "नागपुर",
+        "aliases": [
+          "नागपुर",
+          "Nagpoor"
+        ],
+        "seed_weight": 0.0074,
+        "fun_fact": "Nagpur is Maharashtra's winter capital."
+      },
+      {
+        "canonical": "Jammu",
+        "display_hi": "जम्मू",
+        "aliases": [
+          "जम्मू"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Gangtok",
+        "display_hi": "गंगटोक",
+        "aliases": [
+          "गंगटोक",
+          "Gantok"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Shillong",
+        "display_hi": "शिलांग",
+        "aliases": [
+          "शिलांग",
+          "शिलॉन्ग",
+          "शिलॉंग"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Puducherry",
+        "display_hi": "पुडुचेरी",
+        "aliases": [
+          "पुडुचेरी",
+          "Pondicherry",
+          "Pondy",
+          "पांडिचेरी",
+          "पॉन्डिचेरी"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Leh",
+        "display_hi": "लेह",
+        "aliases": [
+          "लेह"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Amaravati",
+        "display_hi": "अमरावती",
+        "aliases": [
+          "अमरावती",
+          "Amaravathi"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Sri Vijaya Puram",
+        "display_hi": "श्री विजय पुरम",
+        "aliases": [
+          "श्री विजय पुरम",
+          "Port Blair",
+          "Shri Vijaya Puram",
+          "पोर्ट ब्लेयर",
+          "Vijayapuram"
+        ],
+        "seed_weight": 0.0046,
+        "fun_fact": "Port Blair was renamed Sri Vijaya Puram in 2024."
+      },
+      {
+        "canonical": "Imphal",
+        "display_hi": "इंफाल",
+        "aliases": [
+          "इंफाल",
+          "इम्फाल"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Kohima",
+        "display_hi": "कोहिमा",
+        "aliases": [
+          "कोहिमा"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Agartala",
+        "display_hi": "अगरतला",
+        "aliases": [
+          "अगरतला"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Itanagar",
+        "display_hi": "ईटानगर",
+        "aliases": [
+          "ईटानगर",
+          "इटानगर"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Aizawl",
+        "display_hi": "आइजोल",
+        "aliases": [
+          "आइजोल",
+          "Aizol",
+          "Aijal"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Dharamshala",
+        "display_hi": "धर्मशाला",
+        "aliases": [
+          "धर्मशाला",
+          "Dharamsala",
+          "Dharmshala",
+          "Dharmasala"
+        ],
+        "seed_weight": 0.0023,
+        "fun_fact": "Dharamshala is Himachal Pradesh's winter capital."
+      },
+      {
+        "canonical": "Kargil",
+        "display_hi": "कारगिल",
+        "aliases": [
+          "कारगिल"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Daman",
+        "display_hi": "दमन",
+        "aliases": [
+          "दमन"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Bhararisain (Gairsain)",
+        "display_hi": "भराड़ीसैंण",
+        "aliases": [
+          "भराड़ीसैंण",
+          "Gairsain",
+          "Bhararisain",
+          "गैरसैंण"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Kavaratti",
+        "display_hi": "कवरत्ती",
+        "aliases": [
+          "कवरत्ती",
+          "Kavarathi",
+          "Kavaratti Island",
+          "कावारत्ती"
+        ],
+        "seed_weight": 0.0011
+      }
+    ]
+  },
+  {
+    "id": "geo-border-states",
+    "category": "geography",
+    "prompt_en": "Name an Indian state or union territory that shares a land border with another country.",
+    "prompt_hinglish": "Aisa Indian state ya union territory batao jiska land border kisi doosre desh se lagta ho.",
+    "prompt_hi": "ऐसा भारतीय राज्य या केंद्र शासित प्रदेश बताइए जिसकी ज़मीनी सीमा किसी दूसरे देश से लगती हो।",
+    "difficulty": 2,
+    "hint": "Everyone thinks of the north-west. Trace the borders with Nepal, Bhutan and Myanmar instead.",
+    "validation_rule": "The answer must be a current Indian state or union territory whose territory, as claimed by India, has a land boundary with another country.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Hand-drawn outline map of India in thick ink on cream paper. Only the land borders glow lime green, with small barbed-wire doodles and a question-mark sticker; no state names shown.",
+      "alt_en": "Outline map of India with its land borders highlighted",
+      "alt_hi": "भारत का रेखा-मानचित्र, जिसमें ज़मीनी सीमाएँ चमक रही हैं"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borders_of_India",
+      "https://www.mha.gov.in/en/divisionofmha/border-management-i-division"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Punjab",
+        "display_hi": "पंजाब",
+        "aliases": [
+          "पंजाब",
+          "Panjab"
+        ],
+        "seed_weight": 0.1799,
+        "fun_fact": "The daily flag-lowering ceremony at Attari draws crowds to Punjab's border."
+      },
+      {
+        "canonical": "Rajasthan",
+        "display_hi": "राजस्थान",
+        "aliases": [
+          "राजस्थान"
+        ],
+        "seed_weight": 0.1399
+      },
+      {
+        "canonical": "Jammu and Kashmir",
+        "display_hi": "जम्मू और कश्मीर",
+        "aliases": [
+          "जम्मू और कश्मीर",
+          "J&K",
+          "JK",
+          "Kashmir",
+          "Jammu",
+          "Jammu Kashmir",
+          "कश्मीर",
+          "जम्मू कश्मीर"
+        ],
+        "seed_weight": 0.1299
+      },
+      {
+        "canonical": "Gujarat",
+        "display_hi": "गुजरात",
+        "aliases": [
+          "गुजरात",
+          "Gujrat"
+        ],
+        "seed_weight": 0.1099
+      },
+      {
+        "canonical": "West Bengal",
+        "display_hi": "पश्चिम बंगाल",
+        "aliases": [
+          "पश्चिम बंगाल",
+          "Bengal",
+          "WB",
+          "Paschim Banga",
+          "Paschim Bengal",
+          "बंगाल"
+        ],
+        "seed_weight": 0.0899
+      },
+      {
+        "canonical": "Arunachal Pradesh",
+        "display_hi": "अरुणाचल प्रदेश",
+        "aliases": [
+          "अरुणाचल प्रदेश",
+          "Arunachal",
+          "अरुणाचल"
+        ],
+        "seed_weight": 0.0699
+      },
+      {
+        "canonical": "Assam",
+        "display_hi": "असम",
+        "aliases": [
+          "असम",
+          "Asom",
+          "आसाम"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Ladakh",
+        "display_hi": "लद्दाख",
+        "aliases": [
+          "लद्दाख",
+          "Laddakh"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Bihar",
+        "display_hi": "बिहार",
+        "aliases": [
+          "बिहार"
+        ],
+        "seed_weight": 0.032
+      },
+      {
+        "canonical": "Sikkim",
+        "display_hi": "सिक्किम",
+        "aliases": [
+          "सिक्किम"
+        ],
+        "seed_weight": 0.03
+      },
+      {
+        "canonical": "Uttarakhand",
+        "display_hi": "उत्तराखंड",
+        "aliases": [
+          "उत्तराखंड",
+          "Uttaranchal",
+          "उत्तराखण्ड",
+          "UK"
+        ],
+        "seed_weight": 0.022
+      },
+      {
+        "canonical": "Uttar Pradesh",
+        "display_hi": "उत्तर प्रदेश",
+        "aliases": [
+          "उत्तर प्रदेश",
+          "UP",
+          "यूपी"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Tripura",
+        "display_hi": "त्रिपुरा",
+        "aliases": [
+          "त्रिपुरा"
+        ],
+        "seed_weight": 0.014
+      },
+      {
+        "canonical": "Manipur",
+        "display_hi": "मणिपुर",
+        "aliases": [
+          "मणिपुर"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Nagaland",
+        "display_hi": "नागालैंड",
+        "aliases": [
+          "नागालैंड",
+          "नागालैण्ड"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Meghalaya",
+        "display_hi": "मेघालय",
+        "aliases": [
+          "मेघालय"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Mizoram",
+        "display_hi": "मिजोरम",
+        "aliases": [
+          "मिजोरम"
+        ],
+        "seed_weight": 0.006,
+        "fun_fact": "Mizoram borders both Bangladesh and Myanmar."
+      },
+      {
+        "canonical": "Himachal Pradesh",
+        "display_hi": "हिमाचल प्रदेश",
+        "aliases": [
+          "हिमाचल प्रदेश",
+          "Himachal",
+          "HP",
+          "हिमाचल"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "Himachal's eastern edge touches Tibet at passes such as Shipki La."
+      }
+    ]
+  },
+  {
+    "id": "geo-rivers",
+    "category": "geography",
+    "prompt_en": "Name a river that flows through India.",
+    "prompt_hinglish": "India mein behne wali kisi nadi ka naam batao.",
+    "prompt_hi": "भारत में बहने वाली किसी नदी का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Skip the holy big names. Think of tributaries, or short rivers that run west to the Arabian Sea.",
+    "validation_rule": "The answer must be a named river or tributary, at least part of which flows within India.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_rivers_of_India",
+      "https://en.wikipedia.org/wiki/List_of_major_rivers_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Ganga",
+        "display_hi": "गंगा",
+        "aliases": [
+          "गंगा",
+          "Ganges",
+          "Ganga Nadi",
+          "Ganga ji"
+        ],
+        "seed_weight": 0.2488
+      },
+      {
+        "canonical": "Yamuna",
+        "display_hi": "यमुना",
+        "aliases": [
+          "यमुना",
+          "Jamuna",
+          "Jamna",
+          "जमुना"
+        ],
+        "seed_weight": 0.1436
+      },
+      {
+        "canonical": "Narmada",
+        "display_hi": "नर्मदा",
+        "aliases": [
+          "नर्मदा",
+          "Rewa",
+          "रेवा"
+        ],
+        "seed_weight": 0.0861
+      },
+      {
+        "canonical": "Godavari",
+        "display_hi": "गोदावरी",
+        "aliases": [
+          "गोदावरी",
+          "Dakshin Ganga"
+        ],
+        "seed_weight": 0.0766
+      },
+      {
+        "canonical": "Brahmaputra",
+        "display_hi": "ब्रह्मपुत्र",
+        "aliases": [
+          "ब्रह्मपुत्र",
+          "Bramhaputra",
+          "Brahmputra",
+          "Siang",
+          "ब्रह्मपुत्रा"
+        ],
+        "seed_weight": 0.067
+      },
+      {
+        "canonical": "Kaveri",
+        "display_hi": "कावेरी",
+        "aliases": [
+          "कावेरी",
+          "Cauvery"
+        ],
+        "seed_weight": 0.0479
+      },
+      {
+        "canonical": "Krishna",
+        "display_hi": "कृष्णा",
+        "aliases": [
+          "कृष्णा",
+          "Krishna River"
+        ],
+        "seed_weight": 0.0479
+      },
+      {
+        "canonical": "Sutlej",
+        "display_hi": "सतलुज",
+        "aliases": [
+          "सतलुज",
+          "Satluj",
+          "Satlej",
+          "सतलज"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Tapi",
+        "display_hi": "तापी",
+        "aliases": [
+          "तापी",
+          "Tapti",
+          "ताप्ती"
+        ],
+        "seed_weight": 0.0211
+      },
+      {
+        "canonical": "Indus",
+        "display_hi": "सिंधु",
+        "aliases": [
+          "सिंधु",
+          "Sindhu",
+          "Sindh",
+          "सिंध"
+        ],
+        "seed_weight": 0.0211
+      },
+      {
+        "canonical": "Saraswati",
+        "display_hi": "सरस्वती",
+        "aliases": [
+          "सरस्वती",
+          "Sarasvati"
+        ],
+        "seed_weight": 0.0191,
+        "fun_fact": "A small seasonal river in Haryana today carries the Saraswati name.",
+        "source": "https://en.wikipedia.org/wiki/Sarsuti"
+      },
+      {
+        "canonical": "Beas",
+        "display_hi": "ब्यास",
+        "aliases": [
+          "ब्यास",
+          "Vyas",
+          "Byas"
+        ],
+        "seed_weight": 0.0191
+      },
+      {
+        "canonical": "Mahanadi",
+        "display_hi": "महानदी",
+        "aliases": [
+          "महानदी"
+        ],
+        "seed_weight": 0.0191
+      },
+      {
+        "canonical": "Chambal",
+        "display_hi": "चंबल",
+        "aliases": [
+          "चंबल",
+          "चम्बल"
+        ],
+        "seed_weight": 0.0153
+      },
+      {
+        "canonical": "Ravi",
+        "display_hi": "रावी",
+        "aliases": [
+          "रावी",
+          "Raavi"
+        ],
+        "seed_weight": 0.0134
+      },
+      {
+        "canonical": "Jhelum",
+        "display_hi": "झेलम",
+        "aliases": [
+          "झेलम",
+          "Vitasta",
+          "जेहलम"
+        ],
+        "seed_weight": 0.0115
+      },
+      {
+        "canonical": "Chenab",
+        "display_hi": "चिनाब",
+        "aliases": [
+          "चिनाब",
+          "Chinab",
+          "Chandrabhaga",
+          "चेनाब"
+        ],
+        "seed_weight": 0.0105
+      },
+      {
+        "canonical": "Gomti",
+        "display_hi": "गोमती",
+        "aliases": [
+          "गोमती",
+          "Gomati"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Sabarmati",
+        "display_hi": "साबरमती",
+        "aliases": [
+          "साबरमती"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Kosi",
+        "display_hi": "कोसी",
+        "aliases": [
+          "कोसी",
+          "Koshi"
+        ],
+        "seed_weight": 0.0086
+      },
+      {
+        "canonical": "Sone",
+        "display_hi": "सोन",
+        "aliases": [
+          "सोन",
+          "Son"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Tungabhadra",
+        "display_hi": "तुंगभद्रा",
+        "aliases": [
+          "तुंगभद्रा"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Betwa",
+        "display_hi": "बेतवा",
+        "aliases": [
+          "बेतवा"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Teesta",
+        "display_hi": "तीस्ता",
+        "aliases": [
+          "तीस्ता",
+          "Tista"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Damodar",
+        "display_hi": "दामोदर",
+        "aliases": [
+          "दामोदर"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Hooghly",
+        "display_hi": "हुगली",
+        "aliases": [
+          "हुगली",
+          "Hugli"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Periyar",
+        "display_hi": "पेरियार",
+        "aliases": [
+          "पेरियार"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Mandovi",
+        "display_hi": "मांडवी",
+        "aliases": [
+          "मांडवी",
+          "Mandavi",
+          "Mahadayi",
+          "Mhadei",
+          "म्हादेई"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Luni",
+        "display_hi": "लूनी",
+        "aliases": [
+          "लूनी"
+        ],
+        "seed_weight": 0.0027,
+        "fun_fact": "The Luni drains into the Rann of Kutch and never reaches the sea.",
+        "source": "https://en.wikipedia.org/wiki/Luni_River"
+      },
+      {
+        "canonical": "Vaigai",
+        "display_hi": "वैगई",
+        "aliases": [
+          "वैगई",
+          "Vaigai Nadi"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Subarnarekha",
+        "display_hi": "सुवर्णरेखा",
+        "aliases": [
+          "सुवर्णरेखा",
+          "Swarnarekha",
+          "Subarnarekha Nadi"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Umngot",
+        "display_hi": "उमंगोट",
+        "aliases": [
+          "उमंगोट",
+          "Dawki River",
+          "Umngot Dawki"
+        ],
+        "seed_weight": 0.0014,
+        "source": "https://en.wikipedia.org/wiki/Umngot_River"
+      },
+      {
+        "canonical": "Zuari",
+        "display_hi": "जुआरी",
+        "aliases": [
+          "जुआरी"
+        ],
+        "seed_weight": 0.0011
+      }
+    ]
+  },
+  {
+    "id": "geo-national-parks",
+    "category": "geography",
+    "prompt_en": "Name a national park in India.",
+    "prompt_hinglish": "India ke kisi national park ka naam batao.",
+    "prompt_hi": "भारत के किसी राष्ट्रीय उद्यान (नेशनल पार्क) का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Tigers and rhinos draw the crowds. Try parks with snow, coral or a floating meadow.",
+    "validation_rule": "The answer must be a protected area in India that is officially notified as a national park.",
+    "round_types": [
+      "janta-ka-jawab",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Original woodblock-style jungle safari poster: an open jeep on a dirt track, tall grass, a tiger's tail disappearing out of frame and a blank wooden signboard.",
+      "alt_en": "Safari jeep in tall grass with a tiger's tail slipping out of view",
+      "alt_hi": "ऊँची घास में सफ़ारी जीप और ओझल होती बाघ की पूँछ"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_national_parks_of_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Jim Corbett",
+        "display_hi": "जिम कॉर्बेट",
+        "aliases": [
+          "जिम कॉर्बेट",
+          "Corbett",
+          "Jim Corbett National Park",
+          "कॉर्बेट"
+        ],
+        "seed_weight": 0.2572,
+        "fun_fact": "Corbett opened in 1936 as Hailey National Park, India's first.",
+        "source": "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park"
+      },
+      {
+        "canonical": "Kaziranga",
+        "display_hi": "काजीरंगा",
+        "aliases": [
+          "काजीरंगा",
+          "Kaziranga National Park"
+        ],
+        "seed_weight": 0.1524
+      },
+      {
+        "canonical": "Ranthambore",
+        "display_hi": "रणथंभौर",
+        "aliases": [
+          "रणथंभौर",
+          "Ranthambhore",
+          "Ranthambor",
+          "रणथम्भौर"
+        ],
+        "seed_weight": 0.1143
+      },
+      {
+        "canonical": "Gir",
+        "display_hi": "गिर",
+        "aliases": [
+          "गिर",
+          "Gir Forest",
+          "Sasan Gir",
+          "Gir National Park"
+        ],
+        "seed_weight": 0.1048
+      },
+      {
+        "canonical": "Sundarbans",
+        "display_hi": "सुंदरबन",
+        "aliases": [
+          "सुंदरबन",
+          "Sundarban",
+          "Sunderbans",
+          "Sunderban"
+        ],
+        "seed_weight": 0.0667
+      },
+      {
+        "canonical": "Kanha",
+        "display_hi": "कान्हा",
+        "aliases": [
+          "कान्हा",
+          "Kanha Kisli"
+        ],
+        "seed_weight": 0.0476
+      },
+      {
+        "canonical": "Bandhavgarh",
+        "display_hi": "बांधवगढ़",
+        "aliases": [
+          "बांधवगढ़",
+          "Bandhavgadh",
+          "Bandhavgarh National Park"
+        ],
+        "seed_weight": 0.0333
+      },
+      {
+        "canonical": "Bandipur",
+        "display_hi": "बांदीपुर",
+        "aliases": [
+          "बांदीपुर"
+        ],
+        "seed_weight": 0.0238
+      },
+      {
+        "canonical": "Pench",
+        "display_hi": "पेंच",
+        "aliases": [
+          "पेंच"
+        ],
+        "seed_weight": 0.021
+      },
+      {
+        "canonical": "Sanjay Gandhi (Borivali)",
+        "display_hi": "संजय गांधी राष्ट्रीय उद्यान",
+        "aliases": [
+          "संजय गांधी राष्ट्रीय उद्यान",
+          "Sanjay Gandhi",
+          "Borivali National Park",
+          "Sanjay Gandhi National Park",
+          "SGNP",
+          "बोरीवली नेशनल पार्क"
+        ],
+        "seed_weight": 0.021
+      },
+      {
+        "canonical": "Kuno",
+        "display_hi": "कूनो",
+        "aliases": [
+          "कूनो",
+          "Kuno Palpur"
+        ],
+        "seed_weight": 0.0152,
+        "fun_fact": "Cheetahs from Namibia were released in Kuno in September 2022.",
+        "source": "https://en.wikipedia.org/wiki/Kuno_National_Park"
+      },
+      {
+        "canonical": "Nagarhole",
+        "display_hi": "नागरहोल",
+        "aliases": [
+          "नागरहोल",
+          "Nagarahole",
+          "Rajiv Gandhi Nagarhole"
+        ],
+        "seed_weight": 0.0114
+      },
+      {
+        "canonical": "Periyar",
+        "display_hi": "पेरियार",
+        "aliases": [
+          "पेरियार",
+          "Thekkady",
+          "थेक्कडी"
+        ],
+        "seed_weight": 0.0114
+      },
+      {
+        "canonical": "Keoladeo (Bharatpur)",
+        "display_hi": "केवलादेव",
+        "aliases": [
+          "केवलादेव",
+          "Keoladeo",
+          "Bharatpur",
+          "Keoladeo Ghana",
+          "भरतपुर"
+        ],
+        "seed_weight": 0.0114
+      },
+      {
+        "canonical": "Dudhwa",
+        "display_hi": "दुधवा",
+        "aliases": [
+          "दुधवा",
+          "Dudhva"
+        ],
+        "seed_weight": 0.0095
+      },
+      {
+        "canonical": "Valley of Flowers",
+        "display_hi": "फूलों की घाटी",
+        "aliases": [
+          "फूलों की घाटी",
+          "Phoolon ki Ghati"
+        ],
+        "seed_weight": 0.0086
+      },
+      {
+        "canonical": "Rajaji",
+        "display_hi": "राजाजी",
+        "aliases": [
+          "राजाजी"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Panna",
+        "display_hi": "पन्ना",
+        "aliases": [
+          "पन्ना"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Hemis",
+        "display_hi": "हेमिस",
+        "aliases": [
+          "हेमिस"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Nanda Devi",
+        "display_hi": "नंदा देवी",
+        "aliases": [
+          "नंदा देवी"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Manas",
+        "display_hi": "मानस",
+        "aliases": [
+          "मानस"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Great Himalayan",
+        "display_hi": "ग्रेट हिमालयन",
+        "aliases": [
+          "ग्रेट हिमालयन",
+          "GHNP",
+          "Great Himalayan National Park"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Simlipal",
+        "display_hi": "सिमलीपाल",
+        "aliases": [
+          "सिमलीपाल",
+          "Similipal"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Silent Valley",
+        "display_hi": "साइलेंट वैली",
+        "aliases": [
+          "साइलेंट वैली"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Desert National Park",
+        "display_hi": "मरु राष्ट्रीय उद्यान",
+        "aliases": [
+          "मरु राष्ट्रीय उद्यान",
+          "Desert",
+          "Thar Desert National Park",
+          "डेजर्ट नेशनल पार्क"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Eravikulam",
+        "display_hi": "एराविकुलम",
+        "aliases": [
+          "एराविकुलम",
+          "इरविकुलम"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Dachigam",
+        "display_hi": "दाचीगाम",
+        "aliases": [
+          "दाचीगाम"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Namdapha",
+        "display_hi": "नामदफा",
+        "aliases": [
+          "नामदफा"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Keibul Lamjao",
+        "display_hi": "केइबुल लामजाओ",
+        "aliases": [
+          "केइबुल लामजाओ"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "Keibul Lamjao floats: it sits on phumdis, mats of vegetation on Loktak Lake.",
+        "source": "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park"
+      },
+      {
+        "canonical": "Velavadar (Blackbuck)",
+        "display_hi": "वेलावदर",
+        "aliases": [
+          "वेलावदर",
+          "Blackbuck National Park",
+          "Velavadar",
+          "Blackbuck"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Campbell Bay",
+        "display_hi": "कैंपबेल बे",
+        "aliases": [
+          "कैंपबेल बे"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Balphakram",
+        "display_hi": "बालफकरम",
+        "aliases": [
+          "बालफकरम",
+          "Balpakram"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Phawngpui",
+        "display_hi": "फावंगपुई",
+        "aliases": [
+          "फावंगपुई",
+          "Phawngpui Blue Mountain",
+          "Blue Mountain"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "geo-unesco-sites",
+    "category": "geography",
+    "prompt_en": "Name a UNESCO World Heritage Site in India.",
+    "prompt_hinglish": "India ki koi UNESCO World Heritage Site batao.",
+    "prompt_hi": "भारत का कोई यूनेस्को विश्व धरोहर स्थल बताइए।",
+    "difficulty": 2,
+    "hint": "Monuments near Delhi and Agra are obvious. Consider mountain railways, stepwells and entries added in the 2020s.",
+    "validation_rule": "The answer must be a site in India, or a named component of one, that is inscribed on the UNESCO World Heritage List (tentative-list sites do not count).",
+    "round_types": [
+      "janta-ka-jawab",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Collage of original linocut stamps on a vintage travel trunk: a dome, a stepwell, a toy train and a rock-cut cave mouth, each unlabelled.",
+      "alt_en": "Travel trunk covered in stamps of monuments, a stepwell and a toy train",
+      "alt_hi": "स्मारकों, बावड़ी और टॉय ट्रेन के डाक टिकटों से सजा सफ़री ट्रंक"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India",
+      "https://whc.unesco.org/en/statesparties/in"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Taj Mahal",
+        "display_hi": "ताज महल",
+        "aliases": [
+          "ताज महल",
+          "Taj"
+        ],
+        "seed_weight": 0.2664
+      },
+      {
+        "canonical": "Red Fort",
+        "display_hi": "लाल किला",
+        "aliases": [
+          "लाल किला",
+          "Lal Qila",
+          "Red Fort Complex",
+          "Lal Kila"
+        ],
+        "seed_weight": 0.0919
+      },
+      {
+        "canonical": "Qutub Minar",
+        "display_hi": "कुतुब मीनार",
+        "aliases": [
+          "कुतुब मीनार",
+          "Qutb Minar",
+          "Kutub Minar",
+          "Qutab Minar"
+        ],
+        "seed_weight": 0.0827
+      },
+      {
+        "canonical": "Ajanta Caves",
+        "display_hi": "अजंता की गुफाएँ",
+        "aliases": [
+          "अजंता की गुफाएँ",
+          "Ajanta",
+          "अजंता"
+        ],
+        "seed_weight": 0.0643
+      },
+      {
+        "canonical": "Hampi",
+        "display_hi": "हम्पी",
+        "aliases": [
+          "हम्पी",
+          "हंपी"
+        ],
+        "seed_weight": 0.0551
+      },
+      {
+        "canonical": "Konark Sun Temple",
+        "display_hi": "कोणार्क सूर्य मंदिर",
+        "aliases": [
+          "कोणार्क सूर्य मंदिर",
+          "Sun Temple",
+          "Konark",
+          "Konark Temple",
+          "कोणार्क"
+        ],
+        "seed_weight": 0.0459
+      },
+      {
+        "canonical": "Ellora Caves",
+        "display_hi": "एलोरा की गुफाएँ",
+        "aliases": [
+          "एलोरा की गुफाएँ",
+          "Ellora",
+          "एलोरा",
+          "Kailasa Temple Ellora"
+        ],
+        "seed_weight": 0.0413
+      },
+      {
+        "canonical": "Khajuraho",
+        "display_hi": "खजुराहो",
+        "aliases": [
+          "खजुराहो",
+          "Khajuraho Temples"
+        ],
+        "seed_weight": 0.0413
+      },
+      {
+        "canonical": "Agra Fort",
+        "display_hi": "आगरा का किला",
+        "aliases": [
+          "आगरा का किला",
+          "Agra Qila",
+          "Agra ka Kila"
+        ],
+        "seed_weight": 0.0276
+      },
+      {
+        "canonical": "Sanchi Stupa",
+        "display_hi": "साँची स्तूप",
+        "aliases": [
+          "साँची स्तूप",
+          "Sanchi",
+          "सांची"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Humayun's Tomb",
+        "display_hi": "हुमायूँ का मकबरा",
+        "aliases": [
+          "हुमायूँ का मकबरा",
+          "Humayun Tomb",
+          "Humayun ka Maqbara"
+        ],
+        "seed_weight": 0.022
+      },
+      {
+        "canonical": "Fatehpur Sikri",
+        "display_hi": "फतेहपुर सीकरी",
+        "aliases": [
+          "फतेहपुर सीकरी"
+        ],
+        "seed_weight": 0.0184
+      },
+      {
+        "canonical": "Kaziranga National Park",
+        "display_hi": "काजीरंगा",
+        "aliases": [
+          "काजीरंगा",
+          "Kaziranga"
+        ],
+        "seed_weight": 0.0184
+      },
+      {
+        "canonical": "Sundarbans",
+        "display_hi": "सुंदरबन",
+        "aliases": [
+          "सुंदरबन",
+          "Sundarban",
+          "Sunderbans"
+        ],
+        "seed_weight": 0.0147
+      },
+      {
+        "canonical": "Jaipur",
+        "display_hi": "जयपुर",
+        "aliases": [
+          "जयपुर",
+          "Pink City",
+          "Jaipur City"
+        ],
+        "seed_weight": 0.0119
+      },
+      {
+        "canonical": "Chhatrapati Shivaji Terminus",
+        "display_hi": "छत्रपति शिवाजी टर्मिनस",
+        "aliases": [
+          "छत्रपति शिवाजी टर्मिनस",
+          "CST",
+          "CSMT",
+          "VT Station",
+          "Victoria Terminus",
+          "Chhatrapati Shivaji Maharaj Terminus"
+        ],
+        "seed_weight": 0.0119
+      },
+      {
+        "canonical": "Jantar Mantar, Jaipur",
+        "display_hi": "जंतर मंतर",
+        "aliases": [
+          "जंतर मंतर",
+          "Jantar Mantar"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Elephanta Caves",
+        "display_hi": "एलिफेंटा की गुफाएँ",
+        "aliases": [
+          "एलिफेंटा की गुफाएँ",
+          "Elephanta",
+          "Gharapuri"
+        ],
+        "seed_weight": 0.0101
+      },
+      {
+        "canonical": "Mahabodhi Temple",
+        "display_hi": "महाबोधि मंदिर",
+        "aliases": [
+          "महाबोधि मंदिर",
+          "Bodh Gaya",
+          "बोधगया"
+        ],
+        "seed_weight": 0.0101
+      },
+      {
+        "canonical": "Mahabalipuram",
+        "display_hi": "महाबलीपुरम",
+        "aliases": [
+          "महाबलीपुरम",
+          "Mamallapuram",
+          "Mahabalipuram Shore Temple",
+          "Shore Temple"
+        ],
+        "seed_weight": 0.0092
+      },
+      {
+        "canonical": "Nalanda",
+        "display_hi": "नालंदा",
+        "aliases": [
+          "नालंदा",
+          "Nalanda Mahavihara",
+          "Nalanda University"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Great Living Chola Temples",
+        "display_hi": "महान चोल मंदिर",
+        "aliases": [
+          "महान चोल मंदिर",
+          "Brihadeeswara Temple",
+          "Brihadisvara Temple",
+          "Chola Temples",
+          "Thanjavur Temple",
+          "Big Temple",
+          "बृहदीश्वर मंदिर"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Hill Forts of Rajasthan",
+        "display_hi": "राजस्थान के पहाड़ी किले",
+        "aliases": [
+          "राजस्थान के पहाड़ी किले",
+          "Amber Fort",
+          "Amer Fort",
+          "Chittorgarh Fort",
+          "Kumbhalgarh Fort",
+          "Jaisalmer Fort",
+          "Ranthambore Fort",
+          "Gagron Fort",
+          "आमेर का किला"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Western Ghats",
+        "display_hi": "पश्चिमी घाट",
+        "aliases": [
+          "पश्चिमी घाट",
+          "Sahyadri"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Mountain Railways of India",
+        "display_hi": "भारतीय पर्वतीय रेल",
+        "aliases": [
+          "भारतीय पर्वतीय रेल",
+          "Darjeeling Toy Train",
+          "Darjeeling Himalayan Railway",
+          "दार्जिलिंग हिमालयन रेलवे",
+          "Toy Train",
+          "Nilgiri Mountain Railway",
+          "Kalka Shimla Railway"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Rani ki Vav",
+        "display_hi": "रानी की वाव",
+        "aliases": [
+          "रानी की वाव",
+          "Rani ki Vaav",
+          "Patan Stepwell"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Ahmedabad",
+        "display_hi": "अहमदाबाद",
+        "aliases": [
+          "अहमदाबाद",
+          "Historic City of Ahmadabad",
+          "Ahmadabad"
+        ],
+        "seed_weight": 0.0055,
+        "fun_fact": "The walled city of Ahmedabad was inscribed in July 2017.",
+        "source": "https://en.wikipedia.org/wiki/Historic_City_of_Ahmadabad"
+      },
+      {
+        "canonical": "Santiniketan",
+        "display_hi": "शांतिनिकेतन",
+        "aliases": [
+          "शांतिनिकेतन",
+          "Shantiniketan"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Bhimbetka",
+        "display_hi": "भीमबेटका",
+        "aliases": [
+          "भीमबेटका",
+          "Bhimbetka Rock Shelters"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Valley of Flowers",
+        "display_hi": "फूलों की घाटी",
+        "aliases": [
+          "फूलों की घाटी",
+          "Nanda Devi National Park",
+          "Nanda Devi and Valley of Flowers"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Dholavira",
+        "display_hi": "धोलावीरा",
+        "aliases": [
+          "धोलावीरा"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Keoladeo National Park",
+        "display_hi": "केवलादेव राष्ट्रीय उद्यान",
+        "aliases": [
+          "केवलादेव राष्ट्रीय उद्यान",
+          "Bharatpur Bird Sanctuary",
+          "Bharatpur"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Hoysala Temples",
+        "display_hi": "होयसल मंदिर",
+        "aliases": [
+          "होयसल मंदिर",
+          "Belur",
+          "Halebidu",
+          "Sacred Ensembles of the Hoysalas",
+          "Somanathapura",
+          "Belur Halebidu"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Maratha Military Landscapes",
+        "display_hi": "मराठा सैन्य परिदृश्य",
+        "aliases": [
+          "मराठा सैन्य परिदृश्य",
+          "Raigad Fort",
+          "Shivneri Fort",
+          "Pratapgad",
+          "Gingee Fort",
+          "Maratha Forts",
+          "Sindhudurg Fort"
+        ],
+        "seed_weight": 0.0037,
+        "fun_fact": "Twelve forts linked to the Marathas were inscribed together in 2025.",
+        "source": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India"
+      },
+      {
+        "canonical": "Ramappa Temple",
+        "display_hi": "रामप्पा मंदिर",
+        "aliases": [
+          "रामप्पा मंदिर",
+          "Kakatiya Rudreshwara Temple",
+          "Rudreswara Temple"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Pattadakal",
+        "display_hi": "पट्टदकल",
+        "aliases": [
+          "पट्टदकल",
+          "Pattadkal"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Champaner-Pavagadh",
+        "display_hi": "चांपानेर-पावागढ़",
+        "aliases": [
+          "चांपानेर-पावागढ़",
+          "Champaner",
+          "Pavagadh"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Khangchendzonga National Park",
+        "display_hi": "कंचनजंगा राष्ट्रीय उद्यान",
+        "aliases": [
+          "कंचनजंगा राष्ट्रीय उद्यान",
+          "Kanchenjunga National Park",
+          "Kangchenjunga",
+          "Khangchendzonga"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Chandigarh Capitol Complex",
+        "display_hi": "चंडीगढ़ कैपिटल कॉम्प्लेक्स",
+        "aliases": [
+          "चंडीगढ़ कैपिटल कॉम्प्लेक्स",
+          "Capitol Complex",
+          "Architectural Work of Le Corbusier",
+          "Le Corbusier Chandigarh"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Moidams",
+        "display_hi": "मोइदम",
+        "aliases": [
+          "मोइदम",
+          "Moidams of Charaideo",
+          "Charaideo",
+          "Maidam"
+        ],
+        "seed_weight": 0.0011,
+        "fun_fact": "The moidams of Assam are burial mounds of the Ahom dynasty.",
+        "source": "https://en.wikipedia.org/wiki/Moidam"
+      }
+    ]
+  },
+  {
+    "id": "geo-hill-stations",
+    "category": "geography",
+    "prompt_en": "Name a hill station in India.",
+    "prompt_hinglish": "India ka koi hill station batao.",
+    "prompt_hi": "भारत का कोई हिल स्टेशन बताइए।",
+    "difficulty": 1,
+    "hint": "Honeymoon favourites are crowded. Look at the Eastern Ghats, or at Jharkhand and Odisha.",
+    "validation_rule": "The answer must be a town or settlement in India that is widely described as a hill station.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_hill_stations_in_India",
+      "https://en.wikipedia.org/wiki/Hill_station"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Shimla",
+        "display_hi": "शिमला",
+        "aliases": [
+          "शिमला",
+          "Simla"
+        ],
+        "seed_weight": 0.1912
+      },
+      {
+        "canonical": "Manali",
+        "display_hi": "मनाली",
+        "aliases": [
+          "मनाली"
+        ],
+        "seed_weight": 0.1625
+      },
+      {
+        "canonical": "Nainital",
+        "display_hi": "नैनीताल",
+        "aliases": [
+          "नैनीताल"
+        ],
+        "seed_weight": 0.1052
+      },
+      {
+        "canonical": "Mussoorie",
+        "display_hi": "मसूरी",
+        "aliases": [
+          "मसूरी",
+          "Masuri",
+          "Mussorie"
+        ],
+        "seed_weight": 0.086
+      },
+      {
+        "canonical": "Darjeeling",
+        "display_hi": "दार्जिलिंग",
+        "aliases": [
+          "दार्जिलिंग",
+          "Darjiling"
+        ],
+        "seed_weight": 0.0717
+      },
+      {
+        "canonical": "Ooty",
+        "display_hi": "ऊटी",
+        "aliases": [
+          "ऊटी",
+          "Udhagamandalam",
+          "Ootacamund",
+          "Udagamandalam"
+        ],
+        "seed_weight": 0.0669
+      },
+      {
+        "canonical": "Mahabaleshwar",
+        "display_hi": "महाबलेश्वर",
+        "aliases": [
+          "महाबलेश्वर",
+          "Mahableshwar"
+        ],
+        "seed_weight": 0.0382
+      },
+      {
+        "canonical": "Munnar",
+        "display_hi": "मुन्नार",
+        "aliases": [
+          "मुन्नार"
+        ],
+        "seed_weight": 0.0382
+      },
+      {
+        "canonical": "Lonavala",
+        "display_hi": "लोनावला",
+        "aliases": [
+          "लोनावला",
+          "Lonavla"
+        ],
+        "seed_weight": 0.0287
+      },
+      {
+        "canonical": "Mount Abu",
+        "display_hi": "माउंट आबू",
+        "aliases": [
+          "माउंट आबू",
+          "Mt Abu",
+          "Abu"
+        ],
+        "seed_weight": 0.0249
+      },
+      {
+        "canonical": "Kodaikanal",
+        "display_hi": "कोडाइकनाल",
+        "aliases": [
+          "कोडाइकनाल",
+          "Kodai"
+        ],
+        "seed_weight": 0.0172
+      },
+      {
+        "canonical": "Gulmarg",
+        "display_hi": "गुलमर्ग",
+        "aliases": [
+          "गुलमर्ग"
+        ],
+        "seed_weight": 0.0163
+      },
+      {
+        "canonical": "Dalhousie",
+        "display_hi": "डलहौजी",
+        "aliases": [
+          "डलहौजी"
+        ],
+        "seed_weight": 0.0115
+      },
+      {
+        "canonical": "Matheran",
+        "display_hi": "माथेरान",
+        "aliases": [
+          "माथेरान"
+        ],
+        "seed_weight": 0.0115,
+        "fun_fact": "Cars stop at the edge of Matheran; you go on by foot, horse or hand-pulled rickshaw.",
+        "source": "https://en.wikipedia.org/wiki/Matheran"
+      },
+      {
+        "canonical": "Coorg",
+        "display_hi": "कूर्ग",
+        "aliases": [
+          "कूर्ग",
+          "Kodagu",
+          "Madikeri",
+          "मडिकेरी"
+        ],
+        "seed_weight": 0.0115
+      },
+      {
+        "canonical": "Khandala",
+        "display_hi": "खंडाला",
+        "aliases": [
+          "खंडाला"
+        ],
+        "seed_weight": 0.0105
+      },
+      {
+        "canonical": "Dharamshala",
+        "display_hi": "धर्मशाला",
+        "aliases": [
+          "धर्मशाला",
+          "Dharamsala",
+          "McLeod Ganj",
+          "मैक्लोडगंज"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Gangtok",
+        "display_hi": "गंगटोक",
+        "aliases": [
+          "गंगटोक"
+        ],
+        "seed_weight": 0.0086
+      },
+      {
+        "canonical": "Pachmarhi",
+        "display_hi": "पचमढ़ी",
+        "aliases": [
+          "पचमढ़ी",
+          "Panchmarhi"
+        ],
+        "seed_weight": 0.0086
+      },
+      {
+        "canonical": "Kasauli",
+        "display_hi": "कसौली",
+        "aliases": [
+          "कसौली"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Panchgani",
+        "display_hi": "पंचगनी",
+        "aliases": [
+          "पंचगनी"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Shillong",
+        "display_hi": "शिलांग",
+        "aliases": [
+          "शिलांग"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Saputara",
+        "display_hi": "सापुतारा",
+        "aliases": [
+          "सापुतारा"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Lansdowne",
+        "display_hi": "लैंसडाउन",
+        "aliases": [
+          "लैंसडाउन"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Ranikhet",
+        "display_hi": "रानीखेत",
+        "aliases": [
+          "रानीखेत"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Almora",
+        "display_hi": "अल्मोड़ा",
+        "aliases": [
+          "अल्मोड़ा"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Tawang",
+        "display_hi": "तवांग",
+        "aliases": [
+          "तवांग"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Yercaud",
+        "display_hi": "यरकौड",
+        "aliases": [
+          "यरकौड",
+          "येरकाड"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Araku Valley",
+        "display_hi": "अराकू घाटी",
+        "aliases": [
+          "अराकू घाटी",
+          "Araku"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Horsley Hills",
+        "display_hi": "हॉर्सले हिल्स",
+        "aliases": [
+          "हॉर्सले हिल्स"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Chikhaldara",
+        "display_hi": "चिखलदरा",
+        "aliases": [
+          "चिखलदरा",
+          "Chikhaldhara"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Netarhat",
+        "display_hi": "नेतरहाट",
+        "aliases": [
+          "नेतरहाट"
+        ],
+        "seed_weight": 0.0014,
+        "source": "https://en.wikipedia.org/wiki/Netarhat"
+      },
+      {
+        "canonical": "Daringbadi",
+        "display_hi": "दारिंगबाड़ी",
+        "aliases": [
+          "दारिंगबाड़ी"
+        ],
+        "seed_weight": 0.001
+      }
+    ]
+  },
+  {
+    "id": "geo-up-districts",
+    "category": "geography",
+    "prompt_en": "Name a district of Uttar Pradesh.",
+    "prompt_hinglish": "Uttar Pradesh ka koi zila (district) batao.",
+    "prompt_hi": "उत्तर प्रदेश का कोई ज़िला बताइए।",
+    "difficulty": 2,
+    "hint": "There are 75 of them. Move away from the big cities towards Bundelkhand or the Nepal border.",
+    "validation_rule": "The answer must be one of the current districts of Uttar Pradesh, by its current or recent former name.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_districts_of_Uttar_Pradesh"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Lucknow",
+        "display_hi": "लखनऊ",
+        "aliases": [
+          "लखनऊ",
+          "Lakhnau"
+        ],
+        "seed_weight": 0.1686
+      },
+      {
+        "canonical": "Kanpur Nagar",
+        "display_hi": "कानपुर",
+        "aliases": [
+          "कानपुर",
+          "Kanpur",
+          "Cawnpore",
+          "कानपुर नगर"
+        ],
+        "seed_weight": 0.129
+      },
+      {
+        "canonical": "Varanasi",
+        "display_hi": "वाराणसी",
+        "aliases": [
+          "वाराणसी",
+          "Banaras",
+          "Benares",
+          "Kashi",
+          "बनारस",
+          "काशी"
+        ],
+        "seed_weight": 0.1091
+      },
+      {
+        "canonical": "Prayagraj",
+        "display_hi": "प्रयागराज",
+        "aliases": [
+          "प्रयागराज",
+          "Allahabad",
+          "इलाहाबाद"
+        ],
+        "seed_weight": 0.0893
+      },
+      {
+        "canonical": "Agra",
+        "display_hi": "आगरा",
+        "aliases": [
+          "आगरा"
+        ],
+        "seed_weight": 0.0794
+      },
+      {
+        "canonical": "Gautam Buddha Nagar",
+        "display_hi": "गौतम बुद्ध नगर",
+        "aliases": [
+          "गौतम बुद्ध नगर",
+          "Noida",
+          "GB Nagar",
+          "Gautam Buddh Nagar",
+          "नोएडा"
+        ],
+        "seed_weight": 0.0496
+      },
+      {
+        "canonical": "Ghaziabad",
+        "display_hi": "गाजियाबाद",
+        "aliases": [
+          "गाजियाबाद",
+          "Gaziabad"
+        ],
+        "seed_weight": 0.0446
+      },
+      {
+        "canonical": "Meerut",
+        "display_hi": "मेरठ",
+        "aliases": [
+          "मेरठ"
+        ],
+        "seed_weight": 0.0397
+      },
+      {
+        "canonical": "Gorakhpur",
+        "display_hi": "गोरखपुर",
+        "aliases": [
+          "गोरखपुर"
+        ],
+        "seed_weight": 0.0347
+      },
+      {
+        "canonical": "Mathura",
+        "display_hi": "मथुरा",
+        "aliases": [
+          "मथुरा"
+        ],
+        "seed_weight": 0.0278
+      },
+      {
+        "canonical": "Ayodhya",
+        "display_hi": "अयोध्या",
+        "aliases": [
+          "अयोध्या",
+          "Faizabad",
+          "फैजाबाद"
+        ],
+        "seed_weight": 0.0258
+      },
+      {
+        "canonical": "Bareilly",
+        "display_hi": "बरेली",
+        "aliases": [
+          "बरेली",
+          "Bareli"
+        ],
+        "seed_weight": 0.0238
+      },
+      {
+        "canonical": "Aligarh",
+        "display_hi": "अलीगढ़",
+        "aliases": [
+          "अलीगढ़"
+        ],
+        "seed_weight": 0.0198
+      },
+      {
+        "canonical": "Jhansi",
+        "display_hi": "झाँसी",
+        "aliases": [
+          "झाँसी",
+          "झांसी"
+        ],
+        "seed_weight": 0.0198
+      },
+      {
+        "canonical": "Moradabad",
+        "display_hi": "मुरादाबाद",
+        "aliases": [
+          "मुरादाबाद"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Saharanpur",
+        "display_hi": "सहारनपुर",
+        "aliases": [
+          "सहारनपुर"
+        ],
+        "seed_weight": 0.0109
+      },
+      {
+        "canonical": "Muzaffarnagar",
+        "display_hi": "मुजफ्फरनगर",
+        "aliases": [
+          "मुजफ्फरनगर"
+        ],
+        "seed_weight": 0.0099
+      },
+      {
+        "canonical": "Mirzapur",
+        "display_hi": "मिर्ज़ापुर",
+        "aliases": [
+          "मिर्ज़ापुर",
+          "मिरजापुर"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Rae Bareli",
+        "display_hi": "रायबरेली",
+        "aliases": [
+          "रायबरेली",
+          "Rai Bareli"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Azamgarh",
+        "display_hi": "आजमगढ़",
+        "aliases": [
+          "आजमगढ़"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Ballia",
+        "display_hi": "बलिया",
+        "aliases": [
+          "बलिया"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Etawah",
+        "display_hi": "इटावा",
+        "aliases": [
+          "इटावा"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Amethi",
+        "display_hi": "अमेठी",
+        "aliases": [
+          "अमेठी"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Jaunpur",
+        "display_hi": "जौनपुर",
+        "aliases": [
+          "जौनपुर"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Bijnor",
+        "display_hi": "बिजनौर",
+        "aliases": [
+          "बिजनौर"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Lakhimpur Kheri",
+        "display_hi": "लखीमपुर खीरी",
+        "aliases": [
+          "लखीमपुर खीरी",
+          "Lakhimpur",
+          "Kheri"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Hapur",
+        "display_hi": "हापुड़",
+        "aliases": [
+          "हापुड़"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Chitrakoot",
+        "display_hi": "चित्रकूट",
+        "aliases": [
+          "चित्रकूट"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Sonbhadra",
+        "display_hi": "सोनभद्र",
+        "aliases": [
+          "सोनभद्र"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "Sonbhadra touches four states: Madhya Pradesh, Chhattisgarh, Jharkhand and Bihar.",
+        "source": "https://en.wikipedia.org/wiki/Sonbhadra_district"
+      },
+      {
+        "canonical": "Lalitpur",
+        "display_hi": "ललितपुर",
+        "aliases": [
+          "ललितपुर"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Mahoba",
+        "display_hi": "महोबा",
+        "aliases": [
+          "महोबा"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Siddharthnagar",
+        "display_hi": "सिद्धार्थनगर",
+        "aliases": [
+          "सिद्धार्थनगर"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Shravasti",
+        "display_hi": "श्रावस्ती",
+        "aliases": [
+          "श्रावस्ती"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Sant Kabir Nagar",
+        "display_hi": "संत कबीर नगर",
+        "aliases": [
+          "संत कबीर नगर"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Auraiya",
+        "display_hi": "औरैया",
+        "aliases": [
+          "औरैया"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Kasganj",
+        "display_hi": "कासगंज",
+        "aliases": [
+          "कासगंज",
+          "Kanshiram Nagar"
+        ],
+        "seed_weight": 0.001
+      }
+    ]
+  },
+  {
+    "id": "geo-lakes",
+    "category": "geography",
+    "prompt_en": "Name a lake in India (natural, artificial or lagoon).",
+    "prompt_hinglish": "India ki koi jheel batao, asli ho ya banayi hui.",
+    "prompt_hi": "भारत की कोई झील बताइए, प्राकृतिक हो या कृत्रिम।",
+    "difficulty": 2,
+    "hint": "Think of salt flats, meteor craters and high-altitude lakes that turn blue in summer.",
+    "validation_rule": "The answer must be a named lake, lagoon or reservoir, at least part of which lies within India.",
+    "round_types": [
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_lakes_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Dal Lake",
+        "display_hi": "डल झील",
+        "aliases": [
+          "डल झील",
+          "Dal",
+          "Dal Jheel"
+        ],
+        "seed_weight": 0.2575
+      },
+      {
+        "canonical": "Chilika Lake",
+        "display_hi": "चिल्का झील",
+        "aliases": [
+          "चिल्का झील",
+          "Chilika",
+          "Chilka",
+          "Chilka Lake",
+          "चिलिका"
+        ],
+        "seed_weight": 0.1386
+      },
+      {
+        "canonical": "Pangong Tso",
+        "display_hi": "पैंगोंग त्सो",
+        "aliases": [
+          "पैंगोंग त्सो",
+          "Pangong",
+          "Pangong Lake",
+          "पैंगोंग झील",
+          "Pangong Tso Lake"
+        ],
+        "seed_weight": 0.1089
+      },
+      {
+        "canonical": "Naini Lake",
+        "display_hi": "नैनी झील",
+        "aliases": [
+          "नैनी झील",
+          "Naini",
+          "Nainital Lake",
+          "Naini Jheel"
+        ],
+        "seed_weight": 0.0891
+      },
+      {
+        "canonical": "Wular Lake",
+        "display_hi": "वुलर झील",
+        "aliases": [
+          "वुलर झील",
+          "Wular",
+          "Wullar"
+        ],
+        "seed_weight": 0.0644
+      },
+      {
+        "canonical": "Sambhar Lake",
+        "display_hi": "सांभर झील",
+        "aliases": [
+          "सांभर झील",
+          "Sambhar",
+          "Sambhar Salt Lake"
+        ],
+        "seed_weight": 0.0495
+      },
+      {
+        "canonical": "Lake Pichola",
+        "display_hi": "पिछोला झील",
+        "aliases": [
+          "पिछोला झील",
+          "Pichola"
+        ],
+        "seed_weight": 0.0396
+      },
+      {
+        "canonical": "Vembanad",
+        "display_hi": "वेम्बनाड झील",
+        "aliases": [
+          "वेम्बनाड झील",
+          "Vembanad Lake",
+          "Vembanad Kayal",
+          "Punnamada"
+        ],
+        "seed_weight": 0.0317
+      },
+      {
+        "canonical": "Loktak Lake",
+        "display_hi": "लोकटक झील",
+        "aliases": [
+          "लोकटक झील",
+          "Loktak"
+        ],
+        "seed_weight": 0.0297
+      },
+      {
+        "canonical": "Hussain Sagar",
+        "display_hi": "हुसैन सागर",
+        "aliases": [
+          "हुसैन सागर",
+          "Hussain Sagar Lake",
+          "Tank Bund"
+        ],
+        "seed_weight": 0.0238
+      },
+      {
+        "canonical": "Fateh Sagar",
+        "display_hi": "फतेह सागर",
+        "aliases": [
+          "फतेह सागर",
+          "Fateh Sagar Lake"
+        ],
+        "seed_weight": 0.0158
+      },
+      {
+        "canonical": "Lonar Lake",
+        "display_hi": "लोणार झील",
+        "aliases": [
+          "लोणार झील",
+          "Lonar",
+          "Lonar Crater"
+        ],
+        "seed_weight": 0.0139,
+        "fun_fact": "Lonar Lake sits in a crater made by a meteorite hitting basalt.",
+        "source": "https://en.wikipedia.org/wiki/Lonar_Lake"
+      },
+      {
+        "canonical": "Pushkar Lake",
+        "display_hi": "पुष्कर झील",
+        "aliases": [
+          "पुष्कर झील",
+          "Pushkar",
+          "Pushkar Sarovar"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Sukhna Lake",
+        "display_hi": "सुखना झील",
+        "aliases": [
+          "सुखना झील",
+          "Sukhna"
+        ],
+        "seed_weight": 0.0109
+      },
+      {
+        "canonical": "Powai Lake",
+        "display_hi": "पवई झील",
+        "aliases": [
+          "पवई झील",
+          "Powai"
+        ],
+        "seed_weight": 0.0099
+      },
+      {
+        "canonical": "Bhojtal",
+        "display_hi": "भोजताल",
+        "aliases": [
+          "भोजताल",
+          "Upper Lake Bhopal",
+          "Upper Lake",
+          "Bada Talab",
+          "बड़ा तालाब"
+        ],
+        "seed_weight": 0.0099
+      },
+      {
+        "canonical": "Tso Moriri",
+        "display_hi": "त्सो मोरीरी",
+        "aliases": [
+          "त्सो मोरीरी",
+          "Tso Moriri Lake"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Pulicat Lake",
+        "display_hi": "पुलिकट झील",
+        "aliases": [
+          "पुलिकट झील",
+          "Pulicat"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Bhimtal",
+        "display_hi": "भीमताल",
+        "aliases": [
+          "भीमताल",
+          "Bhimtal Lake"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Chandra Taal",
+        "display_hi": "चंद्र ताल",
+        "aliases": [
+          "चंद्र ताल",
+          "Chandratal"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Roopkund",
+        "display_hi": "रूपकुंड",
+        "aliases": [
+          "रूपकुंड",
+          "Skeleton Lake"
+        ],
+        "seed_weight": 0.0059,
+        "fun_fact": "Hundreds of human skeletons lie at the edge of Roopkund.",
+        "source": "https://en.wikipedia.org/wiki/Roopkund"
+      },
+      {
+        "canonical": "Kolleru Lake",
+        "display_hi": "कोल्लेरू झील",
+        "aliases": [
+          "कोल्लेरू झील",
+          "Kolleru"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Gurudongmar Lake",
+        "display_hi": "गुरुडोंगमार झील",
+        "aliases": [
+          "गुरुडोंगमार झील",
+          "Gurudongmar"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Ulsoor Lake",
+        "display_hi": "अलसूर झील",
+        "aliases": [
+          "अलसूर झील",
+          "Ulsoor",
+          "Halasuru Lake"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Ulsoor_Lake"
+      },
+      {
+        "canonical": "Tsomgo Lake",
+        "display_hi": "त्सोमगो झील",
+        "aliases": [
+          "त्सोमगो झील",
+          "Changu Lake",
+          "Tsomgo",
+          "Chhangu",
+          "Lake Tsomgo"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Lake_Tsomgo"
+      },
+      {
+        "canonical": "Ashtamudi Lake",
+        "display_hi": "अष्टमुडी झील",
+        "aliases": [
+          "अष्टमुडी झील",
+          "Ashtamudi"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Bellandur Lake",
+        "display_hi": "बेलंदूर झील",
+        "aliases": [
+          "बेलंदूर झील",
+          "Bellandur"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Renuka Lake",
+        "display_hi": "रेणुका झील",
+        "aliases": [
+          "रेणुका झील",
+          "Renuka"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Umiam Lake",
+        "display_hi": "उमियम झील",
+        "aliases": [
+          "उमियम झील",
+          "Barapani",
+          "Umiam"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Deepor Beel",
+        "display_hi": "दीपोर बील",
+        "aliases": [
+          "दीपोर बील",
+          "Dipor Bil"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Rabindra Sarobar",
+        "display_hi": "रवींद्र सरोबर",
+        "aliases": [
+          "रवींद्र सरोबर",
+          "Dhakuria Lake",
+          "Rabindra Sarovar"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Tam Dil",
+        "display_hi": "ताम दिल",
+        "aliases": [
+          "ताम दिल"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Tam_Dil"
+      }
+    ]
+  },
+  {
+    "id": "geo-mountain-passes",
+    "category": "geography",
+    "prompt_en": "Name a mountain pass in India.",
+    "prompt_hinglish": "India ka koi mountain pass (darra) batao.",
+    "prompt_hi": "भारत का कोई पहाड़ी दर्रा बताइए।",
+    "difficulty": 3,
+    "hint": "Bikers chase the Ladakh ones. Remember old trade routes to Tibet and gaps in the Western Ghats.",
+    "validation_rule": "The answer must be a named mountain pass or ghat gap located in India or on its boundary.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_mountain_passes_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Rohtang Pass",
+        "display_hi": "रोहतांग दर्रा",
+        "aliases": [
+          "रोहतांग दर्रा",
+          "Rohtang",
+          "Rohtang La"
+        ],
+        "seed_weight": 0.2506
+      },
+      {
+        "canonical": "Khardung La",
+        "display_hi": "खारदुंग ला",
+        "aliases": [
+          "खारदुंग ला",
+          "Khardung La Pass"
+        ],
+        "seed_weight": 0.1928
+      },
+      {
+        "canonical": "Nathu La",
+        "display_hi": "नाथू ला",
+        "aliases": [
+          "नाथू ला",
+          "Nathu La Pass"
+        ],
+        "seed_weight": 0.1349
+      },
+      {
+        "canonical": "Zoji La",
+        "display_hi": "ज़ोजी ला",
+        "aliases": [
+          "ज़ोजी ला",
+          "Zojila Pass",
+          "जोजिला"
+        ],
+        "seed_weight": 0.0868
+      },
+      {
+        "canonical": "Banihal Pass",
+        "display_hi": "बनिहाल दर्रा",
+        "aliases": [
+          "बनिहाल दर्रा",
+          "Banihal"
+        ],
+        "seed_weight": 0.0482
+      },
+      {
+        "canonical": "Karakoram Pass",
+        "display_hi": "काराकोरम दर्रा",
+        "aliases": [
+          "काराकोरम दर्रा",
+          "Karakoram"
+        ],
+        "seed_weight": 0.0434
+      },
+      {
+        "canonical": "Shipki La",
+        "display_hi": "शिपकी ला",
+        "aliases": [
+          "शिपकी ला"
+        ],
+        "seed_weight": 0.0308
+      },
+      {
+        "canonical": "Lipulekh Pass",
+        "display_hi": "लिपुलेख दर्रा",
+        "aliases": [
+          "लिपुलेख दर्रा",
+          "Lipulekh"
+        ],
+        "seed_weight": 0.0289
+      },
+      {
+        "canonical": "Chang La",
+        "display_hi": "चांग ला",
+        "aliases": [
+          "चांग ला"
+        ],
+        "seed_weight": 0.0212
+      },
+      {
+        "canonical": "Baralacha La",
+        "display_hi": "बारालाचा ला",
+        "aliases": [
+          "बारालाचा ला",
+          "Baralacha"
+        ],
+        "seed_weight": 0.0193,
+        "source": "https://en.wikipedia.org/wiki/Bara-lacha_la"
+      },
+      {
+        "canonical": "Palakkad Gap",
+        "display_hi": "पालघाट दर्रा",
+        "aliases": [
+          "पालघाट दर्रा",
+          "Palghat Gap",
+          "Pal Ghat",
+          "Palakkad"
+        ],
+        "seed_weight": 0.0154
+      },
+      {
+        "canonical": "Jelep La",
+        "display_hi": "जेलेप ला",
+        "aliases": [
+          "जेलेप ला"
+        ],
+        "seed_weight": 0.0125
+      },
+      {
+        "canonical": "Kunzum Pass",
+        "display_hi": "कुंजुम दर्रा",
+        "aliases": [
+          "कुंजुम दर्रा",
+          "Kunzum",
+          "Kunzum La"
+        ],
+        "seed_weight": 0.0106
+      },
+      {
+        "canonical": "Bomdila",
+        "display_hi": "बोमडिला",
+        "aliases": [
+          "बोमडिला"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Sela Pass",
+        "display_hi": "सेला दर्रा",
+        "aliases": [
+          "सेला दर्रा",
+          "Se La"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Bhor Ghat",
+        "display_hi": "भोर घाट",
+        "aliases": [
+          "भोर घाट",
+          "Borghat",
+          "Bhor Ghaut",
+          "Khandala Ghat"
+        ],
+        "seed_weight": 0.0077,
+        "source": "https://en.wikipedia.org/wiki/Bhor_Ghat"
+      },
+      {
+        "canonical": "Thal Ghat",
+        "display_hi": "थाल घाट",
+        "aliases": [
+          "थाल घाट",
+          "Thul Ghat",
+          "Kasara Ghat"
+        ],
+        "seed_weight": 0.0067,
+        "source": "https://en.wikipedia.org/wiki/Thal_Ghat"
+      },
+      {
+        "canonical": "Umling La",
+        "display_hi": "उमलिंग ला",
+        "aliases": [
+          "उमलिंग ला"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Haldighati",
+        "display_hi": "हल्दीघाटी",
+        "aliases": [
+          "हल्दीघाटी"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Tanglang La",
+        "display_hi": "तंगलंग ला",
+        "aliases": [
+          "तंगलंग ला",
+          "Taglang La"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Mana Pass",
+        "display_hi": "माणा दर्रा",
+        "aliases": [
+          "माणा दर्रा",
+          "Mana",
+          "Mana La"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Pir Panjal Pass",
+        "display_hi": "पीर पंजाल दर्रा",
+        "aliases": [
+          "पीर पंजाल दर्रा",
+          "Pir Panjal",
+          "Pir Ki Gali",
+          "Peer Ki Gali",
+          "पीर की गली"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Niti Pass",
+        "display_hi": "नीति दर्रा",
+        "aliases": [
+          "नीति दर्रा",
+          "Niti"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Hampta Pass",
+        "display_hi": "हम्पटा दर्रा",
+        "aliases": [
+          "हम्पटा दर्रा",
+          "Hampta"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Hampta_Pass"
+      },
+      {
+        "canonical": "Rupin Pass",
+        "display_hi": "रूपिन दर्रा",
+        "aliases": [
+          "रूपिन दर्रा",
+          "Rupin"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Rupin_Pass"
+      },
+      {
+        "canonical": "Pangsau Pass",
+        "display_hi": "पांगसौ दर्रा",
+        "aliases": [
+          "पांगसौ दर्रा",
+          "Pangsau"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "Allied troops nicknamed Pangsau Pass 'Hell Pass' in the Second World War.",
+        "source": "https://en.wikipedia.org/wiki/Pangsau_Pass"
+      },
+      {
+        "canonical": "Goecha La",
+        "display_hi": "गोचा ला",
+        "aliases": [
+          "गोचा ला",
+          "Goecha Pass"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Debsa Pass",
+        "display_hi": "देबसा दर्रा",
+        "aliases": [
+          "देबसा दर्रा",
+          "Debsa"
+        ],
+        "seed_weight": 0.001
+      }
+    ]
+  }
+]

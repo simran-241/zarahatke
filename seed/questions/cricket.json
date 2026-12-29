@@ -1,0 +1,2717 @@
+[
+  {
+    "id": "cric-india-test-captains",
+    "category": "cricket",
+    "prompt_en": "Name a man who has captained India in Test cricket.",
+    "prompt_hinglish": "Aise khiladi ka naam batao jisne men's Test mein India ki captaincy ki ho.",
+    "prompt_hi": "ऐसे खिलाड़ी का नाम बताइए जिसने पुरुष टेस्ट क्रिकेट में भारत की कप्तानी की हो।",
+    "difficulty": 2,
+    "hint": "Start before 1970, when the captaincy changed hands often, sometimes for a single Test.",
+    "validation_rule": "The answer must be a player who captained the India men's team in at least one official Test match, stand-in captains included.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains",
+      "https://en.wikipedia.org/wiki/List_of_India_Test_cricketers"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "MS Dhoni",
+        "display_hi": "एम.एस. धोनी",
+        "aliases": [
+          "एम.एस. धोनी",
+          "Dhoni",
+          "Mahendra Singh Dhoni",
+          "MSD",
+          "Mahi",
+          "धोनी",
+          "महेंद्र सिंह धोनी"
+        ],
+        "seed_weight": 0.205
+      },
+      {
+        "canonical": "Virat Kohli",
+        "display_hi": "विराट कोहली",
+        "aliases": [
+          "विराट कोहली",
+          "Kohli",
+          "Virat",
+          "VK",
+          "कोहली"
+        ],
+        "seed_weight": 0.1677
+      },
+      {
+        "canonical": "Rohit Sharma",
+        "display_hi": "रोहित शर्मा",
+        "aliases": [
+          "रोहित शर्मा",
+          "Rohit",
+          "Hitman",
+          "रोहित"
+        ],
+        "seed_weight": 0.1025
+      },
+      {
+        "canonical": "Sourav Ganguly",
+        "display_hi": "सौरव गांगुली",
+        "aliases": [
+          "सौरव गांगुली",
+          "Ganguly",
+          "Dada",
+          "Saurav Ganguly",
+          "गांगुली"
+        ],
+        "seed_weight": 0.0932
+      },
+      {
+        "canonical": "Sachin Tendulkar",
+        "display_hi": "सचिन तेंदुलकर",
+        "aliases": [
+          "सचिन तेंदुलकर",
+          "Sachin",
+          "Tendulkar",
+          "सचिन"
+        ],
+        "seed_weight": 0.0652
+      },
+      {
+        "canonical": "Kapil Dev",
+        "display_hi": "कपिल देव",
+        "aliases": [
+          "कपिल देव",
+          "Kapil"
+        ],
+        "seed_weight": 0.0606
+      },
+      {
+        "canonical": "Shubman Gill",
+        "display_hi": "शुभमन गिल",
+        "aliases": [
+          "शुभमन गिल",
+          "Gill",
+          "Shubman"
+        ],
+        "seed_weight": 0.0466
+      },
+      {
+        "canonical": "Rahul Dravid",
+        "display_hi": "राहुल द्रविड़",
+        "aliases": [
+          "राहुल द्रविड़",
+          "Dravid",
+          "The Wall"
+        ],
+        "seed_weight": 0.0419
+      },
+      {
+        "canonical": "Mohammad Azharuddin",
+        "display_hi": "मोहम्मद अजहरुद्दीन",
+        "aliases": [
+          "मोहम्मद अजहरुद्दीन",
+          "Azharuddin",
+          "Azhar",
+          "Mohd Azharuddin",
+          "अज़हरुद्दीन"
+        ],
+        "seed_weight": 0.0298
+      },
+      {
+        "canonical": "Sunil Gavaskar",
+        "display_hi": "सुनील गावस्कर",
+        "aliases": [
+          "सुनील गावस्कर",
+          "Gavaskar",
+          "Sunny"
+        ],
+        "seed_weight": 0.028
+      },
+      {
+        "canonical": "Anil Kumble",
+        "display_hi": "अनिल कुंबले",
+        "aliases": [
+          "अनिल कुंबले",
+          "Kumble",
+          "Jumbo"
+        ],
+        "seed_weight": 0.0168
+      },
+      {
+        "canonical": "Ajinkya Rahane",
+        "display_hi": "अजिंक्य रहाणे",
+        "aliases": [
+          "अजिंक्य रहाणे",
+          "Rahane",
+          "Ajinkya"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Mansoor Ali Khan Pataudi",
+        "display_hi": "मंसूर अली खान पटौदी",
+        "aliases": [
+          "मंसूर अली खान पटौदी",
+          "Pataudi",
+          "Tiger Pataudi",
+          "Nawab of Pataudi Jr",
+          "MAK Pataudi",
+          "पटौदी"
+        ],
+        "seed_weight": 0.0112,
+        "fun_fact": "Pataudi became captain at 21.",
+        "source": "https://en.wikipedia.org/wiki/Mansoor_Ali_Khan_Pataudi"
+      },
+      {
+        "canonical": "Virender Sehwag",
+        "display_hi": "वीरेंद्र सहवाग",
+        "aliases": [
+          "वीरेंद्र सहवाग",
+          "Sehwag",
+          "Viru"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "KL Rahul",
+        "display_hi": "केएल राहुल",
+        "aliases": [
+          "केएल राहुल",
+          "Rahul KL",
+          "Lokesh Rahul"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Jasprit Bumrah",
+        "display_hi": "जसप्रीत बुमराह",
+        "aliases": [
+          "जसप्रीत बुमराह",
+          "Bumrah"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Bishan Singh Bedi",
+        "display_hi": "बिशन सिंह बेदी",
+        "aliases": [
+          "बिशन सिंह बेदी",
+          "Bedi",
+          "Bishan Bedi"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Ajit Wadekar",
+        "display_hi": "अजीत वाडेकर",
+        "aliases": [
+          "अजीत वाडेकर",
+          "Wadekar"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Ravi Shastri",
+        "display_hi": "रवि शास्त्री",
+        "aliases": [
+          "रवि शास्त्री",
+          "Shastri"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Lala Amarnath",
+        "display_hi": "लाला अमरनाथ",
+        "aliases": [
+          "लाला अमरनाथ",
+          "Amarnath"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "C. K. Nayudu",
+        "display_hi": "सी.के. नायडू",
+        "aliases": [
+          "सी.के. नायडू",
+          "Nayudu",
+          "Cottari Kanakaiya Nayudu"
+        ],
+        "seed_weight": 0.0047,
+        "fun_fact": "C. K. Nayudu led India in its first Test, at Lord's in 1932.",
+        "source": "https://en.wikipedia.org/wiki/C._K._Nayudu"
+      },
+      {
+        "canonical": "Rishabh Pant",
+        "display_hi": "ऋषभ पंत",
+        "aliases": [
+          "ऋषभ पंत",
+          "Pant"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Dilip Vengsarkar",
+        "display_hi": "दिलीप वेंगसरकर",
+        "aliases": [
+          "दिलीप वेंगसरकर",
+          "Vengsarkar"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Krishnamachari Srikkanth",
+        "display_hi": "कृष्णमाचारी श्रीकांत",
+        "aliases": [
+          "कृष्णमाचारी श्रीकांत",
+          "Srikkanth",
+          "Kris Srikkanth",
+          "K Srikkanth",
+          "Srikanth",
+          "श्रीकांत"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Vijay Hazare",
+        "display_hi": "विजय हजारे",
+        "aliases": [
+          "विजय हजारे",
+          "Hazare"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Polly Umrigar",
+        "display_hi": "पॉली उमरीगर",
+        "aliases": [
+          "पॉली उमरीगर",
+          "Umrigar"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Nari Contractor",
+        "display_hi": "नारी कॉन्ट्रैक्टर",
+        "aliases": [
+          "नारी कॉन्ट्रैक्टर",
+          "Contractor"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Gundappa Viswanath",
+        "display_hi": "गुंडप्पा विश्वनाथ",
+        "aliases": [
+          "गुंडप्पा विश्वनाथ",
+          "Viswanath",
+          "GR Viswanath",
+          "Vishwanath"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Vinoo Mankad",
+        "display_hi": "वीनू मांकड़",
+        "aliases": [
+          "वीनू मांकड़",
+          "Mankad"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Chandu Borde",
+        "display_hi": "चंदू बोर्डे",
+        "aliases": [
+          "चंदू बोर्डे",
+          "Borde"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Srinivasaraghavan Venkataraghavan",
+        "display_hi": "एस. वेंकटराघवन",
+        "aliases": [
+          "एस. वेंकटराघवन",
+          "Venkataraghavan",
+          "Venkat",
+          "S Venkataraghavan"
+        ],
+        "seed_weight": 0.0014,
+        "fun_fact": "He later umpired more than 70 Tests.",
+        "source": "https://en.wikipedia.org/wiki/Srinivasaraghavan_Venkataraghavan"
+      },
+      {
+        "canonical": "Iftikhar Ali Khan Pataudi",
+        "display_hi": "इफ़्तिख़ार अली ख़ान पटौदी",
+        "aliases": [
+          "इफ़्तिख़ार अली ख़ान पटौदी",
+          "Pataudi Sr",
+          "Nawab of Pataudi Sr"
+        ],
+        "seed_weight": 0.0011,
+        "fun_fact": "He is the only man to have played Tests for both England and India.",
+        "source": "https://en.wikipedia.org/wiki/Iftikhar_Ali_Khan_Pataudi"
+      },
+      {
+        "canonical": "Maharajkumar of Vizianagram",
+        "display_hi": "विजयनगरम के महाराजकुमार",
+        "aliases": [
+          "विजयनगरम के महाराजकुमार",
+          "Vizzy",
+          "Maharaja of Vizianagram",
+          "Vizianagram"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Ghulam Ahmed",
+        "display_hi": "ग़ुलाम अहमद",
+        "aliases": [
+          "ग़ुलाम अहमद"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Hemu Adhikari",
+        "display_hi": "हेमू अधिकारी",
+        "aliases": [
+          "हेमू अधिकारी",
+          "Adhikari"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Datta Gaekwad",
+        "display_hi": "दत्ता गायकवाड़",
+        "aliases": [
+          "दत्ता गायकवाड़",
+          "Gaekwad",
+          "DK Gaekwad"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Pankaj Roy",
+        "display_hi": "पंकज रॉय",
+        "aliases": [
+          "पंकज रॉय"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Gulabrai Ramchand",
+        "display_hi": "गुलाबराय रामचंद",
+        "aliases": [
+          "गुलाबराय रामचंद",
+          "Ramchand",
+          "GS Ramchand"
+        ],
+        "seed_weight": 0.0006
+      }
+    ]
+  },
+  {
+    "id": "cric-ipl-teams-ever",
+    "category": "cricket",
+    "prompt_en": "Name an IPL team, past or present.",
+    "prompt_hinglish": "IPL ki koi team batao, abhi ki ho ya purani.",
+    "prompt_hi": "आईपीएल की कोई टीम बताइए, मौजूदा हो या पुरानी।",
+    "difficulty": 1,
+    "hint": "Several franchises lasted three seasons or fewer. Can you recall who played in 2011 or 2016?",
+    "validation_rule": "The answer must be a men's Indian Premier League franchise that has played at least one season, under a current or former name; city names are fine.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_Premier_League",
+      "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Chennai Super Kings",
+        "display_hi": "चेन्नई सुपर किंग्स",
+        "aliases": [
+          "चेन्नई सुपर किंग्स",
+          "CSK",
+          "Chennai",
+          "चेन्नई"
+        ],
+        "seed_weight": 0.2459
+      },
+      {
+        "canonical": "Mumbai Indians",
+        "display_hi": "मुंबई इंडियंस",
+        "aliases": [
+          "मुंबई इंडियंस",
+          "MI",
+          "Mumbai",
+          "मुंबई"
+        ],
+        "seed_weight": 0.2065
+      },
+      {
+        "canonical": "Royal Challengers Bengaluru",
+        "display_hi": "रॉयल चैलेंजर्स बेंगलुरु",
+        "aliases": [
+          "रॉयल चैलेंजर्स बेंगलुरु",
+          "RCB",
+          "Royal Challengers Bangalore",
+          "Bangalore",
+          "Bengaluru",
+          "बैंगलोर"
+        ],
+        "seed_weight": 0.2065
+      },
+      {
+        "canonical": "Kolkata Knight Riders",
+        "display_hi": "कोलकाता नाइट राइडर्स",
+        "aliases": [
+          "कोलकाता नाइट राइडर्स",
+          "KKR",
+          "Kolkata",
+          "कोलकाता"
+        ],
+        "seed_weight": 0.0885
+      },
+      {
+        "canonical": "Sunrisers Hyderabad",
+        "display_hi": "सनराइजर्स हैदराबाद",
+        "aliases": [
+          "सनराइजर्स हैदराबाद",
+          "SRH",
+          "Sunrisers"
+        ],
+        "seed_weight": 0.0443
+      },
+      {
+        "canonical": "Rajasthan Royals",
+        "display_hi": "राजस्थान रॉयल्स",
+        "aliases": [
+          "राजस्थान रॉयल्स",
+          "RR",
+          "Rajasthan"
+        ],
+        "seed_weight": 0.0393
+      },
+      {
+        "canonical": "Delhi Capitals",
+        "display_hi": "दिल्ली कैपिटल्स",
+        "aliases": [
+          "दिल्ली कैपिटल्स",
+          "DC",
+          "Delhi",
+          "Capitals"
+        ],
+        "seed_weight": 0.0315
+      },
+      {
+        "canonical": "Punjab Kings",
+        "display_hi": "पंजाब किंग्स",
+        "aliases": [
+          "पंजाब किंग्स",
+          "PBKS",
+          "Punjab"
+        ],
+        "seed_weight": 0.0236
+      },
+      {
+        "canonical": "Gujarat Titans",
+        "display_hi": "गुजरात टाइटंस",
+        "aliases": [
+          "गुजरात टाइटंस",
+          "GT",
+          "Titans"
+        ],
+        "seed_weight": 0.0216
+      },
+      {
+        "canonical": "Lucknow Super Giants",
+        "display_hi": "लखनऊ सुपर जायंट्स",
+        "aliases": [
+          "लखनऊ सुपर जायंट्स",
+          "LSG",
+          "Lucknow"
+        ],
+        "seed_weight": 0.0197
+      },
+      {
+        "canonical": "Deccan Chargers",
+        "display_hi": "डेक्कन चार्जर्स",
+        "aliases": [
+          "डेक्कन चार्जर्स",
+          "Deccan"
+        ],
+        "seed_weight": 0.0118,
+        "fun_fact": "Deccan Chargers won the 2009 title.",
+        "source": "https://en.wikipedia.org/wiki/Deccan_Chargers"
+      },
+      {
+        "canonical": "Kings XI Punjab",
+        "display_hi": "किंग्स इलेवन पंजाब",
+        "aliases": [
+          "किंग्स इलेवन पंजाब",
+          "KXIP",
+          "Kings Eleven Punjab"
+        ],
+        "seed_weight": 0.0069,
+        "fun_fact": "Kings XI Punjab became Punjab Kings in 2021.",
+        "source": "https://en.wikipedia.org/wiki/Punjab_Kings"
+      },
+      {
+        "canonical": "Delhi Daredevils",
+        "display_hi": "दिल्ली डेयरडेविल्स",
+        "aliases": [
+          "दिल्ली डेयरडेविल्स",
+          "DD",
+          "Daredevils"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Kochi Tuskers Kerala",
+        "display_hi": "कोच्चि टस्कर्स केरल",
+        "aliases": [
+          "कोच्चि टस्कर्स केरल",
+          "Kochi Tuskers",
+          "KTK",
+          "Kochi"
+        ],
+        "seed_weight": 0.0059,
+        "fun_fact": "Kochi Tuskers Kerala played only one season, in 2011.",
+        "source": "https://en.wikipedia.org/wiki/Kochi_Tuskers_Kerala"
+      },
+      {
+        "canonical": "Pune Warriors India",
+        "display_hi": "पुणे वॉरियर्स इंडिया",
+        "aliases": [
+          "पुणे वॉरियर्स इंडिया",
+          "Pune Warriors",
+          "PWI",
+          "Sahara Pune Warriors"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Rising Pune Supergiant",
+        "display_hi": "राइजिंग पुणे सुपरजायंट",
+        "aliases": [
+          "राइजिंग पुणे सुपरजायंट",
+          "RPS",
+          "Rising Pune Supergiants",
+          "Rising Pune"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Gujarat Lions",
+        "display_hi": "गुजरात लायंस",
+        "aliases": [
+          "गुजरात लायंस",
+          "GL",
+          "Lions"
+        ],
+        "seed_weight": 0.0028
+      }
+    ]
+  },
+  {
+    "id": "cric-world-cup-winners-1983-2011",
+    "category": "cricket",
+    "prompt_en": "Name a player from India's World Cup-winning ODI squads of 1983 or 2011.",
+    "prompt_hinglish": "1983 ya 2011 ki World Cup jeetne wali Indian squad ka koi khiladi batao.",
+    "prompt_hi": "1983 या 2011 में वनडे विश्व कप जीतने वाली भारतीय टीम का कोई खिलाड़ी बताइए।",
+    "difficulty": 2,
+    "hint": "Squad members count even if they sat out the final, or every match.",
+    "validation_rule": "The answer must be a player named in India's official squad for the 1983 or 2011 men's Cricket World Cup.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_squads"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "MS Dhoni",
+        "display_hi": "एम.एस. धोनी",
+        "aliases": [
+          "एम.एस. धोनी",
+          "Dhoni",
+          "Mahendra Singh Dhoni",
+          "MSD",
+          "Mahi",
+          "धोनी",
+          "Mahendra Dhoni"
+        ],
+        "seed_weight": 0.2215
+      },
+      {
+        "canonical": "Kapil Dev",
+        "display_hi": "कपिल देव",
+        "aliases": [
+          "कपिल देव",
+          "Kapil"
+        ],
+        "seed_weight": 0.2022
+      },
+      {
+        "canonical": "Sachin Tendulkar",
+        "display_hi": "सचिन तेंदुलकर",
+        "aliases": [
+          "सचिन तेंदुलकर",
+          "Sachin",
+          "Tendulkar",
+          "सचिन"
+        ],
+        "seed_weight": 0.1252
+      },
+      {
+        "canonical": "Yuvraj Singh",
+        "display_hi": "युवराज सिंह",
+        "aliases": [
+          "युवराज सिंह",
+          "Yuvraj",
+          "Yuvi",
+          "युवराज"
+        ],
+        "seed_weight": 0.1059
+      },
+      {
+        "canonical": "Gautam Gambhir",
+        "display_hi": "गौतम गंभीर",
+        "aliases": [
+          "गौतम गंभीर",
+          "Gambhir"
+        ],
+        "seed_weight": 0.053
+      },
+      {
+        "canonical": "Virat Kohli",
+        "display_hi": "विराट कोहली",
+        "aliases": [
+          "विराट कोहली",
+          "Kohli",
+          "Virat"
+        ],
+        "seed_weight": 0.0433
+      },
+      {
+        "canonical": "Virender Sehwag",
+        "display_hi": "वीरेंद्र सहवाग",
+        "aliases": [
+          "वीरेंद्र सहवाग",
+          "Sehwag",
+          "Viru"
+        ],
+        "seed_weight": 0.0385
+      },
+      {
+        "canonical": "Sunil Gavaskar",
+        "display_hi": "सुनील गावस्कर",
+        "aliases": [
+          "सुनील गावस्कर",
+          "Gavaskar"
+        ],
+        "seed_weight": 0.0289
+      },
+      {
+        "canonical": "Zaheer Khan",
+        "display_hi": "ज़हीर ख़ान",
+        "aliases": [
+          "ज़हीर ख़ान",
+          "Zaheer",
+          "Zak"
+        ],
+        "seed_weight": 0.0231
+      },
+      {
+        "canonical": "Mohinder Amarnath",
+        "display_hi": "मोहिंदर अमरनाथ",
+        "aliases": [
+          "मोहिंदर अमरनाथ",
+          "Jimmy Amarnath",
+          "Amarnath",
+          "Mohinder"
+        ],
+        "seed_weight": 0.0173,
+        "fun_fact": "Amarnath was player of the match in both the 1983 semi-final and the final.",
+        "source": "https://en.wikipedia.org/wiki/Mohinder_Amarnath"
+      },
+      {
+        "canonical": "Harbhajan Singh",
+        "display_hi": "हरभजन सिंह",
+        "aliases": [
+          "हरभजन सिंह",
+          "Harbhajan",
+          "Bhajji"
+        ],
+        "seed_weight": 0.0154
+      },
+      {
+        "canonical": "Suresh Raina",
+        "display_hi": "सुरेश रैना",
+        "aliases": [
+          "सुरेश रैना",
+          "Raina"
+        ],
+        "seed_weight": 0.0135
+      },
+      {
+        "canonical": "Ravi Shastri",
+        "display_hi": "रवि शास्त्री",
+        "aliases": [
+          "रवि शास्त्री",
+          "Shastri"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Krishnamachari Srikkanth",
+        "display_hi": "कृष्णमाचारी श्रीकांत",
+        "aliases": [
+          "कृष्णमाचारी श्रीकांत",
+          "Srikkanth",
+          "Kris Srikkanth",
+          "K Srikkanth",
+          "Srikanth"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Madan Lal",
+        "display_hi": "मदन लाल",
+        "aliases": [
+          "मदन लाल"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Roger Binny",
+        "display_hi": "रोजर बिन्नी",
+        "aliases": [
+          "रोजर बिन्नी",
+          "Binny"
+        ],
+        "seed_weight": 0.0067,
+        "fun_fact": "Roger Binny was the leading wicket-taker of the 1983 World Cup, with 18.",
+        "source": "https://en.wikipedia.org/wiki/Roger_Binny"
+      },
+      {
+        "canonical": "Ravichandran Ashwin",
+        "display_hi": "रविचंद्रन अश्विन",
+        "aliases": [
+          "रविचंद्रन अश्विन",
+          "Ashwin",
+          "R Ashwin"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Ashish Nehra",
+        "display_hi": "आशीष नेहरा",
+        "aliases": [
+          "आशीष नेहरा",
+          "Nehra",
+          "Nehra ji"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "S. Sreesanth",
+        "display_hi": "एस. श्रीसंत",
+        "aliases": [
+          "एस. श्रीसंत",
+          "Sreesanth",
+          "Shreesanth",
+          "श्रीसंत",
+          "Shanthakumaran Sreesanth"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Yusuf Pathan",
+        "display_hi": "यूसुफ़ पठान",
+        "aliases": [
+          "यूसुफ़ पठान",
+          "Yusuf"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Syed Kirmani",
+        "display_hi": "सैयद किरमानी",
+        "aliases": [
+          "सैयद किरमानी",
+          "Kirmani"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Munaf Patel",
+        "display_hi": "मुनाफ़ पटेल",
+        "aliases": [
+          "मुनाफ़ पटेल",
+          "Munaf"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Dilip Vengsarkar",
+        "display_hi": "दिलीप वेंगसरकर",
+        "aliases": [
+          "दिलीप वेंगसरकर",
+          "Vengsarkar"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Yashpal Sharma",
+        "display_hi": "यशपाल शर्मा",
+        "aliases": [
+          "यशपाल शर्मा",
+          "Yashpal"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Sandeep Patil",
+        "display_hi": "संदीप पाटिल",
+        "aliases": [
+          "संदीप पाटिल",
+          "Patil"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Kirti Azad",
+        "display_hi": "कीर्ति आज़ाद",
+        "aliases": [
+          "कीर्ति आज़ाद",
+          "Azad"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Balwinder Sandhu",
+        "display_hi": "बलविंदर संधू",
+        "aliases": [
+          "बलविंदर संधू",
+          "Balwinder Singh Sandhu",
+          "Sandhu"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Piyush Chawla",
+        "display_hi": "पीयूष चावला",
+        "aliases": [
+          "पीयूष चावला",
+          "Chawla"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Sunil Valson",
+        "display_hi": "सुनील वाल्सन",
+        "aliases": [
+          "सुनील वाल्सन",
+          "Valson"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "Valson was in the 1983 squad but never played for India.",
+        "source": "https://en.wikipedia.org/wiki/Sunil_Valson"
+      }
+    ]
+  },
+  {
+    "id": "cric-fielding-positions",
+    "category": "cricket",
+    "prompt_en": "Name a fielding position in cricket.",
+    "prompt_hinglish": "Cricket mein koi fielding position batao.",
+    "prompt_hi": "क्रिकेट की कोई फ़ील्डिंग पोज़ीशन बताइए।",
+    "difficulty": 1,
+    "hint": "Everyone knows slip and long-on. Combine \"short\", \"fine\", \"deep\" and \"backward\".",
+    "validation_rule": "The answer must be a recognised name of a fielding position in cricket, including bowler and wicketkeeper.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Overhead view of an oval cricket ground in lime green with the pitch in the middle and numbered chalk dots around it; no position names written.",
+      "alt_en": "Overhead view of a cricket ground with unlabelled fielder dots",
+      "alt_hi": "ऊपर से दिखता क्रिकेट मैदान, जिस पर बिना नाम के फ़ील्डर बिंदु हैं"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fielding_(cricket)",
+      "https://en.wikipedia.org/wiki/Glossary_of_cricket_terms"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Slip",
+        "display_hi": "स्लिप",
+        "aliases": [
+          "स्लिप",
+          "First Slip",
+          "Second Slip",
+          "Slips",
+          "Third Slip"
+        ],
+        "seed_weight": 0.2066
+      },
+      {
+        "canonical": "Wicketkeeper",
+        "display_hi": "विकेटकीपर",
+        "aliases": [
+          "विकेटकीपर",
+          "Keeper",
+          "WK"
+        ],
+        "seed_weight": 0.1033
+      },
+      {
+        "canonical": "Long On",
+        "display_hi": "लॉन्ग ऑन",
+        "aliases": [
+          "लॉन्ग ऑन"
+        ],
+        "seed_weight": 0.1033
+      },
+      {
+        "canonical": "Cover",
+        "display_hi": "कवर",
+        "aliases": [
+          "कवर",
+          "Covers"
+        ],
+        "seed_weight": 0.0939
+      },
+      {
+        "canonical": "Point",
+        "display_hi": "पॉइंट",
+        "aliases": [
+          "पॉइंट"
+        ],
+        "seed_weight": 0.0845
+      },
+      {
+        "canonical": "Mid On",
+        "display_hi": "मिड ऑन",
+        "aliases": [
+          "मिड ऑन"
+        ],
+        "seed_weight": 0.0657
+      },
+      {
+        "canonical": "Square Leg",
+        "display_hi": "स्क्वायर लेग",
+        "aliases": [
+          "स्क्वायर लेग"
+        ],
+        "seed_weight": 0.047
+      },
+      {
+        "canonical": "Long Off",
+        "display_hi": "लॉन्ग ऑफ़",
+        "aliases": [
+          "लॉन्ग ऑफ़"
+        ],
+        "seed_weight": 0.0423
+      },
+      {
+        "canonical": "Mid Off",
+        "display_hi": "मिड ऑफ़",
+        "aliases": [
+          "मिड ऑफ़"
+        ],
+        "seed_weight": 0.0376
+      },
+      {
+        "canonical": "Gully",
+        "display_hi": "गली",
+        "aliases": [
+          "गली",
+          "Gali"
+        ],
+        "seed_weight": 0.0319
+      },
+      {
+        "canonical": "Mid Wicket",
+        "display_hi": "मिड विकेट",
+        "aliases": [
+          "मिड विकेट"
+        ],
+        "seed_weight": 0.0225
+      },
+      {
+        "canonical": "Fine Leg",
+        "display_hi": "फ़ाइन लेग",
+        "aliases": [
+          "फ़ाइन लेग"
+        ],
+        "seed_weight": 0.0225
+      },
+      {
+        "canonical": "Silly Point",
+        "display_hi": "सिली पॉइंट",
+        "aliases": [
+          "सिली पॉइंट"
+        ],
+        "seed_weight": 0.0207
+      },
+      {
+        "canonical": "Third Man",
+        "display_hi": "थर्ड मैन",
+        "aliases": [
+          "थर्ड मैन",
+          "Third"
+        ],
+        "seed_weight": 0.0169
+      },
+      {
+        "canonical": "Short Leg",
+        "display_hi": "शॉर्ट लेग",
+        "aliases": [
+          "शॉर्ट लेग",
+          "Forward Short Leg"
+        ],
+        "seed_weight": 0.0113
+      },
+      {
+        "canonical": "Extra Cover",
+        "display_hi": "एक्स्ट्रा कवर",
+        "aliases": [
+          "एक्स्ट्रा कवर"
+        ],
+        "seed_weight": 0.0113
+      },
+      {
+        "canonical": "Bowler",
+        "display_hi": "गेंदबाज़",
+        "aliases": [
+          "गेंदबाज़",
+          "Baller"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Leg Slip",
+        "display_hi": "लेग स्लिप",
+        "aliases": [
+          "लेग स्लिप"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Deep Mid Wicket",
+        "display_hi": "डीप मिड विकेट",
+        "aliases": [
+          "डीप मिड विकेट",
+          "Cow Corner",
+          "काउ कॉर्नर"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Backward Point",
+        "display_hi": "बैकवर्ड पॉइंट",
+        "aliases": [
+          "बैकवर्ड पॉइंट"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Deep Square Leg",
+        "display_hi": "डीप स्क्वायर लेग",
+        "aliases": [
+          "डीप स्क्वायर लेग"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Silly Mid On",
+        "display_hi": "सिली मिड ऑन",
+        "aliases": [
+          "सिली मिड ऑन"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Silly Mid Off",
+        "display_hi": "सिली मिड ऑफ़",
+        "aliases": [
+          "सिली मिड ऑफ़"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Deep Point",
+        "display_hi": "डीप पॉइंट",
+        "aliases": [
+          "डीप पॉइंट"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Sweeper",
+        "display_hi": "स्वीपर",
+        "aliases": [
+          "स्वीपर",
+          "Deep Cover",
+          "Sweeper Cover",
+          "Deep Extra Cover"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Fly Slip",
+        "display_hi": "फ़्लाई स्लिप",
+        "aliases": [
+          "फ़्लाई स्लिप"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Leg Gully",
+        "display_hi": "लेग गली",
+        "aliases": [
+          "लेग गली"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Long Leg",
+        "display_hi": "लॉन्ग लेग",
+        "aliases": [
+          "लॉन्ग लेग"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Long Stop",
+        "display_hi": "लॉन्ग स्टॉप",
+        "aliases": [
+          "लॉन्ग स्टॉप"
+        ],
+        "seed_weight": 0.0011
+      }
+    ]
+  },
+  {
+    "id": "cric-india-test-venues",
+    "category": "cricket",
+    "prompt_en": "Name a ground in India that has hosted a men's Test match.",
+    "prompt_hinglish": "India ka aisa stadium batao jahan men's Test match khela gaya ho.",
+    "prompt_hi": "भारत का ऐसा मैदान बताइए जहाँ पुरुषों का टेस्ट मैच खेला गया हो।",
+    "difficulty": 2,
+    "hint": "Some cities have retired old grounds. Think Pune's rival cities, old gymkhanas and hill towns.",
+    "validation_rule": "The answer must be a cricket ground in India that has staged at least one official men's Test match; naming the city is accepted only if it points to a listed ground.",
+    "round_types": [
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds",
+      "https://en.wikipedia.org/wiki/List_of_international_cricket_grounds_in_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Eden Gardens",
+        "display_hi": "ईडन गार्डन्स",
+        "aliases": [
+          "ईडन गार्डन्स",
+          "Eden Garden",
+          "Eden",
+          "Kolkata",
+          "कोलकाता"
+        ],
+        "seed_weight": 0.2322
+      },
+      {
+        "canonical": "Wankhede Stadium",
+        "display_hi": "वानखेड़े स्टेडियम",
+        "aliases": [
+          "वानखेड़े स्टेडियम",
+          "Wankhede",
+          "Vankhede",
+          "वानखेड़े"
+        ],
+        "seed_weight": 0.2322
+      },
+      {
+        "canonical": "Narendra Modi Stadium",
+        "display_hi": "नरेंद्र मोदी स्टेडियम",
+        "aliases": [
+          "नरेंद्र मोदी स्टेडियम",
+          "Motera",
+          "Sardar Patel Stadium Motera",
+          "Ahmedabad Stadium",
+          "Motera Stadium",
+          "मोटेरा",
+          "Sardar Patel Stadium",
+          "Ahmedabad"
+        ],
+        "seed_weight": 0.1355
+      },
+      {
+        "canonical": "M. Chinnaswamy Stadium",
+        "display_hi": "एम. चिन्नास्वामी स्टेडियम",
+        "aliases": [
+          "एम. चिन्नास्वामी स्टेडियम",
+          "Chinnaswamy",
+          "Chinnaswami",
+          "Bengaluru",
+          "Bangalore",
+          "चिन्नास्वामी"
+        ],
+        "seed_weight": 0.0871
+      },
+      {
+        "canonical": "M. A. Chidambaram Stadium",
+        "display_hi": "एम.ए. चिदंबरम स्टेडियम",
+        "aliases": [
+          "एम.ए. चिदंबरम स्टेडियम",
+          "Chepauk",
+          "Chidambaram Stadium",
+          "Chennai",
+          "चेपॉक"
+        ],
+        "seed_weight": 0.0677
+      },
+      {
+        "canonical": "Arun Jaitley Stadium",
+        "display_hi": "अरुण जेटली स्टेडियम",
+        "aliases": [
+          "अरुण जेटली स्टेडियम",
+          "Feroz Shah Kotla",
+          "Kotla",
+          "Delhi",
+          "फ़िरोज़ शाह कोटला"
+        ],
+        "seed_weight": 0.0532
+      },
+      {
+        "canonical": "Inderjit Singh Bindra Stadium",
+        "display_hi": "आई.एस. बिंद्रा स्टेडियम",
+        "aliases": [
+          "आई.एस. बिंद्रा स्टेडियम",
+          "Mohali",
+          "PCA Stadium",
+          "IS Bindra Stadium",
+          "Punjab Cricket Association Stadium",
+          "मोहाली"
+        ],
+        "seed_weight": 0.0252
+      },
+      {
+        "canonical": "Himachal Pradesh Cricket Association Stadium",
+        "display_hi": "एचपीसीए स्टेडियम",
+        "aliases": [
+          "एचपीसीए स्टेडियम",
+          "Dharamshala",
+          "HPCA Stadium",
+          "HPCA",
+          "Dharamsala",
+          "धर्मशाला"
+        ],
+        "seed_weight": 0.0232
+      },
+      {
+        "canonical": "Rajiv Gandhi International Cricket Stadium",
+        "display_hi": "राजीव गांधी स्टेडियम",
+        "aliases": [
+          "राजीव गांधी स्टेडियम",
+          "Uppal",
+          "Rajiv Gandhi Stadium",
+          "Hyderabad",
+          "Uppal Stadium",
+          "Rajiv Gandhi International Stadium"
+        ],
+        "seed_weight": 0.0194
+      },
+      {
+        "canonical": "Vidarbha Cricket Association Stadium",
+        "display_hi": "वीसीए स्टेडियम, जामठा",
+        "aliases": [
+          "वीसीए स्टेडियम, जामठा",
+          "Jamtha",
+          "VCA Stadium",
+          "Nagpur",
+          "नागपुर"
+        ],
+        "seed_weight": 0.0116
+      },
+      {
+        "canonical": "Green Park",
+        "display_hi": "ग्रीन पार्क",
+        "aliases": [
+          "ग्रीन पार्क",
+          "Green Park Stadium",
+          "Kanpur",
+          "कानपुर"
+        ],
+        "seed_weight": 0.0106
+      },
+      {
+        "canonical": "Brabourne Stadium",
+        "display_hi": "ब्रेबोर्न स्टेडियम",
+        "aliases": [
+          "ब्रेबोर्न स्टेडियम",
+          "Brabourne",
+          "CCI"
+        ],
+        "seed_weight": 0.0097,
+        "fun_fact": "Brabourne is home to the Cricket Club of India.",
+        "source": "https://en.wikipedia.org/wiki/Brabourne_Stadium"
+      },
+      {
+        "canonical": "Maharashtra Cricket Association Stadium",
+        "display_hi": "एमसीए स्टेडियम, पुणे",
+        "aliases": [
+          "एमसीए स्टेडियम, पुणे",
+          "MCA Stadium",
+          "Pune",
+          "Gahunje",
+          "पुणे"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "JSCA International Stadium Complex",
+        "display_hi": "जेएससीए स्टेडियम, राँची",
+        "aliases": [
+          "जेएससीए स्टेडियम, राँची",
+          "Ranchi",
+          "JSCA",
+          "JSCA Stadium",
+          "रांची"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Niranjan Shah Stadium",
+        "display_hi": "निरंजन शाह स्टेडियम",
+        "aliases": [
+          "निरंजन शाह स्टेडियम",
+          "Rajkot",
+          "Saurashtra Cricket Association Stadium",
+          "SCA Stadium",
+          "Khandheri",
+          "राजकोट"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Holkar Stadium",
+        "display_hi": "होलकर स्टेडियम",
+        "aliases": [
+          "होलकर स्टेडियम",
+          "Holkar",
+          "Indore",
+          "इंदौर"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "ACA-VDCA Cricket Stadium",
+        "display_hi": "एसीए-वीडीसीए स्टेडियम",
+        "aliases": [
+          "एसीए-वीडीसीए स्टेडियम",
+          "Visakhapatnam",
+          "Vizag",
+          "ACA VDCA Stadium",
+          "Dr Y S Rajasekhara Reddy Stadium",
+          "विशाखापत्तनम"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Sawai Mansingh Stadium",
+        "display_hi": "सवाई मानसिंह स्टेडियम",
+        "aliases": [
+          "सवाई मानसिंह स्टेडियम",
+          "SMS Stadium",
+          "Jaipur",
+          "जयपुर"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Barabati Stadium",
+        "display_hi": "बाराबती स्टेडियम",
+        "aliases": [
+          "बाराबती स्टेडियम",
+          "Barabati",
+          "Cuttack",
+          "कटक"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Barsapara Cricket Stadium",
+        "display_hi": "बरसापारा स्टेडियम",
+        "aliases": [
+          "बरसापारा स्टेडियम",
+          "Guwahati",
+          "ACA Stadium",
+          "Barsapara",
+          "गुवाहाटी"
+        ],
+        "seed_weight": 0.0048,
+        "fun_fact": "Barsapara hosted its first Test in November 2025.",
+        "source": "https://en.wikipedia.org/wiki/Barsapara_Stadium"
+      },
+      {
+        "canonical": "Bombay Gymkhana",
+        "display_hi": "बॉम्बे जिमखाना",
+        "aliases": [
+          "बॉम्बे जिमखाना",
+          "Bombay Gymkhana Ground",
+          "Gymkhana Ground"
+        ],
+        "seed_weight": 0.0027,
+        "fun_fact": "India's first home Test was played at Bombay Gymkhana in 1933.",
+        "source": "https://en.wikipedia.org/wiki/Bombay_Gymkhana"
+      },
+      {
+        "canonical": "Lal Bahadur Shastri Stadium",
+        "display_hi": "लाल बहादुर शास्त्री स्टेडियम",
+        "aliases": [
+          "लाल बहादुर शास्त्री स्टेडियम",
+          "LB Stadium",
+          "Fateh Maidan"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Vidarbha C.A. Ground",
+        "display_hi": "वीसीए ग्राउंड, सिविल लाइंस",
+        "aliases": [
+          "वीसीए ग्राउंड, सिविल लाइंस",
+          "VCA Ground",
+          "Civil Lines Ground Nagpur"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Nehru Stadium, Chennai",
+        "display_hi": "नेहरू स्टेडियम, चेन्नई",
+        "aliases": [
+          "नेहरू स्टेडियम, चेन्नई",
+          "Corporation Stadium Madras",
+          "Jawaharlal Nehru Stadium",
+          "Nehru Stadium"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Sector 16 Stadium",
+        "display_hi": "सेक्टर 16 स्टेडियम",
+        "aliases": [
+          "सेक्टर 16 स्टेडियम",
+          "Sector 16",
+          "Chandigarh",
+          "चंडीगढ़"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "K. D. Singh Babu Stadium",
+        "display_hi": "के.डी. सिंह बाबू स्टेडियम",
+        "aliases": [
+          "के.डी. सिंह बाबू स्टेडियम"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Moti Bagh Stadium",
+        "display_hi": "मोती बाग स्टेडियम",
+        "aliases": [
+          "मोती बाग स्टेडियम",
+          "Moti Bagh",
+          "Vadodara",
+          "Baroda"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "University Ground, Lucknow",
+        "display_hi": "यूनिवर्सिटी ग्राउंड, लखनऊ",
+        "aliases": [
+          "यूनिवर्सिटी ग्राउंड, लखनऊ",
+          "University Ground",
+          "Gomti Ground"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Gandhi Stadium, Jalandhar",
+        "display_hi": "गांधी स्टेडियम, जालंधर",
+        "aliases": [
+          "गांधी स्टेडियम, जालंधर",
+          "Burlton Park",
+          "Jalandhar",
+          "Gandhi Stadium"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "cric-world-cup-nations",
+    "category": "cricket",
+    "prompt_en": "Name a team that has played in a men's ODI Cricket World Cup.",
+    "prompt_hinglish": "Aisi team batao jo men's ODI World Cup khel chuki ho.",
+    "prompt_hi": "ऐसी टीम बताइए जो पुरुष वनडे विश्व कप खेल चुकी हो।",
+    "difficulty": 1,
+    "hint": "The 1975, 1999 and 2003 to 2007 tournaments welcomed some very unexpected flags.",
+    "validation_rule": "The answer must be a national or combined team that has played at least one match at a men's Cricket World Cup (50-over or earlier 60-over tournament).",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cricket_World_Cup",
+      "https://en.wikipedia.org/wiki/List_of_Cricket_World_Cup_records"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "India",
+        "display_hi": "भारत",
+        "aliases": [
+          "भारत",
+          "Bharat",
+          "Hindustan",
+          "Team India",
+          "IND"
+        ],
+        "seed_weight": 0.2354
+      },
+      {
+        "canonical": "Australia",
+        "display_hi": "ऑस्ट्रेलिया",
+        "aliases": [
+          "ऑस्ट्रेलिया",
+          "Aus"
+        ],
+        "seed_weight": 0.2059
+      },
+      {
+        "canonical": "Pakistan",
+        "display_hi": "पाकिस्तान",
+        "aliases": [
+          "पाकिस्तान",
+          "Pak"
+        ],
+        "seed_weight": 0.1079
+      },
+      {
+        "canonical": "England",
+        "display_hi": "इंग्लैंड",
+        "aliases": [
+          "इंग्लैंड",
+          "Eng"
+        ],
+        "seed_weight": 0.0981
+      },
+      {
+        "canonical": "New Zealand",
+        "display_hi": "न्यूज़ीलैंड",
+        "aliases": [
+          "न्यूज़ीलैंड",
+          "NZ",
+          "Kiwis"
+        ],
+        "seed_weight": 0.0637
+      },
+      {
+        "canonical": "South Africa",
+        "display_hi": "दक्षिण अफ़्रीका",
+        "aliases": [
+          "दक्षिण अफ़्रीका",
+          "SA",
+          "Proteas",
+          "साउथ अफ्रीका"
+        ],
+        "seed_weight": 0.0637
+      },
+      {
+        "canonical": "Sri Lanka",
+        "display_hi": "श्रीलंका",
+        "aliases": [
+          "श्रीलंका",
+          "SL",
+          "Shri Lanka"
+        ],
+        "seed_weight": 0.049
+      },
+      {
+        "canonical": "West Indies",
+        "display_hi": "वेस्टइंडीज़",
+        "aliases": [
+          "वेस्टइंडीज़",
+          "WI",
+          "Windies"
+        ],
+        "seed_weight": 0.0392
+      },
+      {
+        "canonical": "Bangladesh",
+        "display_hi": "बांग्लादेश",
+        "aliases": [
+          "बांग्लादेश",
+          "Ban"
+        ],
+        "seed_weight": 0.0275
+      },
+      {
+        "canonical": "Afghanistan",
+        "display_hi": "अफ़ग़ानिस्तान",
+        "aliases": [
+          "अफ़ग़ानिस्तान",
+          "Afg"
+        ],
+        "seed_weight": 0.0235
+      },
+      {
+        "canonical": "Zimbabwe",
+        "display_hi": "ज़िम्बाब्वे",
+        "aliases": [
+          "ज़िम्बाब्वे",
+          "Zim"
+        ],
+        "seed_weight": 0.0118
+      },
+      {
+        "canonical": "Kenya",
+        "display_hi": "केन्या",
+        "aliases": [
+          "केन्या"
+        ],
+        "seed_weight": 0.0088,
+        "fun_fact": "Kenya reached the World Cup semi-finals in 2003.",
+        "source": "https://en.wikipedia.org/wiki/Kenya_national_cricket_team"
+      },
+      {
+        "canonical": "Ireland",
+        "display_hi": "आयरलैंड",
+        "aliases": [
+          "आयरलैंड",
+          "Ire"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Netherlands",
+        "display_hi": "नीदरलैंड",
+        "aliases": [
+          "नीदरलैंड",
+          "Holland",
+          "Netherland",
+          "नीदरलैंड्स"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Scotland",
+        "display_hi": "स्कॉटलैंड",
+        "aliases": [
+          "स्कॉटलैंड"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Canada",
+        "display_hi": "कनाडा",
+        "aliases": [
+          "कनाडा"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "UAE",
+        "display_hi": "यूएई",
+        "aliases": [
+          "यूएई",
+          "United Arab Emirates",
+          "संयुक्त अरब अमीरात"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Namibia",
+        "display_hi": "नामीबिया",
+        "aliases": [
+          "नामीबिया"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Bermuda",
+        "display_hi": "बरमूडा",
+        "aliases": [
+          "बरमूडा"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "Bermuda played its only World Cup in 2007.",
+        "source": "https://en.wikipedia.org/wiki/Bermuda_national_cricket_team"
+      },
+      {
+        "canonical": "East Africa",
+        "display_hi": "पूर्वी अफ़्रीका",
+        "aliases": [
+          "पूर्वी अफ़्रीका"
+        ],
+        "seed_weight": 0.0008,
+        "fun_fact": "East Africa, a combined side, played in the first World Cup in 1975.",
+        "source": "https://en.wikipedia.org/wiki/East_Africa_cricket_team"
+      }
+    ]
+  },
+  {
+    "id": "cric-india-women-players",
+    "category": "cricket",
+    "prompt_en": "Name a cricketer who has played for the India women's team.",
+    "prompt_hinglish": "India ki women's cricket team ke liye khel chuki kisi khiladi ka naam batao.",
+    "prompt_hi": "भारतीय महिला क्रिकेट टीम के लिए खेल चुकी किसी खिलाड़ी का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "India's women played their first Tests in 1976. Who led them in those early decades?",
+    "validation_rule": "The answer must be a woman who has represented India in at least one official Test, ODI or T20I.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_India_women_ODI_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_India_women_Test_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Smriti Mandhana",
+        "display_hi": "स्मृति मंधाना",
+        "aliases": [
+          "स्मृति मंधाना",
+          "Smriti",
+          "Mandhana",
+          "स्मृति"
+        ],
+        "seed_weight": 0.274
+      },
+      {
+        "canonical": "Harmanpreet Kaur",
+        "display_hi": "हरमनप्रीत कौर",
+        "aliases": [
+          "हरमनप्रीत कौर",
+          "Harmanpreet",
+          "Harman"
+        ],
+        "seed_weight": 0.1664
+      },
+      {
+        "canonical": "Mithali Raj",
+        "display_hi": "मिताली राज",
+        "aliases": [
+          "मिताली राज",
+          "Mithali"
+        ],
+        "seed_weight": 0.1272
+      },
+      {
+        "canonical": "Jhulan Goswami",
+        "display_hi": "झूलन गोस्वामी",
+        "aliases": [
+          "झूलन गोस्वामी",
+          "Jhulan"
+        ],
+        "seed_weight": 0.0881
+      },
+      {
+        "canonical": "Jemimah Rodrigues",
+        "display_hi": "जेमिमा रोड्रिग्स",
+        "aliases": [
+          "जेमिमा रोड्रिग्स",
+          "Jemimah",
+          "Jemima Rodrigues",
+          "Jemi"
+        ],
+        "seed_weight": 0.0685
+      },
+      {
+        "canonical": "Shafali Verma",
+        "display_hi": "शेफाली वर्मा",
+        "aliases": [
+          "शेफाली वर्मा",
+          "Shafali",
+          "Shefali Verma"
+        ],
+        "seed_weight": 0.0685
+      },
+      {
+        "canonical": "Deepti Sharma",
+        "display_hi": "दीप्ति शर्मा",
+        "aliases": [
+          "दीप्ति शर्मा",
+          "Deepti"
+        ],
+        "seed_weight": 0.044
+      },
+      {
+        "canonical": "Richa Ghosh",
+        "display_hi": "ऋचा घोष",
+        "aliases": [
+          "ऋचा घोष",
+          "Richa"
+        ],
+        "seed_weight": 0.0254
+      },
+      {
+        "canonical": "Renuka Singh",
+        "display_hi": "रेणुका सिंह",
+        "aliases": [
+          "रेणुका सिंह",
+          "Renuka Singh Thakur",
+          "Renuka Thakur",
+          "Renuka"
+        ],
+        "seed_weight": 0.0127
+      },
+      {
+        "canonical": "Pratika Rawal",
+        "display_hi": "प्रतिका रावल",
+        "aliases": [
+          "प्रतिका रावल",
+          "Pratika"
+        ],
+        "seed_weight": 0.0117
+      },
+      {
+        "canonical": "Shree Charani",
+        "display_hi": "श्री चरणी",
+        "aliases": [
+          "श्री चरणी",
+          "Sree Charani",
+          "N Shree Charani",
+          "Charani"
+        ],
+        "seed_weight": 0.0098
+      },
+      {
+        "canonical": "Harleen Deol",
+        "display_hi": "हरलीन देओल",
+        "aliases": [
+          "हरलीन देओल",
+          "Harleen"
+        ],
+        "seed_weight": 0.0078
+      },
+      {
+        "canonical": "Yastika Bhatia",
+        "display_hi": "यास्तिका भाटिया",
+        "aliases": [
+          "यास्तिका भाटिया",
+          "Yastika"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Radha Yadav",
+        "display_hi": "राधा यादव",
+        "aliases": [
+          "राधा यादव"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Sneh Rana",
+        "display_hi": "स्नेह राणा",
+        "aliases": [
+          "स्नेह राणा"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Kranti Gaud",
+        "display_hi": "क्रांति गौड़",
+        "aliases": [
+          "क्रांति गौड़",
+          "Kranti Goud"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Amanjot Kaur",
+        "display_hi": "अमनजोत कौर",
+        "aliases": [
+          "अमनजोत कौर",
+          "Amanjot"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Anjum Chopra",
+        "display_hi": "अंजुम चोपड़ा",
+        "aliases": [
+          "अंजुम चोपड़ा",
+          "Anjum"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Pooja Vastrakar",
+        "display_hi": "पूजा वस्त्राकर",
+        "aliases": [
+          "पूजा वस्त्राकर",
+          "Vastrakar"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Veda Krishnamurthy",
+        "display_hi": "वेदा कृष्णमूर्ति",
+        "aliases": [
+          "वेदा कृष्णमूर्ति",
+          "Veda"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Taniya Bhatia",
+        "display_hi": "तानिया भाटिया",
+        "aliases": [
+          "तानिया भाटिया",
+          "Taniya",
+          "Tania Bhatia"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Diana Edulji",
+        "display_hi": "डायना एडुल्जी",
+        "aliases": [
+          "डायना एडुल्जी",
+          "Edulji"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Shantha Rangaswamy",
+        "display_hi": "शांता रंगास्वामी",
+        "aliases": [
+          "शांता रंगास्वामी",
+          "Shanta Rangaswamy",
+          "Rangaswamy"
+        ],
+        "seed_weight": 0.0027,
+        "fun_fact": "Her 108 against New Zealand in 1977 was the first Test century by an Indian woman.",
+        "source": "https://en.wikipedia.org/wiki/Shantha_Rangaswamy"
+      },
+      {
+        "canonical": "Ekta Bisht",
+        "display_hi": "एकता बिष्ट",
+        "aliases": [
+          "एकता बिष्ट"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Punam Raut",
+        "display_hi": "पूनम राउत",
+        "aliases": [
+          "पूनम राउत",
+          "Poonam Raut"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Neetu David",
+        "display_hi": "नीतू डेविड",
+        "aliases": [
+          "नीतू डेविड"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "Neetu David took 8 for 53 in a Test innings against England in 1995.",
+        "source": "https://en.wikipedia.org/wiki/Neetu_David"
+      },
+      {
+        "canonical": "Sandhya Agarwal",
+        "display_hi": "संध्या अग्रवाल",
+        "aliases": [
+          "संध्या अग्रवाल"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Her highest Test score was 190.",
+        "source": "https://en.wikipedia.org/wiki/Sandhya_Agarwal"
+      },
+      {
+        "canonical": "Purnima Rau",
+        "display_hi": "पूर्णिमा राव",
+        "aliases": [
+          "पूर्णिमा राव",
+          "Purnima Rao"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Rumeli Dhar",
+        "display_hi": "रुमेली धर",
+        "aliases": [
+          "रुमेली धर"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Shubhangi Kulkarni",
+        "display_hi": "शुभांगी कुलकर्णी",
+        "aliases": [
+          "शुभांगी कुलकर्णी"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Gargi Banerji",
+        "display_hi": "गार्गी बनर्जी",
+        "aliases": [
+          "गार्गी बनर्जी",
+          "Gargi Banerjee"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Fowzieh Khalili",
+        "display_hi": "फ़ौज़िया ख़लीली",
+        "aliases": [
+          "फ़ौज़िया ख़लीली",
+          "Fowzieh"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "cric-india-test-wicketkeepers",
+    "category": "cricket",
+    "prompt_en": "Name a man who has kept wicket for India in Tests.",
+    "prompt_hinglish": "Test mein India ke liye wicketkeeping karne wale kisi khiladi ka naam batao.",
+    "prompt_hi": "टेस्ट में भारत के लिए विकेटकीपिंग करने वाले किसी पुरुष खिलाड़ी का नाम बताइए।",
+    "difficulty": 3,
+    "hint": "Before 2005 the gloves changed hands constantly. The 1950s and early 2000s are goldmines.",
+    "validation_rule": "The answer must be a man who played at least one official Test for India as the designated wicketkeeper.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_India_Test_wicket-keepers",
+      "https://en.wikipedia.org/wiki/List_of_India_Test_cricketers"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "MS Dhoni",
+        "display_hi": "एम.एस. धोनी",
+        "aliases": [
+          "एम.एस. धोनी",
+          "Dhoni",
+          "Mahendra Singh Dhoni",
+          "MSD",
+          "Mahi",
+          "धोनी"
+        ],
+        "seed_weight": 0.35
+      },
+      {
+        "canonical": "Rishabh Pant",
+        "display_hi": "ऋषभ पंत",
+        "aliases": [
+          "ऋषभ पंत",
+          "Pant",
+          "Rishab Pant",
+          "पंत"
+        ],
+        "seed_weight": 0.22
+      },
+      {
+        "canonical": "KL Rahul",
+        "display_hi": "केएल राहुल",
+        "aliases": [
+          "केएल राहुल",
+          "Lokesh Rahul"
+        ],
+        "seed_weight": 0.065
+      },
+      {
+        "canonical": "Wriddhiman Saha",
+        "display_hi": "ऋद्धिमान साहा",
+        "aliases": [
+          "ऋद्धिमान साहा",
+          "Saha"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Dinesh Karthik",
+        "display_hi": "दिनेश कार्तिक",
+        "aliases": [
+          "दिनेश कार्तिक",
+          "Karthik",
+          "DK"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Dhruv Jurel",
+        "display_hi": "ध्रुव जुरेल",
+        "aliases": [
+          "ध्रुव जुरेल",
+          "Jurel"
+        ],
+        "seed_weight": 0.04
+      },
+      {
+        "canonical": "Parthiv Patel",
+        "display_hi": "पार्थिव पटेल",
+        "aliases": [
+          "पार्थिव पटेल",
+          "Parthiv"
+        ],
+        "seed_weight": 0.032,
+        "fun_fact": "Parthiv Patel was 17 when he made his Test debut.",
+        "source": "https://en.wikipedia.org/wiki/Parthiv_Patel"
+      },
+      {
+        "canonical": "Ishan Kishan",
+        "display_hi": "ईशान किशन",
+        "aliases": [
+          "ईशान किशन",
+          "Ishan"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Nayan Mongia",
+        "display_hi": "नयन मोंगिया",
+        "aliases": [
+          "नयन मोंगिया",
+          "Mongia"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Syed Kirmani",
+        "display_hi": "सैयद किरमानी",
+        "aliases": [
+          "सैयद किरमानी",
+          "Kirmani"
+        ],
+        "seed_weight": 0.018
+      },
+      {
+        "canonical": "Kiran More",
+        "display_hi": "किरण मोरे",
+        "aliases": [
+          "किरण मोरे",
+          "More"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "KS Bharat",
+        "display_hi": "के.एस. भरत",
+        "aliases": [
+          "के.एस. भरत",
+          "Srikar Bharat",
+          "KS Bharath",
+          "Kona Srikar Bharat"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Farokh Engineer",
+        "display_hi": "फ़ारुख़ इंजीनियर",
+        "aliases": [
+          "फ़ारुख़ इंजीनियर",
+          "Engineer",
+          "Farrokh Engineer"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Deep Dasgupta",
+        "display_hi": "दीप दासगुप्ता",
+        "aliases": [
+          "दीप दासगुप्ता",
+          "Dasgupta"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Naman Ojha",
+        "display_hi": "नमन ओझा",
+        "aliases": [
+          "नमन ओझा"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Ajay Ratra",
+        "display_hi": "अजय रात्रा",
+        "aliases": [
+          "अजय रात्रा",
+          "Ratra"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "Ratra made an unbeaten 115 against West Indies in Antigua in 2002.",
+        "source": "https://en.wikipedia.org/wiki/Ajay_Ratra"
+      },
+      {
+        "canonical": "Saba Karim",
+        "display_hi": "सबा करीम",
+        "aliases": [
+          "सबा करीम",
+          "Syed Saba Karim"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Vijay Dahiya",
+        "display_hi": "विजय दहिया",
+        "aliases": [
+          "विजय दहिया",
+          "Dahiya"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "M. S. K. Prasad",
+        "display_hi": "एम.एस.के. प्रसाद",
+        "aliases": [
+          "एम.एस.के. प्रसाद",
+          "Mannava Prasad",
+          "MSK"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Chandrakant Pandit",
+        "display_hi": "चंद्रकांत पंडित",
+        "aliases": [
+          "चंद्रकांत पंडित",
+          "Chandu Pandit"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Sameer Dighe",
+        "display_hi": "समीर दिघे",
+        "aliases": [
+          "समीर दिघे",
+          "Dighe"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Budhi Kunderan",
+        "display_hi": "बुधी कुंदरन",
+        "aliases": [
+          "बुधी कुंदरन",
+          "Kunderan",
+          "Budhi Kunderam"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Sadanand Viswanath",
+        "display_hi": "सदानंद विश्वनाथ",
+        "aliases": [
+          "सदानंद विश्वनाथ",
+          "S Viswanath"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Naren Tamhane",
+        "display_hi": "नरेन तम्हाने",
+        "aliases": [
+          "नरेन तम्हाने",
+          "Tamhane"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Probir Sen",
+        "display_hi": "प्रोबीर सेन",
+        "aliases": [
+          "प्रोबीर सेन",
+          "Khokhan Sen",
+          "P Sen"
+        ],
+        "seed_weight": 0.0006,
+        "fun_fact": "Probir Sen is the only Indian keeper to have stumped Don Bradman, in a 1947-48 tour match.",
+        "source": "https://en.wikipedia.org/wiki/Probir_Sen"
+      },
+      {
+        "canonical": "Janardan Navle",
+        "display_hi": "जनार्दन नवले",
+        "aliases": [
+          "जनार्दन नवले",
+          "Navle"
+        ],
+        "seed_weight": 0.0006,
+        "fun_fact": "Navle kept wicket in India's first Test, in 1932.",
+        "source": "https://en.wikipedia.org/wiki/Janardan_Navle"
+      },
+      {
+        "canonical": "Nana Joshi",
+        "display_hi": "नाना जोशी",
+        "aliases": [
+          "नाना जोशी",
+          "PG Joshi",
+          "Padmanabh Joshi"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Bharath Reddy",
+        "display_hi": "भरत रेड्डी",
+        "aliases": [
+          "भरत रेड्डी",
+          "Bharat Reddy"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Dilawar Hussain",
+        "display_hi": "दिलावर हुसैन",
+        "aliases": [
+          "दिलावर हुसैन"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Indrajitsinhji",
+        "display_hi": "इंद्रजीतसिंहजी",
+        "aliases": [
+          "इंद्रजीतसिंहजी",
+          "K S Indrajitsinhji"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "cric-t20-world-cup-winners",
+    "category": "cricket",
+    "prompt_en": "Name a player from India's T20 World Cup-winning squads of 2007 or 2024.",
+    "prompt_hinglish": "2007 ya 2024 ka T20 World Cup jeetne wali Indian squad ka koi khiladi batao.",
+    "prompt_hi": "2007 या 2024 का टी20 विश्व कप जीतने वाली भारतीय टीम का कोई खिलाड़ी बताइए।",
+    "difficulty": 2,
+    "hint": "The 2007 side had several quick careers. The 2024 squad had players who never got a game.",
+    "validation_rule": "The answer must be a player named in India's 15-man squad for the 2007 or the 2024 men's T20 World Cup.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_squads",
+      "https://en.wikipedia.org/wiki/2024_Men's_T20_World_Cup_squads"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "MS Dhoni",
+        "display_hi": "एम.एस. धोनी",
+        "aliases": [
+          "एम.एस. धोनी",
+          "Dhoni",
+          "Mahendra Singh Dhoni",
+          "MSD",
+          "Mahi",
+          "धोनी",
+          "Mahendra Dhoni"
+        ],
+        "seed_weight": 0.2168
+      },
+      {
+        "canonical": "Rohit Sharma",
+        "display_hi": "रोहित शर्मा",
+        "aliases": [
+          "रोहित शर्मा",
+          "Rohit",
+          "Hitman",
+          "रोहित"
+        ],
+        "seed_weight": 0.1603,
+        "fun_fact": "Rohit is the only Indian in both the 2007 and 2024 squads.",
+        "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+      },
+      {
+        "canonical": "Virat Kohli",
+        "display_hi": "विराट कोहली",
+        "aliases": [
+          "विराट कोहली",
+          "Kohli",
+          "Virat"
+        ],
+        "seed_weight": 0.132
+      },
+      {
+        "canonical": "Yuvraj Singh",
+        "display_hi": "युवराज सिंह",
+        "aliases": [
+          "युवराज सिंह",
+          "Yuvraj",
+          "Yuvi"
+        ],
+        "seed_weight": 0.0848
+      },
+      {
+        "canonical": "Jasprit Bumrah",
+        "display_hi": "जसप्रीत बुमराह",
+        "aliases": [
+          "जसप्रीत बुमराह",
+          "Bumrah"
+        ],
+        "seed_weight": 0.066
+      },
+      {
+        "canonical": "Hardik Pandya",
+        "display_hi": "हार्दिक पंड्या",
+        "aliases": [
+          "हार्दिक पंड्या",
+          "Hardik",
+          "Pandya"
+        ],
+        "seed_weight": 0.0566
+      },
+      {
+        "canonical": "Suryakumar Yadav",
+        "display_hi": "सूर्यकुमार यादव",
+        "aliases": [
+          "सूर्यकुमार यादव",
+          "Surya",
+          "SKY"
+        ],
+        "seed_weight": 0.0471
+      },
+      {
+        "canonical": "Joginder Sharma",
+        "display_hi": "जोगिंदर शर्मा",
+        "aliases": [
+          "जोगिंदर शर्मा",
+          "Joginder"
+        ],
+        "seed_weight": 0.0283
+      },
+      {
+        "canonical": "Gautam Gambhir",
+        "display_hi": "गौतम गंभीर",
+        "aliases": [
+          "गौतम गंभीर",
+          "Gambhir"
+        ],
+        "seed_weight": 0.0226
+      },
+      {
+        "canonical": "Rishabh Pant",
+        "display_hi": "ऋषभ पंत",
+        "aliases": [
+          "ऋषभ पंत",
+          "Pant"
+        ],
+        "seed_weight": 0.0207
+      },
+      {
+        "canonical": "Axar Patel",
+        "display_hi": "अक्षर पटेल",
+        "aliases": [
+          "अक्षर पटेल",
+          "Axar",
+          "Akshar Patel"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Virender Sehwag",
+        "display_hi": "वीरेंद्र सहवाग",
+        "aliases": [
+          "वीरेंद्र सहवाग",
+          "Sehwag"
+        ],
+        "seed_weight": 0.0113
+      },
+      {
+        "canonical": "Ravindra Jadeja",
+        "display_hi": "रवींद्र जडेजा",
+        "aliases": [
+          "रवींद्र जडेजा",
+          "Jadeja",
+          "Jaddu"
+        ],
+        "seed_weight": 0.0113
+      },
+      {
+        "canonical": "Irfan Pathan",
+        "display_hi": "इरफ़ान पठान",
+        "aliases": [
+          "इरफ़ान पठान",
+          "Irfan"
+        ],
+        "seed_weight": 0.0113
+      },
+      {
+        "canonical": "Arshdeep Singh",
+        "display_hi": "अर्शदीप सिंह",
+        "aliases": [
+          "अर्शदीप सिंह",
+          "Arshdeep"
+        ],
+        "seed_weight": 0.0104
+      },
+      {
+        "canonical": "Harbhajan Singh",
+        "display_hi": "हरभजन सिंह",
+        "aliases": [
+          "हरभजन सिंह",
+          "Harbhajan",
+          "Bhajji"
+        ],
+        "seed_weight": 0.0094
+      },
+      {
+        "canonical": "S. Sreesanth",
+        "display_hi": "एस. श्रीसंत",
+        "aliases": [
+          "एस. श्रीसंत",
+          "Sreesanth",
+          "Shreesanth",
+          "Shanthakumaran Sreesanth",
+          "श्रीसंत"
+        ],
+        "seed_weight": 0.0085
+      },
+      {
+        "canonical": "Kuldeep Yadav",
+        "display_hi": "कुलदीप यादव",
+        "aliases": [
+          "कुलदीप यादव",
+          "Kuldeep"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Robin Uthappa",
+        "display_hi": "रॉबिन उथप्पा",
+        "aliases": [
+          "रॉबिन उथप्पा",
+          "Uthappa"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Shivam Dube",
+        "display_hi": "शिवम दुबे",
+        "aliases": [
+          "शिवम दुबे",
+          "Dube"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "RP Singh",
+        "display_hi": "आर.पी. सिंह",
+        "aliases": [
+          "आर.पी. सिंह",
+          "Rudra Pratap Singh"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Mohammed Siraj",
+        "display_hi": "मोहम्मद सिराज",
+        "aliases": [
+          "मोहम्मद सिराज",
+          "Siraj"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Sanju Samson",
+        "display_hi": "संजू सैमसन",
+        "aliases": [
+          "संजू सैमसन",
+          "Sanju",
+          "Samson"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Yuzvendra Chahal",
+        "display_hi": "युज़वेंद्र चहल",
+        "aliases": [
+          "युज़वेंद्र चहल",
+          "Chahal",
+          "Yuzi"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Yashasvi Jaiswal",
+        "display_hi": "यशस्वी जायसवाल",
+        "aliases": [
+          "यशस्वी जायसवाल",
+          "Jaiswal",
+          "Yashasvi"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Yusuf Pathan",
+        "display_hi": "यूसुफ़ पठान",
+        "aliases": [
+          "यूसुफ़ पठान",
+          "Yusuf"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Dinesh Karthik",
+        "display_hi": "दिनेश कार्तिक",
+        "aliases": [
+          "दिनेश कार्तिक",
+          "Karthik",
+          "DK"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Ajit Agarkar",
+        "display_hi": "अजीत अगरकर",
+        "aliases": [
+          "अजीत अगरकर",
+          "Agarkar"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Piyush Chawla",
+        "display_hi": "पीयूष चावला",
+        "aliases": [
+          "पीयूष चावला",
+          "Chawla"
+        ],
+        "seed_weight": 0.0011
+      }
+    ]
+  }
+]
