@@ -1,4 +1,5 @@
 import type { Basis, Scorecard } from "./types";
+import { BRAND } from "./brand";
 import { LOOKS } from "./tiers";
 
 /** Indian digit grouping: 1,00,000. */
@@ -8,7 +9,7 @@ export const showNo = (n: number) => String(n).padStart(3, "0");
 
 export function percent(share: number): string {
   const value = share * 100;
-  if (value > 0 && value < 0.1) return "0.1% se kam";
+  if (value > 0 && value < 0.1) return "<0.1%";
   return `${value < 10 ? Number(value.toFixed(1)) : Math.round(value)}%`;
 }
 
@@ -27,12 +28,12 @@ export function clock(ms: number): string {
 export function shareText(card: Scorecard, url: string): string {
   const squares = card.tiles.map((t) => (t ? LOOKS[t].square : "▫️"));
   return [
-    `Zara Hatke! #${showNo(card.number)}`,
+    `${BRAND.name} #${showNo(card.number)}`,
     `${points(card.score)} points · ${card.rank.name}`,
     ...(card.streak > 1 ? [`${card.streak} din ki streak`] : []),
     squares.slice(0, 5).join(""),
     squares.slice(5).join(""),
-    "Tum kitna hatke soch sakte ho?",
+    BRAND.challenge,
     url,
   ].join("\n");
 }

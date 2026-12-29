@@ -27,7 +27,7 @@
           "मुम्बई",
           "Bambai"
         ],
-        "seed_weight": 0.1578,
+        "seed_weight": 0.251,
         "fun_fact": "Mumbai was officially called Bombay until 1995."
       },
       {
@@ -40,7 +40,7 @@
           "Dilli",
           "Nai Dilli"
         ],
-        "seed_weight": 0.1392
+        "seed_weight": 0.2069
       },
       {
         "canonical": "Jaipur",
@@ -49,7 +49,7 @@
           "जयपुर",
           "Pink City"
         ],
-        "seed_weight": 0.0835
+        "seed_weight": 0.0942
       },
       {
         "canonical": "Lucknow",
@@ -58,7 +58,7 @@
           "लखनऊ",
           "Lakhnau"
         ],
-        "seed_weight": 0.0743
+        "seed_weight": 0.0787
       },
       {
         "canonical": "Bengaluru",
@@ -71,7 +71,7 @@
           "बंगलौर",
           "Blr"
         ],
-        "seed_weight": 0.0743
+        "seed_weight": 0.0787
       },
       {
         "canonical": "Kolkata",
@@ -82,7 +82,7 @@
           "Kalkatta",
           "कलकत्ता"
         ],
-        "seed_weight": 0.0557
+        "seed_weight": 0.0505
       },
       {
         "canonical": "Chennai",
@@ -92,7 +92,7 @@
           "Madras",
           "मद्रास"
         ],
-        "seed_weight": 0.0557
+        "seed_weight": 0.0505
       },
       {
         "canonical": "Hyderabad",
@@ -102,7 +102,7 @@
           "Hydrabad",
           "Hyd"
         ],
-        "seed_weight": 0.0371
+        "seed_weight": 0.027
       },
       {
         "canonical": "Patna",
@@ -111,7 +111,7 @@
           "पटना",
           "Pataliputra"
         ],
-        "seed_weight": 0.0325
+        "seed_weight": 0.022
       },
       {
         "canonical": "Bhopal",
@@ -119,7 +119,7 @@
         "aliases": [
           "भोपाल"
         ],
-        "seed_weight": 0.0297
+        "seed_weight": 0.0192
       },
       {
         "canonical": "Chandigarh",
@@ -129,7 +129,7 @@
           "Chandigadh",
           "चण्डीगढ़"
         ],
-        "seed_weight": 0.0278
+        "seed_weight": 0.0173
       },
       {
         "canonical": "Gandhinagar",
@@ -138,7 +138,7 @@
           "गांधीनगर",
           "गाँधीनगर"
         ],
-        "seed_weight": 0.0232
+        "seed_weight": 0.0131
       },
       {
         "canonical": "Dehradun",
@@ -147,7 +147,7 @@
           "देहरादून",
           "Doon"
         ],
-        "seed_weight": 0.0167
+        "seed_weight": 0.0079
       },
       {
         "canonical": "Shimla",
@@ -156,7 +156,7 @@
           "शिमला",
           "Simla"
         ],
-        "seed_weight": 0.0149
+        "seed_weight": 0.0066
       },
       {
         "canonical": "Ranchi",
@@ -165,7 +165,7 @@
           "रांची",
           "राँची"
         ],
-        "seed_weight": 0.0139
+        "seed_weight": 0.006
       },
       {
         "canonical": "Bhubaneswar",
@@ -175,7 +175,7 @@
           "Bhubaneshwar",
           "Bhuvaneshwar"
         ],
-        "seed_weight": 0.013
+        "seed_weight": 0.0054
       },
       {
         "canonical": "Srinagar",
@@ -184,7 +184,7 @@
           "श्रीनगर",
           "Shrinagar"
         ],
-        "seed_weight": 0.0121
+        "seed_weight": 0.0048
       },
       {
         "canonical": "Raipur",
@@ -195,7 +195,7 @@
           "Nava Raipur",
           "Atal Nagar"
         ],
-        "seed_weight": 0.0111
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Guwahati (Dispur)",
@@ -207,7 +207,7 @@
           "Gauhati",
           "गुवाहाटी"
         ],
-        "seed_weight": 0.0102,
+        "seed_weight": 0.0037,
         "fun_fact": "Dispur, the seat of Assam's government, is a locality within Guwahati."
       },
       {
@@ -219,7 +219,7 @@
           "Tiruvananthapuram",
           "त्रिवेंद्रम"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0032
       },
       {
         "canonical": "Panaji",
@@ -229,7 +229,7 @@
           "Panjim",
           "पंजिम"
         ],
-        "seed_weight": 0.0084
+        "seed_weight": 0.0027
       },
       {
         "canonical": "Nagpur",
@@ -238,7 +238,7 @@
           "नागपुर",
           "Nagpoor"
         ],
-        "seed_weight": 0.0074,
+        "seed_weight": 0.0023,
         "fun_fact": "Nagpur is Maharashtra's winter capital."
       },
       {
@@ -247,7 +247,7 @@
         "aliases": [
           "जम्मू"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Gangtok",
@@ -256,7 +256,7 @@
           "गंगटोक",
           "Gantok"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Shillong",
@@ -266,7 +266,7 @@
           "शिलॉन्ग",
           "शिलॉंग"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Puducherry",
@@ -278,7 +278,7 @@
           "पांडिचेरी",
           "पॉन्डिचेरी"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Leh",
@@ -286,7 +286,7 @@
         "aliases": [
           "लेह"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Amaravati",
@@ -295,7 +295,7 @@
           "अमरावती",
           "Amaravathi"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Sri Vijaya Puram",
@@ -307,7 +307,7 @@
           "पोर्ट ब्लेयर",
           "Vijayapuram"
         ],
-        "seed_weight": 0.0046,
+        "seed_weight": 0.0011,
         "fun_fact": "Port Blair was renamed Sri Vijaya Puram in 2024."
       },
       {
@@ -317,7 +317,7 @@
           "इंफाल",
           "इम्फाल"
         ],
-        "seed_weight": 0.0042
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Kohima",
@@ -325,7 +325,7 @@
         "aliases": [
           "कोहिमा"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Agartala",
@@ -333,7 +333,7 @@
         "aliases": [
           "अगरतला"
         ],
-        "seed_weight": 0.0032
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Itanagar",
@@ -342,7 +342,7 @@
           "ईटानगर",
           "इटानगर"
         ],
-        "seed_weight": 0.0032
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Aizawl",
@@ -352,7 +352,7 @@
           "Aizol",
           "Aijal"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Dharamshala",
@@ -363,7 +363,7 @@
           "Dharmshala",
           "Dharmasala"
         ],
-        "seed_weight": 0.0023,
+        "seed_weight": 0.0004,
         "fun_fact": "Dharamshala is Himachal Pradesh's winter capital."
       },
       {
@@ -372,7 +372,7 @@
         "aliases": [
           "कारगिल"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Daman",
@@ -380,7 +380,7 @@
         "aliases": [
           "दमन"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Bhararisain (Gairsain)",
@@ -391,7 +391,7 @@
           "Bhararisain",
           "गैरसैंण"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Kavaratti",
@@ -402,7 +402,7 @@
           "Kavaratti Island",
           "कावारत्ती"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0001
       }
     ]
   },
@@ -438,7 +438,7 @@
           "पंजाब",
           "Panjab"
         ],
-        "seed_weight": 0.1799,
+        "seed_weight": 0.2505,
         "fun_fact": "The daily flag-lowering ceremony at Attari draws crowds to Punjab's border."
       },
       {
@@ -447,7 +447,7 @@
         "aliases": [
           "राजस्थान"
         ],
-        "seed_weight": 0.1399
+        "seed_weight": 0.1705
       },
       {
         "canonical": "Jammu and Kashmir",
@@ -462,7 +462,7 @@
           "कश्मीर",
           "जम्मू कश्मीर"
         ],
-        "seed_weight": 0.1299
+        "seed_weight": 0.1522
       },
       {
         "canonical": "Gujarat",
@@ -471,7 +471,7 @@
           "गुजरात",
           "Gujrat"
         ],
-        "seed_weight": 0.1099
+        "seed_weight": 0.1178
       },
       {
         "canonical": "West Bengal",
@@ -484,7 +484,7 @@
           "Paschim Bengal",
           "बंगाल"
         ],
-        "seed_weight": 0.0899
+        "seed_weight": 0.0867
       },
       {
         "canonical": "Arunachal Pradesh",
@@ -494,7 +494,7 @@
           "Arunachal",
           "अरुणाचल"
         ],
-        "seed_weight": 0.0699
+        "seed_weight": 0.059
       },
       {
         "canonical": "Assam",
@@ -504,7 +504,7 @@
           "Asom",
           "आसाम"
         ],
-        "seed_weight": 0.05
+        "seed_weight": 0.0353
       },
       {
         "canonical": "Ladakh",
@@ -513,7 +513,7 @@
           "लद्दाख",
           "Laddakh"
         ],
-        "seed_weight": 0.045
+        "seed_weight": 0.0301
       },
       {
         "canonical": "Bihar",
@@ -521,7 +521,7 @@
         "aliases": [
           "बिहार"
         ],
-        "seed_weight": 0.032
+        "seed_weight": 0.0178
       },
       {
         "canonical": "Sikkim",
@@ -529,7 +529,7 @@
         "aliases": [
           "सिक्किम"
         ],
-        "seed_weight": 0.03
+        "seed_weight": 0.0162
       },
       {
         "canonical": "Uttarakhand",
@@ -540,7 +540,7 @@
           "उत्तराखण्ड",
           "UK"
         ],
-        "seed_weight": 0.022
+        "seed_weight": 0.0101
       },
       {
         "canonical": "Uttar Pradesh",
@@ -550,7 +550,7 @@
           "UP",
           "यूपी"
         ],
-        "seed_weight": 0.02
+        "seed_weight": 0.0087
       },
       {
         "canonical": "Tripura",
@@ -558,7 +558,7 @@
         "aliases": [
           "त्रिपुरा"
         ],
-        "seed_weight": 0.014
+        "seed_weight": 0.005
       },
       {
         "canonical": "Manipur",
@@ -566,7 +566,7 @@
         "aliases": [
           "मणिपुर"
         ],
-        "seed_weight": 0.012
+        "seed_weight": 0.004
       },
       {
         "canonical": "Nagaland",
@@ -575,7 +575,7 @@
           "नागालैंड",
           "नागालैण्ड"
         ],
-        "seed_weight": 0.009
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Meghalaya",
@@ -583,7 +583,7 @@
         "aliases": [
           "मेघालय"
         ],
-        "seed_weight": 0.008
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Mizoram",
@@ -591,7 +591,7 @@
         "aliases": [
           "मिजोरम"
         ],
-        "seed_weight": 0.006,
+        "seed_weight": 0.0014,
         "fun_fact": "Mizoram borders both Bangladesh and Myanmar."
       },
       {
@@ -603,7 +603,7 @@
           "HP",
           "हिमाचल"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0004,
         "fun_fact": "Himachal's eastern edge touches Tibet at passes such as Shipki La."
       }
     ]
@@ -636,7 +636,7 @@
           "Ganga Nadi",
           "Ganga ji"
         ],
-        "seed_weight": 0.2488
+        "seed_weight": 0.2715
       },
       {
         "canonical": "Yamuna",
@@ -647,7 +647,7 @@
           "Jamna",
           "जमुना"
         ],
-        "seed_weight": 0.1436
+        "seed_weight": 0.1508
       },
       {
         "canonical": "Narmada",
@@ -657,7 +657,7 @@
           "Rewa",
           "रेवा"
         ],
-        "seed_weight": 0.0861
+        "seed_weight": 0.0872
       },
       {
         "canonical": "Godavari",
@@ -666,7 +666,7 @@
           "गोदावरी",
           "Dakshin Ganga"
         ],
-        "seed_weight": 0.0766
+        "seed_weight": 0.077
       },
       {
         "canonical": "Brahmaputra",
@@ -678,7 +678,7 @@
           "Siang",
           "ब्रह्मपुत्रा"
         ],
-        "seed_weight": 0.067
+        "seed_weight": 0.0667
       },
       {
         "canonical": "Kaveri",
@@ -687,7 +687,7 @@
           "कावेरी",
           "Cauvery"
         ],
-        "seed_weight": 0.0479
+        "seed_weight": 0.0466
       },
       {
         "canonical": "Krishna",
@@ -696,7 +696,7 @@
           "कृष्णा",
           "Krishna River"
         ],
-        "seed_weight": 0.0479
+        "seed_weight": 0.0466
       },
       {
         "canonical": "Sutlej",
@@ -707,7 +707,7 @@
           "Satlej",
           "सतलज"
         ],
-        "seed_weight": 0.0239
+        "seed_weight": 0.0221
       },
       {
         "canonical": "Tapi",
@@ -717,7 +717,7 @@
           "Tapti",
           "ताप्ती"
         ],
-        "seed_weight": 0.0211
+        "seed_weight": 0.0194
       },
       {
         "canonical": "Indus",
@@ -728,7 +728,7 @@
           "Sindh",
           "सिंध"
         ],
-        "seed_weight": 0.0211
+        "seed_weight": 0.0194
       },
       {
         "canonical": "Saraswati",
@@ -737,7 +737,7 @@
           "सरस्वती",
           "Sarasvati"
         ],
-        "seed_weight": 0.0191,
+        "seed_weight": 0.0174,
         "fun_fact": "A small seasonal river in Haryana today carries the Saraswati name.",
         "source": "https://en.wikipedia.org/wiki/Sarsuti"
       },
@@ -749,7 +749,7 @@
           "Vyas",
           "Byas"
         ],
-        "seed_weight": 0.0191
+        "seed_weight": 0.0174
       },
       {
         "canonical": "Mahanadi",
@@ -757,7 +757,7 @@
         "aliases": [
           "महानदी"
         ],
-        "seed_weight": 0.0191
+        "seed_weight": 0.0174
       },
       {
         "canonical": "Chambal",
@@ -766,7 +766,7 @@
           "चंबल",
           "चम्बल"
         ],
-        "seed_weight": 0.0153
+        "seed_weight": 0.0137
       },
       {
         "canonical": "Ravi",
@@ -775,7 +775,7 @@
           "रावी",
           "Raavi"
         ],
-        "seed_weight": 0.0134
+        "seed_weight": 0.0119
       },
       {
         "canonical": "Jhelum",
@@ -785,7 +785,7 @@
           "Vitasta",
           "जेहलम"
         ],
-        "seed_weight": 0.0115
+        "seed_weight": 0.0101
       },
       {
         "canonical": "Chenab",
@@ -796,7 +796,7 @@
           "Chandrabhaga",
           "चेनाब"
         ],
-        "seed_weight": 0.0105
+        "seed_weight": 0.0092
       },
       {
         "canonical": "Gomti",
@@ -805,7 +805,7 @@
           "गोमती",
           "Gomati"
         ],
-        "seed_weight": 0.0096
+        "seed_weight": 0.0083
       },
       {
         "canonical": "Sabarmati",
@@ -813,7 +813,7 @@
         "aliases": [
           "साबरमती"
         ],
-        "seed_weight": 0.0096
+        "seed_weight": 0.0083
       },
       {
         "canonical": "Kosi",
@@ -822,7 +822,7 @@
           "कोसी",
           "Koshi"
         ],
-        "seed_weight": 0.0086
+        "seed_weight": 0.0074
       },
       {
         "canonical": "Sone",
@@ -831,7 +831,7 @@
           "सोन",
           "Son"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0057
       },
       {
         "canonical": "Tungabhadra",
@@ -839,7 +839,7 @@
         "aliases": [
           "तुंगभद्रा"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0057
       },
       {
         "canonical": "Betwa",
@@ -847,7 +847,7 @@
         "aliases": [
           "बेतवा"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0048
       },
       {
         "canonical": "Teesta",
@@ -856,7 +856,7 @@
           "तीस्ता",
           "Tista"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0048
       },
       {
         "canonical": "Damodar",
@@ -864,7 +864,7 @@
         "aliases": [
           "दामोदर"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.004
       },
       {
         "canonical": "Hooghly",
@@ -873,7 +873,7 @@
           "हुगली",
           "Hugli"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.004
       },
       {
         "canonical": "Periyar",
@@ -881,7 +881,7 @@
         "aliases": [
           "पेरियार"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Mandovi",
@@ -893,7 +893,7 @@
           "Mhadei",
           "म्हादेई"
         ],
-        "seed_weight": 0.0029
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Luni",
@@ -901,7 +901,7 @@
         "aliases": [
           "लूनी"
         ],
-        "seed_weight": 0.0027,
+        "seed_weight": 0.0021,
         "fun_fact": "The Luni drains into the Rann of Kutch and never reaches the sea.",
         "source": "https://en.wikipedia.org/wiki/Luni_River"
       },
@@ -912,7 +912,7 @@
           "वैगई",
           "Vaigai Nadi"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Subarnarekha",
@@ -922,7 +922,7 @@
           "Swarnarekha",
           "Subarnarekha Nadi"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Umngot",
@@ -932,7 +932,7 @@
           "Dawki River",
           "Umngot Dawki"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0011,
         "source": "https://en.wikipedia.org/wiki/Umngot_River"
       },
       {
@@ -941,7 +941,7 @@
         "aliases": [
           "जुआरी"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0008
       }
     ]
   },
@@ -1304,8 +1304,7 @@
       "alt_hi": "स्मारकों, बावड़ी और टॉय ट्रेन के डाक टिकटों से सजा सफ़री ट्रंक"
     },
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India",
-      "https://whc.unesco.org/en/statesparties/in"
+      "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
     ],
     "as_of": "2026-12-29",
     "answers": [
@@ -1316,7 +1315,7 @@
           "ताज महल",
           "Taj"
         ],
-        "seed_weight": 0.2664
+        "seed_weight": 0.2588
       },
       {
         "canonical": "Red Fort",
@@ -1327,7 +1326,7 @@
           "Red Fort Complex",
           "Lal Kila"
         ],
-        "seed_weight": 0.0919
+        "seed_weight": 0.1503
       },
       {
         "canonical": "Qutub Minar",
@@ -1338,7 +1337,7 @@
           "Kutub Minar",
           "Qutab Minar"
         ],
-        "seed_weight": 0.0827
+        "seed_weight": 0.0751
       },
       {
         "canonical": "Ajanta Caves",
@@ -1348,7 +1347,7 @@
           "Ajanta",
           "अजंता"
         ],
-        "seed_weight": 0.0643
+        "seed_weight": 0.0584
       },
       {
         "canonical": "Hampi",
@@ -1357,7 +1356,7 @@
           "हम्पी",
           "हंपी"
         ],
-        "seed_weight": 0.0551
+        "seed_weight": 0.0501
       },
       {
         "canonical": "Konark Sun Temple",
@@ -1369,7 +1368,7 @@
           "Konark Temple",
           "कोणार्क"
         ],
-        "seed_weight": 0.0459
+        "seed_weight": 0.0417
       },
       {
         "canonical": "Ellora Caves",
@@ -1380,7 +1379,7 @@
           "एलोरा",
           "Kailasa Temple Ellora"
         ],
-        "seed_weight": 0.0413
+        "seed_weight": 0.0376
       },
       {
         "canonical": "Khajuraho",
@@ -1389,7 +1388,7 @@
           "खजुराहो",
           "Khajuraho Temples"
         ],
-        "seed_weight": 0.0413
+        "seed_weight": 0.0376
       },
       {
         "canonical": "Agra Fort",
@@ -1399,7 +1398,7 @@
           "Agra Qila",
           "Agra ka Kila"
         ],
-        "seed_weight": 0.0276
+        "seed_weight": 0.025
       },
       {
         "canonical": "Sanchi Stupa",
@@ -1409,7 +1408,7 @@
           "Sanchi",
           "सांची"
         ],
-        "seed_weight": 0.0239
+        "seed_weight": 0.0217
       },
       {
         "canonical": "Humayun's Tomb",
@@ -1419,7 +1418,7 @@
           "Humayun Tomb",
           "Humayun ka Maqbara"
         ],
-        "seed_weight": 0.022
+        "seed_weight": 0.02
       },
       {
         "canonical": "Fatehpur Sikri",
@@ -1427,7 +1426,7 @@
         "aliases": [
           "फतेहपुर सीकरी"
         ],
-        "seed_weight": 0.0184
+        "seed_weight": 0.0167
       },
       {
         "canonical": "Kaziranga National Park",
@@ -1436,7 +1435,7 @@
           "काजीरंगा",
           "Kaziranga"
         ],
-        "seed_weight": 0.0184
+        "seed_weight": 0.0167
       },
       {
         "canonical": "Sundarbans",
@@ -1446,7 +1445,7 @@
           "Sundarban",
           "Sunderbans"
         ],
-        "seed_weight": 0.0147
+        "seed_weight": 0.0134
       },
       {
         "canonical": "Jaipur",
@@ -1456,7 +1455,7 @@
           "Pink City",
           "Jaipur City"
         ],
-        "seed_weight": 0.0119
+        "seed_weight": 0.0109
       },
       {
         "canonical": "Chhatrapati Shivaji Terminus",
@@ -1469,7 +1468,7 @@
           "Victoria Terminus",
           "Chhatrapati Shivaji Maharaj Terminus"
         ],
-        "seed_weight": 0.0119
+        "seed_weight": 0.0109
       },
       {
         "canonical": "Jantar Mantar, Jaipur",
@@ -1478,7 +1477,7 @@
           "जंतर मंतर",
           "Jantar Mantar"
         ],
-        "seed_weight": 0.011
+        "seed_weight": 0.01
       },
       {
         "canonical": "Elephanta Caves",
@@ -1488,7 +1487,7 @@
           "Elephanta",
           "Gharapuri"
         ],
-        "seed_weight": 0.0101
+        "seed_weight": 0.0092
       },
       {
         "canonical": "Mahabodhi Temple",
@@ -1498,7 +1497,7 @@
           "Bodh Gaya",
           "बोधगया"
         ],
-        "seed_weight": 0.0101
+        "seed_weight": 0.0092
       },
       {
         "canonical": "Mahabalipuram",
@@ -1509,7 +1508,7 @@
           "Mahabalipuram Shore Temple",
           "Shore Temple"
         ],
-        "seed_weight": 0.0092
+        "seed_weight": 0.0083
       },
       {
         "canonical": "Nalanda",
@@ -1519,7 +1518,7 @@
           "Nalanda Mahavihara",
           "Nalanda University"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0075
       },
       {
         "canonical": "Great Living Chola Temples",
@@ -1533,7 +1532,7 @@
           "Big Temple",
           "बृहदीश्वर मंदिर"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0075
       },
       {
         "canonical": "Hill Forts of Rajasthan",
@@ -1549,7 +1548,7 @@
           "Gagron Fort",
           "आमेर का किला"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0075
       },
       {
         "canonical": "Western Ghats",
@@ -1558,7 +1557,7 @@
           "पश्चिमी घाट",
           "Sahyadri"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0075
       },
       {
         "canonical": "Mountain Railways of India",
@@ -1572,7 +1571,7 @@
           "Nilgiri Mountain Railway",
           "Kalka Shimla Railway"
         ],
-        "seed_weight": 0.0064
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Rani ki Vav",
@@ -1582,7 +1581,7 @@
           "Rani ki Vaav",
           "Patan Stepwell"
         ],
-        "seed_weight": 0.0064
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Ahmedabad",
@@ -1592,9 +1591,21 @@
           "Historic City of Ahmadabad",
           "Ahmadabad"
         ],
-        "seed_weight": 0.0055,
+        "seed_weight": 0.005,
         "fun_fact": "The walled city of Ahmedabad was inscribed in July 2017.",
         "source": "https://en.wikipedia.org/wiki/Historic_City_of_Ahmadabad"
+      },
+      {
+        "canonical": "Sarnath",
+        "display_hi": "सारनाथ",
+        "aliases": [
+          "सारनाथ",
+          "Ancient Buddhist Site of Sarnath",
+          "Dhamek Stupa"
+        ],
+        "seed_weight": 0.005,
+        "fun_fact": "Sarnath joined the World Heritage List in 2026.",
+        "source": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
       },
       {
         "canonical": "Santiniketan",
@@ -1603,7 +1614,7 @@
           "शांतिनिकेतन",
           "Shantiniketan"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Bhimbetka",
@@ -1612,7 +1623,7 @@
           "भीमबेटका",
           "Bhimbetka Rock Shelters"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Valley of Flowers",
@@ -1622,7 +1633,7 @@
           "Nanda Devi National Park",
           "Nanda Devi and Valley of Flowers"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Dholavira",
@@ -1630,7 +1641,7 @@
         "aliases": [
           "धोलावीरा"
         ],
-        "seed_weight": 0.0041
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Keoladeo National Park",
@@ -1640,7 +1651,7 @@
           "Bharatpur Bird Sanctuary",
           "Bharatpur"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Hoysala Temples",
@@ -1653,7 +1664,7 @@
           "Somanathapura",
           "Belur Halebidu"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Maratha Military Landscapes",
@@ -1667,7 +1678,7 @@
           "Maratha Forts",
           "Sindhudurg Fort"
         ],
-        "seed_weight": 0.0037,
+        "seed_weight": 0.0033,
         "fun_fact": "Twelve forts linked to the Marathas were inscribed together in 2025.",
         "source": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India"
       },
@@ -1679,7 +1690,7 @@
           "Kakatiya Rudreshwara Temple",
           "Rudreswara Temple"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Pattadakal",
@@ -1688,7 +1699,7 @@
           "पट्टदकल",
           "Pattadkal"
         ],
-        "seed_weight": 0.0023
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Champaner-Pavagadh",
@@ -1698,7 +1709,7 @@
           "Champaner",
           "Pavagadh"
         ],
-        "seed_weight": 0.0018
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Khangchendzonga National Park",
@@ -1709,7 +1720,7 @@
           "Kangchenjunga",
           "Khangchendzonga"
         ],
-        "seed_weight": 0.0018
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Chandigarh Capitol Complex",
@@ -1720,7 +1731,7 @@
           "Architectural Work of Le Corbusier",
           "Le Corbusier Chandigarh"
         ],
-        "seed_weight": 0.0018
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Moidams",
@@ -1731,7 +1742,7 @@
           "Charaideo",
           "Maidam"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.001,
         "fun_fact": "The moidams of Assam are burial mounds of the Ahom dynasty.",
         "source": "https://en.wikipedia.org/wiki/Moidam"
       }
@@ -1763,7 +1774,7 @@
           "शिमला",
           "Simla"
         ],
-        "seed_weight": 0.1912
+        "seed_weight": 0.2514
       },
       {
         "canonical": "Manali",
@@ -1771,7 +1782,7 @@
         "aliases": [
           "मनाली"
         ],
-        "seed_weight": 0.1625
+        "seed_weight": 0.2031
       },
       {
         "canonical": "Nainital",
@@ -1779,7 +1790,7 @@
         "aliases": [
           "नैनीताल"
         ],
-        "seed_weight": 0.1052
+        "seed_weight": 0.1149
       },
       {
         "canonical": "Mussoorie",
@@ -1789,7 +1800,7 @@
           "Masuri",
           "Mussorie"
         ],
-        "seed_weight": 0.086
+        "seed_weight": 0.0883
       },
       {
         "canonical": "Darjeeling",
@@ -1798,7 +1809,7 @@
           "दार्जिलिंग",
           "Darjiling"
         ],
-        "seed_weight": 0.0717
+        "seed_weight": 0.0696
       },
       {
         "canonical": "Ooty",
@@ -1809,7 +1820,7 @@
           "Ootacamund",
           "Udagamandalam"
         ],
-        "seed_weight": 0.0669
+        "seed_weight": 0.0635
       },
       {
         "canonical": "Mahabaleshwar",
@@ -1818,7 +1829,7 @@
           "महाबलेश्वर",
           "Mahableshwar"
         ],
-        "seed_weight": 0.0382
+        "seed_weight": 0.0305
       },
       {
         "canonical": "Munnar",
@@ -1826,7 +1837,7 @@
         "aliases": [
           "मुन्नार"
         ],
-        "seed_weight": 0.0382
+        "seed_weight": 0.0305
       },
       {
         "canonical": "Lonavala",
@@ -1835,7 +1846,7 @@
           "लोनावला",
           "Lonavla"
         ],
-        "seed_weight": 0.0287
+        "seed_weight": 0.021
       },
       {
         "canonical": "Mount Abu",
@@ -1845,7 +1856,7 @@
           "Mt Abu",
           "Abu"
         ],
-        "seed_weight": 0.0249
+        "seed_weight": 0.0174
       },
       {
         "canonical": "Kodaikanal",
@@ -1854,7 +1865,7 @@
           "कोडाइकनाल",
           "Kodai"
         ],
-        "seed_weight": 0.0172
+        "seed_weight": 0.0107
       },
       {
         "canonical": "Gulmarg",
@@ -1862,7 +1873,7 @@
         "aliases": [
           "गुलमर्ग"
         ],
-        "seed_weight": 0.0163
+        "seed_weight": 0.01
       },
       {
         "canonical": "Dalhousie",
@@ -1870,7 +1881,7 @@
         "aliases": [
           "डलहौजी"
         ],
-        "seed_weight": 0.0115
+        "seed_weight": 0.0063
       },
       {
         "canonical": "Matheran",
@@ -1878,7 +1889,7 @@
         "aliases": [
           "माथेरान"
         ],
-        "seed_weight": 0.0115,
+        "seed_weight": 0.0063,
         "fun_fact": "Cars stop at the edge of Matheran; you go on by foot, horse or hand-pulled rickshaw.",
         "source": "https://en.wikipedia.org/wiki/Matheran"
       },
@@ -1891,7 +1902,7 @@
           "Madikeri",
           "मडिकेरी"
         ],
-        "seed_weight": 0.0115
+        "seed_weight": 0.0063
       },
       {
         "canonical": "Khandala",
@@ -1899,7 +1910,7 @@
         "aliases": [
           "खंडाला"
         ],
-        "seed_weight": 0.0105
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Dharamshala",
@@ -1910,7 +1921,7 @@
           "McLeod Ganj",
           "मैक्लोडगंज"
         ],
-        "seed_weight": 0.0096
+        "seed_weight": 0.005
       },
       {
         "canonical": "Gangtok",
@@ -1918,7 +1929,7 @@
         "aliases": [
           "गंगटोक"
         ],
-        "seed_weight": 0.0086
+        "seed_weight": 0.0043
       },
       {
         "canonical": "Pachmarhi",
@@ -1927,7 +1938,7 @@
           "पचमढ़ी",
           "Panchmarhi"
         ],
-        "seed_weight": 0.0086
+        "seed_weight": 0.0043
       },
       {
         "canonical": "Kasauli",
@@ -1935,7 +1946,7 @@
         "aliases": [
           "कसौली"
         ],
-        "seed_weight": 0.0076
+        "seed_weight": 0.0037
       },
       {
         "canonical": "Panchgani",
@@ -1943,7 +1954,7 @@
         "aliases": [
           "पंचगनी"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Shillong",
@@ -1951,7 +1962,7 @@
         "aliases": [
           "शिलांग"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Saputara",
@@ -1959,7 +1970,7 @@
         "aliases": [
           "सापुतारा"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.002
       },
       {
         "canonical": "Lansdowne",
@@ -1967,7 +1978,7 @@
         "aliases": [
           "लैंसडाउन"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Ranikhet",
@@ -1975,7 +1986,7 @@
         "aliases": [
           "रानीखेत"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Almora",
@@ -1983,7 +1994,7 @@
         "aliases": [
           "अल्मोड़ा"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Tawang",
@@ -1991,7 +2002,7 @@
         "aliases": [
           "तवांग"
         ],
-        "seed_weight": 0.0029
+        "seed_weight": 0.001
       },
       {
         "canonical": "Yercaud",
@@ -2000,7 +2011,7 @@
           "यरकौड",
           "येरकाड"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Araku Valley",
@@ -2009,7 +2020,7 @@
           "अराकू घाटी",
           "Araku"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Horsley Hills",
@@ -2017,7 +2028,7 @@
         "aliases": [
           "हॉर्सले हिल्स"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Chikhaldara",
@@ -2026,7 +2037,7 @@
           "चिखलदरा",
           "Chikhaldhara"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0004
       },
       {
         "canonical": "Netarhat",
@@ -2034,7 +2045,7 @@
         "aliases": [
           "नेतरहाट"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0004,
         "source": "https://en.wikipedia.org/wiki/Netarhat"
       },
       {
@@ -2043,7 +2054,7 @@
         "aliases": [
           "दारिंगबाड़ी"
         ],
-        "seed_weight": 0.001
+        "seed_weight": 0.0003
       }
     ]
   },
@@ -2072,7 +2083,7 @@
           "लखनऊ",
           "Lakhnau"
         ],
-        "seed_weight": 0.1686
+        "seed_weight": 0.2506
       },
       {
         "canonical": "Kanpur Nagar",
@@ -2083,7 +2094,7 @@
           "Cawnpore",
           "कानपुर नगर"
         ],
-        "seed_weight": 0.129
+        "seed_weight": 0.1691
       },
       {
         "canonical": "Varanasi",
@@ -2096,7 +2107,7 @@
           "बनारस",
           "काशी"
         ],
-        "seed_weight": 0.1091
+        "seed_weight": 0.1322
       },
       {
         "canonical": "Prayagraj",
@@ -2106,7 +2117,7 @@
           "Allahabad",
           "इलाहाबाद"
         ],
-        "seed_weight": 0.0893
+        "seed_weight": 0.0985
       },
       {
         "canonical": "Agra",
@@ -2114,7 +2125,7 @@
         "aliases": [
           "आगरा"
         ],
-        "seed_weight": 0.0794
+        "seed_weight": 0.0828
       },
       {
         "canonical": "Gautam Buddha Nagar",
@@ -2126,7 +2137,7 @@
           "Gautam Buddh Nagar",
           "नोएडा"
         ],
-        "seed_weight": 0.0496
+        "seed_weight": 0.0415
       },
       {
         "canonical": "Ghaziabad",
@@ -2135,7 +2146,7 @@
           "गाजियाबाद",
           "Gaziabad"
         ],
-        "seed_weight": 0.0446
+        "seed_weight": 0.0355
       },
       {
         "canonical": "Meerut",
@@ -2143,7 +2154,7 @@
         "aliases": [
           "मेरठ"
         ],
-        "seed_weight": 0.0397
+        "seed_weight": 0.0299
       },
       {
         "canonical": "Gorakhpur",
@@ -2151,7 +2162,7 @@
         "aliases": [
           "गोरखपुर"
         ],
-        "seed_weight": 0.0347
+        "seed_weight": 0.0245
       },
       {
         "canonical": "Mathura",
@@ -2159,7 +2170,7 @@
         "aliases": [
           "मथुरा"
         ],
-        "seed_weight": 0.0278
+        "seed_weight": 0.0177
       },
       {
         "canonical": "Ayodhya",
@@ -2169,7 +2180,7 @@
           "Faizabad",
           "फैजाबाद"
         ],
-        "seed_weight": 0.0258
+        "seed_weight": 0.0159
       },
       {
         "canonical": "Bareilly",
@@ -2178,7 +2189,7 @@
           "बरेली",
           "Bareli"
         ],
-        "seed_weight": 0.0238
+        "seed_weight": 0.0141
       },
       {
         "canonical": "Aligarh",
@@ -2186,7 +2197,7 @@
         "aliases": [
           "अलीगढ़"
         ],
-        "seed_weight": 0.0198
+        "seed_weight": 0.0108
       },
       {
         "canonical": "Jhansi",
@@ -2195,7 +2206,7 @@
           "झाँसी",
           "झांसी"
         ],
-        "seed_weight": 0.0198
+        "seed_weight": 0.0108
       },
       {
         "canonical": "Moradabad",
@@ -2203,7 +2214,7 @@
         "aliases": [
           "मुरादाबाद"
         ],
-        "seed_weight": 0.0139
+        "seed_weight": 0.0064
       },
       {
         "canonical": "Saharanpur",
@@ -2211,7 +2222,7 @@
         "aliases": [
           "सहारनपुर"
         ],
-        "seed_weight": 0.0109
+        "seed_weight": 0.0045
       },
       {
         "canonical": "Muzaffarnagar",
@@ -2219,7 +2230,7 @@
         "aliases": [
           "मुजफ्फरनगर"
         ],
-        "seed_weight": 0.0099
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Mirzapur",
@@ -2228,7 +2239,7 @@
           "मिर्ज़ापुर",
           "मिरजापुर"
         ],
-        "seed_weight": 0.0089
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Rae Bareli",
@@ -2237,7 +2248,7 @@
           "रायबरेली",
           "Rai Bareli"
         ],
-        "seed_weight": 0.0079
+        "seed_weight": 0.0028
       },
       {
         "canonical": "Azamgarh",
@@ -2245,7 +2256,7 @@
         "aliases": [
           "आजमगढ़"
         ],
-        "seed_weight": 0.0069
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Ballia",
@@ -2253,7 +2264,7 @@
         "aliases": [
           "बलिया"
         ],
-        "seed_weight": 0.0069
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Etawah",
@@ -2261,7 +2272,7 @@
         "aliases": [
           "इटावा"
         ],
-        "seed_weight": 0.006
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Amethi",
@@ -2269,7 +2280,7 @@
         "aliases": [
           "अमेठी"
         ],
-        "seed_weight": 0.006
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Jaunpur",
@@ -2277,7 +2288,7 @@
         "aliases": [
           "जौनपुर"
         ],
-        "seed_weight": 0.005
+        "seed_weight": 0.0014
       },
       {
         "canonical": "Bijnor",
@@ -2285,7 +2296,7 @@
         "aliases": [
           "बिजनौर"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.001
       },
       {
         "canonical": "Lakhimpur Kheri",
@@ -2295,7 +2306,7 @@
           "Lakhimpur",
           "Kheri"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.001
       },
       {
         "canonical": "Hapur",
@@ -2303,7 +2314,7 @@
         "aliases": [
           "हापुड़"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.001
       },
       {
         "canonical": "Chitrakoot",
@@ -2311,7 +2322,7 @@
         "aliases": [
           "चित्रकूट"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Sonbhadra",
@@ -2319,7 +2330,7 @@
         "aliases": [
           "सोनभद्र"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0006,
         "fun_fact": "Sonbhadra touches four states: Madhya Pradesh, Chhattisgarh, Jharkhand and Bihar.",
         "source": "https://en.wikipedia.org/wiki/Sonbhadra_district"
       },
@@ -2329,7 +2340,7 @@
         "aliases": [
           "ललितपुर"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0004
       },
       {
         "canonical": "Mahoba",
@@ -2337,7 +2348,7 @@
         "aliases": [
           "महोबा"
         ],
-        "seed_weight": 0.0015
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Siddharthnagar",
@@ -2345,7 +2356,7 @@
         "aliases": [
           "सिद्धार्थनगर"
         ],
-        "seed_weight": 0.0015
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Shravasti",
@@ -2353,7 +2364,7 @@
         "aliases": [
           "श्रावस्ती"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Sant Kabir Nagar",
@@ -2361,7 +2372,7 @@
         "aliases": [
           "संत कबीर नगर"
         ],
-        "seed_weight": 0.001
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Auraiya",
@@ -2369,7 +2380,7 @@
         "aliases": [
           "औरैया"
         ],
-        "seed_weight": 0.001
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Kasganj",
@@ -2378,7 +2389,7 @@
           "कासगंज",
           "Kanshiram Nagar"
         ],
-        "seed_weight": 0.001
+        "seed_weight": 0.0001
       }
     ]
   },
@@ -2407,7 +2418,7 @@
           "Dal",
           "Dal Jheel"
         ],
-        "seed_weight": 0.2575
+        "seed_weight": 0.3079
       },
       {
         "canonical": "Chilika Lake",
@@ -2419,7 +2430,7 @@
           "Chilka Lake",
           "चिलिका"
         ],
-        "seed_weight": 0.1386
+        "seed_weight": 0.1501
       },
       {
         "canonical": "Pangong Tso",
@@ -2431,7 +2442,7 @@
           "पैंगोंग झील",
           "Pangong Tso Lake"
         ],
-        "seed_weight": 0.1089
+        "seed_weight": 0.1135
       },
       {
         "canonical": "Naini Lake",
@@ -2442,7 +2453,7 @@
           "Nainital Lake",
           "Naini Jheel"
         ],
-        "seed_weight": 0.0891
+        "seed_weight": 0.0899
       },
       {
         "canonical": "Wular Lake",
@@ -2452,7 +2463,7 @@
           "Wular",
           "Wullar"
         ],
-        "seed_weight": 0.0644
+        "seed_weight": 0.0617
       },
       {
         "canonical": "Sambhar Lake",
@@ -2462,7 +2473,7 @@
           "Sambhar",
           "Sambhar Salt Lake"
         ],
-        "seed_weight": 0.0495
+        "seed_weight": 0.0455
       },
       {
         "canonical": "Lake Pichola",
@@ -2471,7 +2482,7 @@
           "पिछोला झील",
           "Pichola"
         ],
-        "seed_weight": 0.0396
+        "seed_weight": 0.0351
       },
       {
         "canonical": "Vembanad",
@@ -2482,7 +2493,7 @@
           "Vembanad Kayal",
           "Punnamada"
         ],
-        "seed_weight": 0.0317
+        "seed_weight": 0.0271
       },
       {
         "canonical": "Loktak Lake",
@@ -2491,7 +2502,7 @@
           "लोकटक झील",
           "Loktak"
         ],
-        "seed_weight": 0.0297
+        "seed_weight": 0.0251
       },
       {
         "canonical": "Hussain Sagar",
@@ -2501,7 +2512,7 @@
           "Hussain Sagar Lake",
           "Tank Bund"
         ],
-        "seed_weight": 0.0238
+        "seed_weight": 0.0194
       },
       {
         "canonical": "Fateh Sagar",
@@ -2510,7 +2521,7 @@
           "फतेह सागर",
           "Fateh Sagar Lake"
         ],
-        "seed_weight": 0.0158
+        "seed_weight": 0.0121
       },
       {
         "canonical": "Lonar Lake",
@@ -2520,7 +2531,7 @@
           "Lonar",
           "Lonar Crater"
         ],
-        "seed_weight": 0.0139,
+        "seed_weight": 0.0104,
         "fun_fact": "Lonar Lake sits in a crater made by a meteorite hitting basalt.",
         "source": "https://en.wikipedia.org/wiki/Lonar_Lake"
       },
@@ -2532,7 +2543,7 @@
           "Pushkar",
           "Pushkar Sarovar"
         ],
-        "seed_weight": 0.0139
+        "seed_weight": 0.0104
       },
       {
         "canonical": "Sukhna Lake",
@@ -2541,7 +2552,7 @@
           "सुखना झील",
           "Sukhna"
         ],
-        "seed_weight": 0.0109
+        "seed_weight": 0.0079
       },
       {
         "canonical": "Powai Lake",
@@ -2550,7 +2561,7 @@
           "पवई झील",
           "Powai"
         ],
-        "seed_weight": 0.0099
+        "seed_weight": 0.007
       },
       {
         "canonical": "Bhojtal",
@@ -2562,7 +2573,7 @@
           "Bada Talab",
           "बड़ा तालाब"
         ],
-        "seed_weight": 0.0099
+        "seed_weight": 0.007
       },
       {
         "canonical": "Tso Moriri",
@@ -2571,7 +2582,7 @@
           "त्सो मोरीरी",
           "Tso Moriri Lake"
         ],
-        "seed_weight": 0.0079
+        "seed_weight": 0.0054
       },
       {
         "canonical": "Pulicat Lake",
@@ -2580,7 +2591,7 @@
           "पुलिकट झील",
           "Pulicat"
         ],
-        "seed_weight": 0.0079
+        "seed_weight": 0.0054
       },
       {
         "canonical": "Bhimtal",
@@ -2589,7 +2600,7 @@
           "भीमताल",
           "Bhimtal Lake"
         ],
-        "seed_weight": 0.0069
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Chandra Taal",
@@ -2598,7 +2609,7 @@
           "चंद्र ताल",
           "Chandratal"
         ],
-        "seed_weight": 0.0069
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Roopkund",
@@ -2607,7 +2618,7 @@
           "रूपकुंड",
           "Skeleton Lake"
         ],
-        "seed_weight": 0.0059,
+        "seed_weight": 0.0039,
         "fun_fact": "Hundreds of human skeletons lie at the edge of Roopkund.",
         "source": "https://en.wikipedia.org/wiki/Roopkund"
       },
@@ -2618,7 +2629,7 @@
           "कोल्लेरू झील",
           "Kolleru"
         ],
-        "seed_weight": 0.005
+        "seed_weight": 0.0032
       },
       {
         "canonical": "Gurudongmar Lake",
@@ -2627,7 +2638,7 @@
           "गुरुडोंगमार झील",
           "Gurudongmar"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Ulsoor Lake",
@@ -2637,7 +2648,7 @@
           "Ulsoor",
           "Halasuru Lake"
         ],
-        "seed_weight": 0.003,
+        "seed_weight": 0.0018,
         "source": "https://en.wikipedia.org/wiki/Ulsoor_Lake"
       },
       {
@@ -2650,7 +2661,7 @@
           "Chhangu",
           "Lake Tsomgo"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0016,
         "source": "https://en.wikipedia.org/wiki/Lake_Tsomgo"
       },
       {
@@ -2660,7 +2671,7 @@
           "अष्टमुडी झील",
           "Ashtamudi"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Bellandur Lake",
@@ -2669,7 +2680,7 @@
           "बेलंदूर झील",
           "Bellandur"
         ],
-        "seed_weight": 0.0025
+        "seed_weight": 0.0014
       },
       {
         "canonical": "Renuka Lake",
@@ -2678,7 +2689,7 @@
           "रेणुका झील",
           "Renuka"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Umiam Lake",
@@ -2688,7 +2699,7 @@
           "Barapani",
           "Umiam"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Deepor Beel",
@@ -2697,7 +2708,7 @@
           "दीपोर बील",
           "Dipor Bil"
         ],
-        "seed_weight": 0.0015
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Rabindra Sarobar",
@@ -2707,7 +2718,7 @@
           "Dhakuria Lake",
           "Rabindra Sarovar"
         ],
-        "seed_weight": 0.0015
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Tam Dil",
@@ -2715,7 +2726,7 @@
         "aliases": [
           "ताम दिल"
         ],
-        "seed_weight": 0.0005,
+        "seed_weight": 0.0002,
         "source": "https://en.wikipedia.org/wiki/Tam_Dil"
       }
     ]

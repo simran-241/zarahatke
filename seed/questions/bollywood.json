@@ -27,7 +27,7 @@
           "Dilwale Dulhaniya Le Jayenge",
           "Dilwale Dulhania"
         ],
-        "seed_weight": 0.2088
+        "seed_weight": 0.2536
       },
       {
         "canonical": "Pathaan",
@@ -36,7 +36,7 @@
           "पठान",
           "Pathan"
         ],
-        "seed_weight": 0.0854
+        "seed_weight": 0.1537
       },
       {
         "canonical": "Kuch Kuch Hota Hai",
@@ -46,7 +46,7 @@
           "KKHH",
           "Kuch Kuch Hota Hain"
         ],
-        "seed_weight": 0.0854
+        "seed_weight": 0.0845
       },
       {
         "canonical": "Jawan",
@@ -55,7 +55,7 @@
           "जवान",
           "Jawaan"
         ],
-        "seed_weight": 0.0759
+        "seed_weight": 0.0615
       },
       {
         "canonical": "Chak De! India",
@@ -64,7 +64,7 @@
           "चक दे इंडिया",
           "Chak De"
         ],
-        "seed_weight": 0.0569
+        "seed_weight": 0.0461
       },
       {
         "canonical": "Kabhi Khushi Kabhie Gham",
@@ -75,7 +75,7 @@
           "KKKG",
           "Kabhi Khushi Kabhi Gham"
         ],
-        "seed_weight": 0.0569
+        "seed_weight": 0.0461
       },
       {
         "canonical": "Chennai Express",
@@ -83,7 +83,7 @@
         "aliases": [
           "चेन्नई एक्सप्रेस"
         ],
-        "seed_weight": 0.0475
+        "seed_weight": 0.0384
       },
       {
         "canonical": "Baazigar",
@@ -92,7 +92,7 @@
           "बाज़ीगर",
           "Bazigar"
         ],
-        "seed_weight": 0.0475
+        "seed_weight": 0.0384
       },
       {
         "canonical": "Om Shanti Om",
@@ -101,7 +101,7 @@
           "ओम शांति ओम",
           "OSO"
         ],
-        "seed_weight": 0.038
+        "seed_weight": 0.0307
       },
       {
         "canonical": "Devdas",
@@ -109,7 +109,7 @@
         "aliases": [
           "देवदास"
         ],
-        "seed_weight": 0.0332
+        "seed_weight": 0.0269
       },
       {
         "canonical": "Darr",
@@ -118,7 +118,7 @@
           "डर",
           "Dar"
         ],
-        "seed_weight": 0.0247
+        "seed_weight": 0.02
       },
       {
         "canonical": "Don",
@@ -128,7 +128,7 @@
           "Don The Chase Begins Again",
           "Don 2006"
         ],
-        "seed_weight": 0.0228
+        "seed_weight": 0.0184
       },
       {
         "canonical": "Swades",
@@ -137,7 +137,7 @@
           "स्वदेस",
           "Swadesh"
         ],
-        "seed_weight": 0.019
+        "seed_weight": 0.0154
       },
       {
         "canonical": "Kal Ho Naa Ho",
@@ -147,7 +147,7 @@
           "KHNH",
           "Kal Ho Na Ho"
         ],
-        "seed_weight": 0.019
+        "seed_weight": 0.0154
       },
       {
         "canonical": "Dil To Pagal Hai",
@@ -156,7 +156,7 @@
           "दिल तो पागल है",
           "DTPH"
         ],
-        "seed_weight": 0.0171
+        "seed_weight": 0.0138
       },
       {
         "canonical": "Main Hoon Na",
@@ -165,7 +165,7 @@
           "मैं हूँ ना",
           "Mai Hoon Na"
         ],
-        "seed_weight": 0.0161
+        "seed_weight": 0.0131
       },
       {
         "canonical": "Veer-Zaara",
@@ -174,7 +174,7 @@
           "वीर-ज़ारा",
           "Veer Zara"
         ],
-        "seed_weight": 0.0123
+        "seed_weight": 0.01
       },
       {
         "canonical": "Karan Arjun",
@@ -182,7 +182,7 @@
         "aliases": [
           "करण अर्जुन"
         ],
-        "seed_weight": 0.0114
+        "seed_weight": 0.0092
       },
       {
         "canonical": "My Name Is Khan",
@@ -191,7 +191,7 @@
           "माई नेम इज़ ख़ान",
           "MNIK"
         ],
-        "seed_weight": 0.0095
+        "seed_weight": 0.0077
       },
       {
         "canonical": "Mohabbatein",
@@ -200,7 +200,7 @@
           "मोहब्बतें",
           "Mohabbatain"
         ],
-        "seed_weight": 0.0095
+        "seed_weight": 0.0077
       },
       {
         "canonical": "Dunki",
@@ -209,7 +209,7 @@
           "डंकी",
           "Dunky"
         ],
-        "seed_weight": 0.0085
+        "seed_weight": 0.0069
       },
       {
         "canonical": "Rab Ne Bana Di Jodi",
@@ -218,7 +218,7 @@
           "रब ने बना दी जोड़ी",
           "RNBDJ"
         ],
-        "seed_weight": 0.0076
+        "seed_weight": 0.0061
       },
       {
         "canonical": "Raees",
@@ -226,7 +226,7 @@
         "aliases": [
           "रईस"
         ],
-        "seed_weight": 0.0066
+        "seed_weight": 0.0054
       },
       {
         "canonical": "Ra.One",
@@ -234,7 +234,7 @@
         "aliases": [
           "रा.वन"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Kabhi Haan Kabhi Naa",
@@ -243,7 +243,7 @@
           "कभी हाँ कभी ना",
           "Kabhi Haan Kabhi Na"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Pardes",
@@ -252,7 +252,7 @@
           "परदेस",
           "Pardesh"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Dil Se..",
@@ -260,7 +260,7 @@
         "aliases": [
           "दिल से"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Deewana",
@@ -268,7 +268,7 @@
         "aliases": [
           "दीवाना"
         ],
-        "seed_weight": 0.0047,
+        "seed_weight": 0.0038,
         "fun_fact": "Deewana (1992) was Shah Rukh Khan's first release in cinemas.",
         "source": "https://en.wikipedia.org/wiki/Deewana_(1992_film)"
       },
@@ -278,7 +278,7 @@
         "aliases": [
           "डियर ज़िंदगी"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Fan",
@@ -286,7 +286,7 @@
         "aliases": [
           "फ़ैन"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Paheli",
@@ -294,7 +294,7 @@
         "aliases": [
           "पहेली"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Asoka",
@@ -304,7 +304,7 @@
           "Ashoka",
           "Ashoka the Great"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Chamatkar",
@@ -312,7 +312,7 @@
         "aliases": [
           "चमत्कार"
         ],
-        "seed_weight": 0.0024
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Hey Ram",
@@ -320,7 +320,7 @@
         "aliases": [
           "हे राम"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Maya Memsaab",
@@ -329,7 +329,7 @@
           "माया मेमसाब",
           "Maya Memsahib"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Oh Darling! Yeh Hai India!",
@@ -337,7 +337,7 @@
         "aliases": [
           "ओह डार्लिंग ये है इंडिया"
         ],
-        "seed_weight": 0.0009
+        "seed_weight": 0.0008
       },
       {
         "canonical": "English Babu Desi Mem",
@@ -345,7 +345,7 @@
         "aliases": [
           "इंग्लिश बाबू देसी मेम"
         ],
-        "seed_weight": 0.0009
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Guddu",
@@ -353,7 +353,7 @@
         "aliases": [
           "गुड्डू"
         ],
-        "seed_weight": 0.0008
+        "seed_weight": 0.0006
       },
       {
         "canonical": "In Which Annie Gives It Those Ones",
@@ -362,7 +362,7 @@
           "इन व्हिच एनी गिव्स इट दोज़ वन्स",
           "In Which Annie"
         ],
-        "seed_weight": 0.0005,
+        "seed_weight": 0.0004,
         "fun_fact": "Before stardom, he had a small part in this 1989 TV film written by Arundhati Roy.",
         "source": "https://en.wikipedia.org/wiki/In_Which_Annie_Gives_It_Those_Ones"
       }
@@ -393,7 +393,7 @@
           "शोले",
           "Sholey"
         ],
-        "seed_weight": 0.2609
+        "seed_weight": 0.2643
       },
       {
         "canonical": "Deewaar",
@@ -403,7 +403,7 @@
           "Deewar",
           "Diwar"
         ],
-        "seed_weight": 0.1491
+        "seed_weight": 0.1502
       },
       {
         "canonical": "Zanjeer",
@@ -413,7 +413,7 @@
           "Zanjir",
           "Janjeer"
         ],
-        "seed_weight": 0.0932
+        "seed_weight": 0.0934
       },
       {
         "canonical": "Don",
@@ -422,7 +422,7 @@
           "डॉन",
           "Don 1978"
         ],
-        "seed_weight": 0.0932
+        "seed_weight": 0.0934
       },
       {
         "canonical": "Coolie",
@@ -431,7 +431,7 @@
           "कुली",
           "Kuli"
         ],
-        "seed_weight": 0.0466
+        "seed_weight": 0.0464
       },
       {
         "canonical": "Amar Akbar Anthony",
@@ -440,7 +440,7 @@
           "अमर अकबर एंथनी",
           "AAA"
         ],
-        "seed_weight": 0.0466
+        "seed_weight": 0.0464
       },
       {
         "canonical": "Silsila",
@@ -448,7 +448,7 @@
         "aliases": [
           "सिलसिला"
         ],
-        "seed_weight": 0.0298
+        "seed_weight": 0.0295
       },
       {
         "canonical": "Muqaddar Ka Sikandar",
@@ -457,7 +457,7 @@
           "मुकद्दर का सिकंदर",
           "Mukaddar Ka Sikandar"
         ],
-        "seed_weight": 0.0298
+        "seed_weight": 0.0295
       },
       {
         "canonical": "Shahenshah",
@@ -466,7 +466,7 @@
           "शहंशाह",
           "Shahanshah"
         ],
-        "seed_weight": 0.028
+        "seed_weight": 0.0277
       },
       {
         "canonical": "Anand",
@@ -475,7 +475,7 @@
           "आनंद",
           "Aanand"
         ],
-        "seed_weight": 0.0224
+        "seed_weight": 0.0221
       },
       {
         "canonical": "Namak Halaal",
@@ -484,7 +484,7 @@
           "नमक हलाल",
           "Namak Halal"
         ],
-        "seed_weight": 0.0205
+        "seed_weight": 0.0202
       },
       {
         "canonical": "Chupke Chupke",
@@ -492,7 +492,7 @@
         "aliases": [
           "चुपके चुपके"
         ],
-        "seed_weight": 0.0168
+        "seed_weight": 0.0166
       },
       {
         "canonical": "Kabhi Kabhie",
@@ -501,7 +501,7 @@
           "कभी कभी",
           "Kabhi Kabhi"
         ],
-        "seed_weight": 0.0149
+        "seed_weight": 0.0147
       },
       {
         "canonical": "Abhimaan",
@@ -510,7 +510,7 @@
           "अभिमान",
           "Abhiman"
         ],
-        "seed_weight": 0.013
+        "seed_weight": 0.0128
       },
       {
         "canonical": "Sharaabi",
@@ -519,7 +519,7 @@
           "शराबी",
           "Sharabi"
         ],
-        "seed_weight": 0.0121
+        "seed_weight": 0.0119
       },
       {
         "canonical": "Trishul",
@@ -528,7 +528,7 @@
           "त्रिशूल",
           "Trishool"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0091
       },
       {
         "canonical": "Laawaris",
@@ -537,7 +537,7 @@
           "लावारिस",
           "Lawaris"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0091
       },
       {
         "canonical": "Satte Pe Satta",
@@ -545,7 +545,7 @@
         "aliases": [
           "सत्ते पे सत्ता"
         ],
-        "seed_weight": 0.0084
+        "seed_weight": 0.0082
       },
       {
         "canonical": "Kaala Patthar",
@@ -555,7 +555,7 @@
           "Kala Patthar",
           "Kala Pathar"
         ],
-        "seed_weight": 0.0075
+        "seed_weight": 0.0073
       },
       {
         "canonical": "Mard",
@@ -563,7 +563,7 @@
         "aliases": [
           "मर्द"
         ],
-        "seed_weight": 0.0075
+        "seed_weight": 0.0073
       },
       {
         "canonical": "Shaan",
@@ -571,7 +571,7 @@
         "aliases": [
           "शान"
         ],
-        "seed_weight": 0.0075
+        "seed_weight": 0.0073
       },
       {
         "canonical": "Dostana",
@@ -579,7 +579,7 @@
         "aliases": [
           "दोस्ताना"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0055
       },
       {
         "canonical": "Shakti",
@@ -587,7 +587,7 @@
         "aliases": [
           "शक्ति"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Mili",
@@ -595,7 +595,7 @@
         "aliases": [
           "मिली"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0036
       },
       {
         "canonical": "Yaarana",
@@ -604,7 +604,7 @@
           "याराना",
           "Yarana"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0036
       },
       {
         "canonical": "Mr. Natwarlal",
@@ -613,7 +613,7 @@
           "मिस्टर नटवरलाल",
           "Mister Natwarlal"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0036
       },
       {
         "canonical": "Bombay to Goa",
@@ -621,7 +621,7 @@
         "aliases": [
           "बॉम्बे टू गोवा"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0036
       },
       {
         "canonical": "Namak Haraam",
@@ -630,7 +630,7 @@
           "नमक हराम",
           "Namak Haram"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0036
       },
       {
         "canonical": "Saat Hindustani",
@@ -639,7 +639,7 @@
           "सात हिंदुस्तानी",
           "Saat Hindustani 1969"
         ],
-        "seed_weight": 0.0037,
+        "seed_weight": 0.0036,
         "fun_fact": "Saat Hindustani (1969) was his first film as an actor.",
         "source": "https://en.wikipedia.org/wiki/Saat_Hindustani"
       },
@@ -650,7 +650,7 @@
           "दो अनजाने",
           "Do Anjane"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Manzil",
@@ -659,7 +659,7 @@
           "मंज़िल",
           "Manjil"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Majboor",
@@ -667,7 +667,7 @@
         "aliases": [
           "मजबूर"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Reshma Aur Shera",
@@ -675,7 +675,7 @@
         "aliases": [
           "रेशमा और शेरा"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0013,
         "fun_fact": "In Reshma Aur Shera he played a character who cannot speak.",
         "source": "https://en.wikipedia.org/wiki/Reshma_Aur_Shera"
       },
@@ -686,7 +686,7 @@
           "सौदागर",
           "Saudagar 1973"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0013
       },
       {
         "canonical": "Alaap",
@@ -749,7 +749,7 @@
           "DDLJ",
           "Dilwale Dulhaniya Le Jayenge"
         ],
-        "seed_weight": 0.1685
+        "seed_weight": 0.2501
       },
       {
         "canonical": "3 Idiots",
@@ -759,7 +759,7 @@
           "Three Idiots",
           "थ्री इडियट्स"
         ],
-        "seed_weight": 0.1242
+        "seed_weight": 0.1657
       },
       {
         "canonical": "Lagaan",
@@ -768,7 +768,7 @@
           "लगान",
           "Lagan"
         ],
-        "seed_weight": 0.0976
+        "seed_weight": 0.1196
       },
       {
         "canonical": "Dangal",
@@ -776,7 +776,7 @@
         "aliases": [
           "दंगल"
         ],
-        "seed_weight": 0.071
+        "seed_weight": 0.0779
       },
       {
         "canonical": "Kuch Kuch Hota Hai",
@@ -785,7 +785,7 @@
           "कुछ कुछ होता है",
           "KKHH"
         ],
-        "seed_weight": 0.0532
+        "seed_weight": 0.0527
       },
       {
         "canonical": "Gully Boy",
@@ -794,7 +794,7 @@
           "गली बॉय",
           "Gali Boy"
         ],
-        "seed_weight": 0.0443
+        "seed_weight": 0.0412
       },
       {
         "canonical": "Mughal-e-Azam",
@@ -802,7 +802,7 @@
         "aliases": [
           "मुग़ल-ए-आज़म"
         ],
-        "seed_weight": 0.0355
+        "seed_weight": 0.0305
       },
       {
         "canonical": "Mother India",
@@ -810,7 +810,7 @@
         "aliases": [
           "मदर इंडिया"
         ],
-        "seed_weight": 0.0355
+        "seed_weight": 0.0305
       },
       {
         "canonical": "Rang De Basanti",
@@ -819,7 +819,7 @@
           "रंग दे बसंती",
           "RDB"
         ],
-        "seed_weight": 0.0284
+        "seed_weight": 0.0226
       },
       {
         "canonical": "12th Fail",
@@ -829,7 +829,7 @@
           "Twelfth Fail",
           "12 Fail"
         ],
-        "seed_weight": 0.0284
+        "seed_weight": 0.0226
       },
       {
         "canonical": "Laapataa Ladies",
@@ -838,7 +838,7 @@
           "लापता लेडीज़",
           "Lapata Ladies"
         ],
-        "seed_weight": 0.0266
+        "seed_weight": 0.0207
       },
       {
         "canonical": "Devdas",
@@ -846,7 +846,7 @@
         "aliases": [
           "देवदास"
         ],
-        "seed_weight": 0.0195
+        "seed_weight": 0.0136
       },
       {
         "canonical": "Hum Aapke Hain Koun..!",
@@ -856,7 +856,7 @@
           "HAHK",
           "Hum Aapke Hain Kaun"
         ],
-        "seed_weight": 0.0177
+        "seed_weight": 0.0119
       },
       {
         "canonical": "Taare Zameen Par",
@@ -866,7 +866,7 @@
           "TZP",
           "Taare Zamin Par"
         ],
-        "seed_weight": 0.0177
+        "seed_weight": 0.0119
       },
       {
         "canonical": "Deewaar",
@@ -876,7 +876,7 @@
           "Deewar",
           "Diwar"
         ],
-        "seed_weight": 0.016
+        "seed_weight": 0.0104
       },
       {
         "canonical": "Queen",
@@ -884,7 +884,7 @@
         "aliases": [
           "क्वीन"
         ],
-        "seed_weight": 0.0124
+        "seed_weight": 0.0074
       },
       {
         "canonical": "Bajirao Mastani",
@@ -892,7 +892,7 @@
         "aliases": [
           "बाजीराव मस्तानी"
         ],
-        "seed_weight": 0.0115
+        "seed_weight": 0.0067
       },
       {
         "canonical": "Shershaah",
@@ -901,7 +901,7 @@
           "शेरशाह",
           "Shershah"
         ],
-        "seed_weight": 0.0098
+        "seed_weight": 0.0054
       },
       {
         "canonical": "Koi... Mil Gaya",
@@ -910,7 +910,7 @@
           "कोई मिल गया",
           "KMG"
         ],
-        "seed_weight": 0.0089
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Raazi",
@@ -919,7 +919,7 @@
           "राज़ी",
           "Raji"
         ],
-        "seed_weight": 0.0089
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Maine Pyar Kiya",
@@ -928,7 +928,7 @@
           "मैंने प्यार किया",
           "MPK"
         ],
-        "seed_weight": 0.0089
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Zindagi Na Milegi Dobara",
@@ -937,7 +937,7 @@
           "ज़िंदगी ना मिलेगी दोबारा",
           "ZNMD"
         ],
-        "seed_weight": 0.0089
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Veer-Zaara",
@@ -946,7 +946,7 @@
           "वीर-ज़ारा",
           "Veer Zara"
         ],
-        "seed_weight": 0.008
+        "seed_weight": 0.0041
       },
       {
         "canonical": "Barfi!",
@@ -954,7 +954,7 @@
         "aliases": [
           "बर्फी"
         ],
-        "seed_weight": 0.008
+        "seed_weight": 0.0041
       },
       {
         "canonical": "Bhaag Milkha Bhaag",
@@ -963,7 +963,7 @@
           "भाग मिल्खा भाग",
           "BMB"
         ],
-        "seed_weight": 0.0071
+        "seed_weight": 0.0035
       },
       {
         "canonical": "Gangubai Kathiawadi",
@@ -972,7 +972,7 @@
           "गंगूबाई काठियावाड़ी",
           "Gangubai"
         ],
-        "seed_weight": 0.0071
+        "seed_weight": 0.0035
       },
       {
         "canonical": "Hum Dil De Chuke Sanam",
@@ -981,7 +981,7 @@
           "हम दिल दे चुके सनम",
           "HDDCS"
         ],
-        "seed_weight": 0.0062
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Thappad",
@@ -990,7 +990,7 @@
           "थप्पड़",
           "Thappar"
         ],
-        "seed_weight": 0.0062
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Black",
@@ -998,7 +998,7 @@
         "aliases": [
           "ब्लैक"
         ],
-        "seed_weight": 0.0062
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Anand",
@@ -1007,7 +1007,7 @@
           "आनंद",
           "Aanand"
         ],
-        "seed_weight": 0.0062
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Raja Hindustani",
@@ -1015,7 +1015,7 @@
         "aliases": [
           "राजा हिंदुस्तानी"
         ],
-        "seed_weight": 0.0053
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Kaho Naa... Pyaar Hai",
@@ -1025,7 +1025,7 @@
           "Kaho Na Pyaar Hai",
           "KNPH"
         ],
-        "seed_weight": 0.0053
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Qayamat Se Qayamat Tak",
@@ -1034,7 +1034,7 @@
           "क़यामत से क़यामत तक",
           "QSQT"
         ],
-        "seed_weight": 0.0044
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Hindi Medium",
@@ -1042,7 +1042,7 @@
         "aliases": [
           "हिंदी मीडियम"
         ],
-        "seed_weight": 0.0044
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Dil To Pagal Hai",
@@ -1051,7 +1051,7 @@
           "दिल तो पागल है",
           "DTPH"
         ],
-        "seed_weight": 0.0044
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Jodhaa Akbar",
@@ -1060,7 +1060,7 @@
           "जोधा अकबर",
           "Jodha Akbar"
         ],
-        "seed_weight": 0.0044
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Guide",
@@ -1068,7 +1068,7 @@
         "aliases": [
           "गाइड"
         ],
-        "seed_weight": 0.0044
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Do Bigha Zamin",
@@ -1077,7 +1077,7 @@
           "दो बीघा ज़मीन",
           "Do Bigha Zameen"
         ],
-        "seed_weight": 0.0044,
+        "seed_weight": 0.0018,
         "fun_fact": "Do Bigha Zamin won the very first Filmfare Best Film award in 1954.",
         "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Film"
       },
@@ -1088,7 +1088,7 @@
           "दबंग",
           "Dabang"
         ],
-        "seed_weight": 0.0035
+        "seed_weight": 0.0013
       },
       {
         "canonical": "Ghayal",
@@ -1096,7 +1096,7 @@
         "aliases": [
           "घायल"
         ],
-        "seed_weight": 0.0025
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Aradhana",
@@ -1104,7 +1104,7 @@
         "aliases": [
           "आराधना"
         ],
-        "seed_weight": 0.0025
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Madhumati",
@@ -1112,7 +1112,7 @@
         "aliases": [
           "मधुमती"
         ],
-        "seed_weight": 0.0018
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Hum Hain Rahi Pyar Ke",
@@ -1120,7 +1120,7 @@
         "aliases": [
           "हम हैं राही प्यार के"
         ],
-        "seed_weight": 0.0018
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Dosti",
@@ -1128,7 +1128,7 @@
         "aliases": [
           "दोस्ती"
         ],
-        "seed_weight": 0.0018
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Boot Polish",
@@ -1136,7 +1136,7 @@
         "aliases": [
           "बूट पॉलिश"
         ],
-        "seed_weight": 0.0013
+        "seed_weight": 0.0004
       },
       {
         "canonical": "Brahmachari",
@@ -1144,7 +1144,7 @@
         "aliases": [
           "ब्रह्मचारी"
         ],
-        "seed_weight": 0.0013
+        "seed_weight": 0.0004
       },
       {
         "canonical": "Jagriti",
@@ -1152,7 +1152,7 @@
         "aliases": [
           "जागृति"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Rajnigandha",
@@ -1160,7 +1160,7 @@
         "aliases": [
           "रजनीगंधा"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Khubsoorat",
@@ -1169,7 +1169,7 @@
           "ख़ूबसूरत",
           "Khoobsurat"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Ardh Satya",
@@ -1177,7 +1177,7 @@
         "aliases": [
           "अर्ध सत्य"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Bhumika",
@@ -1185,7 +1185,7 @@
         "aliases": [
           "भूमिका"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Junoon",
@@ -1193,7 +1193,7 @@
         "aliases": [
           "जुनून"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Kalyug",
@@ -1201,7 +1201,7 @@
         "aliases": [
           "कलयुग"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Chhoti Bahen",
@@ -1211,7 +1211,7 @@
           "Chhoti Behen",
           "Choti Bahen"
         ],
-        "seed_weight": 0.0006
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Be-Imaan",
@@ -1219,7 +1219,7 @@
         "aliases": [
           "बेईमान"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Sparsh",
@@ -1227,7 +1227,7 @@
         "aliases": [
           "स्पर्श"
         ],
-        "seed_weight": 0.0004
+        "seed_weight": 0.0001
       }
     ]
   },
@@ -1259,7 +1259,7 @@
           "DDLJ",
           "Dilwale Dulhaniya Le Jayenge"
         ],
-        "seed_weight": 0.1962,
+        "seed_weight": 0.2505,
         "source": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"
       },
       {
@@ -1269,7 +1269,7 @@
           "दिल चाहता है",
           "DCH"
         ],
-        "seed_weight": 0.1864,
+        "seed_weight": 0.2341,
         "source": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai"
       },
       {
@@ -1279,7 +1279,7 @@
           "दिल तो पागल है",
           "DTPH"
         ],
-        "seed_weight": 0.1275,
+        "seed_weight": 0.1418,
         "source": "https://en.wikipedia.org/wiki/Dil_To_Pagal_Hai"
       },
       {
@@ -1290,7 +1290,7 @@
           "ADHM",
           "Aye Dil Hai Mushkil"
         ],
-        "seed_weight": 0.0687,
+        "seed_weight": 0.0627,
         "source": "https://en.wikipedia.org/wiki/Ae_Dil_Hai_Mushkil"
       },
       {
@@ -1299,7 +1299,7 @@
         "aliases": [
           "दिल से"
         ],
-        "seed_weight": 0.0589,
+        "seed_weight": 0.0512,
         "source": "https://en.wikipedia.org/wiki/Dil_Se.."
       },
       {
@@ -1309,7 +1309,7 @@
           "हम दिल दे चुके सनम",
           "HDDCS"
         ],
-        "seed_weight": 0.0589,
+        "seed_weight": 0.0512,
         "source": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam"
       },
       {
@@ -1319,7 +1319,7 @@
           "दिल धड़कने दो",
           "DDD"
         ],
-        "seed_weight": 0.049,
+        "seed_weight": 0.0401,
         "source": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do"
       },
       {
@@ -1328,7 +1328,7 @@
         "aliases": [
           "दिलवाले"
         ],
-        "seed_weight": 0.049,
+        "seed_weight": 0.0401,
         "source": "https://en.wikipedia.org/wiki/Dilwale_(2015_film)"
       },
       {
@@ -1338,7 +1338,7 @@
           "दिल",
           "Dil 1990"
         ],
-        "seed_weight": 0.0343,
+        "seed_weight": 0.0251,
         "source": "https://en.wikipedia.org/wiki/Dil_(1990_film)"
       },
       {
@@ -1347,7 +1347,7 @@
         "aliases": [
           "दिल बेचारा"
         ],
-        "seed_weight": 0.0314,
+        "seed_weight": 0.0223,
         "source": "https://en.wikipedia.org/wiki/Dil_Bechara"
       },
       {
@@ -1357,7 +1357,7 @@
           "दिल है के मानता नहीं",
           "Dil Hai Ki Manta Nahi"
         ],
-        "seed_weight": 0.0177,
+        "seed_weight": 0.0105,
         "source": "https://en.wikipedia.org/wiki/Dil_Hai_Ke_Manta_Nahin"
       },
       {
@@ -1367,7 +1367,7 @@
           "दिल है तुम्हारा",
           "Dil Hai Tumhara"
         ],
-        "seed_weight": 0.0118,
+        "seed_weight": 0.0061,
         "source": "https://en.wikipedia.org/wiki/Dil_Hai_Tumhaara"
       },
       {
@@ -1376,7 +1376,7 @@
         "aliases": [
           "दिल बोले हड़िप्पा"
         ],
-        "seed_weight": 0.0118,
+        "seed_weight": 0.0061,
         "source": "https://en.wikipedia.org/wiki/Dil_Bole_Hadippa!"
       },
       {
@@ -1386,7 +1386,7 @@
           "दिल तो बच्चा है जी",
           "Dil To Bachcha Hai Ji"
         ],
-        "seed_weight": 0.0108,
+        "seed_weight": 0.0055,
         "source": "https://en.wikipedia.org/wiki/Dil_Toh_Baccha_Hai_Ji"
       },
       {
@@ -1396,7 +1396,7 @@
           "हर दिल जो प्यार करेगा",
           "Har Dil Jo Pyaar Karega"
         ],
-        "seed_weight": 0.0108,
+        "seed_weight": 0.0055,
         "source": "https://en.wikipedia.org/wiki/Har_Dil_Jo_Pyar_Karega"
       },
       {
@@ -1405,7 +1405,7 @@
         "aliases": [
           "दिल का रिश्ता"
         ],
-        "seed_weight": 0.0078,
+        "seed_weight": 0.0035,
         "source": "https://en.wikipedia.org/wiki/Dil_Ka_Rishta"
       },
       {
@@ -1415,7 +1415,7 @@
           "दिल माँगे मोर",
           "Dil Mange More"
         ],
-        "seed_weight": 0.0069,
+        "seed_weight": 0.003,
         "source": "https://en.wikipedia.org/wiki/Dil_Maange_More"
       },
       {
@@ -1424,7 +1424,7 @@
         "aliases": [
           "दिल विल प्यार व्यार"
         ],
-        "seed_weight": 0.0039,
+        "seed_weight": 0.0014,
         "source": "https://en.wikipedia.org/wiki/Dil_Vil_Pyar_Vyar"
       },
       {
@@ -1433,7 +1433,7 @@
         "aliases": [
           "दिल देके देखो"
         ],
-        "seed_weight": 0.0039,
+        "seed_weight": 0.0014,
         "fun_fact": "Asha Parekh's first film as a heroine was Dil Deke Dekho.",
         "source": "https://en.wikipedia.org/wiki/Dil_Deke_Dekho"
       },
@@ -1444,7 +1444,7 @@
           "दिल ने जिसे अपना कहा",
           "Dil Ne Jise Apna Kaha"
         ],
-        "seed_weight": 0.0039,
+        "seed_weight": 0.0014,
         "source": "https://en.wikipedia.org/wiki/Dil_Ne_Jise_Apna_Kahaa"
       },
       {
@@ -1453,7 +1453,7 @@
         "aliases": [
           "दिल एक मंदिर"
         ],
-        "seed_weight": 0.0029,
+        "seed_weight": 0.001,
         "source": "https://en.wikipedia.org/wiki/Dil_Ek_Mandir"
       },
       {
@@ -1462,7 +1462,7 @@
         "aliases": [
           "दिल अपना और प्रीत पराई"
         ],
-        "seed_weight": 0.0029,
+        "seed_weight": 0.001,
         "source": "https://en.wikipedia.org/wiki/Dil_Apna_Aur_Preet_Parai"
       },
       {
@@ -1471,7 +1471,7 @@
         "aliases": [
           "दिल कबड्डी"
         ],
-        "seed_weight": 0.0027,
+        "seed_weight": 0.0009,
         "source": "https://en.wikipedia.org/wiki/Dil_Kabaddi"
       },
       {
@@ -1481,7 +1481,7 @@
           "दिल तेरा दीवाना",
           "Dil Tera Deewana"
         ],
-        "seed_weight": 0.0027,
+        "seed_weight": 0.0009,
         "source": "https://en.wikipedia.org/wiki/Dil_Tera_Diwana"
       },
       {
@@ -1490,7 +1490,7 @@
         "aliases": [
           "दिल दिया दर्द लिया"
         ],
-        "seed_weight": 0.0025,
+        "seed_weight": 0.0008,
         "source": "https://en.wikipedia.org/wiki/Dil_Diya_Dard_Liya"
       },
       {
@@ -1499,7 +1499,7 @@
         "aliases": [
           "दिल आशना है"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0006,
         "source": "https://en.wikipedia.org/wiki/Dil_Aashna_Hai"
       },
       {
@@ -1508,7 +1508,7 @@
         "aliases": [
           "दिल पे मत ले यार"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0006,
         "source": "https://en.wikipedia.org/wiki/Dil_Pe_Mat_Le_Yaar!!"
       },
       {
@@ -1517,7 +1517,7 @@
         "aliases": [
           "दिल क्या करे"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0004,
         "source": "https://en.wikipedia.org/wiki/Dil_Kya_Kare"
       },
       {
@@ -1526,7 +1526,7 @@
         "aliases": [
           "दिल ही तो है"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0003,
         "source": "https://en.wikipedia.org/wiki/Dil_Hi_To_Hai_(1963_film)"
       }
     ]
@@ -1558,7 +1558,7 @@
           "Three Idiots",
           "थ्री इडियट्स"
         ],
-        "seed_weight": 0.2981,
+        "seed_weight": 0.2794,
         "source": "https://en.wikipedia.org/wiki/3_Idiots"
       },
       {
@@ -1569,7 +1569,7 @@
           "Two States",
           "टू स्टेट्स"
         ],
-        "seed_weight": 0.0894,
+        "seed_weight": 0.1622,
         "source": "https://en.wikipedia.org/wiki/2_States_(2014_film)"
       },
       {
@@ -1580,7 +1580,7 @@
           "Twelfth Fail",
           "12 Fail"
         ],
-        "seed_weight": 0.0894,
+        "seed_weight": 0.0811,
         "source": "https://en.wikipedia.org/wiki/12th_Fail"
       },
       {
@@ -1589,7 +1589,7 @@
         "aliases": [
           "एक था टाइगर"
         ],
-        "seed_weight": 0.0795,
+        "seed_weight": 0.0721,
         "source": "https://en.wikipedia.org/wiki/Ek_Tha_Tiger"
       },
       {
@@ -1600,7 +1600,7 @@
           "Eighty Three",
           "तिरासी"
         ],
-        "seed_weight": 0.0596,
+        "seed_weight": 0.0541,
         "source": "https://en.wikipedia.org/wiki/83_(film)"
       },
       {
@@ -1609,7 +1609,7 @@
         "aliases": [
           "एक विलेन"
         ],
-        "seed_weight": 0.0397,
+        "seed_weight": 0.0361,
         "source": "https://en.wikipedia.org/wiki/Ek_Villain"
       },
       {
@@ -1618,7 +1618,7 @@
         "aliases": [
           "सत्ते पे सत्ता"
         ],
-        "seed_weight": 0.0298,
+        "seed_weight": 0.027,
         "source": "https://en.wikipedia.org/wiki/Satte_Pe_Satta"
       },
       {
@@ -1629,7 +1629,7 @@
           "Nineteen Twenty",
           "उन्नीस सौ बीस"
         ],
-        "seed_weight": 0.0298,
+        "seed_weight": 0.027,
         "source": "https://en.wikipedia.org/wiki/1920_(film)"
       },
       {
@@ -1639,7 +1639,7 @@
           "दो बीघा ज़मीन",
           "Do Bigha Zameen"
         ],
-        "seed_weight": 0.0238,
+        "seed_weight": 0.0216,
         "source": "https://en.wikipedia.org/wiki/Do_Bigha_Zamin"
       },
       {
@@ -1649,7 +1649,7 @@
           "कुली नं. 1",
           "Coolie Number 1"
         ],
-        "seed_weight": 0.0238,
+        "seed_weight": 0.0216,
         "source": "https://en.wikipedia.org/wiki/Coolie_No._1_(1995_film)"
       },
       {
@@ -1659,7 +1659,7 @@
           "एक दूजे के लिए",
           "Ek Duje Ke Liye"
         ],
-        "seed_weight": 0.0219,
+        "seed_weight": 0.0198,
         "source": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye"
       },
       {
@@ -1669,7 +1669,7 @@
           "1942 ए लव स्टोरी",
           "1942"
         ],
-        "seed_weight": 0.0199,
+        "seed_weight": 0.018,
         "source": "https://en.wikipedia.org/wiki/1942:_A_Love_Story"
       },
       {
@@ -1679,7 +1679,7 @@
           "दो आँखें बारह हाथ",
           "Do Ankhen Barah Haath"
         ],
-        "seed_weight": 0.0179,
+        "seed_weight": 0.0162,
         "source": "https://en.wikipedia.org/wiki/Do_Aankhen_Barah_Haath"
       },
       {
@@ -1689,7 +1689,7 @@
           "हीरो नं. 1",
           "Hero Number 1"
         ],
-        "seed_weight": 0.0179,
+        "seed_weight": 0.0162,
         "source": "https://en.wikipedia.org/wiki/Hero_No._1"
       },
       {
@@ -1699,7 +1699,7 @@
           "एक मैं और एक तू",
           "Ek Main Aur Ek Tu"
         ],
-        "seed_weight": 0.0139,
+        "seed_weight": 0.0126,
         "source": "https://en.wikipedia.org/wiki/Ek_Main_Aur_Ekk_Tu"
       },
       {
@@ -1709,7 +1709,7 @@
           "बीवी नं. 1",
           "Biwi Number 1"
         ],
-        "seed_weight": 0.0139,
+        "seed_weight": 0.0126,
         "source": "https://en.wikipedia.org/wiki/Biwi_No.1"
       },
       {
@@ -1720,7 +1720,7 @@
           "Saat Khoon Maaf",
           "सात खून माफ़"
         ],
-        "seed_weight": 0.0129,
+        "seed_weight": 0.0117,
         "source": "https://en.wikipedia.org/wiki/7_Khoon_Maaf"
       },
       {
@@ -1730,7 +1730,7 @@
           "दस",
           "10"
         ],
-        "seed_weight": 0.0099,
+        "seed_weight": 0.009,
         "source": "https://en.wikipedia.org/wiki/Dus"
       },
       {
@@ -1740,7 +1740,7 @@
           "तीन पत्ती",
           "3 Patti"
         ],
-        "seed_weight": 0.0089,
+        "seed_weight": 0.0081,
         "source": "https://en.wikipedia.org/wiki/Teen_Patti_(film)"
       },
       {
@@ -1750,7 +1750,7 @@
           "36 चाइना टाउन",
           "Thirty Six China Town"
         ],
-        "seed_weight": 0.0089,
+        "seed_weight": 0.0081,
         "source": "https://en.wikipedia.org/wiki/36_China_Town"
       },
       {
@@ -1760,7 +1760,7 @@
           "दो दूनी चार",
           "Do Duni Char"
         ],
-        "seed_weight": 0.0089,
+        "seed_weight": 0.0081,
         "source": "https://en.wikipedia.org/wiki/Do_Dooni_Chaar"
       },
       {
@@ -1770,7 +1770,7 @@
           "सात हिंदुस्तानी",
           "7 Hindustani"
         ],
-        "seed_weight": 0.007,
+        "seed_weight": 0.0063,
         "source": "https://en.wikipedia.org/wiki/Saat_Hindustani"
       },
       {
@@ -1780,7 +1780,7 @@
           "दो रास्ते",
           "Do Raste"
         ],
-        "seed_weight": 0.007,
+        "seed_weight": 0.0063,
         "source": "https://en.wikipedia.org/wiki/Do_Raaste"
       },
       {
@@ -1790,7 +1790,7 @@
           "तीसरी मंज़िल",
           "Teesri Manjil"
         ],
-        "seed_weight": 0.007,
+        "seed_weight": 0.0063,
         "source": "https://en.wikipedia.org/wiki/Teesri_Manzil"
       },
       {
@@ -1801,7 +1801,7 @@
           "Ninety Nine",
           "निन्यानवे"
         ],
-        "seed_weight": 0.006,
+        "seed_weight": 0.0054,
         "source": "https://en.wikipedia.org/wiki/99_(2009_film)"
       },
       {
@@ -1810,7 +1810,7 @@
         "aliases": [
           "13बी"
         ],
-        "seed_weight": 0.006,
+        "seed_weight": 0.0054,
         "source": "https://en.wikipedia.org/wiki/13B"
       },
       {
@@ -1820,7 +1820,7 @@
           "नौ दो ग्यारह",
           "9 2 11"
         ],
-        "seed_weight": 0.005,
+        "seed_weight": 0.0045,
         "source": "https://en.wikipedia.org/wiki/Nau_Do_Gyarah"
       },
       {
@@ -1830,7 +1830,7 @@
           "द अटैक्स ऑफ़ 26/11",
           "26/11"
         ],
-        "seed_weight": 0.005,
+        "seed_weight": 0.0045,
         "source": "https://en.wikipedia.org/wiki/The_Attacks_of_26%2F11"
       },
       {
@@ -1839,7 +1839,7 @@
         "aliases": [
           "दो और दो पाँच"
         ],
-        "seed_weight": 0.004,
+        "seed_weight": 0.0036,
         "source": "https://en.wikipedia.org/wiki/Do_Aur_Do_Paanch"
       },
       {
@@ -1849,7 +1849,7 @@
           "हज़ार चौरासी की माँ",
           "1084 Ki Maa"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0018,
         "fun_fact": "In this film, 1084 is the number given to a body in a morgue.",
         "source": "https://en.wikipedia.org/wiki/Hazaar_Chaurasi_Ki_Maa"
       },
@@ -1859,7 +1859,7 @@
         "aliases": [
           "एक डॉक्टर की मौत"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0018,
         "source": "https://en.wikipedia.org/wiki/Ek_Doctor_Ki_Maut"
       },
       {
@@ -1869,7 +1869,7 @@
           "चार दिल चार राहें",
           "Char Dil Char Raahen"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0011,
         "source": "https://en.wikipedia.org/wiki/Char_Dil_Char_Rahen"
       }
     ]
@@ -1905,7 +1905,7 @@
         "aliases": [
           "दंगल"
         ],
-        "seed_weight": 0.192,
+        "seed_weight": 0.2511,
         "source": "https://en.wikipedia.org/wiki/Dangal_(2016_film)"
       },
       {
@@ -1915,7 +1915,7 @@
           "चक दे इंडिया",
           "Chak De"
         ],
-        "seed_weight": 0.1728,
+        "seed_weight": 0.2174,
         "source": "https://en.wikipedia.org/wiki/Chak_De!_India"
       },
       {
@@ -1928,7 +1928,7 @@
           "MSD",
           "धोनी"
         ],
-        "seed_weight": 0.1248,
+        "seed_weight": 0.1392,
         "source": "https://en.wikipedia.org/wiki/M.S._Dhoni:_The_Untold_Story"
       },
       {
@@ -1938,7 +1938,7 @@
           "लगान",
           "Lagan"
         ],
-        "seed_weight": 0.1152,
+        "seed_weight": 0.1247,
         "source": "https://en.wikipedia.org/wiki/Lagaan"
       },
       {
@@ -1948,7 +1948,7 @@
           "भाग मिल्खा भाग",
           "BMB"
         ],
-        "seed_weight": 0.0768,
+        "seed_weight": 0.0716,
         "source": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag"
       },
       {
@@ -1957,7 +1957,7 @@
         "aliases": [
           "सुल्तान"
         ],
-        "seed_weight": 0.0576,
+        "seed_weight": 0.0483,
         "source": "https://en.wikipedia.org/wiki/Sultan_(2016_film)"
       },
       {
@@ -1966,7 +1966,7 @@
         "aliases": [
           "मैरी कॉम"
         ],
-        "seed_weight": 0.0384,
+        "seed_weight": 0.0277,
         "source": "https://en.wikipedia.org/wiki/Mary_Kom_(film)"
       },
       {
@@ -1976,7 +1976,7 @@
           "83 (फ़िल्म)",
           "Eighty Three"
         ],
-        "seed_weight": 0.0346,
+        "seed_weight": 0.024,
         "source": "https://en.wikipedia.org/wiki/83_(film)"
       },
       {
@@ -1986,7 +1986,7 @@
           "जो जीता वही सिकंदर",
           "JJWS"
         ],
-        "seed_weight": 0.0163,
+        "seed_weight": 0.0086,
         "source": "https://en.wikipedia.org/wiki/Jo_Jeeta_Wohi_Sikandar"
       },
       {
@@ -1995,7 +1995,7 @@
         "aliases": [
           "इक़बाल"
         ],
-        "seed_weight": 0.0154,
+        "seed_weight": 0.0079,
         "source": "https://en.wikipedia.org/wiki/Iqbal_(film)"
       },
       {
@@ -2004,7 +2004,7 @@
         "aliases": [
           "जर्सी"
         ],
-        "seed_weight": 0.0134,
+        "seed_weight": 0.0065,
         "source": "https://en.wikipedia.org/wiki/Jersey_(2022_film)"
       },
       {
@@ -2014,7 +2014,7 @@
           "मैदान",
           "Maidan"
         ],
-        "seed_weight": 0.0115,
+        "seed_weight": 0.0053,
         "source": "https://en.wikipedia.org/wiki/Maidaan"
       },
       {
@@ -2023,7 +2023,7 @@
         "aliases": [
           "चंदू चैंपियन"
         ],
-        "seed_weight": 0.0115,
+        "seed_weight": 0.0053,
         "source": "https://en.wikipedia.org/wiki/Chandu_Champion"
       },
       {
@@ -2032,7 +2032,7 @@
         "aliases": [
           "गोल्ड"
         ],
-        "seed_weight": 0.0106,
+        "seed_weight": 0.0047,
         "source": "https://en.wikipedia.org/wiki/Gold_(2018_film)"
       },
       {
@@ -2042,7 +2042,7 @@
           "सूरमा",
           "Surma"
         ],
-        "seed_weight": 0.0086,
+        "seed_weight": 0.0036,
         "source": "https://en.wikipedia.org/wiki/Soorma"
       },
       {
@@ -2051,7 +2051,7 @@
         "aliases": [
           "पान सिंह तोमर"
         ],
-        "seed_weight": 0.0086,
+        "seed_weight": 0.0036,
         "source": "https://en.wikipedia.org/wiki/Paan_Singh_Tomar_(film)"
       },
       {
@@ -2060,7 +2060,7 @@
         "aliases": [
           "झुंड"
         ],
-        "seed_weight": 0.0067,
+        "seed_weight": 0.0025,
         "source": "https://en.wikipedia.org/wiki/Jhund_(film)"
       },
       {
@@ -2070,7 +2070,7 @@
           "तूफ़ान",
           "Toofan"
         ],
-        "seed_weight": 0.0067,
+        "seed_weight": 0.0025,
         "source": "https://en.wikipedia.org/wiki/Toofaan"
       },
       {
@@ -2079,7 +2079,7 @@
         "aliases": [
           "पंगा"
         ],
-        "seed_weight": 0.0058,
+        "seed_weight": 0.0021,
         "source": "https://en.wikipedia.org/wiki/Panga_(film)"
       },
       {
@@ -2089,7 +2089,7 @@
           "साँड की आँख",
           "Sand Ki Aankh"
         ],
-        "seed_weight": 0.0058,
+        "seed_weight": 0.0021,
         "source": "https://en.wikipedia.org/wiki/Saand_Ki_Aankh"
       },
       {
@@ -2098,7 +2098,7 @@
         "aliases": [
           "साला खड़ूस"
         ],
-        "seed_weight": 0.0048,
+        "seed_weight": 0.0016,
         "source": "https://en.wikipedia.org/wiki/Irudhi_Suttru"
       },
       {
@@ -2108,7 +2108,7 @@
           "शाबाश मिट्ठू",
           "Shabash Mithu"
         ],
-        "seed_weight": 0.0048,
+        "seed_weight": 0.0016,
         "source": "https://en.wikipedia.org/wiki/Shabaash_Mithu"
       },
       {
@@ -2117,7 +2117,7 @@
         "aliases": [
           "दिल बोले हड़िप्पा"
         ],
-        "seed_weight": 0.0048,
+        "seed_weight": 0.0016,
         "source": "https://en.wikipedia.org/wiki/Dil_Bole_Hadippa!"
       },
       {
@@ -2128,7 +2128,7 @@
           "Goal",
           "Dhana Dhan Goal"
         ],
-        "seed_weight": 0.0048,
+        "seed_weight": 0.0016,
         "source": "https://en.wikipedia.org/wiki/Dhan_Dhana_Dhan_Goal"
       },
       {
@@ -2137,7 +2137,7 @@
         "aliases": [
           "पटियाला हाउस"
         ],
-        "seed_weight": 0.0038,
+        "seed_weight": 0.0012,
         "source": "https://en.wikipedia.org/wiki/Patiala_House_(film)"
       },
       {
@@ -2147,7 +2147,7 @@
           "घूमर",
           "Ghoomar"
         ],
-        "seed_weight": 0.0038,
+        "seed_weight": 0.0012,
         "source": "https://en.wikipedia.org/wiki/Ghoomer"
       },
       {
@@ -2156,7 +2156,7 @@
         "aliases": [
           "रश्मि रॉकेट"
         ],
-        "seed_weight": 0.0038,
+        "seed_weight": 0.0012,
         "source": "https://en.wikipedia.org/wiki/Rashmi_Rocket"
       },
       {
@@ -2165,7 +2165,7 @@
         "aliases": [
           "हिप हिप हुर्रे"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0003,
         "fun_fact": "Hip Hip Hurray (1984) was Prakash Jha's first feature film as director.",
         "source": "https://en.wikipedia.org/wiki/Hip_Hip_Hurray_(1984_film)"
       },
@@ -2175,7 +2175,7 @@
         "aliases": [
           "फ्रीकी अली"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0003,
         "source": "https://en.wikipedia.org/wiki/Freaky_Ali"
       },
       {
@@ -2184,7 +2184,7 @@
         "aliases": [
           "बॉक्सर"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0002,
         "source": "https://en.wikipedia.org/wiki/Boxer_(1984_film)"
       },
       {
@@ -2193,7 +2193,7 @@
         "aliases": [
           "लाहौर"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0002,
         "source": "https://en.wikipedia.org/wiki/Lahore_(2010_film)"
       },
       {
@@ -2202,7 +2202,7 @@
         "aliases": [
           "ऑल राउंडर"
         ],
-        "seed_weight": 0.0008,
+        "seed_weight": 0.0001,
         "source": "https://en.wikipedia.org/wiki/All_Rounder_(film)"
       }
     ]
@@ -2232,7 +2232,7 @@
           "सीता और गीता",
           "Sita Aur Gita"
         ],
-        "seed_weight": 0.19,
+        "seed_weight": 0.2516,
         "source": "https://en.wikipedia.org/wiki/Seeta_Aur_Geeta"
       },
       {
@@ -2242,7 +2242,7 @@
           "जुड़वा",
           "Judwa"
         ],
-        "seed_weight": 0.15,
+        "seed_weight": 0.185,
         "source": "https://en.wikipedia.org/wiki/Judwaa"
       },
       {
@@ -2252,7 +2252,7 @@
           "डॉन",
           "Don 1978"
         ],
-        "seed_weight": 0.1,
+        "seed_weight": 0.1092,
         "source": "https://en.wikipedia.org/wiki/Don_(1978_film)"
       },
       {
@@ -2262,7 +2262,7 @@
           "चालबाज़",
           "Chalbaaz"
         ],
-        "seed_weight": 0.07,
+        "seed_weight": 0.0687,
         "source": "https://en.wikipedia.org/wiki/ChaalBaaz"
       },
       {
@@ -2271,7 +2271,7 @@
         "aliases": [
           "राम और श्याम"
         ],
-        "seed_weight": 0.07,
+        "seed_weight": 0.0687,
         "source": "https://en.wikipedia.org/wiki/Ram_Aur_Shyam"
       },
       {
@@ -2281,7 +2281,7 @@
           "जवान",
           "Jawaan"
         ],
-        "seed_weight": 0.06,
+        "seed_weight": 0.0562,
         "source": "https://en.wikipedia.org/wiki/Jawan_(film)"
       },
       {
@@ -2292,7 +2292,7 @@
           "Kaho Na Pyaar Hai",
           "KNPH"
         ],
-        "seed_weight": 0.04,
+        "seed_weight": 0.0332,
         "source": "https://en.wikipedia.org/wiki/Kaho_Naa..._Pyaar_Hai"
       },
       {
@@ -2302,7 +2302,7 @@
           "ओम शांति ओम",
           "OSO"
         ],
-        "seed_weight": 0.04,
+        "seed_weight": 0.0332,
         "source": "https://en.wikipedia.org/wiki/Om_Shanti_Om"
       },
       {
@@ -2312,7 +2312,7 @@
           "धूम 3",
           "Dhoom Three"
         ],
-        "seed_weight": 0.034,
+        "seed_weight": 0.0269,
         "source": "https://en.wikipedia.org/wiki/Dhoom_3"
       },
       {
@@ -2322,7 +2322,7 @@
           "किशन कन्हैया",
           "Kishan Kanhaiya"
         ],
-        "seed_weight": 0.03,
+        "seed_weight": 0.0228,
         "source": "https://en.wikipedia.org/wiki/Kishen_Kanhaiya"
       },
       {
@@ -2331,7 +2331,7 @@
         "aliases": [
           "डुप्लीकेट"
         ],
-        "seed_weight": 0.024,
+        "seed_weight": 0.0171,
         "source": "https://en.wikipedia.org/wiki/Duplicate_(1998_film)"
       },
       {
@@ -2341,7 +2341,7 @@
           "तनु वेड्स मनु रिटर्न्स",
           "Tanu Weds Manu 2"
         ],
-        "seed_weight": 0.02,
+        "seed_weight": 0.0135,
         "source": "https://en.wikipedia.org/wiki/Tanu_Weds_Manu:_Returns"
       },
       {
@@ -2351,7 +2351,7 @@
           "अंगूर",
           "Angur"
         ],
-        "seed_weight": 0.018,
+        "seed_weight": 0.0118,
         "source": "https://en.wikipedia.org/wiki/Angoor_(1982_film)"
       },
       {
@@ -2361,7 +2361,7 @@
           "बड़े मियाँ छोटे मियाँ",
           "BMCM"
         ],
-        "seed_weight": 0.018,
+        "seed_weight": 0.0118,
         "source": "https://en.wikipedia.org/wiki/Bade_Miyan_Chote_Miyan_(1998_film)"
       },
       {
@@ -2370,7 +2370,7 @@
         "aliases": [
           "फ़ैन"
         ],
-        "seed_weight": 0.016,
+        "seed_weight": 0.0101,
         "source": "https://en.wikipedia.org/wiki/Fan_(2016_film)"
       },
       {
@@ -2379,7 +2379,7 @@
         "aliases": [
           "सूर्यवंशम"
         ],
-        "seed_weight": 0.014,
+        "seed_weight": 0.0085,
         "source": "https://en.wikipedia.org/wiki/Sooryavansham"
       },
       {
@@ -2388,7 +2388,7 @@
         "aliases": [
           "कृष 3"
         ],
-        "seed_weight": 0.009,
+        "seed_weight": 0.0048,
         "source": "https://en.wikipedia.org/wiki/Krrish_3"
       },
       {
@@ -2397,7 +2397,7 @@
         "aliases": [
           "राउडी राठौर"
         ],
-        "seed_weight": 0.009,
+        "seed_weight": 0.0048,
         "source": "https://en.wikipedia.org/wiki/Rowdy_Rathore"
       },
       {
@@ -2406,7 +2406,7 @@
         "aliases": [
           "सत्ते पे सत्ता"
         ],
-        "seed_weight": 0.008,
+        "seed_weight": 0.0041,
         "source": "https://en.wikipedia.org/wiki/Satte_Pe_Satta"
       },
       {
@@ -2415,7 +2415,7 @@
         "aliases": [
           "हम दोनों"
         ],
-        "seed_weight": 0.006,
+        "seed_weight": 0.0028,
         "source": "https://en.wikipedia.org/wiki/Hum_Dono_(1961_film)"
       },
       {
@@ -2425,7 +2425,7 @@
           "आख़िरी रास्ता",
           "Aakhri Raasta"
         ],
-        "seed_weight": 0.006,
+        "seed_weight": 0.0028,
         "source": "https://en.wikipedia.org/wiki/Aakhree_Raasta"
       },
       {
@@ -2435,7 +2435,7 @@
           "शर्मीली",
           "Sharmilee"
         ],
-        "seed_weight": 0.005,
+        "seed_weight": 0.0022,
         "source": "https://en.wikipedia.org/wiki/Sharmeelee"
       },
       {
@@ -2444,7 +2444,7 @@
         "aliases": [
           "आराधना"
         ],
-        "seed_weight": 0.005,
+        "seed_weight": 0.0022,
         "source": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)"
       },
       {
@@ -2454,7 +2454,7 @@
           "व्हाट्स योर राशि",
           "Whats Your Rashee"
         ],
-        "seed_weight": 0.004,
+        "seed_weight": 0.0017,
         "fun_fact": "Priyanka Chopra played twelve characters here, one for each zodiac sign.",
         "source": "https://en.wikipedia.org/wiki/What's_Your_Raashee%3F"
       },
@@ -2465,7 +2465,7 @@
           "महान",
           "Mahan"
         ],
-        "seed_weight": 0.0025,
+        "seed_weight": 0.0009,
         "source": "https://en.wikipedia.org/wiki/Mahaan_(1983_film)"
       },
       {
@@ -2475,7 +2475,7 @@
           "हसीना मान जायेगी",
           "Haseena Maan Jaayegi"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0007,
         "source": "https://en.wikipedia.org/wiki/Haseena_Maan_Jayegi"
       },
       {
@@ -2484,7 +2484,7 @@
         "aliases": [
           "नया दिन नई रात"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0007,
         "fun_fact": "Sanjeev Kumar played nine characters in Naya Din Nai Raat.",
         "source": "https://en.wikipedia.org/wiki/Naya_Din_Nai_Raat"
       },
@@ -2494,7 +2494,7 @@
         "aliases": [
           "गोरा और काला"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0005,
         "source": "https://en.wikipedia.org/wiki/Gora_Aur_Kala"
       },
       {
@@ -2504,7 +2504,7 @@
           "जॉन जानी जनार्दन",
           "John Jani Janardan"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0005,
         "source": "https://en.wikipedia.org/wiki/John_Jani_Janardhan_(1984_film)"
       },
       {
@@ -2513,7 +2513,7 @@
         "aliases": [
           "अनहोनी"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0003,
         "fun_fact": "Nargis played half-sisters in Anhonee (1952).",
         "source": "https://en.wikipedia.org/wiki/Anhonee_(1952_film)"
       },
@@ -2523,7 +2523,7 @@
         "aliases": [
           "अफ़साना"
         ],
-        "seed_weight": 0.0008,
+        "seed_weight": 0.0002,
         "source": "https://en.wikipedia.org/wiki/Afsana_(1951_film)"
       }
     ]
@@ -2884,7 +2884,7 @@
         "aliases": [
           "चेन्नई एक्सप्रेस"
         ],
-        "seed_weight": 0.2066,
+        "seed_weight": 0.2626,
         "source": "https://en.wikipedia.org/wiki/Chennai_Express"
       },
       {
@@ -2895,7 +2895,7 @@
           "GOW",
           "Gangs of Wasepur"
         ],
-        "seed_weight": 0.0885,
+        "seed_weight": 0.1545,
         "source": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur"
       },
       {
@@ -2905,7 +2905,7 @@
           "चक दे इंडिया",
           "Chak De"
         ],
-        "seed_weight": 0.0787,
+        "seed_weight": 0.085,
         "source": "https://en.wikipedia.org/wiki/Chak_De!_India"
       },
       {
@@ -2914,7 +2914,7 @@
         "aliases": [
           "मदर इंडिया"
         ],
-        "seed_weight": 0.0689,
+        "seed_weight": 0.0541,
         "source": "https://en.wikipedia.org/wiki/Mother_India"
       },
       {
@@ -2924,7 +2924,7 @@
           "मिस्टर इंडिया",
           "Mister India"
         ],
-        "seed_weight": 0.0689,
+        "seed_weight": 0.0541,
         "source": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)"
       },
       {
@@ -2934,7 +2934,7 @@
           "बरेली की बर्फी",
           "Bareli Ki Barfi"
         ],
-        "seed_weight": 0.059,
+        "seed_weight": 0.0463,
         "source": "https://en.wikipedia.org/wiki/Bareilly_Ki_Barfi"
       },
       {
@@ -2943,7 +2943,7 @@
         "aliases": [
           "बॉम्बे टू गोवा"
         ],
-        "seed_weight": 0.0492,
+        "seed_weight": 0.0386,
         "source": "https://en.wikipedia.org/wiki/Bombay_to_Goa"
       },
       {
@@ -2953,7 +2953,7 @@
           "दिल्ली-6",
           "Dilli 6"
         ],
-        "seed_weight": 0.0492,
+        "seed_weight": 0.0386,
         "source": "https://en.wikipedia.org/wiki/Delhi-6"
       },
       {
@@ -2962,7 +2962,7 @@
         "aliases": [
           "देल्ही बेली"
         ],
-        "seed_weight": 0.0394,
+        "seed_weight": 0.0309,
         "source": "https://en.wikipedia.org/wiki/Delhi_Belly_(film)"
       },
       {
@@ -2972,7 +2972,7 @@
           "चाँदनी चौक टू चाइना",
           "CC2C"
         ],
-        "seed_weight": 0.0295,
+        "seed_weight": 0.0232,
         "source": "https://en.wikipedia.org/wiki/Chandni_Chowk_to_China"
       },
       {
@@ -2982,7 +2982,7 @@
           "नमस्ते लंदन",
           "Namaste London"
         ],
-        "seed_weight": 0.0256,
+        "seed_weight": 0.0201,
         "source": "https://en.wikipedia.org/wiki/Namastey_London"
       },
       {
@@ -2991,7 +2991,7 @@
         "aliases": [
           "कश्मीर की कली"
         ],
-        "seed_weight": 0.0236,
+        "seed_weight": 0.0185,
         "source": "https://en.wikipedia.org/wiki/Kashmir_Ki_Kali"
       },
       {
@@ -3002,7 +3002,7 @@
           "OUATIM",
           "Once Upon a Time in Mumbai"
         ],
-        "seed_weight": 0.0216,
+        "seed_weight": 0.017,
         "source": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Mumbaai"
       },
       {
@@ -3011,7 +3011,7 @@
         "aliases": [
           "लव इन टोक्यो"
         ],
-        "seed_weight": 0.0197,
+        "seed_weight": 0.0154,
         "source": "https://en.wikipedia.org/wiki/Love_in_Tokyo"
       },
       {
@@ -3021,7 +3021,7 @@
           "एन ईवनिंग इन पेरिस",
           "Evening in Paris"
         ],
-        "seed_weight": 0.0177,
+        "seed_weight": 0.0139,
         "source": "https://en.wikipedia.org/wiki/An_Evening_in_Paris"
       },
       {
@@ -3031,7 +3031,7 @@
           "गंगूबाई काठियावाड़ी",
           "Gangubai"
         ],
-        "seed_weight": 0.0138,
+        "seed_weight": 0.0108,
         "source": "https://en.wikipedia.org/wiki/Gangubai_Kathiawadi"
       },
       {
@@ -3040,7 +3040,7 @@
         "aliases": [
           "मिशन कश्मीर"
         ],
-        "seed_weight": 0.0128,
+        "seed_weight": 0.01,
         "source": "https://en.wikipedia.org/wiki/Mission_Kashmir"
       },
       {
@@ -3049,7 +3049,7 @@
         "aliases": [
           "शूटआउट एट लोखंडवाला"
         ],
-        "seed_weight": 0.0118,
+        "seed_weight": 0.0093,
         "source": "https://en.wikipedia.org/wiki/Shootout_at_Lokhandwala"
       },
       {
@@ -3058,7 +3058,7 @@
         "aliases": [
           "गो गोवा गॉन"
         ],
-        "seed_weight": 0.0118,
+        "seed_weight": 0.0093,
         "source": "https://en.wikipedia.org/wiki/Go_Goa_Gone"
       },
       {
@@ -3067,7 +3067,7 @@
         "aliases": [
           "बॉम्बे वेल्वेट"
         ],
-        "seed_weight": 0.0108,
+        "seed_weight": 0.0085,
         "source": "https://en.wikipedia.org/wiki/Bombay_Velvet"
       },
       {
@@ -3076,7 +3076,7 @@
         "aliases": [
           "सलाम बॉम्बे"
         ],
-        "seed_weight": 0.0108,
+        "seed_weight": 0.0085,
         "source": "https://en.wikipedia.org/wiki/Salaam_Bombay!"
       },
       {
@@ -3085,7 +3085,7 @@
         "aliases": [
           "मद्रास कैफ़े"
         ],
-        "seed_weight": 0.0098,
+        "seed_weight": 0.0077,
         "source": "https://en.wikipedia.org/wiki/Madras_Cafe"
       },
       {
@@ -3094,7 +3094,7 @@
         "aliases": [
           "हावड़ा ब्रिज"
         ],
-        "seed_weight": 0.0079,
+        "seed_weight": 0.0062,
         "source": "https://en.wikipedia.org/wiki/Howrah_Bridge_(film)"
       },
       {
@@ -3103,7 +3103,7 @@
         "aliases": [
           "मुंबई मेरी जान"
         ],
-        "seed_weight": 0.0079,
+        "seed_weight": 0.0062,
         "source": "https://en.wikipedia.org/wiki/Mumbai_Meri_Jaan"
       },
       {
@@ -3112,7 +3112,7 @@
         "aliases": [
           "लंदन ड्रीम्स"
         ],
-        "seed_weight": 0.0069,
+        "seed_weight": 0.0054,
         "source": "https://en.wikipedia.org/wiki/London_Dreams"
       },
       {
@@ -3121,7 +3121,7 @@
         "aliases": [
           "काबुल एक्सप्रेस"
         ],
-        "seed_weight": 0.0059,
+        "seed_weight": 0.0046,
         "source": "https://en.wikipedia.org/wiki/Kabul_Express"
       },
       {
@@ -3130,7 +3130,7 @@
         "aliases": [
           "शंघाई"
         ],
-        "seed_weight": 0.0049,
+        "seed_weight": 0.0039,
         "source": "https://en.wikipedia.org/wiki/Shanghai_(2012_film)"
       },
       {
@@ -3139,7 +3139,7 @@
         "aliases": [
           "झाँसी की रानी"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0022,
         "fun_fact": "Sohrab Modi's Jhansi Ki Rani was among India's first Technicolor films.",
         "source": "https://en.wikipedia.org/wiki/The_Tiger_and_the_Flame"
       },
@@ -3149,7 +3149,7 @@
         "aliases": [
           "लाहौर"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0015,
         "source": "https://en.wikipedia.org/wiki/Lahore_(2010_film)"
       },
       {
@@ -3158,7 +3158,7 @@
         "aliases": [
           "भोपाल एक्सप्रेस"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0015,
         "source": "https://en.wikipedia.org/wiki/Bhopal_Express_(film)"
       },
       {
@@ -3167,7 +3167,7 @@
         "aliases": [
           "नई दिल्ली"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0009,
         "source": "https://en.wikipedia.org/wiki/New_Delhi_(1956_film)"
       },
       {
@@ -3176,7 +3176,7 @@
         "aliases": [
           "सिंगापुर"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0008,
         "source": "https://en.wikipedia.org/wiki/Singapore_(1960_film)"
       }
     ]

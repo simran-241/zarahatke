@@ -41,8 +41,6 @@ async def test_full_challenge(player, db):
         total += reveal["points"]
         assert game["score"] == reveal["total"] == total
         assert reveal["checkpoint"] is (position in (3, 7))
-        if position in (3, 7):
-            assert game["banked"] == total
     assert game["status"] == "completed" and reveal["last"]
     results = (await player.get(f"/api/sessions/{game['id']}/results")).json()
     card = results["card"]
@@ -141,13 +139,13 @@ async def test_nobody_can_touch_another_players_game(player, make_client):
         assert response.status_code == 404
 
 
-async def test_leaving_pays_only_banked_points(player):
+async def test_leaving_keeps_every_point(player):
     game = await begin(player)
     for position in range(1, 6):
         game = await answer(player, game["id"], position, "Moulsari")
-    assert (game["score"], game["banked"]) == (2500, 1500)
+    assert game["score"] == 2500
     game = (await player.post(f"/api/sessions/{game['id']}/leave")).json()
-    assert (game["status"], game["score"]) == ("left", 1500)
+    assert (game["status"], game["score"]) == ("left", 2500)
     assert (await player.get("/api/home")).json()["streak"]["current"] == 0
 
 
@@ -158,7 +156,7 @@ async def test_unfinished_games_close_after_the_day(player, make_client, db):
     db.execute("update game_sessions set expires_at = now() - interval '1 minute'")
     await make_client().get("/api/home")
     row = db.execute("select status, score from game_sessions").fetchone()
-    assert row == ("expired", 750)
+    assert row == ("expired", 1000)
 
 
 # --- lifelines ----------------------------------------------------------------
@@ -276,6 +274,20 @@ async def test_review_queue_credits_waiting_players(player, make_client, db):
     await other.post("/api/auth/guest")
     game = await answer(other, (await begin(other))["id"], 1, "palash")
     assert game["reveal"]["tier"] == "hatke" and game["reveal"]["provisional"]
+
+
+async def test_late_approval_still_pays_after_leaving(player, make_client):
+    game = await begin(player)
+    await answer(player, game["id"], 1, "Gulmohar")
+    game = await answer(player, game["id"], 2, "Palash")
+    assert game["reveal"]["verdict"] == "pending"
+    game = (await player.post(f"/api/sessions/{game['id']}/leave")).json()
+    assert (game["status"], game["score"]) == ("left", 100)
+    admin = make_client()
+    queue = (await admin.get("/api/admin/reviews", headers=ADMIN)).json()
+    await admin.post(f"/api/admin/reviews/{queue[0]['id']}", headers=ADMIN, json={"approve": True})
+    card = (await player.get(f"/api/sessions/{game['id']}/results")).json()["card"]
+    assert card["score"] == 600
 
 
 async def test_rejected_answers_are_remembered(player, make_client):

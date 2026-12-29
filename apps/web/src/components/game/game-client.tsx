@@ -21,7 +21,7 @@ import { PickLifelines } from "./pick";
 import { QuestionPanel } from "./question";
 import { RevealSheet } from "./reveal";
 
-type Phase = "loading" | "pick" | "ready" | "question" | "locking" | "reveal" | "banked";
+type Phase = "loading" | "pick" | "ready" | "question" | "locking" | "reveal" | "milestone";
 const MOOD: Record<Outcome, Mood> = {
   aam: "happy", khaas: "happy", hatke: "wow", zabardast: "wow", anmol: "love", lakhon: "love", invalid: "static", pending: "think", timeout: "off",
 };
@@ -137,16 +137,16 @@ export function GameClient() {
   const onward = async () => {
     if (!game?.reveal) return;
     if (game.reveal.last) { setBusy(true); void mutate("/home"); router.push(`/results/${game.id}`); return; }
-    if (game.reveal.checkpoint && phase === "reveal") { sound.checkpoint(); buzz(80); setPhase("banked"); return; }
+    if (game.reveal.checkpoint && phase === "reveal") { sound.checkpoint(); buzz(80); setPhase("milestone"); return; }
     await next(game);
   };
 
   const outcome = game?.reveal ? outcomeOf(game.reveal) : null;
   const state = useMemo<ShowState>(() => {
     if (phase === "reveal" && outcome) return { mood: MOOD[outcome], curtain: "open", talking: outcome === "aam" || outcome === "khaas", act: { outcome, key: game!.reveal!.position }, frame: { y: 0.24, size: 0.27 } };
-    if (phase === "banked") return { mood: "love", curtain: "closed", frame: { y: 0.3, size: 0.3 } };
-    if (phase === "locking") return { mood: "think", curtain: "open", tense: true, frame: { y: 0.225, size: 0.29 } };
-    if (phase === "question") return { mood: "happy", curtain: "open", frame: { y: 0.215, size: 0.21 }, talking: false };
+    if (phase === "milestone") return { mood: "love", curtain: "closed", frame: { y: 0.3, size: 0.3 } };
+    if (phase === "locking") return { mood: "think", curtain: "open", tense: true, frame: { y: 0.25, size: 0.27 } };
+    if (phase === "question") return { mood: "happy", curtain: "open", frame: { y: 0.255, size: 0.235 }, talking: false };
     if (phase === "ready") return { mood: "wow", curtain: "open", frame: { y: 0.4, size: 0.4 } };
     return { mood: "happy", curtain: "closed", frame: { y: 0.3, size: 0.3 } };
   }, [phase, outcome, game]);
@@ -163,15 +163,15 @@ export function GameClient() {
           <button type="button" aria-label="Game se bahar jao" onClick={() => { sound.tap(); if (game) setSheet("leave"); else router.push("/"); }}
             className="press press-sm grid size-11 shrink-0 place-items-center rounded-full border-[3px] border-ink bg-pink text-ink"><X strokeWidth={3} size={20} /></button>
           {game ? <>
-            <p className="ml-1 font-display text-3xl font-extrabold leading-none tabular-nums text-yellow"><span className="sr-only">Score </span>{points(game.score)}</p>
-            <button type="button" onClick={() => { sound.tap(); setSheet("ladder"); }} className="press press-sm ml-auto flex min-h-11 items-center gap-1.5 rounded-full border-[3px] border-ink bg-lavender px-3 text-sm font-bold text-ink lg:hidden"><ListOrdered size={18} strokeWidth={2.8} />{game.rank.name}</button>
+            <p className="flex h-11 items-center rounded-full border-[3px] border-ink bg-ink px-3.5 font-display text-2xl font-extrabold leading-none tabular-nums text-yellow"><span className="sr-only">Score </span>{points(game.score)}</p>
+            <button type="button" onClick={() => { sound.tap(); setSheet("ladder"); }} className="press press-sm ml-auto flex min-h-11 items-center gap-1.5 rounded-full border-[3px] border-ink bg-lavender whitespace-nowrap px-3 text-[0.8rem] font-bold text-ink lg:hidden"><ListOrdered size={18} strokeWidth={2.8} />{game.rank.name}</button>
           </> : <span className="flex-1" />}
           <SoundToggle className={game ? "lg:ml-auto" : ""} />
         </div>
         {game && <div className="mx-auto mt-2.5 max-w-3xl"><FilmStrip game={game} /></div>}
       </header>
 
-      <div className="absolute inset-0 lg:right-80">
+      <div className="absolute inset-0 overflow-hidden lg:right-80">
         <AnimatePresence mode="wait">
           {phase === "pick" && <PickLifelines key="pick" lifelines={config.lifelines} onStart={start} busy={busy} />}
           {phase === "ready" && !busy && game && (
@@ -187,15 +187,15 @@ export function GameClient() {
               onSubmit={submit} onLifeline={lifeline} onHangUp={hangUp} />
           )}
           {phase === "reveal" && game?.reveal && <RevealSheet key={`r-${game.reveal.position}`} reveal={game.reveal} onNext={onward} busy={busy} />}
-          {phase === "banked" && game && (
-            <motion.section key="banked" initial={{ y: "100%" }} animate={{ y: 0 }} exit={{ y: "100%" }} transition={{ type: "spring", stiffness: 160, damping: 22, delay: 0.35 }}
-              className="no-bar absolute inset-x-0 bottom-0 z-20 mx-auto max-h-[62dvh] max-w-md overflow-y-auto px-5 pb-[max(1.2rem,env(safe-area-inset-bottom))]">
+          {phase === "milestone" && game && (
+            <motion.section key="milestone" initial={{ y: "100%" }} animate={{ y: 0 }} exit={{ y: "100%" }} transition={{ type: "spring", stiffness: 160, damping: 22, delay: 0.35 }}
+              className="no-bar absolute inset-x-0 bottom-0 z-20 mx-auto max-h-[70dvh] max-w-md overflow-y-auto px-5 pb-[max(1.2rem,env(safe-area-inset-bottom))]">
               <motion.div initial={{ scale: 2.5, rotate: -20, opacity: 0 }} animate={{ scale: 1, rotate: -4, opacity: 1 }} transition={{ delay: 0.9, type: "spring", stiffness: 300, damping: 16 }} onAnimationStart={() => { setTimeout(() => sound.stamp(), 850); }}
                 className="mx-auto mb-4 mt-4 w-fit rounded-xl border-[6px] border-double border-ink bg-lime px-5 py-3 text-center text-ink">
-                <p className="text-sm font-bold">Checkpoint, sawaal {game.answered.length}</p>
-                <p className="poster text-6xl">{points(game.banked)} pakke</p>
+                <p className="text-sm font-bold">Checkpoint paar! Sawaal {game.answered.length}</p>
+                <p className="poster text-6xl">{points(game.score)}</p>
               </motion.div>
-              <div className="rounded-2xl border-[3px] border-ink bg-stage p-4"><Ladder game={game} ranks={config.ranks} /></div>
+              <Ladder brief game={game} ranks={config.ranks} />
               <Btn big className="mt-4 w-full" onClick={() => next(game)} disabled={busy} autoFocus>Aage badho</Btn>
               {trouble && <p role="alert" className="mt-2 text-center font-bold text-pink">{trouble}</p>}
             </motion.section>
@@ -220,7 +220,7 @@ export function GameClient() {
 
       <Sheet open={sheet === "ladder"} onClose={() => setSheet(null)} title="Inaam ki seedhi" className="bg-stage! max-h-[88dvh] overflow-y-auto text-cream">{game && <Ladder game={game} ranks={config.ranks} />}</Sheet>
       <Sheet open={sheet === "leave"} onClose={() => setSheet(null)} title="Beech mein hi?">
-        <p className="font-medium">Abhi khatam kiya toh sirf <b>{points(game?.banked ?? 0)} pakke points</b> milenge, aur aaj dobara nahi khel paoge.</p>
+        <p className="font-medium">Tumhare <b>{points(game?.score ?? 0)} points</b> tumhare hi rahenge. Bas baaki sawaal chhoot jayenge, aur aaj dobara nahi khel paoge.</p>
         <p className="mt-2 text-sm text-soft">Baad mein aana hai? Aaj raat tak yahin se shuru kar sakte ho. Chalu sawaal ki ghadi nahi rukegi.</p>
         <div className="mt-5 grid gap-3">
           <Btn onClick={() => setSheet(null)}>Khelte raho</Btn>

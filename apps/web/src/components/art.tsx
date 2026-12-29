@@ -1,4 +1,5 @@
 import { dabbaSvg, ICONS, type Mood } from "@/lib/art";
+import { BRAND } from "@/lib/brand";
 import clsx from "clsx";
 import { useMemo } from "react";
 
@@ -18,29 +19,24 @@ export function DabbaJi({ mood = "happy", className, label }: { mood?: Mood; cla
   );
 }
 
-const LETTERS = [
-  ["H", "var(--color-yellow)"], ["A", "var(--color-yellow)"], ["T", "var(--color-lime)"],
-  ["K", "var(--color-yellow)"], ["E", "var(--color-yellow)"], ["!", "var(--color-pink)"],
-];
-
-/** The letters stand in a queue. The T has stepped out of it and is walking off: zara hatke. */
+/** The letters stand in a queue. One has stepped out of it and is walking off. */
 export function Wordmark({ className, walking = true }: { className?: string; walking?: boolean }) {
   return (
-    <span className={clsx("poster relative inline-block select-none leading-[0.8]", className)} role="img" aria-label="Zara Hatke!">
+    <span className={clsx("poster relative inline-block select-none leading-[0.8]", className)} role="img" aria-label={BRAND.name}>
       <span aria-hidden className="block" style={{ ["--stroke" as string]: "0.13em" }}>
         <span className="print relative z-10 ml-[0.05em] inline-block -rotate-3 text-[0.46em] text-cream"
-          style={{ textShadow: "0.06em 0.06em 0 #21172b" }}>Zara</span>
+          style={{ textShadow: "0.06em 0.06em 0 #21172b" }}>{BRAND.wordmark.top}</span>
         <span className="-mt-[0.1em] flex items-end">
-          {LETTERS.map(([letter, color], i) => (
+          {BRAND.wordmark.letters.map(({ char, color, walks, leans }, i) => (
             <span key={i} className="print relative inline-block"
               style={{
-                color, textShadow: "0.055em 0.055em 0 #21172b", marginRight: letter === "T" ? "0.05em" : "-0.015em",
-                marginLeft: letter === "T" ? "0.045em" : undefined, zIndex: letter === "T" ? 3 : 1,
-                transform: letter === "T" ? "translateY(-15%) rotate(8deg)" : letter === "!" ? "rotate(6deg)" : undefined,
-                animation: letter === "T" && walking ? "step 0.7s ease-in-out infinite" : undefined,
+                color, textShadow: "0.055em 0.055em 0 #21172b", marginRight: walks ? "0.05em" : "-0.015em",
+                marginLeft: walks ? "0.045em" : undefined, zIndex: walks ? 3 : 1,
+                transform: walks ? "translateY(-15%) rotate(8deg)" : leans ? "rotate(6deg)" : undefined,
+                animation: walks && walking ? "step 0.7s ease-in-out infinite" : undefined,
               }}>
-              {letter}
-              {letter === "T" && (
+              {char}
+              {walks && (
                 <svg viewBox="0 0 60 40" className="absolute left-[2%] top-[82%] -z-10 w-[96%] overflow-visible">
                   <g stroke="#21172b" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
                     <g style={{ transformOrigin: "26px 0", animation: walking ? "kick 0.7s ease-in-out infinite" : undefined }}>

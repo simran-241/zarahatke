@@ -1,0 +1,4549 @@
+[
+  {
+    "id": "school-chemical-elements",
+    "category": "school-memories",
+    "prompt_en": "Name a chemical element from the periodic table.",
+    "prompt_hinglish": "Periodic table ka koi ek element batao.",
+    "prompt_hi": "आवर्त सारणी (पीरियोडिक टेबल) का कोई एक तत्व बताइए।",
+    "difficulty": 1,
+    "hint": "Drop below the main table: the two separate rows at the bottom hardly ever get picked.",
+    "validation_rule": "The answer must be one of the 118 chemical elements officially named by IUPAC, given by name or symbol.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_chemical_elements"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Hydrogen",
+        "display_hi": "हाइड्रोजन",
+        "aliases": [
+          "हाइड्रोजन",
+          "H"
+        ],
+        "seed_weight": 0.2583
+      },
+      {
+        "canonical": "Oxygen",
+        "display_hi": "ऑक्सीजन",
+        "aliases": [
+          "ऑक्सीजन",
+          "O",
+          "Praanvayu",
+          "प्राणवायु"
+        ],
+        "seed_weight": 0.1755
+      },
+      {
+        "canonical": "Carbon",
+        "display_hi": "कार्बन",
+        "aliases": [
+          "कार्बन",
+          "C"
+        ],
+        "seed_weight": 0.0701
+      },
+      {
+        "canonical": "Gold",
+        "display_hi": "सोना",
+        "aliases": [
+          "सोना",
+          "Au",
+          "Sona",
+          "Aurum",
+          "स्वर्ण"
+        ],
+        "seed_weight": 0.0652
+      },
+      {
+        "canonical": "Helium",
+        "display_hi": "हीलियम",
+        "aliases": [
+          "हीलियम",
+          "He"
+        ],
+        "seed_weight": 0.0457
+      },
+      {
+        "canonical": "Iron",
+        "display_hi": "लोहा",
+        "aliases": [
+          "लोहा",
+          "Fe",
+          "Loha",
+          "Ferrum",
+          "आयरन"
+        ],
+        "seed_weight": 0.0381
+      },
+      {
+        "canonical": "Sodium",
+        "display_hi": "सोडियम",
+        "aliases": [
+          "सोडियम",
+          "Na",
+          "Natrium"
+        ],
+        "seed_weight": 0.0362
+      },
+      {
+        "canonical": "Nitrogen",
+        "display_hi": "नाइट्रोजन",
+        "aliases": [
+          "नाइट्रोजन",
+          "N"
+        ],
+        "seed_weight": 0.0267
+      },
+      {
+        "canonical": "Silver",
+        "display_hi": "चाँदी",
+        "aliases": [
+          "चाँदी",
+          "Ag",
+          "Chandi",
+          "Argentum",
+          "चांदी"
+        ],
+        "seed_weight": 0.023
+      },
+      {
+        "canonical": "Uranium",
+        "display_hi": "यूरेनियम",
+        "aliases": [
+          "यूरेनियम",
+          "U"
+        ],
+        "seed_weight": 0.0194
+      },
+      {
+        "canonical": "Copper",
+        "display_hi": "ताँबा",
+        "aliases": [
+          "ताँबा",
+          "Cu",
+          "Tamba",
+          "Cuprum",
+          "तांबा"
+        ],
+        "seed_weight": 0.0175
+      },
+      {
+        "canonical": "Calcium",
+        "display_hi": "कैल्शियम",
+        "aliases": [
+          "कैल्शियम",
+          "Ca"
+        ],
+        "seed_weight": 0.0148
+      },
+      {
+        "canonical": "Potassium",
+        "display_hi": "पोटैशियम",
+        "aliases": [
+          "पोटैशियम",
+          "K",
+          "Kalium"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Magnesium",
+        "display_hi": "मैग्नीशियम",
+        "aliases": [
+          "मैग्नीशियम",
+          "Mg"
+        ],
+        "seed_weight": 0.0102
+      },
+      {
+        "canonical": "Aluminium",
+        "display_hi": "एल्युमिनियम",
+        "aliases": [
+          "एल्युमिनियम",
+          "Al",
+          "Aluminum"
+        ],
+        "seed_weight": 0.0102
+      },
+      {
+        "canonical": "Lithium",
+        "display_hi": "लिथियम",
+        "aliases": [
+          "लिथियम",
+          "Li"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Chlorine",
+        "display_hi": "क्लोरीन",
+        "aliases": [
+          "क्लोरीन",
+          "Cl"
+        ],
+        "seed_weight": 0.0093
+      },
+      {
+        "canonical": "Mercury",
+        "display_hi": "पारा",
+        "aliases": [
+          "पारा",
+          "Hg",
+          "Para",
+          "Hydrargyrum",
+          "मर्करी"
+        ],
+        "seed_weight": 0.0084
+      },
+      {
+        "canonical": "Zinc",
+        "display_hi": "जस्ता",
+        "aliases": [
+          "जस्ता",
+          "Zn",
+          "Jasta",
+          "ज़िंक"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Neon",
+        "display_hi": "नियॉन",
+        "aliases": [
+          "नियॉन",
+          "Ne"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Argon",
+        "display_hi": "आर्गन",
+        "aliases": [
+          "आर्गन",
+          "Ar"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Phosphorus",
+        "display_hi": "फ़ॉस्फोरस",
+        "aliases": [
+          "फ़ॉस्फोरस",
+          "P"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Sulfur",
+        "display_hi": "गंधक",
+        "aliases": [
+          "गंधक",
+          "S",
+          "Sulphur",
+          "Gandhak",
+          "सल्फ़र"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Fluorine",
+        "display_hi": "फ़्लोरीन",
+        "aliases": [
+          "फ़्लोरीन",
+          "F"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Silicon",
+        "display_hi": "सिलिकॉन",
+        "aliases": [
+          "सिलिकॉन",
+          "Si"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Lead",
+        "display_hi": "सीसा",
+        "aliases": [
+          "सीसा",
+          "Pb",
+          "Seesa",
+          "Plumbum"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Platinum",
+        "display_hi": "प्लैटिनम",
+        "aliases": [
+          "प्लैटिनम",
+          "Pt"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Nickel",
+        "display_hi": "निकल",
+        "aliases": [
+          "निकल",
+          "Ni"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Tin",
+        "display_hi": "टिन",
+        "aliases": [
+          "टिन",
+          "Sn",
+          "Ranga",
+          "राँगा",
+          "Stannum"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Bromine",
+        "display_hi": "ब्रोमीन",
+        "aliases": [
+          "ब्रोमीन",
+          "Br"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Radium",
+        "display_hi": "रेडियम",
+        "aliases": [
+          "रेडियम",
+          "Ra"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Plutonium",
+        "display_hi": "प्लूटोनियम",
+        "aliases": [
+          "प्लूटोनियम",
+          "Pu"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Titanium",
+        "display_hi": "टाइटेनियम",
+        "aliases": [
+          "टाइटेनियम",
+          "Ti"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Cobalt",
+        "display_hi": "कोबाल्ट",
+        "aliases": [
+          "कोबाल्ट",
+          "Co"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Barium",
+        "display_hi": "बेरियम",
+        "aliases": [
+          "बेरियम",
+          "Ba"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Chromium",
+        "display_hi": "क्रोमियम",
+        "aliases": [
+          "क्रोमियम",
+          "Cr"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Manganese",
+        "display_hi": "मैंगनीज़",
+        "aliases": [
+          "मैंगनीज़",
+          "Mn"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Iodine",
+        "display_hi": "आयोडीन",
+        "aliases": [
+          "आयोडीन",
+          "I"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Krypton",
+        "display_hi": "क्रिप्टॉन",
+        "aliases": [
+          "क्रिप्टॉन",
+          "Kr"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Xenon",
+        "display_hi": "ज़ेनॉन",
+        "aliases": [
+          "ज़ेनॉन",
+          "Xe"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Tungsten",
+        "display_hi": "टंगस्टन",
+        "aliases": [
+          "टंगस्टन",
+          "W",
+          "Wolfram"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Beryllium",
+        "display_hi": "बेरिलियम",
+        "aliases": [
+          "बेरिलियम",
+          "Be"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Boron",
+        "display_hi": "बोरॉन",
+        "aliases": [
+          "बोरॉन",
+          "B"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Radon",
+        "display_hi": "रेडॉन",
+        "aliases": [
+          "रेडॉन",
+          "Rn"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Thorium",
+        "display_hi": "थोरियम",
+        "aliases": [
+          "थोरियम",
+          "Th"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Arsenic",
+        "display_hi": "आर्सेनिक",
+        "aliases": [
+          "आर्सेनिक",
+          "As"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Caesium",
+        "display_hi": "सीज़ियम",
+        "aliases": [
+          "सीज़ियम",
+          "Cs",
+          "Cesium"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Strontium",
+        "display_hi": "स्ट्रॉन्शियम",
+        "aliases": [
+          "स्ट्रॉन्शियम",
+          "Sr"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Rubidium",
+        "display_hi": "रूबिडियम",
+        "aliases": [
+          "रूबिडियम",
+          "Rb"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Cadmium",
+        "display_hi": "कैडमियम",
+        "aliases": [
+          "कैडमियम",
+          "Cd"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Francium",
+        "display_hi": "फ़्रैन्सियम",
+        "aliases": [
+          "फ़्रैन्सियम",
+          "Fr"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Einsteinium",
+        "display_hi": "आइंस्टाइनियम",
+        "aliases": [
+          "आइंस्टाइनियम",
+          "Es"
+        ],
+        "seed_weight": 0.0009,
+        "source": "https://en.wikipedia.org/wiki/Einsteinium"
+      },
+      {
+        "canonical": "Oganesson",
+        "display_hi": "ओगानेसन",
+        "aliases": [
+          "ओगानेसन",
+          "Og"
+        ],
+        "seed_weight": 0.0009,
+        "fun_fact": "Oganesson has the highest atomic number of all known elements: 118.",
+        "source": "https://en.wikipedia.org/wiki/Oganesson"
+      },
+      {
+        "canonical": "Selenium",
+        "display_hi": "सेलेनियम",
+        "aliases": [
+          "सेलेनियम",
+          "Se"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Germanium",
+        "display_hi": "जर्मेनियम",
+        "aliases": [
+          "जर्मेनियम",
+          "Ge"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Polonium",
+        "display_hi": "पोलोनियम",
+        "aliases": [
+          "पोलोनियम",
+          "Po"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Vanadium",
+        "display_hi": "वैनेडियम",
+        "aliases": [
+          "वैनेडियम",
+          "V"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Scandium",
+        "display_hi": "स्कैंडियम",
+        "aliases": [
+          "स्कैंडियम",
+          "Sc"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Gallium",
+        "display_hi": "गैलियम",
+        "aliases": [
+          "गैलियम",
+          "Ga"
+        ],
+        "seed_weight": 0.0007,
+        "fun_fact": "Gallium melts at about 30 °C, so it can turn liquid in your palm.",
+        "source": "https://en.wikipedia.org/wiki/Gallium"
+      },
+      {
+        "canonical": "Astatine",
+        "display_hi": "ऐस्टैटीन",
+        "aliases": [
+          "ऐस्टैटीन",
+          "At"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Palladium",
+        "display_hi": "पैलेडियम",
+        "aliases": [
+          "पैलेडियम",
+          "Pd"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Zirconium",
+        "display_hi": "ज़र्कोनियम",
+        "aliases": [
+          "ज़र्कोनियम",
+          "Zr"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Bismuth",
+        "display_hi": "बिस्मथ",
+        "aliases": [
+          "बिस्मथ",
+          "Bi"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Antimony",
+        "display_hi": "एंटीमनी",
+        "aliases": [
+          "एंटीमनी",
+          "Sb",
+          "Stibium"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Neptunium",
+        "display_hi": "नेप्ट्यूनियम",
+        "aliases": [
+          "नेप्ट्यूनियम",
+          "Np"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Americium",
+        "display_hi": "अमेरिसियम",
+        "aliases": [
+          "अमेरिसियम",
+          "Am"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Curium",
+        "display_hi": "क्यूरियम",
+        "aliases": [
+          "क्यूरियम",
+          "Cm"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Indium",
+        "display_hi": "इंडियम",
+        "aliases": [
+          "इंडियम",
+          "In"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Osmium",
+        "display_hi": "ऑस्मियम",
+        "aliases": [
+          "ऑस्मियम",
+          "Os"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Iridium",
+        "display_hi": "इरिडियम",
+        "aliases": [
+          "इरिडियम",
+          "Ir"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Molybdenum",
+        "display_hi": "मॉलिब्डेनम",
+        "aliases": [
+          "मॉलिब्डेनम",
+          "Mo"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Lanthanum",
+        "display_hi": "लैंथेनम",
+        "aliases": [
+          "लैंथेनम",
+          "La"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Actinium",
+        "display_hi": "ऐक्टिनियम",
+        "aliases": [
+          "ऐक्टिनियम",
+          "Ac"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Rhodium",
+        "display_hi": "रोडियम",
+        "aliases": [
+          "रोडियम",
+          "Rh"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Tellurium",
+        "display_hi": "टेल्यूरियम",
+        "aliases": [
+          "टेल्यूरियम",
+          "Te"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Neodymium",
+        "display_hi": "नियोडिमियम",
+        "aliases": [
+          "नियोडिमियम",
+          "Nd"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Cerium",
+        "display_hi": "सीरियम",
+        "aliases": [
+          "सीरियम",
+          "Ce"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Californium",
+        "display_hi": "कैलिफ़ोर्नियम",
+        "aliases": [
+          "कैलिफ़ोर्नियम",
+          "Cf"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Moscovium",
+        "display_hi": "मॉस्कोवियम",
+        "aliases": [
+          "मॉस्कोवियम",
+          "Mc"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Yttrium",
+        "display_hi": "इट्रियम",
+        "aliases": [
+          "इट्रियम",
+          "Y"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Niobium",
+        "display_hi": "नायोबियम",
+        "aliases": [
+          "नायोबियम",
+          "Nb"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Technetium",
+        "display_hi": "टेक्निशियम",
+        "aliases": [
+          "टेक्निशियम",
+          "Tc"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Ruthenium",
+        "display_hi": "रूथेनियम",
+        "aliases": [
+          "रूथेनियम",
+          "Ru"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Europium",
+        "display_hi": "यूरोपियम",
+        "aliases": [
+          "यूरोपियम",
+          "Eu"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Thallium",
+        "display_hi": "थैलियम",
+        "aliases": [
+          "थैलियम",
+          "Tl"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nobelium",
+        "display_hi": "नोबेलियम",
+        "aliases": [
+          "नोबेलियम",
+          "No"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Mendelevium",
+        "display_hi": "मेंडेलीवियम",
+        "aliases": [
+          "मेंडेलीवियम",
+          "Md"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Fermium",
+        "display_hi": "फ़र्मियम",
+        "aliases": [
+          "फ़र्मियम",
+          "Fm"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Rutherfordium",
+        "display_hi": "रदरफ़ोर्डियम",
+        "aliases": [
+          "रदरफ़ोर्डियम",
+          "Rf"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Hafnium",
+        "display_hi": "हैफ्नियम",
+        "aliases": [
+          "हैफ्नियम",
+          "Hf"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Ytterbium",
+        "display_hi": "इटर्बियम",
+        "aliases": [
+          "इटर्बियम",
+          "Yb"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "Four elements, ytterbium among them, are named after the Swedish village of Ytterby.",
+        "source": "https://en.wikipedia.org/wiki/Ytterby"
+      },
+      {
+        "canonical": "Praseodymium",
+        "display_hi": "प्रेज़ियोडिमियम",
+        "aliases": [
+          "प्रेज़ियोडिमियम",
+          "Pr"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tennessine",
+        "display_hi": "टेनेसीन",
+        "aliases": [
+          "टेनेसीन",
+          "Ts"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Seaborgium",
+        "display_hi": "सीबोर्गियम",
+        "aliases": [
+          "सीबोर्गियम",
+          "Sg"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Berkelium",
+        "display_hi": "बर्केलियम",
+        "aliases": [
+          "बर्केलियम",
+          "Bk"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Bohrium",
+        "display_hi": "बोरियम",
+        "aliases": [
+          "बोरियम",
+          "Bh"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nihonium",
+        "display_hi": "निहोनियम",
+        "aliases": [
+          "निहोनियम",
+          "Nh"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Livermorium",
+        "display_hi": "लिवरमोरियम",
+        "aliases": [
+          "लिवरमोरियम",
+          "Lv"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Flerovium",
+        "display_hi": "फ़्लेरोवियम",
+        "aliases": [
+          "फ़्लेरोवियम",
+          "Fl"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Copernicium",
+        "display_hi": "कोपर्निसियम",
+        "aliases": [
+          "कोपर्निसियम",
+          "Cn"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dubnium",
+        "display_hi": "डब्नियम",
+        "aliases": [
+          "डब्नियम",
+          "Db"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Hassium",
+        "display_hi": "हैसियम",
+        "aliases": [
+          "हैसियम",
+          "Hs"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Meitnerium",
+        "display_hi": "माइटनेरियम",
+        "aliases": [
+          "माइटनेरियम",
+          "Mt"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Darmstadtium",
+        "display_hi": "डार्मस्टेडियम",
+        "aliases": [
+          "डार्मस्टेडियम",
+          "Ds"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Roentgenium",
+        "display_hi": "रॉन्टजेनियम",
+        "aliases": [
+          "रॉन्टजेनियम",
+          "Rg"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Lawrencium",
+        "display_hi": "लॉरेंसियम",
+        "aliases": [
+          "लॉरेंसियम",
+          "Lr"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Promethium",
+        "display_hi": "प्रोमीथियम",
+        "aliases": [
+          "प्रोमीथियम",
+          "Pm"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Samarium",
+        "display_hi": "समेरियम",
+        "aliases": [
+          "समेरियम",
+          "Sm"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Gadolinium",
+        "display_hi": "गैडोलिनियम",
+        "aliases": [
+          "गैडोलिनियम",
+          "Gd"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Terbium",
+        "display_hi": "टर्बियम",
+        "aliases": [
+          "टर्बियम",
+          "Tb"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dysprosium",
+        "display_hi": "डिस्प्रोसियम",
+        "aliases": [
+          "डिस्प्रोसियम",
+          "Dy"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Holmium",
+        "display_hi": "होल्मियम",
+        "aliases": [
+          "होल्मियम",
+          "Ho"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Erbium",
+        "display_hi": "अर्बियम",
+        "aliases": [
+          "अर्बियम",
+          "Er"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Thulium",
+        "display_hi": "थुलियम",
+        "aliases": [
+          "थुलियम",
+          "Tm"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Lutetium",
+        "display_hi": "लुटेटियम",
+        "aliases": [
+          "लुटेटियम",
+          "Lu"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tantalum",
+        "display_hi": "टैंटलम",
+        "aliases": [
+          "टैंटलम",
+          "Ta"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Rhenium",
+        "display_hi": "रीनियम",
+        "aliases": [
+          "रीनियम",
+          "Re"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Protactinium",
+        "display_hi": "प्रोटैक्टिनियम",
+        "aliases": [
+          "प्रोटैक्टिनियम",
+          "Pa"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "school-human-bones",
+    "category": "school-memories",
+    "prompt_en": "Name a bone in the human body.",
+    "prompt_hinglish": "Human body ki kisi haddi (bone) ka naam batao.",
+    "prompt_hi": "मानव शरीर की किसी हड्डी का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Your wrist alone has eight, and there are three tiny ones inside each ear.",
+    "validation_rule": "The answer must be a named bone, or a named group or fused part of bones, in the normal human skeleton.",
+    "round_types": [
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Femur",
+        "display_hi": "फीमर",
+        "aliases": [
+          "फीमर",
+          "Thigh Bone",
+          "Jaangh Ki Haddi",
+          "जाँघ की हड्डी"
+        ],
+        "seed_weight": 0.284
+      },
+      {
+        "canonical": "Ribs",
+        "display_hi": "पसली",
+        "aliases": [
+          "पसली",
+          "Rib",
+          "Pasli",
+          "Rib Cage",
+          "पसलियाँ"
+        ],
+        "seed_weight": 0.1508
+      },
+      {
+        "canonical": "Skull",
+        "display_hi": "खोपड़ी",
+        "aliases": [
+          "खोपड़ी",
+          "Cranium",
+          "Khopdi",
+          "कपाल"
+        ],
+        "seed_weight": 0.1165
+      },
+      {
+        "canonical": "Spine",
+        "display_hi": "रीढ़ की हड्डी",
+        "aliases": [
+          "रीढ़ की हड्डी",
+          "Backbone",
+          "Vertebral Column",
+          "Vertebra",
+          "Vertebrae",
+          "Reedh Ki Haddi"
+        ],
+        "seed_weight": 0.0774
+      },
+      {
+        "canonical": "Humerus",
+        "display_hi": "ह्यूमरस",
+        "aliases": [
+          "ह्यूमरस",
+          "Funny Bone",
+          "Upper Arm Bone"
+        ],
+        "seed_weight": 0.0578
+      },
+      {
+        "canonical": "Tibia",
+        "display_hi": "टिबिया",
+        "aliases": [
+          "टिबिया",
+          "Shin Bone"
+        ],
+        "seed_weight": 0.0482
+      },
+      {
+        "canonical": "Radius",
+        "display_hi": "रेडियस",
+        "aliases": [
+          "रेडियस"
+        ],
+        "seed_weight": 0.0326
+      },
+      {
+        "canonical": "Collarbone",
+        "display_hi": "हँसली",
+        "aliases": [
+          "हँसली",
+          "Clavicle",
+          "Hansli",
+          "Beauty Bone",
+          "क्लैविकल"
+        ],
+        "seed_weight": 0.0307
+      },
+      {
+        "canonical": "Fibula",
+        "display_hi": "फिबुला",
+        "aliases": [
+          "फिबुला"
+        ],
+        "seed_weight": 0.0229
+      },
+      {
+        "canonical": "Kneecap",
+        "display_hi": "घुटने की चक्की",
+        "aliases": [
+          "घुटने की चक्की",
+          "Patella",
+          "Ghutne Ki Chakki",
+          "पटेला"
+        ],
+        "seed_weight": 0.019
+      },
+      {
+        "canonical": "Ulna",
+        "display_hi": "अल्ना",
+        "aliases": [
+          "अल्ना"
+        ],
+        "seed_weight": 0.019
+      },
+      {
+        "canonical": "Jawbone",
+        "display_hi": "जबड़ा",
+        "aliases": [
+          "जबड़ा",
+          "Mandible",
+          "Jaw",
+          "Lower Jaw",
+          "Jabda",
+          "मैंडिबल"
+        ],
+        "seed_weight": 0.0171
+      },
+      {
+        "canonical": "Shoulder Blade",
+        "display_hi": "कंधे की हड्डी",
+        "aliases": [
+          "कंधे की हड्डी",
+          "Scapula",
+          "Kandhe Ki Haddi",
+          "स्कैपुला"
+        ],
+        "seed_weight": 0.0124
+      },
+      {
+        "canonical": "Hip Bone",
+        "display_hi": "कूल्हे की हड्डी",
+        "aliases": [
+          "कूल्हे की हड्डी",
+          "Pelvis",
+          "Coxal Bone",
+          "Pelvic Bone",
+          "Kulhe Ki Haddi",
+          "श्रोणि"
+        ],
+        "seed_weight": 0.0124
+      },
+      {
+        "canonical": "Breastbone",
+        "display_hi": "उरोस्थि",
+        "aliases": [
+          "उरोस्थि",
+          "Sternum",
+          "Chest Bone",
+          "स्टर्नम"
+        ],
+        "seed_weight": 0.0095
+      },
+      {
+        "canonical": "Phalanges",
+        "display_hi": "उँगलियों की हड्डियाँ",
+        "aliases": [
+          "उँगलियों की हड्डियाँ",
+          "Phalanx",
+          "Finger Bones"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Coccyx",
+        "display_hi": "पूँछ की हड्डी",
+        "aliases": [
+          "पूँछ की हड्डी",
+          "Tailbone",
+          "कॉक्सिक्स"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Stapes",
+        "display_hi": "स्टेपीज़",
+        "aliases": [
+          "स्टेपीज़",
+          "Stirrup",
+          "Stirrup Bone"
+        ],
+        "seed_weight": 0.0047,
+        "fun_fact": "The stapes, in the middle ear, is the smallest bone in the human body.",
+        "source": "https://en.wikipedia.org/wiki/Stapes"
+      },
+      {
+        "canonical": "Metacarpals",
+        "display_hi": "मेटाकार्पल",
+        "aliases": [
+          "मेटाकार्पल",
+          "Metacarpal"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Carpals",
+        "display_hi": "कार्पल",
+        "aliases": [
+          "कार्पल",
+          "Wrist Bones",
+          "Carpal"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Metatarsals",
+        "display_hi": "मेटाटार्सल",
+        "aliases": [
+          "मेटाटार्सल",
+          "Metatarsal"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Heel Bone",
+        "display_hi": "एड़ी की हड्डी",
+        "aliases": [
+          "एड़ी की हड्डी",
+          "Calcaneus",
+          "Edi Ki Haddi"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Malleus",
+        "display_hi": "मैलियस",
+        "aliases": [
+          "मैलियस",
+          "Hammer Bone"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Incus",
+        "display_hi": "इंकस",
+        "aliases": [
+          "इंकस",
+          "Anvil Bone"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Maxilla",
+        "display_hi": "मैक्सिला",
+        "aliases": [
+          "मैक्सिला",
+          "Upper Jaw"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Zygomatic Bone",
+        "display_hi": "गाल की हड्डी",
+        "aliases": [
+          "गाल की हड्डी",
+          "Cheekbone",
+          "Zygomatic",
+          "Gaal Ki Haddi"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Nasal Bone",
+        "display_hi": "नाक की हड्डी",
+        "aliases": [
+          "नाक की हड्डी",
+          "Nasal",
+          "Nose Bone",
+          "Naak Ki Haddi"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Tarsals",
+        "display_hi": "टार्सल",
+        "aliases": [
+          "टार्सल",
+          "Tarsal",
+          "Tarsus",
+          "Tarsal Bones"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Sacrum",
+        "display_hi": "सेक्रम",
+        "aliases": [
+          "सेक्रम"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Hyoid",
+        "display_hi": "हायॉइड",
+        "aliases": [
+          "हायॉइड",
+          "Hyoid Bone"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "The hyoid, in the neck, is held up by muscles and ligaments and touches no other bone.",
+        "source": "https://en.wikipedia.org/wiki/Hyoid_bone"
+      },
+      {
+        "canonical": "Atlas",
+        "display_hi": "एटलस",
+        "aliases": [
+          "एटलस",
+          "C1 Vertebra"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Talus",
+        "display_hi": "टैलस",
+        "aliases": [
+          "टैलस",
+          "Ankle Bone"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Frontal Bone",
+        "display_hi": "फ्रंटल बोन",
+        "aliases": [
+          "फ्रंटल बोन",
+          "Frontal",
+          "Forehead Bone"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Axis",
+        "display_hi": "एक्सिस",
+        "aliases": [
+          "एक्सिस",
+          "C2 Vertebra"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Occipital Bone",
+        "display_hi": "ऑक्सिपिटल",
+        "aliases": [
+          "ऑक्सिपिटल",
+          "Occipital"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Parietal Bone",
+        "display_hi": "पेराइटल",
+        "aliases": [
+          "पेराइटल",
+          "Parietal"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Temporal Bone",
+        "display_hi": "टेम्पोरल",
+        "aliases": [
+          "टेम्पोरल",
+          "Temporal"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Ilium",
+        "display_hi": "इलियम",
+        "aliases": [
+          "इलियम",
+          "Iliac Bone"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Scaphoid",
+        "display_hi": "स्कैफॉइड",
+        "aliases": [
+          "स्कैफॉइड"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Ethmoid Bone",
+        "display_hi": "एथमॉइड",
+        "aliases": [
+          "एथमॉइड",
+          "Ethmoid"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Pubis",
+        "display_hi": "प्यूबिस",
+        "aliases": [
+          "प्यूबिस",
+          "Pubic Bone"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Sphenoid Bone",
+        "display_hi": "स्फेनॉइड",
+        "aliases": [
+          "स्फेनॉइड",
+          "Sphenoid"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Palatine Bone",
+        "display_hi": "पैलेटाइन",
+        "aliases": [
+          "पैलेटाइन",
+          "Palatine"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Lacrimal Bone",
+        "display_hi": "लैक्रिमल",
+        "aliases": [
+          "लैक्रिमल",
+          "Lacrimal"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Ischium",
+        "display_hi": "इस्कियम",
+        "aliases": [
+          "इस्कियम",
+          "Sitting Bone"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Vomer",
+        "display_hi": "वोमर",
+        "aliases": [
+          "वोमर"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Pisiform",
+        "display_hi": "पिसीफॉर्म",
+        "aliases": [
+          "पिसीफॉर्म"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Cuboid",
+        "display_hi": "क्यूबॉइड",
+        "aliases": [
+          "क्यूबॉइड"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Inferior Nasal Concha",
+        "display_hi": "इन्फ़ीरियर नेज़ल कॉन्का",
+        "aliases": [
+          "इन्फ़ीरियर नेज़ल कॉन्का",
+          "Nasal Concha",
+          "Turbinate Bone"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Hamate",
+        "display_hi": "हैमेट",
+        "aliases": [
+          "हैमेट",
+          "Hamate Bone"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Triquetrum",
+        "display_hi": "ट्राइक्वेट्रम",
+        "aliases": [
+          "ट्राइक्वेट्रम",
+          "Triquetral",
+          "Triquetral Bone"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Trapezium",
+        "display_hi": "ट्रैपीज़ियम",
+        "aliases": [
+          "ट्रैपीज़ियम",
+          "Trapezium Bone"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Trapezoid",
+        "display_hi": "ट्रैपीज़ॉइड",
+        "aliases": [
+          "ट्रैपीज़ॉइड",
+          "Trapezoid Bone"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Navicular",
+        "display_hi": "नेविक्युलर",
+        "aliases": [
+          "नेविक्युलर",
+          "Navicular Bone"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Cuneiform Bones",
+        "display_hi": "क्यूनिफ़ॉर्म",
+        "aliases": [
+          "क्यूनिफ़ॉर्म",
+          "Cuneiform",
+          "Medial Cuneiform",
+          "Intermediate Cuneiform",
+          "Lateral Cuneiform"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Capitate",
+        "display_hi": "कैपिटेट",
+        "aliases": [
+          "कैपिटेट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Lunate",
+        "display_hi": "ल्यूनेट",
+        "aliases": [
+          "ल्यूनेट"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "school-geometric-shapes",
+    "category": "school-memories",
+    "prompt_en": "Name a geometric shape from the maths book.",
+    "prompt_hinglish": "Maths ki kitaab wali koi geometric shape batao.",
+    "prompt_hi": "गणित की किताब वाली कोई ज्यामितीय आकृति बताइए।",
+    "difficulty": 1,
+    "hint": "Count past eight sides, or leave the flat page and go 3D.",
+    "validation_rule": "The answer must be a named two-dimensional or three-dimensional geometric figure; a type of triangle or quadrilateral also counts.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit",
+      "bachpan-ki-yaadein"
+    ],
+    "picture": {
+      "brief": "An open tin geometry box seen from above on a wooden school desk with a compass, set squares, divider and protractor, chalk outlines of a few simple shapes drifting up from it. No brand marks.",
+      "alt_en": "An open geometry box on a school desk with chalk outlines of shapes floating above it",
+      "alt_hi": "स्कूल की डेस्क पर खुला ज्योमेट्री बॉक्स और उसके ऊपर तैरती चॉक से बनी आकृतियाँ"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_two-dimensional_geometric_shapes",
+      "https://en.wikipedia.org/wiki/List_of_mathematical_shapes"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Triangle",
+        "display_hi": "त्रिभुज",
+        "aliases": [
+          "त्रिभुज",
+          "Tribhuj",
+          "Trikon",
+          "त्रिकोण"
+        ],
+        "seed_weight": 0.2638
+      },
+      {
+        "canonical": "Circle",
+        "display_hi": "वृत्त",
+        "aliases": [
+          "वृत्त",
+          "Gola",
+          "Vritt",
+          "Golakar",
+          "गोला"
+        ],
+        "seed_weight": 0.1954
+      },
+      {
+        "canonical": "Square",
+        "display_hi": "वर्ग",
+        "aliases": [
+          "वर्ग",
+          "Varg",
+          "Chaukor",
+          "चौकोर"
+        ],
+        "seed_weight": 0.1368
+      },
+      {
+        "canonical": "Rectangle",
+        "display_hi": "आयत",
+        "aliases": [
+          "आयत",
+          "Aayat",
+          "Ayat",
+          "Oblong"
+        ],
+        "seed_weight": 0.0733
+      },
+      {
+        "canonical": "Hexagon",
+        "display_hi": "षट्भुज",
+        "aliases": [
+          "षट्भुज",
+          "Shatbhuj",
+          "Six Sided Polygon"
+        ],
+        "seed_weight": 0.041
+      },
+      {
+        "canonical": "Pentagon",
+        "display_hi": "पंचभुज",
+        "aliases": [
+          "पंचभुज",
+          "Panchbhuj"
+        ],
+        "seed_weight": 0.0391
+      },
+      {
+        "canonical": "Cube",
+        "display_hi": "घन",
+        "aliases": [
+          "घन",
+          "Ghan"
+        ],
+        "seed_weight": 0.0234,
+        "source": "https://en.wikipedia.org/wiki/Cube"
+      },
+      {
+        "canonical": "Rhombus",
+        "display_hi": "समचतुर्भुज",
+        "aliases": [
+          "समचतुर्भुज",
+          "Samchaturbhuj",
+          "Diamond"
+        ],
+        "seed_weight": 0.0234
+      },
+      {
+        "canonical": "Trapezium",
+        "display_hi": "समलंब",
+        "aliases": [
+          "समलंब",
+          "Trapezoid",
+          "Samlamb"
+        ],
+        "seed_weight": 0.0195
+      },
+      {
+        "canonical": "Octagon",
+        "display_hi": "अष्टभुज",
+        "aliases": [
+          "अष्टभुज",
+          "Ashtabhuj"
+        ],
+        "seed_weight": 0.0166
+      },
+      {
+        "canonical": "Parallelogram",
+        "display_hi": "समांतर चतुर्भुज",
+        "aliases": [
+          "समांतर चतुर्भुज",
+          "Samantar Chaturbhuj",
+          "Rhomboid"
+        ],
+        "seed_weight": 0.0166,
+        "source": "https://en.wikipedia.org/wiki/Parallelogram"
+      },
+      {
+        "canonical": "Cylinder",
+        "display_hi": "बेलन",
+        "aliases": [
+          "बेलन",
+          "Belan",
+          "सिलिंडर"
+        ],
+        "seed_weight": 0.0107
+      },
+      {
+        "canonical": "Cone",
+        "display_hi": "शंकु",
+        "aliases": [
+          "शंकु",
+          "Shanku"
+        ],
+        "seed_weight": 0.0107
+      },
+      {
+        "canonical": "Sphere",
+        "display_hi": "गोलक",
+        "aliases": [
+          "गोलक",
+          "Golak",
+          "Ball Shape"
+        ],
+        "seed_weight": 0.0098
+      },
+      {
+        "canonical": "Oval",
+        "display_hi": "अंडाकार",
+        "aliases": [
+          "अंडाकार",
+          "Andakar"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Star",
+        "display_hi": "तारा",
+        "aliases": [
+          "तारा",
+          "Pentagram",
+          "Star Polygon",
+          "Sitara",
+          "सितारा"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Heptagon",
+        "display_hi": "सप्तभुज",
+        "aliases": [
+          "सप्तभुज",
+          "Septagon",
+          "Saptbhuj"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Quadrilateral",
+        "display_hi": "चतुर्भुज",
+        "aliases": [
+          "चतुर्भुज",
+          "Chaturbhuj"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Cuboid",
+        "display_hi": "घनाभ",
+        "aliases": [
+          "घनाभ",
+          "Ghanabh",
+          "Rectangular Prism"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Rectangular_cuboid"
+      },
+      {
+        "canonical": "Pyramid",
+        "display_hi": "पिरामिड",
+        "aliases": [
+          "पिरामिड",
+          "Square Pyramid"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Pyramid_(geometry)"
+      },
+      {
+        "canonical": "Right Triangle",
+        "display_hi": "समकोण त्रिभुज",
+        "aliases": [
+          "समकोण त्रिभुज",
+          "Right-Angled Triangle",
+          "Right Angle Triangle",
+          "Samkon Tribhuj"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://en.wikipedia.org/wiki/Right_triangle"
+      },
+      {
+        "canonical": "Ellipse",
+        "display_hi": "दीर्घवृत्त",
+        "aliases": [
+          "दीर्घवृत्त",
+          "Deerghvritt"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Kite",
+        "display_hi": "पतंगाकार",
+        "aliases": [
+          "पतंगाकार",
+          "Patang Shape",
+          "Patangakar"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Semicircle",
+        "display_hi": "अर्धवृत्त",
+        "aliases": [
+          "अर्धवृत्त",
+          "Half Circle",
+          "Ardhvritt"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Decagon",
+        "display_hi": "दशभुज",
+        "aliases": [
+          "दशभुज",
+          "Dashbhuj"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Nonagon",
+        "display_hi": "नवभुज",
+        "aliases": [
+          "नवभुज",
+          "Enneagon",
+          "Navbhuj"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Equilateral Triangle",
+        "display_hi": "समबाहु त्रिभुज",
+        "aliases": [
+          "समबाहु त्रिभुज",
+          "Samabahu Tribhuj"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Isosceles Triangle",
+        "display_hi": "समद्विबाहु त्रिभुज",
+        "aliases": [
+          "समद्विबाहु त्रिभुज",
+          "Samdwibahu Tribhuj"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Prism",
+        "display_hi": "प्रिज़्म",
+        "aliases": [
+          "प्रिज़्म",
+          "Triangular Prism"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Prism_(geometry)"
+      },
+      {
+        "canonical": "Polygon",
+        "display_hi": "बहुभुज",
+        "aliases": [
+          "बहुभुज",
+          "Bahubhuj"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Hemisphere",
+        "display_hi": "अर्धगोला",
+        "aliases": [
+          "अर्धगोला",
+          "Half Sphere",
+          "Ardhgola"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Sphere"
+      },
+      {
+        "canonical": "Crescent",
+        "display_hi": "अर्धचंद्राकार",
+        "aliases": [
+          "अर्धचंद्राकार",
+          "Half Moon Shape"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Crescent"
+      },
+      {
+        "canonical": "Scalene Triangle",
+        "display_hi": "विषमबाहु त्रिभुज",
+        "aliases": [
+          "विषमबाहु त्रिभुज",
+          "Vishambahu Tribhuj"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Parabola",
+        "display_hi": "परवलय",
+        "aliases": [
+          "परवलय",
+          "Parvalay"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Parabola"
+      },
+      {
+        "canonical": "Dodecagon",
+        "display_hi": "द्वादशभुज",
+        "aliases": [
+          "द्वादशभुज",
+          "Twelve Sided Polygon"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Tetrahedron",
+        "display_hi": "चतुष्फलक",
+        "aliases": [
+          "चतुष्फलक",
+          "Triangular Pyramid"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Tetrahedron"
+      },
+      {
+        "canonical": "Frustum",
+        "display_hi": "छिन्नक",
+        "aliases": [
+          "छिन्नक",
+          "Frustum of a Cone"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Frustum"
+      },
+      {
+        "canonical": "Torus",
+        "display_hi": "टोरस",
+        "aliases": [
+          "टोरस",
+          "Donut",
+          "Doughnut Shape"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Octahedron",
+        "display_hi": "अष्टफलक",
+        "aliases": [
+          "अष्टफलक"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Octahedron"
+      },
+      {
+        "canonical": "Hendecagon",
+        "display_hi": "एकादशभुज",
+        "aliases": [
+          "एकादशभुज",
+          "Undecagon"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Icosahedron",
+        "display_hi": "विंशतिफलक",
+        "aliases": [
+          "विंशतिफलक"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "An icosahedron has 20 faces.",
+        "source": "https://en.wikipedia.org/wiki/Icosahedron"
+      },
+      {
+        "canonical": "Dodecahedron",
+        "display_hi": "द्वादशफलक",
+        "aliases": [
+          "द्वादशफलक"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Dodecahedron"
+      },
+      {
+        "canonical": "Möbius Strip",
+        "display_hi": "मोबियस पट्टी",
+        "aliases": [
+          "मोबियस पट्टी",
+          "Mobius Band",
+          "Mobius Loop"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "A Möbius strip has only one side.",
+        "source": "https://en.wikipedia.org/wiki/M%C3%B6bius_strip"
+      },
+      {
+        "canonical": "Annulus",
+        "display_hi": "वलय",
+        "aliases": [
+          "वलय",
+          "Ring Shape",
+          "Valay"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Icosagon",
+        "display_hi": "विंशतिभुज",
+        "aliases": [
+          "विंशतिभुज"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Chiliagon",
+        "display_hi": "सहस्रभुज",
+        "aliases": [
+          "सहस्रभुज",
+          "Thousand Sided Polygon"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "A chiliagon has 1,000 sides.",
+        "source": "https://en.wikipedia.org/wiki/Chiliagon"
+      }
+    ]
+  },
+  {
+    "id": "school-playground-games",
+    "category": "school-memories",
+    "prompt_en": "Name a traditional game Indian kids play in the school ground, gully or classroom.",
+    "prompt_hinglish": "School ground, gully ya classroom mein khela jaane wala koi desi game batao.",
+    "prompt_hi": "स्कूल के मैदान, गली या क्लासरूम में खेला जाने वाला कोई देसी खेल बताइए।",
+    "difficulty": 1,
+    "hint": "Think of regional kinds of tag, or games that need nothing but pebbles, a hanky or folded chits.",
+    "validation_rule": "The answer must be a traditional or informal children's game played in India; modern organised sports such as cricket and football, and video games, do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Dusty school ground at recess in flat retro colours: a stack of flat stones, a wooden spinning top with string, glass marbles, chalk boxes on the ground and long shadows of running children.",
+      "alt_en": "A school ground with stacked stones, a spinning top, marbles and chalk boxes",
+      "alt_hi": "स्कूल का मैदान जिसमें पत्थरों का ढेर, लट्टू, कंचे और चॉक के खाने हैं"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Traditional_games_of_India",
+      "https://en.wikipedia.org/wiki/Traditional_games_of_South_Asia"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Kabaddi",
+        "display_hi": "कबड्डी",
+        "aliases": [
+          "कबड्डी",
+          "Kabbadi",
+          "Kabadi"
+        ],
+        "seed_weight": 0.2598
+      },
+      {
+        "canonical": "Kho Kho",
+        "display_hi": "खो-खो",
+        "aliases": [
+          "खो-खो"
+        ],
+        "seed_weight": 0.154
+      },
+      {
+        "canonical": "Gilli Danda",
+        "display_hi": "गिल्ली डंडा",
+        "aliases": [
+          "गिल्ली डंडा",
+          "Gulli Danda",
+          "Guli Danda",
+          "Viti Dandu",
+          "गुल्ली डंडा"
+        ],
+        "seed_weight": 0.0962
+      },
+      {
+        "canonical": "Hide and Seek",
+        "display_hi": "छुपन छुपाई",
+        "aliases": [
+          "छुपन छुपाई",
+          "Chhupan Chhupai",
+          "Luka Chuppi",
+          "Chupan Chupai",
+          "I Spy",
+          "Ice Pice",
+          "लुका छिपी"
+        ],
+        "seed_weight": 0.077,
+        "source": "https://en.wikipedia.org/wiki/Hide-and-seek"
+      },
+      {
+        "canonical": "Kancha",
+        "display_hi": "कंचे",
+        "aliases": [
+          "कंचे",
+          "Marbles",
+          "Kanche",
+          "Goli",
+          "Goti",
+          "Golli Gundu"
+        ],
+        "seed_weight": 0.0529
+      },
+      {
+        "canonical": "Pakdam Pakdai",
+        "display_hi": "पकड़म पकड़ाई",
+        "aliases": [
+          "पकड़म पकड़ाई",
+          "Tag",
+          "Pakdan Pakdai",
+          "Running and Catching",
+          "Denner Denner"
+        ],
+        "seed_weight": 0.0385
+      },
+      {
+        "canonical": "Pittu",
+        "display_hi": "पिट्ठू",
+        "aliases": [
+          "पिट्ठू",
+          "Lagori",
+          "Seven Stones",
+          "Satoliya",
+          "Pitthu",
+          "Sitoliya",
+          "Pithoo",
+          "सतोलिया"
+        ],
+        "seed_weight": 0.0385
+      },
+      {
+        "canonical": "Ludo",
+        "display_hi": "लूडो",
+        "aliases": [
+          "लूडो"
+        ],
+        "seed_weight": 0.0289,
+        "source": "https://en.wikipedia.org/wiki/Ludo"
+      },
+      {
+        "canonical": "Antakshari",
+        "display_hi": "अंताक्षरी",
+        "aliases": [
+          "अंताक्षरी",
+          "Antakshri"
+        ],
+        "seed_weight": 0.025
+      },
+      {
+        "canonical": "Carrom",
+        "display_hi": "कैरम",
+        "aliases": [
+          "कैरम",
+          "Carrom Board",
+          "Carom"
+        ],
+        "seed_weight": 0.0231
+      },
+      {
+        "canonical": "Raja Mantri Chor Sipahi",
+        "display_hi": "राजा मंत्री चोर सिपाही",
+        "aliases": [
+          "राजा मंत्री चोर सिपाही",
+          "Raja Mantri",
+          "Chor Sipahi Chits",
+          "Raja Rani Chor Sipahi"
+        ],
+        "seed_weight": 0.0212
+      },
+      {
+        "canonical": "Snakes and Ladders",
+        "display_hi": "साँप सीढ़ी",
+        "aliases": [
+          "साँप सीढ़ी",
+          "Saanp Seedhi",
+          "Saap Sidi",
+          "Sap Sidi",
+          "Moksha Patam"
+        ],
+        "seed_weight": 0.0173
+      },
+      {
+        "canonical": "Stapu",
+        "display_hi": "स्टापू",
+        "aliases": [
+          "स्टापू",
+          "Hopscotch",
+          "Kith Kith",
+          "Nondi",
+          "Ekka Dokka",
+          "Langdi Taang",
+          "Kit Kit"
+        ],
+        "seed_weight": 0.0173
+      },
+      {
+        "canonical": "Kite Flying",
+        "display_hi": "पतंगबाज़ी",
+        "aliases": [
+          "पतंगबाज़ी",
+          "Patang",
+          "Patangbaazi",
+          "Patang Udana",
+          "Kite Fighting"
+        ],
+        "seed_weight": 0.0154
+      },
+      {
+        "canonical": "Lattu",
+        "display_hi": "लट्टू",
+        "aliases": [
+          "लट्टू",
+          "Spinning Top",
+          "Bhawra",
+          "Pambaram",
+          "Top",
+          "Bhaunra",
+          "भौंरा"
+        ],
+        "seed_weight": 0.0125
+      },
+      {
+        "canonical": "Aankh Micholi",
+        "display_hi": "आँख मिचौली",
+        "aliases": [
+          "आँख मिचौली",
+          "Blind Man's Buff",
+          "Ankh Micholi",
+          "Aankh Micholi Pattiwala"
+        ],
+        "seed_weight": 0.0106
+      },
+      {
+        "canonical": "Vish Amrit",
+        "display_hi": "विष अमृत",
+        "aliases": [
+          "विष अमृत",
+          "Lock and Key",
+          "Vish Amrut",
+          "Lock n Key",
+          "Freeze Tag"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Chor Police",
+        "display_hi": "चोर पुलिस",
+        "aliases": [
+          "चोर पुलिस",
+          "Chor Sipahi",
+          "Police Police"
+        ],
+        "seed_weight": 0.0087
+      },
+      {
+        "canonical": "Book Cricket",
+        "display_hi": "बुक क्रिकेट",
+        "aliases": [
+          "बुक क्रिकेट"
+        ],
+        "seed_weight": 0.0077,
+        "source": "https://en.wikipedia.org/wiki/Book_cricket"
+      },
+      {
+        "canonical": "Skipping Rope",
+        "display_hi": "रस्सी कूद",
+        "aliases": [
+          "रस्सी कूद",
+          "Rassi Kood",
+          "Rope Skipping",
+          "Jump Rope"
+        ],
+        "seed_weight": 0.0058,
+        "source": "https://en.wikipedia.org/wiki/Skipping_rope"
+      },
+      {
+        "canonical": "Oonch Neech",
+        "display_hi": "ऊँच नीच",
+        "aliases": [
+          "ऊँच नीच",
+          "Oonch Neech Ka Papda",
+          "Unch Neech",
+          "Uch Nich"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Tug of War",
+        "display_hi": "रस्साकशी",
+        "aliases": [
+          "रस्साकशी",
+          "Rassa Kashi",
+          "Rassakassi",
+          "Rassi Khench"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Tug_of_war"
+      },
+      {
+        "canonical": "Musical Chairs",
+        "display_hi": "म्यूज़िकल चेयर",
+        "aliases": [
+          "म्यूज़िकल चेयर",
+          "Kursi Daud",
+          "Kursi Race",
+          "Musical Chair"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wikipedia.org/wiki/Musical_chairs"
+      },
+      {
+        "canonical": "FLAMES",
+        "display_hi": "फ्लेम्स",
+        "aliases": [
+          "फ्लेम्स",
+          "Flames Game"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/FLAMES_(game)"
+      },
+      {
+        "canonical": "Langdi",
+        "display_hi": "लंगड़ी",
+        "aliases": [
+          "लंगड़ी",
+          "Langdi Sport"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Zero Kaata",
+        "display_hi": "ज़ीरो काटा",
+        "aliases": [
+          "ज़ीरो काटा",
+          "Tic Tac Toe",
+          "Noughts and Crosses",
+          "Zero Kata"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/Tic-tac-toe"
+      },
+      {
+        "canonical": "Kokla Chappaki",
+        "display_hi": "कोकला छपाकी",
+        "aliases": [
+          "कोकला छपाकी",
+          "Kokla Chhapaki",
+          "Rumal Chor"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Pachisi",
+        "display_hi": "पचीसी",
+        "aliases": [
+          "पचीसी",
+          "Pasha"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Sack Race",
+        "display_hi": "बोरा दौड़",
+        "aliases": [
+          "बोरा दौड़",
+          "Bora Daud",
+          "Bori Race"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Sack_race"
+      },
+      {
+        "canonical": "Gutte",
+        "display_hi": "गुट्टे",
+        "aliases": [
+          "गुट्टे",
+          "Gitti",
+          "Panchguti",
+          "Five Stones",
+          "Gittiyan",
+          "Gatte",
+          "Anju Kal",
+          "गिट्टे"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Dog and the Bone",
+        "display_hi": "डॉग एंड द बोन",
+        "aliases": [
+          "डॉग एंड द बोन",
+          "Dog and Bone",
+          "Rumal Jhapatta",
+          "Rumaal Jhapat"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Chaupar",
+        "display_hi": "चौपड़",
+        "aliases": [
+          "चौपड़",
+          "Chausar",
+          "Choupad"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wikipedia.org/wiki/Chaupar"
+      },
+      {
+        "canonical": "Maram Pitti",
+        "display_hi": "मारम पिट्टी",
+        "aliases": [
+          "मारम पिट्टी",
+          "Pitthi Garam",
+          "Picchi Banti"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Chain Tag",
+        "display_hi": "साकली",
+        "aliases": [
+          "साकली",
+          "Saakli",
+          "Sakli",
+          "Chain Chain",
+          "Sankal"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "River or Mountain",
+        "display_hi": "नदी या पहाड़",
+        "aliases": [
+          "नदी या पहाड़",
+          "Nadi Ki Pahad",
+          "Nadi Pahad",
+          "River and Mountain"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Atya Patya",
+        "display_hi": "आट्या पाट्या",
+        "aliases": [
+          "आट्या पाट्या"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Pallanguzhi",
+        "display_hi": "पल्लांगुझी",
+        "aliases": [
+          "पल्लांगुझी",
+          "Pallankuzhi"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Four Corners",
+        "display_hi": "खंब खंबोल्या",
+        "aliases": [
+          "खंब खंबोल्या",
+          "Khamb Khambolya",
+          "Nalugu Stambalata",
+          "Char Kone"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Vagh Bakri",
+        "display_hi": "वाघ बकरी",
+        "aliases": [
+          "वाघ बकरी",
+          "Wagh Bakri",
+          "Vaagh Bakri"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Yubi Lakpi",
+        "display_hi": "युबी लाक्पी",
+        "aliases": [
+          "युबी लाक्पी",
+          "Coconut Football"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Gella Chutt",
+        "display_hi": "गेल्ला छुट",
+        "aliases": [
+          "गेल्ला छुट",
+          "Gollachut"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Surr",
+        "display_hi": "सुर्र",
+        "aliases": [
+          "सुर्र",
+          "Bol Goiyan Surr"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Limbdi Pipali",
+        "display_hi": "लिंबडी पिपळी",
+        "aliases": [
+          "लिंबडी पिपळी",
+          "Limdi Pipli"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "school-stationery-brands",
+    "category": "school-memories",
+    "prompt_en": "Name a stationery brand sold in India: pens, pencils, notebooks, colours, ink or glue.",
+    "prompt_hinglish": "India mein bikne wala koi stationery brand batao: pen, pencil, copy, colours, ink ya gum.",
+    "prompt_hi": "भारत में बिकने वाला कोई स्टेशनरी ब्रांड बताइए: पेन, पेंसिल, कॉपी, रंग, स्याही या गोंद।",
+    "difficulty": 1,
+    "hint": "Remember fountain-pen ink bottles and gel pens saved for exam day, not only the pencil box.",
+    "validation_rule": "The answer must be a brand name, past or present, under which school or writing stationery is or was sold in India; a product type such as \"ball pen\" does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "bachpan-ki-yaadein",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "A retro school-desk still life of unbranded items: striped pencils, a blue ink bottle, a tin geometry box, a ruled notebook with a blank label and a glue tube. No logos or readable text.",
+      "alt_en": "Unbranded pencils, an ink bottle, a geometry box and a notebook on a school desk",
+      "alt_hi": "स्कूल की डेस्क पर बिना ब्रांड की पेंसिलें, स्याही की दवात, ज्योमेट्री बॉक्स और कॉपी"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hindustan_Pencils",
+      "https://en.wikipedia.org/wiki/Kokuyo_Camlin",
+      "https://en.wikipedia.org/wiki/Luxor_(pen_company)",
+      "https://www.chaibisket.com/blogs/blog/middle-class-pens"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Nataraj",
+        "display_hi": "नटराज",
+        "aliases": [
+          "नटराज",
+          "Natraj",
+          "Natraj Pencil",
+          "Nataraj 621"
+        ],
+        "seed_weight": 0.2663
+      },
+      {
+        "canonical": "Apsara",
+        "display_hi": "अप्सरा",
+        "aliases": [
+          "अप्सरा",
+          "Apsara Platinum",
+          "Apsara Pencil"
+        ],
+        "seed_weight": 0.1578
+      },
+      {
+        "canonical": "Camlin",
+        "display_hi": "कैमलिन",
+        "aliases": [
+          "कैमलिन",
+          "Camel",
+          "Camel Ink",
+          "Kokuyo Camlin",
+          "Camlin Geometry Box",
+          "कैमल"
+        ],
+        "seed_weight": 0.1085
+      },
+      {
+        "canonical": "Classmate",
+        "display_hi": "क्लासमेट",
+        "aliases": [
+          "क्लासमेट",
+          "Classmate Notebook",
+          "ITC Classmate"
+        ],
+        "seed_weight": 0.0986,
+        "source": "https://en.wikipedia.org/wiki/Classmate_Stationery"
+      },
+      {
+        "canonical": "Cello",
+        "display_hi": "सेलो",
+        "aliases": [
+          "सेलो",
+          "Cello Gripper",
+          "Cello Pen",
+          "Cello Finegrip",
+          "Cello Technotip"
+        ],
+        "seed_weight": 0.0592
+      },
+      {
+        "canonical": "Reynolds",
+        "display_hi": "रेनॉल्ड्स",
+        "aliases": [
+          "रेनॉल्ड्स",
+          "Reynolds 045",
+          "Renolds",
+          "Reynolds Pen",
+          "Trimax"
+        ],
+        "seed_weight": 0.0542
+      },
+      {
+        "canonical": "DOMS",
+        "display_hi": "डॉम्स",
+        "aliases": [
+          "डॉम्स",
+          "Doms Pencil"
+        ],
+        "seed_weight": 0.0395,
+        "fun_fact": "DOMS launched its own-name brand only in 2005, decades after the company began in 1975.",
+        "source": "https://domsindia.com/about-us/"
+      },
+      {
+        "canonical": "Fevicol",
+        "display_hi": "फेविकोल",
+        "aliases": [
+          "फेविकोल",
+          "Fevicol MR"
+        ],
+        "seed_weight": 0.0316,
+        "source": "https://en.wikipedia.org/wiki/Fevicol"
+      },
+      {
+        "canonical": "Faber-Castell",
+        "display_hi": "फैबर-कैस्टेल",
+        "aliases": [
+          "फैबर-कैस्टेल",
+          "Fabre Castell",
+          "Faber"
+        ],
+        "seed_weight": 0.0237,
+        "source": "https://en.wikipedia.org/wiki/Faber-Castell"
+      },
+      {
+        "canonical": "Parker",
+        "display_hi": "पार्कर",
+        "aliases": [
+          "पार्कर",
+          "Parker Pen"
+        ],
+        "seed_weight": 0.0217
+      },
+      {
+        "canonical": "Flair",
+        "display_hi": "फ्लेयर",
+        "aliases": [
+          "फ्लेयर",
+          "Flair Writometer",
+          "Writometer"
+        ],
+        "seed_weight": 0.0158
+      },
+      {
+        "canonical": "Linc",
+        "display_hi": "लिंक",
+        "aliases": [
+          "लिंक",
+          "Linc Pen",
+          "Linc Ocean Gel"
+        ],
+        "seed_weight": 0.0128
+      },
+      {
+        "canonical": "Luxor",
+        "display_hi": "लक्सर",
+        "aliases": [
+          "लक्सर",
+          "Luxor Highlighter"
+        ],
+        "seed_weight": 0.0118
+      },
+      {
+        "canonical": "Fevistik",
+        "display_hi": "फेविस्टिक",
+        "aliases": [
+          "फेविस्टिक",
+          "Fevi Stick",
+          "Glue Stick Fevistik"
+        ],
+        "seed_weight": 0.0089,
+        "source": "https://www.pidilite.com/"
+      },
+      {
+        "canonical": "Montex",
+        "display_hi": "मोंटेक्स",
+        "aliases": [
+          "मोंटेक्स",
+          "Montex Megatop",
+          "Hy Power"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Pentonic",
+        "display_hi": "पेंटोनिक",
+        "aliases": [
+          "पेंटोनिक",
+          "Linc Pentonic"
+        ],
+        "seed_weight": 0.0089,
+        "source": "https://www.linclimited.com/"
+      },
+      {
+        "canonical": "Pilot",
+        "display_hi": "पायलट",
+        "aliases": [
+          "पायलट",
+          "Pilot V5",
+          "Pilot Pen",
+          "Pilot V7"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Rotomac",
+        "display_hi": "रोटोमैक",
+        "aliases": [
+          "रोटोमैक",
+          "Rotomac Pen"
+        ],
+        "seed_weight": 0.0079,
+        "fun_fact": "Its ad line promised love through writing: \"Likhte likhte love ho jaaye\".",
+        "source": "https://en.wikipedia.org/wiki/Rotomac"
+      },
+      {
+        "canonical": "Navneet",
+        "display_hi": "नवनीत",
+        "aliases": [
+          "नवनीत",
+          "Navneet Notebook",
+          "Navneet Digest"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Navneet_Education"
+      },
+      {
+        "canonical": "Uni-ball",
+        "display_hi": "यूनीबॉल",
+        "aliases": [
+          "यूनीबॉल",
+          "Uni Ball Eye"
+        ],
+        "seed_weight": 0.0049,
+        "source": "https://www.linclimited.com/"
+      },
+      {
+        "canonical": "Youva",
+        "display_hi": "यूवा",
+        "aliases": [
+          "यूवा",
+          "Yuva Notebook",
+          "Navneet Youva"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Navneet_Education"
+      },
+      {
+        "canonical": "Unomax",
+        "display_hi": "यूनोमैक्स",
+        "aliases": [
+          "यूनोमैक्स"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://www.unomaxpens.com/"
+      },
+      {
+        "canonical": "Lexi",
+        "display_hi": "लेक्सी",
+        "aliases": [
+          "लेक्सी",
+          "Lexi 5",
+          "Lexi Pen"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://www.lexipens.com/"
+      },
+      {
+        "canonical": "Chelpark",
+        "display_hi": "चेलपार्क",
+        "aliases": [
+          "चेलपार्क",
+          "Chelpark Ink",
+          "Chalpark"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Chelpark began as the Indian arm of the Parker Pen Company.",
+        "source": "https://en.wikipedia.org/wiki/Chelpark"
+      },
+      {
+        "canonical": "Bril",
+        "display_hi": "ब्रिल",
+        "aliases": [
+          "ब्रिल",
+          "Bril Ink"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://www.brilindia.com/"
+      },
+      {
+        "canonical": "Fevicryl",
+        "display_hi": "फेविक्रिल",
+        "aliases": [
+          "फेविक्रिल",
+          "Fevicryl Colours"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://www.pidilite.com/"
+      },
+      {
+        "canonical": "Waterman",
+        "display_hi": "वॉटरमैन",
+        "aliases": [
+          "वॉटरमैन"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Colorama",
+        "display_hi": "कलरामा",
+        "aliases": [
+          "कलरामा"
+        ],
+        "seed_weight": 0.0006,
+        "fun_fact": "Colorama is the coloured-pencil line from the makers of Nataraj and Apsara.",
+        "source": "https://en.wikipedia.org/wiki/Hindustan_Pencils"
+      },
+      {
+        "canonical": "Schneider",
+        "display_hi": "श्नाइडर",
+        "aliases": [
+          "श्नाइडर"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Deli",
+        "display_hi": "डेली",
+        "aliases": [
+          "डेली",
+          "Deli Stationery"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://www.linclimited.com/"
+      },
+      {
+        "canonical": "Bitco",
+        "display_hi": "बिटको",
+        "aliases": [
+          "बिटको",
+          "Bitco Pen"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Horse Brand",
+        "display_hi": "हॉर्स ब्रांड",
+        "aliases": [
+          "हॉर्स ब्रांड",
+          "Horse Brand Ink"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "Before Camel ink came along, the Camlin founders sold \"Horse Brand\" ink powders and tablets.",
+        "source": "https://en.wikipedia.org/wiki/Kokuyo_Camlin"
+      }
+    ]
+  },
+  {
+    "id": "school-units-named-after-scientists",
+    "category": "school-memories",
+    "prompt_en": "Name a unit of measurement that is named after a scientist.",
+    "prompt_hinglish": "Measurement ki aisi unit batao jiska naam kisi scientist ke naam par rakha gaya ho.",
+    "prompt_hi": "माप की ऐसी इकाई बताइए जिसका नाम किसी वैज्ञानिक के नाम पर रखा गया हो।",
+    "difficulty": 2,
+    "hint": "Electricity and radioactivity chapters are full of them. Older non-SI units count too.",
+    "validation_rule": "The answer must be a unit of measurement, SI or non-SI, whose name comes from the name of a scientist or inventor.",
+    "round_types": [
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_scientists_whose_names_are_used_as_units"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Newton",
+        "display_hi": "न्यूटन",
+        "aliases": [
+          "न्यूटन",
+          "N",
+          "Isaac Newton"
+        ],
+        "seed_weight": 0.2766
+      },
+      {
+        "canonical": "Joule",
+        "display_hi": "जूल",
+        "aliases": [
+          "जूल",
+          "J",
+          "James Joule"
+        ],
+        "seed_weight": 0.1531
+      },
+      {
+        "canonical": "Watt",
+        "display_hi": "वॉट",
+        "aliases": [
+          "वॉट",
+          "W",
+          "James Watt",
+          "Kilowatt"
+        ],
+        "seed_weight": 0.1087
+      },
+      {
+        "canonical": "Pascal",
+        "display_hi": "पास्कल",
+        "aliases": [
+          "पास्कल",
+          "Pa",
+          "Blaise Pascal"
+        ],
+        "seed_weight": 0.079
+      },
+      {
+        "canonical": "Ampere",
+        "display_hi": "एम्पियर",
+        "aliases": [
+          "एम्पियर",
+          "Amp",
+          "A",
+          "Ampere Unit"
+        ],
+        "seed_weight": 0.0593
+      },
+      {
+        "canonical": "Volt",
+        "display_hi": "वोल्ट",
+        "aliases": [
+          "वोल्ट",
+          "V",
+          "Alessandro Volta"
+        ],
+        "seed_weight": 0.0543
+      },
+      {
+        "canonical": "Ohm",
+        "display_hi": "ओम",
+        "aliases": [
+          "ओम",
+          "Georg Ohm"
+        ],
+        "seed_weight": 0.0445
+      },
+      {
+        "canonical": "Kelvin",
+        "display_hi": "केल्विन",
+        "aliases": [
+          "केल्विन",
+          "K",
+          "Lord Kelvin"
+        ],
+        "seed_weight": 0.0356
+      },
+      {
+        "canonical": "Hertz",
+        "display_hi": "हर्ट्ज़",
+        "aliases": [
+          "हर्ट्ज़",
+          "Hz",
+          "Heinrich Hertz"
+        ],
+        "seed_weight": 0.0296
+      },
+      {
+        "canonical": "Celsius",
+        "display_hi": "सेल्सियस",
+        "aliases": [
+          "सेल्सियस",
+          "Degree Celsius",
+          "Anders Celsius"
+        ],
+        "seed_weight": 0.0257
+      },
+      {
+        "canonical": "Tesla",
+        "display_hi": "टेस्ला",
+        "aliases": [
+          "टेस्ला",
+          "T",
+          "Nikola Tesla"
+        ],
+        "seed_weight": 0.0198
+      },
+      {
+        "canonical": "Coulomb",
+        "display_hi": "कूलॉम",
+        "aliases": [
+          "कूलॉम",
+          "Coulomb Unit",
+          "Kulamb"
+        ],
+        "seed_weight": 0.0138
+      },
+      {
+        "canonical": "Fahrenheit",
+        "display_hi": "फ़ारेनहाइट",
+        "aliases": [
+          "फ़ारेनहाइट",
+          "Degree Fahrenheit"
+        ],
+        "seed_weight": 0.0119
+      },
+      {
+        "canonical": "Farad",
+        "display_hi": "फ़ैरड",
+        "aliases": [
+          "फ़ैरड",
+          "F"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Curie",
+        "display_hi": "क्यूरी",
+        "aliases": [
+          "क्यूरी",
+          "Ci",
+          "Marie Curie"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Henry",
+        "display_hi": "हेनरी",
+        "aliases": [
+          "हेनरी",
+          "H",
+          "Joseph Henry"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Weber",
+        "display_hi": "वेबर",
+        "aliases": [
+          "वेबर",
+          "Wb"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Angstrom",
+        "display_hi": "एंगस्ट्रॉम",
+        "aliases": [
+          "एंगस्ट्रॉम"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Becquerel",
+        "display_hi": "बेकेरल",
+        "aliases": [
+          "बेकेरल",
+          "Bq"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Bel",
+        "display_hi": "बेल",
+        "aliases": [
+          "बेल",
+          "Decibel",
+          "dB",
+          "Alexander Graham Bell"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Mach",
+        "display_hi": "मैक",
+        "aliases": [
+          "मैक",
+          "Mach Number"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Siemens",
+        "display_hi": "सीमेंस",
+        "aliases": [
+          "सीमेंस",
+          "S",
+          "Mho"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Gauss",
+        "display_hi": "गॉस",
+        "aliases": [
+          "गॉस",
+          "G"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Dalton",
+        "display_hi": "डाल्टन",
+        "aliases": [
+          "डाल्टन",
+          "Da",
+          "John Dalton"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Sievert",
+        "display_hi": "सीवर्ट",
+        "aliases": [
+          "सीवर्ट",
+          "Sv"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Röntgen",
+        "display_hi": "रॉन्टजन",
+        "aliases": [
+          "रॉन्टजन",
+          "Roentgen",
+          "R"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Torr",
+        "display_hi": "टॉर",
+        "aliases": [
+          "टॉर",
+          "Torricelli"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Poise",
+        "display_hi": "पॉइज़",
+        "aliases": [
+          "पॉइज़",
+          "Poiseuille"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Gray",
+        "display_hi": "ग्रे",
+        "aliases": [
+          "ग्रे",
+          "Gy"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Maxwell",
+        "display_hi": "मैक्सवेल",
+        "aliases": [
+          "मैक्सवेल",
+          "Mx"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Oersted",
+        "display_hi": "ओर्स्टेड",
+        "aliases": [
+          "ओर्स्टेड",
+          "Oe"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Stokes",
+        "display_hi": "स्टोक्स",
+        "aliases": [
+          "स्टोक्स",
+          "St"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Rankine",
+        "display_hi": "रैंकिन",
+        "aliases": [
+          "रैंकिन",
+          "Degree Rankine"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Debye",
+        "display_hi": "डिबाई",
+        "aliases": [
+          "डिबाई"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Gal",
+        "display_hi": "गैल",
+        "aliases": [
+          "गैल",
+          "Galileo"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "The gal, used in measuring gravity, is named after Galileo.",
+        "source": "https://en.wikipedia.org/wiki/Gal_(unit)"
+      },
+      {
+        "canonical": "Lambert",
+        "display_hi": "लैम्बर्ट",
+        "aliases": [
+          "लैम्बर्ट"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Jansky",
+        "display_hi": "जांस्की",
+        "aliases": [
+          "जांस्की",
+          "Jy"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "Radio astronomers measure faint sky signals in janskys.",
+        "source": "https://en.wikipedia.org/wiki/Jansky"
+      },
+      {
+        "canonical": "Neper",
+        "display_hi": "नेपर",
+        "aliases": [
+          "नेपर",
+          "Np",
+          "Napier"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Langley",
+        "display_hi": "लैंगली",
+        "aliases": [
+          "लैंगली",
+          "Ly"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Sabin",
+        "display_hi": "सेबिन",
+        "aliases": [
+          "सेबिन",
+          "Sabine"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Gilbert",
+        "display_hi": "गिल्बर्ट",
+        "aliases": [
+          "गिल्बर्ट"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "school-premchand-works",
+    "category": "school-memories",
+    "prompt_en": "Name a novel, story or story collection written by Munshi Premchand.",
+    "prompt_hinglish": "Munshi Premchand ka likha koi upanyas ya kahani batao.",
+    "prompt_hi": "मुंशी प्रेमचंद का लिखा कोई उपन्यास, कहानी या कहानी-संग्रह बताइए।",
+    "difficulty": 2,
+    "hint": "The Hindi textbook used only a handful. He wrote hundreds of stories, some first in Urdu.",
+    "validation_rule": "The answer must be the title of a novel, short story or story collection written by Premchand, in its Hindi or Urdu title or a common translation.",
+    "round_types": [
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Premchand"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Godaan",
+        "display_hi": "गोदान",
+        "aliases": [
+          "गोदान",
+          "Godan",
+          "Gift of a Cow"
+        ],
+        "seed_weight": 0.279
+      },
+      {
+        "canonical": "Idgah",
+        "display_hi": "ईदगाह",
+        "aliases": [
+          "ईदगाह",
+          "Eidgah",
+          "Idgaah"
+        ],
+        "seed_weight": 0.1893,
+        "fun_fact": "Little Hamid buys tongs at the Eid fair so his grandmother won't burn her hands.",
+        "source": "https://en.wikipedia.org/wiki/Idgah_(short_story)"
+      },
+      {
+        "canonical": "Gaban",
+        "display_hi": "ग़बन",
+        "aliases": [
+          "ग़बन",
+          "Ghaban"
+        ],
+        "seed_weight": 0.1096
+      },
+      {
+        "canonical": "Kafan",
+        "display_hi": "कफ़न",
+        "aliases": [
+          "कफ़न",
+          "Kaphan",
+          "The Shroud"
+        ],
+        "seed_weight": 0.0598
+      },
+      {
+        "canonical": "Nirmala",
+        "display_hi": "निर्मला",
+        "aliases": [
+          "निर्मला"
+        ],
+        "seed_weight": 0.0548
+      },
+      {
+        "canonical": "Do Bailon Ki Katha",
+        "display_hi": "दो बैलों की कथा",
+        "aliases": [
+          "दो बैलों की कथा",
+          "Do Bailon Ki Kahani",
+          "Heera Moti"
+        ],
+        "seed_weight": 0.0399
+      },
+      {
+        "canonical": "Poos Ki Raat",
+        "display_hi": "पूस की रात",
+        "aliases": [
+          "पूस की रात",
+          "Pus Ki Raat"
+        ],
+        "seed_weight": 0.0359
+      },
+      {
+        "canonical": "Bade Bhai Sahab",
+        "display_hi": "बड़े भाई साहब",
+        "aliases": [
+          "बड़े भाई साहब",
+          "Bade Bhai Saheb"
+        ],
+        "seed_weight": 0.0319
+      },
+      {
+        "canonical": "Panch Parmeshwar",
+        "display_hi": "पंच परमेश्वर",
+        "aliases": [
+          "पंच परमेश्वर",
+          "Panch Parameshvar"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Namak Ka Daroga",
+        "display_hi": "नमक का दारोगा",
+        "aliases": [
+          "नमक का दारोगा",
+          "Namak Ka Daroga Kahani",
+          "The Salt Inspector"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Seva Sadan",
+        "display_hi": "सेवासदन",
+        "aliases": [
+          "सेवासदन",
+          "Bazaar-e-Husn"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Karmabhoomi",
+        "display_hi": "कर्मभूमि",
+        "aliases": [
+          "कर्मभूमि",
+          "Karmabhumi",
+          "Maidan-e-Amal"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Shatranj Ke Khiladi",
+        "display_hi": "शतरंज के खिलाड़ी",
+        "aliases": [
+          "शतरंज के खिलाड़ी",
+          "Shatranj Ke Khilari",
+          "The Chess Players",
+          "Shatranj Ki Bazi"
+        ],
+        "seed_weight": 0.013,
+        "fun_fact": "Satyajit Ray filmed this story in 1977.",
+        "source": "https://en.wikipedia.org/wiki/Shatranj_Ke_Khilari"
+      },
+      {
+        "canonical": "Rangbhoomi",
+        "display_hi": "रंगभूमि",
+        "aliases": [
+          "रंगभूमि",
+          "Rangbhumi",
+          "Chaugan-e-Hasti"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Boodhi Kaki",
+        "display_hi": "बूढ़ी काकी",
+        "aliases": [
+          "बूढ़ी काकी",
+          "Budhi Kaki"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Thakur Ka Kuan",
+        "display_hi": "ठाकुर का कुआँ",
+        "aliases": [
+          "ठाकुर का कुआँ",
+          "Thakur Ka Kuaan",
+          "Thakur Ka Kuaan Kahani"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Bade Ghar Ki Beti",
+        "display_hi": "बड़े घर की बेटी",
+        "aliases": [
+          "बड़े घर की बेटी"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Mansarovar",
+        "display_hi": "मानसरोवर",
+        "aliases": [
+          "मानसरोवर",
+          "Mansarovar Collection"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Gulli Danda",
+        "display_hi": "गुल्ली डंडा",
+        "aliases": [
+          "गुल्ली डंडा",
+          "Gilli Danda"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Sawa Ser Gehun",
+        "display_hi": "सवा सेर गेहूँ",
+        "aliases": [
+          "सवा सेर गेहूँ",
+          "Sawa Ser Gehu"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Mantra",
+        "display_hi": "मंत्र",
+        "aliases": [
+          "मंत्र"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Premashram",
+        "display_hi": "प्रेमाश्रम",
+        "aliases": [
+          "प्रेमाश्रम",
+          "Gosha-e-Aafiyat"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Soz-e-Watan",
+        "display_hi": "सोज़-ए-वतन",
+        "aliases": [
+          "सोज़-ए-वतन"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "British officials banned Soz-e-Watan and burnt its copies.",
+        "source": "https://en.wikipedia.org/wiki/Premchand"
+      },
+      {
+        "canonical": "Mangalsutra",
+        "display_hi": "मंगलसूत्र",
+        "aliases": [
+          "मंगलसूत्र",
+          "Mangalsootra"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "Premchand died before finishing Mangalsutra.",
+        "source": "https://en.wikipedia.org/wiki/Premchand"
+      },
+      {
+        "canonical": "Nasha",
+        "display_hi": "नशा",
+        "aliases": [
+          "नशा",
+          "Nashaa"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Kaayakalp",
+        "display_hi": "कायाकल्प",
+        "aliases": [
+          "कायाकल्प",
+          "Kayakalp"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Pratigya",
+        "display_hi": "प्रतिज्ञा",
+        "aliases": [
+          "प्रतिज्ञा",
+          "Bewa"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Vardaan",
+        "display_hi": "वरदान",
+        "aliases": [
+          "वरदान",
+          "Jalwa-e-Isar"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Alagyojha",
+        "display_hi": "अलग्योझा",
+        "aliases": [
+          "अलग्योझा",
+          "Algyojha"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Kazaki",
+        "display_hi": "कज़ाकी",
+        "aliases": [
+          "कज़ाकी",
+          "Kajaki"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Pariksha",
+        "display_hi": "परीक्षा",
+        "aliases": [
+          "परीक्षा"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Duniya Ka Sabse Anmol Ratan",
+        "display_hi": "दुनिया का सबसे अनमोल रतन",
+        "aliases": [
+          "दुनिया का सबसे अनमोल रतन",
+          "Anmol Ratan"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "This was his first published story, printed in the Urdu magazine Zamana.",
+        "source": "https://en.wikipedia.org/wiki/Premchand"
+      },
+      {
+        "canonical": "Beton Wali Vidhwa",
+        "display_hi": "बेटों वाली विधवा",
+        "aliases": [
+          "बेटों वाली विधवा",
+          "Beton Wali Vidhva"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Ramleela",
+        "display_hi": "रामलीला",
+        "aliases": [
+          "रामलीला",
+          "Ramlila"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Ghar Jamai",
+        "display_hi": "घरजमाई",
+        "aliases": [
+          "घरजमाई"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Sujan Bhagat",
+        "display_hi": "सुजान भगत",
+        "aliases": [
+          "सुजान भगत"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Gupt Dhan",
+        "display_hi": "गुप्त धन",
+        "aliases": [
+          "गुप्त धन"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Lottery",
+        "display_hi": "लॉटरी",
+        "aliases": [
+          "लॉटरी",
+          "Lottery Kahani"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Roothi Rani",
+        "display_hi": "रूठी रानी",
+        "aliases": [
+          "रूठी रानी",
+          "Ruthi Rani"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Devasthan Rahasya",
+        "display_hi": "देवस्थान रहस्य",
+        "aliases": [
+          "देवस्थान रहस्य",
+          "Asrar-e-Ma'abid"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Cricket Match",
+        "display_hi": "क्रिकेट मैच",
+        "aliases": [
+          "क्रिकेट मैच"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "The story Cricket Match was published in 1937, after his death.",
+        "source": "https://en.wikipedia.org/wiki/Premchand"
+      },
+      {
+        "canonical": "Kishna",
+        "display_hi": "किशना",
+        "aliases": [
+          "किशना"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "school-iits",
+    "category": "school-memories",
+    "prompt_en": "Name an IIT (Indian Institute of Technology).",
+    "prompt_hinglish": "Kisi ek IIT ka naam batao.",
+    "prompt_hi": "किसी एक आईआईटी (भारतीय प्रौद्योगिकी संस्थान) का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Six new ones arrived in 2015 and 2016. Look at smaller cities in the south and centre.",
+    "validation_rule": "The answer must be one of the 23 institutes officially designated as an Indian Institute of Technology; the name of its city is enough.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_Institutes_of_Technology"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "IIT Bombay",
+        "display_hi": "आईआईटी बॉम्बे",
+        "aliases": [
+          "आईआईटी बॉम्बे",
+          "Bombay",
+          "IIT Mumbai",
+          "Mumbai",
+          "Powai",
+          "IITB"
+        ],
+        "seed_weight": 0.264
+      },
+      {
+        "canonical": "IIT Delhi",
+        "display_hi": "आईआईटी दिल्ली",
+        "aliases": [
+          "आईआईटी दिल्ली",
+          "Delhi",
+          "IITD",
+          "New Delhi"
+        ],
+        "seed_weight": 0.2053
+      },
+      {
+        "canonical": "IIT Kanpur",
+        "display_hi": "आईआईटी कानपुर",
+        "aliases": [
+          "आईआईटी कानपुर",
+          "Kanpur",
+          "IITK"
+        ],
+        "seed_weight": 0.1271
+      },
+      {
+        "canonical": "IIT Madras",
+        "display_hi": "आईआईटी मद्रास",
+        "aliases": [
+          "आईआईटी मद्रास",
+          "Madras",
+          "IIT Chennai",
+          "Chennai",
+          "IITM"
+        ],
+        "seed_weight": 0.1075
+      },
+      {
+        "canonical": "IIT Kharagpur",
+        "display_hi": "आईआईटी खड़गपुर",
+        "aliases": [
+          "आईआईटी खड़गपुर",
+          "Kharagpur",
+          "KGP",
+          "IIT KGP"
+        ],
+        "seed_weight": 0.0929,
+        "fun_fact": "The first IIT started in the building of the old Hijli Detention Camp.",
+        "source": "https://en.wikipedia.org/wiki/Indian_Institutes_of_Technology"
+      },
+      {
+        "canonical": "IIT Roorkee",
+        "display_hi": "आईआईटी रुड़की",
+        "aliases": [
+          "आईआईटी रुड़की",
+          "Roorkee",
+          "IITR",
+          "Rurki"
+        ],
+        "seed_weight": 0.0489
+      },
+      {
+        "canonical": "IIT Guwahati",
+        "display_hi": "आईआईटी गुवाहाटी",
+        "aliases": [
+          "आईआईटी गुवाहाटी",
+          "Guwahati",
+          "IITG"
+        ],
+        "seed_weight": 0.0235
+      },
+      {
+        "canonical": "IIT (BHU) Varanasi",
+        "display_hi": "आईआईटी बीएचयू वाराणसी",
+        "aliases": [
+          "आईआईटी बीएचयू वाराणसी",
+          "IIT BHU",
+          "Varanasi",
+          "BHU",
+          "IIT Varanasi",
+          "Banaras"
+        ],
+        "seed_weight": 0.0235
+      },
+      {
+        "canonical": "IIT Hyderabad",
+        "display_hi": "आईआईटी हैदराबाद",
+        "aliases": [
+          "आईआईटी हैदराबाद",
+          "Hyderabad",
+          "IITH"
+        ],
+        "seed_weight": 0.0166
+      },
+      {
+        "canonical": "IIT (ISM) Dhanbad",
+        "display_hi": "आईआईटी आईएसएम धनबाद",
+        "aliases": [
+          "आईआईटी आईएसएम धनबाद",
+          "IIT Dhanbad",
+          "ISM Dhanbad",
+          "Dhanbad",
+          "IIT ISM"
+        ],
+        "seed_weight": 0.0117
+      },
+      {
+        "canonical": "IIT Indore",
+        "display_hi": "आईआईटी इंदौर",
+        "aliases": [
+          "आईआईटी इंदौर",
+          "Indore"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "IIT Patna",
+        "display_hi": "आईआईटी पटना",
+        "aliases": [
+          "आईआईटी पटना",
+          "Patna"
+        ],
+        "seed_weight": 0.0078
+      },
+      {
+        "canonical": "IIT Gandhinagar",
+        "display_hi": "आईआईटी गांधीनगर",
+        "aliases": [
+          "आईआईटी गांधीनगर",
+          "Gandhinagar",
+          "IITGN"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "IIT Jodhpur",
+        "display_hi": "आईआईटी जोधपुर",
+        "aliases": [
+          "आईआईटी जोधपुर",
+          "Jodhpur"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "IIT Mandi",
+        "display_hi": "आईआईटी मंडी",
+        "aliases": [
+          "आईआईटी मंडी",
+          "Mandi"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "IIT Bhubaneswar",
+        "display_hi": "आईआईटी भुवनेश्वर",
+        "aliases": [
+          "आईआईटी भुवनेश्वर",
+          "Bhubaneswar"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "IIT Ropar",
+        "display_hi": "आईआईटी रोपड़",
+        "aliases": [
+          "आईआईटी रोपड़",
+          "Ropar",
+          "Rupnagar",
+          "IIT Rupnagar"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "IIT Goa",
+        "display_hi": "आईआईटी गोवा",
+        "aliases": [
+          "आईआईटी गोवा",
+          "Goa"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "IIT Jammu",
+        "display_hi": "आईआईटी जम्मू",
+        "aliases": [
+          "आईआईटी जम्मू",
+          "Jammu"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "IIT Bhilai",
+        "display_hi": "आईआईटी भिलाई",
+        "aliases": [
+          "आईआईटी भिलाई",
+          "Bhilai"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "IIT Tirupati",
+        "display_hi": "आईआईटी तिरुपति",
+        "aliases": [
+          "आईआईटी तिरुपति",
+          "Tirupati"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "IIT Dharwad",
+        "display_hi": "आईआईटी धारवाड़",
+        "aliases": [
+          "आईआईटी धारवाड़",
+          "Dharwad"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "IIT Palakkad",
+        "display_hi": "आईआईटी पालक्काड",
+        "aliases": [
+          "आईआईटी पालक्काड",
+          "Palakkad",
+          "Palghat"
+        ],
+        "seed_weight": 0.0008
+      }
+    ]
+  },
+  {
+    "id": "school-education-boards",
+    "category": "school-memories",
+    "prompt_en": "Name an Indian school education board.",
+    "prompt_hinglish": "India ke kisi school education board ka naam batao.",
+    "prompt_hi": "भारत के किसी स्कूल शिक्षा बोर्ड का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Most states have one, and a few run separate boards for Class 10 and Class 12, or for open schooling.",
+    "validation_rule": "The answer must be a body in India that conducts, or used to conduct, recognised Class 10 or Class 12 examinations; a state name with \"Board\" or a standard abbreviation is enough.",
+    "round_types": [
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_education_boards"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "CBSE",
+        "display_hi": "सीबीएसई",
+        "aliases": [
+          "सीबीएसई",
+          "Central Board of Secondary Education",
+          "CBSE Board",
+          "Central Board"
+        ],
+        "seed_weight": 0.3573,
+        "source": "https://en.wikipedia.org/wiki/Central_Board_of_Secondary_Education"
+      },
+      {
+        "canonical": "ICSE",
+        "display_hi": "आईसीएसई",
+        "aliases": [
+          "आईसीएसई",
+          "CISCE",
+          "ISC",
+          "ICSE Board",
+          "Council for the Indian School Certificate Examinations"
+        ],
+        "seed_weight": 0.2184,
+        "source": "https://en.wikipedia.org/wiki/Council_for_the_Indian_School_Certificate_Examinations"
+      },
+      {
+        "canonical": "UP Board",
+        "display_hi": "यूपी बोर्ड",
+        "aliases": [
+          "यूपी बोर्ड",
+          "UPMSP",
+          "Uttar Pradesh Madhyamik Shiksha Parishad",
+          "Uttar Pradesh Board"
+        ],
+        "seed_weight": 0.0844,
+        "fun_fact": "Set up by an Act of 1921, UP Board is listed as India's oldest education board.",
+        "source": "https://en.wikipedia.org/wiki/List_of_Indian_education_boards"
+      },
+      {
+        "canonical": "Maharashtra Board",
+        "display_hi": "महाराष्ट्र बोर्ड",
+        "aliases": [
+          "महाराष्ट्र बोर्ड",
+          "MSBSHSE",
+          "Maharashtra State Board",
+          "Maharashtra SSC Board",
+          "Maharashtra State Board of Secondary and Higher Secondary Education"
+        ],
+        "seed_weight": 0.0615
+      },
+      {
+        "canonical": "Bihar Board",
+        "display_hi": "बिहार बोर्ड",
+        "aliases": [
+          "बिहार बोर्ड",
+          "BSEB",
+          "Bihar School Examination Board"
+        ],
+        "seed_weight": 0.0437
+      },
+      {
+        "canonical": "NIOS",
+        "display_hi": "एनआईओएस",
+        "aliases": [
+          "एनआईओएस",
+          "National Institute of Open Schooling",
+          "Open Board",
+          "National Open School"
+        ],
+        "seed_weight": 0.0318
+      },
+      {
+        "canonical": "Rajasthan Board",
+        "display_hi": "राजस्थान बोर्ड",
+        "aliases": [
+          "राजस्थान बोर्ड",
+          "RBSE",
+          "Board of Secondary Education Rajasthan"
+        ],
+        "seed_weight": 0.0218
+      },
+      {
+        "canonical": "MP Board",
+        "display_hi": "एमपी बोर्ड",
+        "aliases": [
+          "एमपी बोर्ड",
+          "MPBSE",
+          "Madhya Pradesh Board",
+          "Madhya Pradesh Board of Secondary Education"
+        ],
+        "seed_weight": 0.0199
+      },
+      {
+        "canonical": "Gujarat Board",
+        "display_hi": "गुजरात बोर्ड",
+        "aliases": [
+          "गुजरात बोर्ड",
+          "GSEB",
+          "GSHSEB",
+          "Gujarat Secondary and Higher Secondary Education Board"
+        ],
+        "seed_weight": 0.0159
+      },
+      {
+        "canonical": "Punjab Board",
+        "display_hi": "पंजाब बोर्ड",
+        "aliases": [
+          "पंजाब बोर्ड",
+          "PSEB",
+          "Punjab School Education Board"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "West Bengal Madhyamik Board",
+        "display_hi": "पश्चिम बंगाल माध्यमिक बोर्ड",
+        "aliases": [
+          "पश्चिम बंगाल माध्यमिक बोर्ड",
+          "WBBSE",
+          "West Bengal Board",
+          "West Bengal Board of Secondary Education"
+        ],
+        "seed_weight": 0.0119
+      },
+      {
+        "canonical": "Haryana Board",
+        "display_hi": "हरियाणा बोर्ड",
+        "aliases": [
+          "हरियाणा बोर्ड",
+          "HBSE",
+          "BSEH",
+          "Haryana Board of School Education"
+        ],
+        "seed_weight": 0.0109
+      },
+      {
+        "canonical": "Karnataka Board",
+        "display_hi": "कर्नाटक बोर्ड",
+        "aliases": [
+          "कर्नाटक बोर्ड",
+          "KSEEB",
+          "KSEAB",
+          "Karnataka SSLC Board",
+          "Karnataka Secondary Education Examination Board"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Tamil Nadu Board",
+        "display_hi": "तमिलनाडु बोर्ड",
+        "aliases": [
+          "तमिलनाडु बोर्ड",
+          "DGE TN",
+          "Directorate of Government Examinations",
+          "TN Board",
+          "Samacheer Kalvi"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Kerala Board",
+        "display_hi": "केरल बोर्ड",
+        "aliases": [
+          "केरल बोर्ड",
+          "KBPE",
+          "Kerala Board of Public Examination",
+          "Kerala SSLC Board"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Jharkhand Academic Council",
+        "display_hi": "झारखंड बोर्ड",
+        "aliases": [
+          "झारखंड बोर्ड",
+          "JAC",
+          "JAC Board",
+          "Jharkhand Board"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Himachal Board",
+        "display_hi": "हिमाचल बोर्ड",
+        "aliases": [
+          "हिमाचल बोर्ड",
+          "HPBOSE",
+          "HP Board",
+          "Himachal Pradesh Board of School Education"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Uttarakhand Board",
+        "display_hi": "उत्तराखंड बोर्ड",
+        "aliases": [
+          "उत्तराखंड बोर्ड",
+          "UBSE",
+          "UK Board",
+          "Uttarakhand Board of School Education"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Chhattisgarh Board",
+        "display_hi": "छत्तीसगढ़ बोर्ड",
+        "aliases": [
+          "छत्तीसगढ़ बोर्ड",
+          "CGBSE",
+          "CG Board",
+          "Chhattisgarh Board of Secondary Education"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Andhra Pradesh SSC Board",
+        "display_hi": "आंध्र प्रदेश बोर्ड",
+        "aliases": [
+          "आंध्र प्रदेश बोर्ड",
+          "BSEAP",
+          "AP Board",
+          "Andhra Pradesh Board of Secondary Education",
+          "Andhra Board"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Assam Board",
+        "display_hi": "असम बोर्ड",
+        "aliases": [
+          "असम बोर्ड",
+          "ASSEB",
+          "SEBA",
+          "AHSEC",
+          "Assam State School Education Board",
+          "Board of Secondary Education Assam",
+          "Assam Higher Secondary Education Council"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "Assam merged its Class 10 and Class 12 boards into one in 2024.",
+        "source": "https://asseb.in/"
+      },
+      {
+        "canonical": "Telangana SSC Board",
+        "display_hi": "तेलंगाना बोर्ड",
+        "aliases": [
+          "तेलंगाना बोर्ड",
+          "BSE TS",
+          "Telangana Board",
+          "Board of Secondary Education Telangana State"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "JKBOSE",
+        "display_hi": "जम्मू-कश्मीर बोर्ड",
+        "aliases": [
+          "जम्मू-कश्मीर बोर्ड",
+          "JK Board",
+          "Jammu and Kashmir Board",
+          "Jammu and Kashmir State Board of School Education"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "BSE Odisha",
+        "display_hi": "ओडिशा बोर्ड",
+        "aliases": [
+          "ओडिशा बोर्ड",
+          "Odisha Board",
+          "Board of Secondary Education Odisha"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Goa Board",
+        "display_hi": "गोवा बोर्ड",
+        "aliases": [
+          "गोवा बोर्ड",
+          "GBSHSE",
+          "Goa Board of Secondary and Higher Secondary Education"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "WBCHSE",
+        "display_hi": "पश्चिम बंगाल उच्च माध्यमिक परिषद",
+        "aliases": [
+          "पश्चिम बंगाल उच्च माध्यमिक परिषद",
+          "West Bengal Council of Higher Secondary Education",
+          "WB HS Council"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "CHSE Odisha",
+        "display_hi": "ओडिशा उच्चतर माध्यमिक परिषद",
+        "aliases": [
+          "ओडिशा उच्चतर माध्यमिक परिषद",
+          "Council of Higher Secondary Education Odisha"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "BIEAP",
+        "display_hi": "आंध्र प्रदेश इंटर बोर्ड",
+        "aliases": [
+          "आंध्र प्रदेश इंटर बोर्ड",
+          "AP Inter Board",
+          "Board of Intermediate Education Andhra Pradesh"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "TSBIE",
+        "display_hi": "तेलंगाना इंटर बोर्ड",
+        "aliases": [
+          "तेलंगाना इंटर बोर्ड",
+          "TS Inter Board",
+          "Telangana State Board of Intermediate Education",
+          "Telangana Inter Board"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "TBSE",
+        "display_hi": "त्रिपुरा बोर्ड",
+        "aliases": [
+          "त्रिपुरा बोर्ड",
+          "Tripura Board",
+          "Tripura Board of Secondary Education"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "MBOSE",
+        "display_hi": "मेघालय बोर्ड",
+        "aliases": [
+          "मेघालय बोर्ड",
+          "Meghalaya Board",
+          "Meghalaya Board of School Education"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "NBSE",
+        "display_hi": "नागालैंड बोर्ड",
+        "aliases": [
+          "नागालैंड बोर्ड",
+          "Nagaland Board",
+          "Nagaland Board of School Education"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "MBSE",
+        "display_hi": "मिज़ोरम बोर्ड",
+        "aliases": [
+          "मिज़ोरम बोर्ड",
+          "Mizoram Board",
+          "Mizoram Board of School Education"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "BSEM",
+        "display_hi": "मणिपुर बोर्ड",
+        "aliases": [
+          "मणिपुर बोर्ड",
+          "Manipur Board",
+          "Board of Secondary Education Manipur"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "RSOS",
+        "display_hi": "राजस्थान स्टेट ओपन स्कूल",
+        "aliases": [
+          "राजस्थान स्टेट ओपन स्कूल",
+          "Rajasthan State Open School",
+          "Rajasthan Open School"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "West Bengal Board of Madrasah Education",
+        "display_hi": "पश्चिम बंगाल मदरसा बोर्ड",
+        "aliases": [
+          "पश्चिम बंगाल मदरसा बोर्ड",
+          "WBBME",
+          "Madrasah Board"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "BBOSE",
+        "display_hi": "बिहार ओपन बोर्ड",
+        "aliases": [
+          "बिहार ओपन बोर्ड",
+          "Bihar Board of Open Schooling and Examination",
+          "Bihar Open Board"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "COHSEM",
+        "display_hi": "मणिपुर उच्चतर माध्यमिक परिषद",
+        "aliases": [
+          "मणिपुर उच्चतर माध्यमिक परिषद",
+          "Council of Higher Secondary Education Manipur"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  }
+]

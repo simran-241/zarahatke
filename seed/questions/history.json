@@ -31,7 +31,7 @@
           "गांधीजी",
           "बापू"
         ],
-        "seed_weight": 0.2099
+        "seed_weight": 0.2513
       },
       {
         "canonical": "Bhagat Singh",
@@ -40,7 +40,7 @@
           "भगत सिंह",
           "Shaheed Bhagat Singh"
         ],
-        "seed_weight": 0.2004
+        "seed_weight": 0.2375
       },
       {
         "canonical": "Subhas Chandra Bose",
@@ -52,7 +52,7 @@
           "Bose",
           "नेताजी"
         ],
-        "seed_weight": 0.1336
+        "seed_weight": 0.1448
       },
       {
         "canonical": "Chandra Shekhar Azad",
@@ -61,7 +61,7 @@
           "चंद्रशेखर आज़ाद",
           "Azad"
         ],
-        "seed_weight": 0.0763
+        "seed_weight": 0.0731
       },
       {
         "canonical": "Jawaharlal Nehru",
@@ -72,7 +72,7 @@
           "Pandit Nehru",
           "Chacha Nehru"
         ],
-        "seed_weight": 0.0573
+        "seed_weight": 0.0516
       },
       {
         "canonical": "Rani Lakshmibai",
@@ -85,7 +85,7 @@
           "Rani Laxmibai",
           "झाँसी की रानी"
         ],
-        "seed_weight": 0.0525
+        "seed_weight": 0.0463
       },
       {
         "canonical": "Vallabhbhai Patel",
@@ -97,7 +97,7 @@
           "Sardar Vallabhbhai Patel",
           "सरदार पटेल"
         ],
-        "seed_weight": 0.0477
+        "seed_weight": 0.0412
       },
       {
         "canonical": "Bal Gangadhar Tilak",
@@ -107,7 +107,7 @@
           "Tilak",
           "Lokmanya Tilak"
         ],
-        "seed_weight": 0.0286
+        "seed_weight": 0.0221
       },
       {
         "canonical": "Mangal Pandey",
@@ -116,7 +116,7 @@
           "मंगल पांडे",
           "Mangal Pande"
         ],
-        "seed_weight": 0.0286
+        "seed_weight": 0.0221
       },
       {
         "canonical": "Lala Lajpat Rai",
@@ -126,7 +126,7 @@
           "Lajpat Rai",
           "Punjab Kesari"
         ],
-        "seed_weight": 0.021
+        "seed_weight": 0.0152
       },
       {
         "canonical": "Sukhdev Thapar",
@@ -135,7 +135,7 @@
           "सुखदेव",
           "Sukhdev"
         ],
-        "seed_weight": 0.0143
+        "seed_weight": 0.0095
       },
       {
         "canonical": "Shivaram Rajguru",
@@ -145,7 +145,7 @@
           "Rajguru",
           "Shivram Rajguru"
         ],
-        "seed_weight": 0.0134
+        "seed_weight": 0.0088
       },
       {
         "canonical": "Sarojini Naidu",
@@ -155,7 +155,7 @@
           "Sarojini",
           "Nightingale of India"
         ],
-        "seed_weight": 0.0134
+        "seed_weight": 0.0088
       },
       {
         "canonical": "Ram Prasad Bismil",
@@ -164,7 +164,7 @@
           "राम प्रसाद बिस्मिल",
           "Bismil"
         ],
-        "seed_weight": 0.0105
+        "seed_weight": 0.0065
       },
       {
         "canonical": "Ashfaqulla Khan",
@@ -174,7 +174,7 @@
           "Ashfaqullah Khan",
           "Ashfaq"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Maulana Abul Kalam Azad",
@@ -184,7 +184,7 @@
           "Maulana Azad",
           "Abul Kalam Azad"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Udham Singh",
@@ -194,7 +194,7 @@
           "Shaheed Udham Singh",
           "Sardar Udham Singh"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Khudiram Bose",
@@ -203,7 +203,7 @@
           "खुदीराम बोस",
           "Khudiram"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Bipin Chandra Pal",
@@ -212,7 +212,7 @@
           "बिपिन चंद्र पाल",
           "BC Pal"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Birsa Munda",
@@ -221,7 +221,7 @@
           "बिरसा मुंडा",
           "Bhagwan Birsa Munda"
         ],
-        "seed_weight": 0.0048,
+        "seed_weight": 0.0025,
         "source": "https://en.wikipedia.org/wiki/Birsa_Munda"
       },
       {
@@ -232,7 +232,7 @@
           "Alluri",
           "Alluri Seetharama Raju"
         ],
-        "seed_weight": 0.0038,
+        "seed_weight": 0.0019,
         "source": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju"
       },
       {
@@ -241,7 +241,7 @@
         "aliases": [
           "एनी बेसेंट"
         ],
-        "seed_weight": 0.0029
+        "seed_weight": 0.0014
       },
       {
         "canonical": "Khan Abdul Ghaffar Khan",
@@ -253,7 +253,7 @@
           "Badshah Khan",
           "सीमांत गांधी"
         ],
-        "seed_weight": 0.0029
+        "seed_weight": 0.0014
       },
       {
         "canonical": "Aruna Asaf Ali",
@@ -261,7 +261,7 @@
         "aliases": [
           "अरुणा आसफ़ अली"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0012
       },
       {
         "canonical": "Batukeshwar Dutt",
@@ -270,7 +270,7 @@
           "बटुकेश्वर दत्त",
           "BK Dutt"
         ],
-        "seed_weight": 0.0024
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Subramania Bharati",
@@ -281,7 +281,7 @@
           "Bharati",
           "Subramania Bharathi"
         ],
-        "seed_weight": 0.0024,
+        "seed_weight": 0.0011,
         "source": "https://en.wikipedia.org/wiki/Subramania_Bharati"
       },
       {
@@ -293,7 +293,7 @@
           "Madam Cama",
           "Bhikaji Cama"
         ],
-        "seed_weight": 0.0024,
+        "seed_weight": 0.0011,
         "source": "https://en.wikipedia.org/wiki/Bhikaiji_Cama"
       },
       {
@@ -304,7 +304,7 @@
           "Masterda",
           "Masterda Surya Sen"
         ],
-        "seed_weight": 0.0019,
+        "seed_weight": 0.0008,
         "source": "https://en.wikipedia.org/wiki/Surya_Sen"
       },
       {
@@ -316,7 +316,7 @@
           "V O Chidambaranar",
           "Kappalottiya Tamizhan"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0004,
         "fun_fact": "He launched a Swadeshi shipping company to rival the British.",
         "source": "https://en.wikipedia.org/wiki/V._O._Chidambaram_Pillai"
       },
@@ -326,7 +326,7 @@
         "aliases": [
           "मातंगिनी हाज़रा"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0004,
         "source": "https://en.wikipedia.org/wiki/Matangini_Hazra"
       },
       {
@@ -335,7 +335,7 @@
         "aliases": [
           "उषा मेहता"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0004,
         "fun_fact": "Usha Mehta ran an underground radio station in 1942.",
         "source": "https://en.wikipedia.org/wiki/Usha_Mehta"
       },
@@ -346,7 +346,7 @@
           "रानी गाइदिन्ल्यू",
           "Gaidinliu"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0004,
         "fun_fact": "Gaidinliu joined the resistance at 13 and was jailed for life at 16.",
         "source": "https://en.wikipedia.org/wiki/Rani_Gaidinliu"
       },
@@ -357,7 +357,7 @@
           "प्रीतिलता वाद्देदार",
           "Pritilata"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0004,
         "source": "https://en.wikipedia.org/wiki/Pritilata_Waddedar"
       },
       {
@@ -366,7 +366,7 @@
         "aliases": [
           "कनकलता बरुआ"
         ],
-        "seed_weight": 0.0006,
+        "seed_weight": 0.0002,
         "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
       }
     ]
@@ -620,7 +620,7 @@
           "Louis Mountbatten",
           "माउंटबेटन"
         ],
-        "seed_weight": 0.3022
+        "seed_weight": 0.3591
       },
       {
         "canonical": "Lord Curzon",
@@ -630,7 +630,7 @@
           "Curzon",
           "कर्ज़न"
         ],
-        "seed_weight": 0.1416
+        "seed_weight": 0.1502
       },
       {
         "canonical": "Lord Dalhousie",
@@ -640,7 +640,7 @@
           "Dalhousie",
           "डलहौजी"
         ],
-        "seed_weight": 0.1133
+        "seed_weight": 0.1162
       },
       {
         "canonical": "Lord Canning",
@@ -650,7 +650,7 @@
           "Canning",
           "Charles Canning"
         ],
-        "seed_weight": 0.0661
+        "seed_weight": 0.0625
       },
       {
         "canonical": "Warren Hastings",
@@ -659,7 +659,7 @@
           "वॉरेन हेस्टिंग्स",
           "Hastings"
         ],
-        "seed_weight": 0.0614
+        "seed_weight": 0.0575
       },
       {
         "canonical": "Lord Cornwallis",
@@ -669,7 +669,7 @@
           "Cornwallis",
           "Charles Cornwallis"
         ],
-        "seed_weight": 0.0425
+        "seed_weight": 0.0376
       },
       {
         "canonical": "C. Rajagopalachari",
@@ -679,7 +679,7 @@
           "Rajagopalachari",
           "Rajaji"
         ],
-        "seed_weight": 0.0378
+        "seed_weight": 0.0329
       },
       {
         "canonical": "Lord William Bentinck",
@@ -689,7 +689,7 @@
           "Bentinck",
           "William Bentinck"
         ],
-        "seed_weight": 0.034
+        "seed_weight": 0.0291
       },
       {
         "canonical": "Lord Ripon",
@@ -698,7 +698,7 @@
           "लॉर्ड रिपन",
           "Ripon"
         ],
-        "seed_weight": 0.0208
+        "seed_weight": 0.0165
       },
       {
         "canonical": "Lord Irwin",
@@ -707,7 +707,7 @@
           "लॉर्ड इरविन",
           "Irwin"
         ],
-        "seed_weight": 0.0208
+        "seed_weight": 0.0165
       },
       {
         "canonical": "Lord Lytton",
@@ -716,7 +716,7 @@
           "लॉर्ड लिटन",
           "Lytton"
         ],
-        "seed_weight": 0.0189
+        "seed_weight": 0.0148
       },
       {
         "canonical": "Lord Wellesley",
@@ -726,7 +726,7 @@
           "Wellesley",
           "Richard Wellesley"
         ],
-        "seed_weight": 0.0189
+        "seed_weight": 0.0148
       },
       {
         "canonical": "Lord Wavell",
@@ -736,7 +736,7 @@
           "Wavell",
           "Archibald Wavell"
         ],
-        "seed_weight": 0.017
+        "seed_weight": 0.0131
       },
       {
         "canonical": "Lord Hardinge",
@@ -747,7 +747,7 @@
           "Charles Hardinge",
           "Henry Hardinge"
         ],
-        "seed_weight": 0.0113
+        "seed_weight": 0.0082
       },
       {
         "canonical": "Lord Linlithgow",
@@ -756,7 +756,7 @@
           "लॉर्ड लिनलिथगो",
           "Linlithgow"
         ],
-        "seed_weight": 0.0104
+        "seed_weight": 0.0075
       },
       {
         "canonical": "Lord Minto",
@@ -765,7 +765,7 @@
           "लॉर्ड मिंटो",
           "Minto"
         ],
-        "seed_weight": 0.0085
+        "seed_weight": 0.0059
       },
       {
         "canonical": "Lord Chelmsford",
@@ -774,7 +774,7 @@
           "लॉर्ड चेम्सफ़ोर्ड",
           "Chelmsford"
         ],
-        "seed_weight": 0.0085
+        "seed_weight": 0.0059
       },
       {
         "canonical": "Lord Mayo",
@@ -783,7 +783,7 @@
           "लॉर्ड मेयो",
           "Mayo"
         ],
-        "seed_weight": 0.0057,
+        "seed_weight": 0.0037,
         "fun_fact": "Lord Mayo was killed in the Andamans in 1872.",
         "source": "https://en.wikipedia.org/wiki/Richard_Bourke,_6th_Earl_of_Mayo"
       },
@@ -794,7 +794,7 @@
           "लॉर्ड डफ़रिन",
           "Dufferin"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.003
       },
       {
         "canonical": "Lord Reading",
@@ -803,7 +803,7 @@
           "लॉर्ड रीडिंग",
           "Reading"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.003
       },
       {
         "canonical": "Lord Willingdon",
@@ -812,7 +812,7 @@
           "लॉर्ड विलिंगडन",
           "Willingdon"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Lord Auckland",
@@ -821,7 +821,7 @@
           "लॉर्ड ऑकलैंड",
           "Auckland"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0015
       },
       {
         "canonical": "John Lawrence",
@@ -831,7 +831,7 @@
           "Lord Lawrence",
           "Sir John Lawrence"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Lord Lansdowne",
@@ -840,7 +840,7 @@
           "लॉर्ड लैंसडाउन",
           "Lansdowne"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Lord Ellenborough",
@@ -849,7 +849,7 @@
           "लॉर्ड एलेनबरो",
           "Ellenborough"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Lord Elgin",
@@ -858,7 +858,7 @@
           "लॉर्ड एल्गिन",
           "Elgin"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Lord Northbrook",
@@ -867,7 +867,7 @@
           "लॉर्ड नॉर्थब्रुक",
           "Northbrook"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Lord Amherst",
@@ -876,7 +876,7 @@
           "लॉर्ड एमहर्स्ट",
           "Amherst"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Sir John Shore",
@@ -886,7 +886,7 @@
           "John Shore",
           "Shore"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Charles Metcalfe",
@@ -895,7 +895,7 @@
           "चार्ल्स मेटकाफ़",
           "Metcalfe"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Sir George Barlow",
@@ -905,7 +905,7 @@
           "George Barlow",
           "Barlow"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.0002
       },
       {
         "canonical": "John Macpherson",
@@ -914,7 +914,7 @@
           "जॉन मैकफ़र्सन",
           "Macpherson"
         ],
-        "seed_weight": 0.0003
+        "seed_weight": 0.0001
       }
     ]
   },
@@ -1338,7 +1338,7 @@
           "Lal Qila",
           "Lal Kila"
         ],
-        "seed_weight": 0.3185
+        "seed_weight": 0.2999
       },
       {
         "canonical": "Agra Fort",
@@ -1348,7 +1348,7 @@
           "Agra Qila",
           "Agra ka Kila"
         ],
-        "seed_weight": 0.1351
+        "seed_weight": 0.1687
       },
       {
         "canonical": "Amber Fort",
@@ -1359,7 +1359,7 @@
           "Amer",
           "Amer Palace"
         ],
-        "seed_weight": 0.1062
+        "seed_weight": 0.1031
       },
       {
         "canonical": "Mehrangarh",
@@ -1369,7 +1369,7 @@
           "Mehrangarh Fort",
           "Jodhpur Fort"
         ],
-        "seed_weight": 0.0676
+        "seed_weight": 0.0656
       },
       {
         "canonical": "Chittorgarh Fort",
@@ -1380,7 +1380,7 @@
           "Chittorgarh",
           "Chittaurgarh"
         ],
-        "seed_weight": 0.0676
+        "seed_weight": 0.0656
       },
       {
         "canonical": "Jaisalmer Fort",
@@ -1391,7 +1391,7 @@
           "Sonar Kella",
           "Golden Fort"
         ],
-        "seed_weight": 0.0386
+        "seed_weight": 0.0375
       },
       {
         "canonical": "Gwalior Fort",
@@ -1400,7 +1400,7 @@
           "ग्वालियर का किला",
           "Gwalior ka Kila"
         ],
-        "seed_weight": 0.0386
+        "seed_weight": 0.0375
       },
       {
         "canonical": "Golconda Fort",
@@ -1411,7 +1411,7 @@
           "Golconda",
           "Golkonda Fort"
         ],
-        "seed_weight": 0.0347
+        "seed_weight": 0.0337
       },
       {
         "canonical": "Raigad Fort",
@@ -1422,7 +1422,7 @@
           "Raigarh",
           "रायगड"
         ],
-        "seed_weight": 0.0251
+        "seed_weight": 0.0244
       },
       {
         "canonical": "Kumbhalgarh",
@@ -1431,7 +1431,7 @@
           "कुंभलगढ़",
           "Kumbhalgarh Fort"
         ],
-        "seed_weight": 0.0174
+        "seed_weight": 0.0169
       },
       {
         "canonical": "Jhansi Fort",
@@ -1440,7 +1440,7 @@
           "झाँसी का किला",
           "Jhansi ka Kila"
         ],
-        "seed_weight": 0.0174
+        "seed_weight": 0.0169
       },
       {
         "canonical": "Sinhagad",
@@ -1451,7 +1451,7 @@
           "Kondhana",
           "सिंहगड"
         ],
-        "seed_weight": 0.0116
+        "seed_weight": 0.0112
       },
       {
         "canonical": "Nahargarh",
@@ -1460,7 +1460,7 @@
           "नाहरगढ़",
           "Nahargarh Fort"
         ],
-        "seed_weight": 0.0116
+        "seed_weight": 0.0112
       },
       {
         "canonical": "Old Fort",
@@ -1470,7 +1470,7 @@
           "Purana Qila",
           "Purana Kila"
         ],
-        "seed_weight": 0.0087
+        "seed_weight": 0.0084
       },
       {
         "canonical": "Jaigarh",
@@ -1479,7 +1479,7 @@
           "जयगढ़",
           "Jaigarh Fort"
         ],
-        "seed_weight": 0.0077
+        "seed_weight": 0.0075
       },
       {
         "canonical": "Aguada Fort",
@@ -1489,7 +1489,7 @@
           "Fort Aguada",
           "Aguada"
         ],
-        "seed_weight": 0.0068
+        "seed_weight": 0.0066
       },
       {
         "canonical": "Ranthambore Fort",
@@ -1498,7 +1498,7 @@
           "रणथंभौर का किला",
           "Ranthambhore Fort"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Daulatabad Fort",
@@ -1509,7 +1509,7 @@
           "Daulatabad",
           "Deogiri"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Murud-Janjira",
@@ -1520,7 +1520,7 @@
           "Janjira Fort",
           "Murud Janjira Fort"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Shivneri",
@@ -1529,7 +1529,7 @@
           "शिवनेरी",
           "Shivneri Fort"
         ],
-        "seed_weight": 0.0058,
+        "seed_weight": 0.0056,
         "fun_fact": "Shivaji was born at Shivneri in 1630.",
         "source": "https://en.wikipedia.org/wiki/Shivneri_Fort"
       },
@@ -1541,7 +1541,7 @@
           "Pratapgad Fort",
           "Pratapgarh Fort"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Fort St. George",
@@ -1550,7 +1550,7 @@
           "फ़ोर्ट सेंट जॉर्ज",
           "Saint George Fort"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.0037
       },
       {
         "canonical": "Fort William",
@@ -1558,7 +1558,7 @@
         "aliases": [
           "फ़ोर्ट विलियम"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.0037
       },
       {
         "canonical": "Sindhudurg Fort",
@@ -1567,7 +1567,7 @@
           "सिंधुदुर्ग किला",
           "Sindhudurg"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.0037
       },
       {
         "canonical": "Bekal Fort",
@@ -1576,7 +1576,7 @@
           "बेकल किला",
           "Bekal"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Panhala Fort",
@@ -1586,7 +1586,7 @@
           "Panhala",
           "Panhalgad"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Lohagad",
@@ -1596,7 +1596,7 @@
           "Lohagad Fort",
           "Lohagarh Fort"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Bidar Fort",
@@ -1642,7 +1642,7 @@
           "गुलबर्गा का किला",
           "Kalaburagi Fort"
         ],
-        "seed_weight": 0.0008
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Barabati Fort",
@@ -1651,7 +1651,7 @@
           "बाराबती किला",
           "Barabati"
         ],
-        "seed_weight": 0.0008
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Palamu Fort",
@@ -2006,7 +2006,7 @@
           "Tendulkar",
           "सचिन"
         ],
-        "seed_weight": 0.2318
+        "seed_weight": 0.2529
       },
       {
         "canonical": "A. P. J. Abdul Kalam",
@@ -2017,7 +2017,7 @@
           "Kalam",
           "Dr Kalam"
         ],
-        "seed_weight": 0.1576
+        "seed_weight": 0.1674
       },
       {
         "canonical": "Lata Mangeshkar",
@@ -2027,7 +2027,7 @@
           "Lata",
           "Lata Didi"
         ],
-        "seed_weight": 0.1113
+        "seed_weight": 0.1154
       },
       {
         "canonical": "B. R. Ambedkar",
@@ -2039,7 +2039,7 @@
           "Dr Ambedkar",
           "अंबेडकर"
         ],
-        "seed_weight": 0.0742
+        "seed_weight": 0.0748
       },
       {
         "canonical": "Atal Bihari Vajpayee",
@@ -2050,7 +2050,7 @@
           "Atal Ji",
           "Atal"
         ],
-        "seed_weight": 0.0556
+        "seed_weight": 0.0549
       },
       {
         "canonical": "Jawaharlal Nehru",
@@ -2059,7 +2059,7 @@
           "जवाहरलाल नेहरू",
           "Nehru"
         ],
-        "seed_weight": 0.0371
+        "seed_weight": 0.0356
       },
       {
         "canonical": "Indira Gandhi",
@@ -2068,7 +2068,7 @@
           "इंदिरा गांधी",
           "Indira"
         ],
-        "seed_weight": 0.0371
+        "seed_weight": 0.0356
       },
       {
         "canonical": "Mother Teresa",
@@ -2076,7 +2076,7 @@
         "aliases": [
           "मदर टेरेसा"
         ],
-        "seed_weight": 0.0371
+        "seed_weight": 0.0356
       },
       {
         "canonical": "Vallabhbhai Patel",
@@ -2086,7 +2086,7 @@
           "Sardar Patel",
           "Sardar Vallabhbhai Patel"
         ],
-        "seed_weight": 0.0223
+        "seed_weight": 0.0207
       },
       {
         "canonical": "C. V. Raman",
@@ -2095,7 +2095,7 @@
           "सी.वी. रमन",
           "Raman"
         ],
-        "seed_weight": 0.0185
+        "seed_weight": 0.0169
       },
       {
         "canonical": "Lal Bahadur Shastri",
@@ -2105,7 +2105,7 @@
           "Shastri",
           "LB Shastri"
         ],
-        "seed_weight": 0.0167
+        "seed_weight": 0.0152
       },
       {
         "canonical": "Rajiv Gandhi",
@@ -2113,7 +2113,7 @@
         "aliases": [
           "राजीव गांधी"
         ],
-        "seed_weight": 0.013
+        "seed_weight": 0.0116
       },
       {
         "canonical": "Sarvepalli Radhakrishnan",
@@ -2124,7 +2124,7 @@
           "S Radhakrishnan",
           "Dr Radhakrishnan"
         ],
-        "seed_weight": 0.0111
+        "seed_weight": 0.0098
       },
       {
         "canonical": "Pranab Mukherjee",
@@ -2132,7 +2132,7 @@
         "aliases": [
           "प्रणब मुखर्जी"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0081
       },
       {
         "canonical": "L. K. Advani",
@@ -2142,7 +2142,7 @@
           "Advani",
           "Lal Krishna Advani"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0081
       },
       {
         "canonical": "M. S. Swaminathan",
@@ -2151,7 +2151,7 @@
           "एम.एस. स्वामीनाथन",
           "Swaminathan"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0072
       },
       {
         "canonical": "Bismillah Khan",
@@ -2160,7 +2160,7 @@
           "बिस्मिल्लाह ख़ाँ",
           "Ustad Bismillah Khan"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0072
       },
       {
         "canonical": "J. R. D. Tata",
@@ -2169,7 +2169,7 @@
           "जे.आर.डी. टाटा",
           "JRD"
         ],
-        "seed_weight": 0.0083
+        "seed_weight": 0.0072
       },
       {
         "canonical": "Nelson Mandela",
@@ -2178,7 +2178,7 @@
           "नेल्सन मंडेला",
           "Mandela"
         ],
-        "seed_weight": 0.0083,
+        "seed_weight": 0.0072,
         "fun_fact": "Mandela is one of two foreign citizens to have received it.",
         "source": "https://en.wikipedia.org/wiki/Bharat_Ratna"
       },
@@ -2189,7 +2189,7 @@
           "राजेंद्र प्रसाद",
           "Dr Rajendra Prasad"
         ],
-        "seed_weight": 0.0074
+        "seed_weight": 0.0063
       },
       {
         "canonical": "Ravi Shankar",
@@ -2198,7 +2198,7 @@
           "रवि शंकर",
           "Pandit Ravi Shankar"
         ],
-        "seed_weight": 0.0074
+        "seed_weight": 0.0063
       },
       {
         "canonical": "Amartya Sen",
@@ -2206,7 +2206,7 @@
         "aliases": [
           "अमर्त्य सेन"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0055
       },
       {
         "canonical": "Satyajit Ray",
@@ -2215,7 +2215,7 @@
           "सत्यजित राय",
           "Satyajit Rai"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0055
       },
       {
         "canonical": "C. N. R. Rao",
@@ -2223,7 +2223,7 @@
         "aliases": [
           "सी.एन.आर. राव"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0055
       },
       {
         "canonical": "Bhimsen Joshi",
@@ -2232,7 +2232,7 @@
           "भीमसेन जोशी",
           "Pandit Bhimsen Joshi"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0047
       },
       {
         "canonical": "M. Visvesvaraya",
@@ -2243,7 +2243,7 @@
           "Vishweshwaraya",
           "Mokshagundam Visvesvaraya"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0047
       },
       {
         "canonical": "M. S. Subbulakshmi",
@@ -2252,7 +2252,7 @@
           "एम.एस. सुब्बुलक्ष्मी",
           "Subbulakshmi"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Karpoori Thakur",
@@ -2260,7 +2260,7 @@
         "aliases": [
           "कर्पूरी ठाकुर"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0047
       },
       {
         "canonical": "M. G. Ramachandran",
@@ -2269,7 +2269,7 @@
           "एम.जी. रामचंद्रन",
           "MGR"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Chaudhary Charan Singh",
@@ -2278,7 +2278,7 @@
           "चौधरी चरण सिंह",
           "Charan Singh"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0038
       },
       {
         "canonical": "P. V. Narasimha Rao",
@@ -2287,7 +2287,7 @@
           "पी.वी. नरसिम्हा राव",
           "Narasimha Rao"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Madan Mohan Malaviya",
@@ -2296,7 +2296,7 @@
           "मदन मोहन मालवीय",
           "Malaviya"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.003
       },
       {
         "canonical": "Bhupen Hazarika",
@@ -2304,7 +2304,7 @@
         "aliases": [
           "भूपेन हज़ारिका"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.003
       },
       {
         "canonical": "Khan Abdul Ghaffar Khan",
@@ -2314,7 +2314,7 @@
           "Frontier Gandhi",
           "Bacha Khan"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Nanaji Deshmukh",
@@ -2322,7 +2322,7 @@
         "aliases": [
           "नानाजी देशमुख"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Bidhan Chandra Roy",
@@ -2332,7 +2332,7 @@
           "BC Roy",
           "Dr BC Roy"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0021
       },
       {
         "canonical": "K. Kamaraj",
@@ -2341,7 +2341,7 @@
           "के. कामराज",
           "Kamaraj"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Vinoba Bhave",
@@ -2350,7 +2350,7 @@
           "विनोबा भावे",
           "Acharya Vinoba Bhave"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Dhondo Keshav Karve",
@@ -2361,7 +2361,7 @@
           "Maharshi Karve",
           "Karve"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0008,
         "fun_fact": "Karve received the award in 1958, the year he turned 100.",
         "source": "https://en.wikipedia.org/wiki/Dhondo_Keshav_Karve"
       },
@@ -2372,7 +2372,7 @@
           "गोपीनाथ बोरदोलोई",
           "Bordoloi"
         ],
-        "seed_weight": 0.0009
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Purushottam Das Tandon",
@@ -2381,7 +2381,7 @@
           "पुरुषोत्तम दास टंडन",
           "PD Tandon"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Bhagwan Das",
@@ -2390,7 +2390,7 @@
           "भगवान दास",
           "Dr Bhagwan Das"
         ],
-        "seed_weight": 0.0006
+        "seed_weight": 0.0004
       },
       {
         "canonical": "Pandurang Vaman Kane",
@@ -2399,7 +2399,7 @@
           "पांडुरंग वामन काणे",
           "PV Kane"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.0004
       }
     ]
   },
@@ -2429,7 +2429,7 @@
           "Hadappa",
           "Harrapa"
         ],
-        "seed_weight": 0.3532
+        "seed_weight": 0.2796
       },
       {
         "canonical": "Mohenjo-daro",
@@ -2438,7 +2438,7 @@
           "मोहनजोदड़ो",
           "Mohanjodaro"
         ],
-        "seed_weight": 0.3041
+        "seed_weight": 0.2499
       },
       {
         "canonical": "Lothal",
@@ -2446,7 +2446,7 @@
         "aliases": [
           "लोथल"
         ],
-        "seed_weight": 0.0981,
+        "seed_weight": 0.107,
         "fun_fact": "Lothal has what is often described as an ancient dockyard.",
         "source": "https://en.wikipedia.org/wiki/Lothal"
       },
@@ -2456,7 +2456,7 @@
         "aliases": [
           "धोलावीरा"
         ],
-        "seed_weight": 0.0638
+        "seed_weight": 0.0775
       },
       {
         "canonical": "Kalibangan",
@@ -2465,7 +2465,7 @@
           "कालीबंगा",
           "Kalibanga"
         ],
-        "seed_weight": 0.049
+        "seed_weight": 0.0636
       },
       {
         "canonical": "Rakhigarhi",
@@ -2473,7 +2473,7 @@
         "aliases": [
           "राखीगढ़ी"
         ],
-        "seed_weight": 0.0392
+        "seed_weight": 0.0538
       },
       {
         "canonical": "Banawali",
@@ -2482,7 +2482,7 @@
           "बनावली",
           "Banwali"
         ],
-        "seed_weight": 0.0137
+        "seed_weight": 0.0244
       },
       {
         "canonical": "Chanhudaro",
@@ -2490,7 +2490,7 @@
         "aliases": [
           "चन्हुदड़ो"
         ],
-        "seed_weight": 0.0137
+        "seed_weight": 0.0244
       },
       {
         "canonical": "Ropar",
@@ -2500,7 +2500,7 @@
           "Rupnagar",
           "Rupar"
         ],
-        "seed_weight": 0.0088
+        "seed_weight": 0.0175
       },
       {
         "canonical": "Surkotada",
@@ -2509,7 +2509,7 @@
           "सुरकोटदा",
           "Surkotda"
         ],
-        "seed_weight": 0.0059
+        "seed_weight": 0.013
       },
       {
         "canonical": "Alamgirpur",
@@ -2517,7 +2517,7 @@
         "aliases": [
           "आलमगीरपुर"
         ],
-        "seed_weight": 0.0049
+        "seed_weight": 0.0113
       },
       {
         "canonical": "Kot Diji",
@@ -2526,7 +2526,7 @@
           "कोट दीजी",
           "Kot Diji Fort Site"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0072
       },
       {
         "canonical": "Sutkagan Dor",
@@ -2535,7 +2535,7 @@
           "सुत्कागेंडोर",
           "Sutkagen Dor"
         ],
-        "seed_weight": 0.0025
+        "seed_weight": 0.0068
       },
       {
         "canonical": "Daimabad",
@@ -2544,7 +2544,7 @@
           "दैमाबाद",
           "Daimabad Maharashtra"
         ],
-        "seed_weight": 0.0025,
+        "seed_weight": 0.0068,
         "source": "https://en.wikipedia.org/wiki/Daimabad"
       },
       {
@@ -2554,7 +2554,7 @@
           "रंगपुर",
           "Rangpur Gujarat"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Bhirrana",
@@ -2564,7 +2564,7 @@
           "Bhirrana Haryana",
           "Birhana"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Shortugai",
@@ -2573,7 +2573,7 @@
           "शोर्तुगई",
           "Shortughai"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0039,
         "fun_fact": "Shortugai, in Afghanistan, was a Harappan trading outpost.",
         "source": "https://en.wikipedia.org/wiki/Shortugai"
       },
@@ -2585,7 +2585,7 @@
           "Ganeriwala",
           "Ganweriwal"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Manda",
@@ -2594,7 +2594,7 @@
           "मांडा",
           "Manda Jammu"
         ],
-        "seed_weight": 0.0008
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Farmana",
@@ -2602,7 +2602,7 @@
         "aliases": [
           "फरमाना"
         ],
-        "seed_weight": 0.0006
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Kuntasi",
@@ -2610,7 +2610,7 @@
         "aliases": [
           "कुंतासी"
         ],
-        "seed_weight": 0.0004
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Loteshwar",
@@ -2618,7 +2618,7 @@
         "aliases": [
           "लोटेश्वर"
         ],
-        "seed_weight": 0.0003
+        "seed_weight": 0.0014
       },
       {
         "canonical": "Babar Kot",
@@ -2626,7 +2626,7 @@
         "aliases": [
           "बाबरकोट"
         ],
-        "seed_weight": 0.0003
+        "seed_weight": 0.0014
       }
     ]
   },
@@ -2655,7 +2655,7 @@
           "मंगल पांडे",
           "Mangal Pande"
         ],
-        "seed_weight": 0.3354,
+        "seed_weight": 0.2675,
         "source": "https://en.wikipedia.org/wiki/Mangal_Pandey"
       },
       {
@@ -2670,7 +2670,7 @@
           "Manikarnika",
           "झाँसी की रानी"
         ],
-        "seed_weight": 0.3058,
+        "seed_weight": 0.2493,
         "source": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
       },
       {
@@ -2682,7 +2682,7 @@
           "Tatya Tope Senapati",
           "Tantya Tope"
         ],
-        "seed_weight": 0.0888,
+        "seed_weight": 0.0968,
         "source": "https://en.wikipedia.org/wiki/Tatya_Tope"
       },
       {
@@ -2693,7 +2693,7 @@
           "Bahadur Shah II",
           "Zafar"
         ],
-        "seed_weight": 0.0641,
+        "seed_weight": 0.0754,
         "source": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar"
       },
       {
@@ -2705,7 +2705,7 @@
           "Nana Saheb Peshwa",
           "Dhondu Pant"
         ],
-        "seed_weight": 0.0543,
+        "seed_weight": 0.0664,
         "source": "https://en.wikipedia.org/wiki/Nana_Saheb_Peshwa_II"
       },
       {
@@ -2715,7 +2715,7 @@
           "बेगम हज़रत महल",
           "Hazrat Mahal"
         ],
-        "seed_weight": 0.0355,
+        "seed_weight": 0.048,
         "source": "https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal"
       },
       {
@@ -2727,7 +2727,7 @@
           "Babu Kunwar Singh",
           "Kuer Singh"
         ],
-        "seed_weight": 0.0296,
+        "seed_weight": 0.0418,
         "fun_fact": "Kunwar Singh of Jagdishpur took command when he was about 80.",
         "source": "https://en.wikipedia.org/wiki/Kunwar_Singh"
       },
@@ -2737,7 +2737,7 @@
         "aliases": [
           "झलकारी बाई"
         ],
-        "seed_weight": 0.0128,
+        "seed_weight": 0.022,
         "source": "https://en.wikipedia.org/wiki/Jhalkaribai"
       },
       {
@@ -2747,7 +2747,7 @@
           "बख़्त ख़ान",
           "General Bakht Khan"
         ],
-        "seed_weight": 0.0079,
+        "seed_weight": 0.0152,
         "source": "https://en.wikipedia.org/wiki/Bakht_Khan"
       },
       {
@@ -2757,7 +2757,7 @@
           "अज़ीमुल्लाह ख़ान",
           "Azimulla Khan"
         ],
-        "seed_weight": 0.0049,
+        "seed_weight": 0.0106,
         "source": "https://en.wikipedia.org/wiki/Azimullah_Khan"
       },
       {
@@ -2767,7 +2767,7 @@
           "ख़ान बहादुर ख़ान",
           "Khan Bahadur Khan Rohilla"
         ],
-        "seed_weight": 0.0049,
+        "seed_weight": 0.0106,
         "source": "https://en.wikipedia.org/wiki/Khan_Bahadur_Khan_Rohilla"
       },
       {
@@ -2779,7 +2779,7 @@
           "Maulavi Ahmadullah",
           "Ahmadullah Shah Faizabad"
         ],
-        "seed_weight": 0.0049,
+        "seed_weight": 0.0106,
         "source": "https://en.wikipedia.org/wiki/Ahmadullah_Shah"
       },
       {
@@ -2789,7 +2789,7 @@
           "राव तुला राम",
           "Raja Rao Tula Ram"
         ],
-        "seed_weight": 0.0049,
+        "seed_weight": 0.0106,
         "source": "https://en.wikipedia.org/wiki/Rao_Tula_Ram"
       },
       {
@@ -2800,7 +2800,7 @@
           "Rani Avantibai",
           "Avantibai"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0069,
         "source": "https://en.wikipedia.org/wiki/Avantibai"
       },
       {
@@ -2809,7 +2809,7 @@
         "aliases": [
           "ऊदा देवी"
         ],
-        "seed_weight": 0.0025,
+        "seed_weight": 0.0063,
         "source": "https://en.wikipedia.org/wiki/Uda_Devi"
       },
       {
@@ -2820,7 +2820,7 @@
           "Veer Narayan Singh",
           "Vir Narayan Singh"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0053,
         "source": "https://en.wikipedia.org/wiki/Veer_Narayan_Singh"
       },
       {
@@ -2831,7 +2831,7 @@
           "Dhan Singh Kotwal",
           "Kotwal Dhan Singh"
         ],
-        "seed_weight": 0.002,
+        "seed_weight": 0.0053,
         "source": "https://en.wikipedia.org/wiki/Dhan_Singh_Gurjar"
       },
       {
@@ -2842,7 +2842,7 @@
           "Veer Surendra Sai",
           "Vir Surendra Sai"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0043,
         "source": "https://en.wikipedia.org/wiki/Surendra_Sai"
       },
       {
@@ -2852,7 +2852,7 @@
           "राजा नाहर सिंह",
           "Raja Nahar Singh"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0043,
         "source": "https://en.wikipedia.org/wiki/Nahar_Singh"
       },
       {
@@ -2862,7 +2862,7 @@
           "मनीराम दीवान",
           "Maniram Dutta Baruah"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0036,
         "fun_fact": "Maniram Dewan was also among the first Indian tea planters in Assam.",
         "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
       },
@@ -2873,7 +2873,7 @@
           "बिरजिस क़द्र",
           "Birjis Qadar"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0031,
         "source": "https://en.wikipedia.org/wiki/Birjis_Qadr"
       },
       {
@@ -2885,7 +2885,7 @@
           "Sah Mal",
           "Shah Mal Tomar"
         ],
-        "seed_weight": 0.0008,
+        "seed_weight": 0.0026,
         "source": "https://en.wikipedia.org/wiki/Sah_Mal"
       },
       {
@@ -2896,7 +2896,7 @@
           "Maulvi Liaquat Ali",
           "Liaqat Ali"
         ],
-        "seed_weight": 0.0005,
+        "seed_weight": 0.0018,
         "source": "https://en.wikipedia.org/wiki/Maulvi_Liaquat_Ali"
       },
       {
@@ -2907,7 +2907,7 @@
           "Shankar Shah",
           "Raghunath Shah"
         ],
-        "seed_weight": 0.0005,
+        "seed_weight": 0.0018,
         "source": "https://en.wikipedia.org/wiki/Shankar_Shah"
       }
     ]

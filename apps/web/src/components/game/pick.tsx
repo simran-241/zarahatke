@@ -23,7 +23,7 @@ export function PickLifelines({ lifelines, onStart, busy }: { lifelines: Lifelin
   return (
     <motion.section initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, y: 60 }} transition={{ duration: 0.25 }}
       className="absolute inset-0 z-20 mx-auto flex max-w-3xl flex-col justify-end px-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      <div className="min-h-0 overflow-y-auto no-bar pt-3">
+      <div className="min-h-0 overflow-y-auto no-bar -mx-2 px-2 pt-3">
         <h1 className="poster print text-[clamp(3rem,13.5vw,5.5rem)] text-yellow" style={{ ["--stroke" as string]: "0.12em" }}>Teen saathi chuno</h1>
         <p className="mb-4 mt-2 max-w-md font-medium text-cream">Har lifeline ek hi baar chalegi. Soch ke uthao.</p>
         <ul className="grid grid-cols-2 gap-3 pb-2 pr-1.5 sm:grid-cols-3">
@@ -32,7 +32,7 @@ export function PickLifelines({ lifelines, onStart, busy }: { lifelines: Lifelin
             return (
               <motion.li key={l.slug} initial={{ y: 80, rotate: 12, opacity: 0 }} animate={{ y: 0, rotate: on ? 0 : TILT[i], opacity: 1 }} transition={{ delay: 0.05 * i, type: "spring", stiffness: 240, damping: 18 }}>
                 <button type="button" aria-pressed={on} onClick={() => toggle(l.slug)}
-                  className={clsx("press relative flex h-full w-full flex-col items-start rounded-2xl border-[3px] border-ink p-3 text-left text-ink", TONE[l.slug], on && "outline-4 outline-offset-2 outline-cream", !on && picks.length === 3 && "opacity-45")}>
+                  className={clsx("press relative flex h-full w-full flex-col items-start rounded-2xl border-[3px] border-ink p-3 text-left text-ink", TONE[l.slug], on && "outline-4 outline-offset-2 outline-cream", !on && picks.length === 3 && "brightness-[0.55] saturate-50")}>
                   <Icon name={LIFELINE_ICON[l.slug]} size={50} />
                   <span className="mt-1.5 font-display text-[1.15rem] font-extrabold leading-none">{l.name}</span>
                   <span className="mt-1 text-[0.8rem] font-medium leading-snug">{l.description}</span>

@@ -29,7 +29,7 @@
           "Dhananjaya",
           "पार्थ"
         ],
-        "seed_weight": 0.2253
+        "seed_weight": 0.252
       },
       {
         "canonical": "Karna",
@@ -41,7 +41,7 @@
           "Suryaputra Karna",
           "Angaraj"
         ],
-        "seed_weight": 0.1502
+        "seed_weight": 0.1606
       },
       {
         "canonical": "Bhima",
@@ -53,7 +53,7 @@
           "Bhimsen",
           "Bheema"
         ],
-        "seed_weight": 0.1033
+        "seed_weight": 0.106
       },
       {
         "canonical": "Bhishma",
@@ -66,7 +66,7 @@
           "Bheeshma",
           "भीष्म पितामह"
         ],
-        "seed_weight": 0.0845
+        "seed_weight": 0.0848
       },
       {
         "canonical": "Duryodhana",
@@ -76,7 +76,7 @@
           "Duryodhan",
           "Suyodhana"
         ],
-        "seed_weight": 0.0845
+        "seed_weight": 0.0848
       },
       {
         "canonical": "Abhimanyu",
@@ -84,7 +84,7 @@
         "aliases": [
           "अभिमन्यु"
         ],
-        "seed_weight": 0.061
+        "seed_weight": 0.0591
       },
       {
         "canonical": "Krishna",
@@ -96,7 +96,7 @@
           "श्रीकृष्ण",
           "Shree Krishna"
         ],
-        "seed_weight": 0.0563,
+        "seed_weight": 0.0541,
         "fun_fact": "Krishna drove Arjuna's chariot and had vowed not to take up arms.",
         "source": "https://en.wikipedia.org/wiki/Kurukshetra_War"
       },
@@ -109,7 +109,7 @@
           "Dronacharya Guru",
           "द्रोणाचार्य"
         ],
-        "seed_weight": 0.03
+        "seed_weight": 0.0269
       },
       {
         "canonical": "Yudhishthira",
@@ -120,7 +120,7 @@
           "Yudhisthira",
           "Dharmaraj"
         ],
-        "seed_weight": 0.0282
+        "seed_weight": 0.0251
       },
       {
         "canonical": "Ashwatthama",
@@ -130,7 +130,7 @@
           "Ashwathama",
           "Aswatthama"
         ],
-        "seed_weight": 0.0282
+        "seed_weight": 0.0251
       },
       {
         "canonical": "Dushasana",
@@ -141,7 +141,7 @@
           "Dushshasana",
           "दुशासन"
         ],
-        "seed_weight": 0.015
+        "seed_weight": 0.0125
       },
       {
         "canonical": "Shakuni",
@@ -151,7 +151,7 @@
           "Shakuni Mama",
           "Saubala"
         ],
-        "seed_weight": 0.015
+        "seed_weight": 0.0125
       },
       {
         "canonical": "Ghatotkacha",
@@ -160,7 +160,7 @@
           "घटोत्कच",
           "Ghatotkach"
         ],
-        "seed_weight": 0.0141
+        "seed_weight": 0.0116
       },
       {
         "canonical": "Nakula",
@@ -169,7 +169,7 @@
           "नकुल",
           "Nakul"
         ],
-        "seed_weight": 0.0103
+        "seed_weight": 0.0082
       },
       {
         "canonical": "Sahadeva",
@@ -179,7 +179,7 @@
           "Sahadev",
           "Sehdev"
         ],
-        "seed_weight": 0.0103
+        "seed_weight": 0.0082
       },
       {
         "canonical": "Shikhandi",
@@ -188,7 +188,7 @@
           "शिखंडी",
           "Shikhandin"
         ],
-        "seed_weight": 0.0075
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Jayadratha",
@@ -198,7 +198,7 @@
           "Jaydrath",
           "Jayadrath"
         ],
-        "seed_weight": 0.0075
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Dhrishtadyumna",
@@ -208,7 +208,7 @@
           "Drishtadyumna",
           "Dhristadyumna"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Kripacharya",
@@ -218,7 +218,7 @@
           "Kripa",
           "Kripacharya Guru"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Shalya",
@@ -227,7 +227,7 @@
           "शल्य",
           "Shalya Raja"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0034
       },
       {
         "canonical": "Drupada",
@@ -236,7 +236,7 @@
           "द्रुपद",
           "Drupad"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0027
       },
       {
         "canonical": "Virata",
@@ -247,7 +247,7 @@
           "King Virata",
           "Virat"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Satyaki",
@@ -256,7 +256,7 @@
           "सात्यकि",
           "Yuyudhana"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Vikarna",
@@ -265,7 +265,7 @@
           "विकर्ण",
           "Vikarn"
         ],
-        "seed_weight": 0.0026,
+        "seed_weight": 0.0018,
         "fun_fact": "Among the Kauravas, Vikarna spoke up against Draupadi's humiliation.",
         "source": "https://en.wikipedia.org/wiki/Vikarna"
       },
@@ -277,7 +277,7 @@
           "Kritvarma",
           "Kritavarman"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0013
       },
       {
         "canonical": "Yuyutsu",
@@ -285,7 +285,7 @@
         "aliases": [
           "युयुत्सु"
         ],
-        "seed_weight": 0.0019,
+        "seed_weight": 0.0013,
         "fun_fact": "Yuyutsu, a son of Dhritarashtra, fought on the Pandava side.",
         "source": "https://en.wikipedia.org/wiki/Yuyutsu"
       },
@@ -298,7 +298,7 @@
           "Iravat",
           "Iravana"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0013
       },
       {
         "canonical": "Bhagadatta",
@@ -307,7 +307,7 @@
           "भगदत्त",
           "Bhagdatta"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0009,
         "fun_fact": "Bhagadatta fought from the back of his elephant Supratika.",
         "source": "https://en.wikipedia.org/wiki/Bhagadatta"
       },
@@ -319,7 +319,7 @@
           "Bhurishrava",
           "Bhurisravas"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Uttara",
@@ -330,7 +330,7 @@
           "Prince Uttara",
           "Uttara Kumara"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0007,
         "source": "https://en.wikipedia.org/wiki/Uttara_(Mahabharata)"
       },
       {
@@ -340,7 +340,7 @@
           "वृषसेन",
           "Vrishsen"
         ],
-        "seed_weight": 0.0008,
+        "seed_weight": 0.0005,
         "source": "https://en.wikipedia.org/wiki/Vrishasena"
       },
       {
@@ -350,7 +350,7 @@
           "सुशर्मा",
           "Susharman"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0004
       },
       {
         "canonical": "Alambusha",
@@ -359,7 +359,7 @@
           "अलंबुष",
           "Alambusa"
         ],
-        "seed_weight": 0.0005,
+        "seed_weight": 0.0003,
         "source": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Mahabharata"
       }
     ]
@@ -385,6 +385,19 @@
     "as_of": null,
     "answers": [
       {
+        "canonical": "Krishna",
+        "display_hi": "कृष्ण",
+        "aliases": [
+          "कृष्ण",
+          "Shri Krishna",
+          "Krishn",
+          "श्रीकृष्ण",
+          "Lord Krishna",
+          "Kanha"
+        ],
+        "seed_weight": 0.2882
+      },
+      {
         "canonical": "Rama",
         "display_hi": "राम",
         "aliases": [
@@ -396,20 +409,7 @@
           "Ramchandra",
           "Bhagwan Ram"
         ],
-        "seed_weight": 0.2409
-      },
-      {
-        "canonical": "Krishna",
-        "display_hi": "कृष्ण",
-        "aliases": [
-          "कृष्ण",
-          "Shri Krishna",
-          "Krishn",
-          "श्रीकृष्ण",
-          "Lord Krishna",
-          "Kanha"
-        ],
-        "seed_weight": 0.2409
+        "seed_weight": 0.2072
       },
       {
         "canonical": "Narasimha",
@@ -422,7 +422,7 @@
           "नृसिंह",
           "Nrisimha"
         ],
-        "seed_weight": 0.1205
+        "seed_weight": 0.1171
       },
       {
         "canonical": "Vamana",
@@ -432,7 +432,7 @@
           "Vaman",
           "Trivikrama"
         ],
-        "seed_weight": 0.0649
+        "seed_weight": 0.0631
       },
       {
         "canonical": "Parashurama",
@@ -442,7 +442,7 @@
           "Parshuram",
           "Parasurama"
         ],
-        "seed_weight": 0.0602
+        "seed_weight": 0.0585
       },
       {
         "canonical": "Matsya",
@@ -452,7 +452,7 @@
           "Matsya Avatar",
           "Fish"
         ],
-        "seed_weight": 0.0556
+        "seed_weight": 0.054
       },
       {
         "canonical": "Kalki",
@@ -461,7 +461,7 @@
           "कल्कि",
           "Kalki Avatar"
         ],
-        "seed_weight": 0.0463,
+        "seed_weight": 0.045,
         "fun_fact": "Kalki is the avatar still to come, at the end of the present age.",
         "source": "https://en.wikipedia.org/wiki/Kalki"
       },
@@ -474,7 +474,7 @@
           "Varaha Avatar",
           "Boar"
         ],
-        "seed_weight": 0.0371
+        "seed_weight": 0.036
       },
       {
         "canonical": "Kurma",
@@ -486,7 +486,7 @@
           "Koorma",
           "Tortoise"
         ],
-        "seed_weight": 0.0315
+        "seed_weight": 0.0306
       },
       {
         "canonical": "Buddha",
@@ -496,7 +496,7 @@
           "Gautam Buddha",
           "Gautama Buddha"
         ],
-        "seed_weight": 0.0185,
+        "seed_weight": 0.018,
         "fun_fact": "Some lists of the ten include the Buddha; others have Balarama instead.",
         "source": "https://en.wikipedia.org/wiki/Dashavatara"
       },
@@ -506,7 +506,7 @@
         "aliases": [
           "मोहिनी"
         ],
-        "seed_weight": 0.0102,
+        "seed_weight": 0.0099,
         "fun_fact": "Mohini shares out the amrita after the churning of the ocean.",
         "source": "https://en.wikipedia.org/wiki/Mohini"
       },
@@ -518,7 +518,7 @@
           "Balram",
           "Haldhar"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.009
       },
       {
         "canonical": "Dhanvantari",
@@ -528,7 +528,7 @@
           "Dhanwantari",
           "Dhanvantri"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0045
       },
       {
         "canonical": "Dattatreya",
@@ -538,7 +538,7 @@
           "Datta",
           "Dattatrey"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0045
       },
       {
         "canonical": "Hayagriva",
@@ -547,7 +547,7 @@
           "हयग्रीव",
           "Hayagreeva"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0036
       },
       {
         "canonical": "Jagannath",
@@ -556,7 +556,7 @@
           "जगन्नाथ",
           "Lord Jagannath"
         ],
-        "seed_weight": 0.0037,
+        "seed_weight": 0.0036,
         "source": "https://en.wikipedia.org/wiki/Dashavatara"
       },
       {
@@ -569,7 +569,7 @@
           "Vithal",
           "विट्ठल"
         ],
-        "seed_weight": 0.0026,
+        "seed_weight": 0.0025,
         "source": "https://en.wikipedia.org/wiki/Dashavatara"
       },
       {
@@ -581,7 +581,7 @@
           "Narad",
           "नारद मुनि"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Vyasa",
@@ -593,7 +593,7 @@
           "वेदव्यास",
           "Vyas"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Nara-Narayana",
@@ -615,7 +615,7 @@
           "Kapil Muni",
           "Kapila Muni"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Rishabha",
@@ -626,7 +626,7 @@
           "Rishabhdev",
           "ऋषभदेव"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Prithu",
@@ -710,7 +710,7 @@
           "मूषक",
           "Mushika"
         ],
-        "seed_weight": 0.1769
+        "seed_weight": 0.2508
       },
       {
         "canonical": "Bull",
@@ -723,7 +723,7 @@
           "Bail",
           "Ox"
         ],
-        "seed_weight": 0.1676
+        "seed_weight": 0.2286
       },
       {
         "canonical": "Lion",
@@ -735,7 +735,7 @@
           "सिंह",
           "Simha"
         ],
-        "seed_weight": 0.1583
+        "seed_weight": 0.2074
       },
       {
         "canonical": "Peacock",
@@ -746,7 +746,7 @@
           "Mayur",
           "मयूर"
         ],
-        "seed_weight": 0.1024
+        "seed_weight": 0.0985
       },
       {
         "canonical": "Garuda (Eagle)",
@@ -757,7 +757,7 @@
           "Garud",
           "Eagle"
         ],
-        "seed_weight": 0.0745
+        "seed_weight": 0.0572
       },
       {
         "canonical": "Tiger",
@@ -766,7 +766,7 @@
           "बाघ",
           "Bagh"
         ],
-        "seed_weight": 0.0652
+        "seed_weight": 0.0455
       },
       {
         "canonical": "Owl",
@@ -775,7 +775,7 @@
           "उल्लू",
           "Ullu"
         ],
-        "seed_weight": 0.0466
+        "seed_weight": 0.0256
       },
       {
         "canonical": "Swan",
@@ -787,7 +787,7 @@
           "Goose",
           "राजहंस"
         ],
-        "seed_weight": 0.0466
+        "seed_weight": 0.0256
       },
       {
         "canonical": "Elephant",
@@ -800,7 +800,7 @@
           "ऐरावत",
           "Haathi"
         ],
-        "seed_weight": 0.0279
+        "seed_weight": 0.0107
       },
       {
         "canonical": "Buffalo",
@@ -811,7 +811,7 @@
           "Mahish",
           "Bhains"
         ],
-        "seed_weight": 0.0223
+        "seed_weight": 0.0073
       },
       {
         "canonical": "Horse",
@@ -823,7 +823,7 @@
           "Seven Horses",
           "अश्व"
         ],
-        "seed_weight": 0.013
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Crocodile",
@@ -836,7 +836,7 @@
           "Makar",
           "मकर"
         ],
-        "seed_weight": 0.013
+        "seed_weight": 0.0029
       },
       {
         "canonical": "Crow",
@@ -848,7 +848,7 @@
           "कौवा",
           "Raven"
         ],
-        "seed_weight": 0.0102
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Dog",
@@ -859,7 +859,7 @@
           "Shwan",
           "श्वान"
         ],
-        "seed_weight": 0.0084,
+        "seed_weight": 0.0014,
         "fun_fact": "The dog is the mount of Bhairava.",
         "source": "https://en.wikipedia.org/wiki/Vahana"
       },
@@ -876,7 +876,7 @@
           "Naga",
           "Nag"
         ],
-        "seed_weight": 0.0074
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Donkey",
@@ -887,7 +887,7 @@
           "Ass",
           "Gardabh"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Cow",
@@ -897,7 +897,7 @@
           "Gaay",
           "Gai"
         ],
-        "seed_weight": 0.0047,
+        "seed_weight": 0.0005,
         "source": "https://en.wikipedia.org/wiki/Vahana"
       },
       {
@@ -909,7 +909,7 @@
           "Turtle",
           "Kurma"
         ],
-        "seed_weight": 0.0037,
+        "seed_weight": 0.0003,
         "fun_fact": "The tortoise carries the river goddess Yamuna.",
         "source": "https://en.wikipedia.org/wiki/Yamuna_in_Hinduism"
       },
@@ -923,7 +923,7 @@
           "Sheep",
           "Bhed"
         ],
-        "seed_weight": 0.0037,
+        "seed_weight": 0.0003,
         "fun_fact": "Agni, the god of fire, rides a ram.",
         "source": "https://en.wikipedia.org/wiki/Agni"
       },
@@ -935,7 +935,7 @@
           "Tota",
           "Shuka"
         ],
-        "seed_weight": 0.0026,
+        "seed_weight": 0.0002,
         "source": "https://en.wikipedia.org/wiki/Kamadeva"
       },
       {
@@ -948,7 +948,7 @@
           "Mriga",
           "Gazelle"
         ],
-        "seed_weight": 0.0023,
+        "seed_weight": 0.0001,
         "source": "https://en.wikipedia.org/wiki/Chandra"
       },
       {
@@ -958,7 +958,7 @@
           "गिद्ध",
           "Giddh"
         ],
-        "seed_weight": 0.0023
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Cat",
@@ -968,7 +968,7 @@
           "Billi",
           "Marjar"
         ],
-        "seed_weight": 0.0019,
+        "seed_weight": 0.0001,
         "fun_fact": "The cat is the mount of Shashthi, protector of children.",
         "source": "https://en.wikipedia.org/wiki/Shashthi"
       },
@@ -981,7 +981,7 @@
           "Cock",
           "Murga"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0001,
         "fun_fact": "Bahuchara Mata of Gujarat rides a rooster.",
         "source": "https://en.wikipedia.org/wiki/Vahana"
       },
@@ -995,7 +995,7 @@
           "Man",
           "Manushya"
         ],
-        "seed_weight": 0.0005,
+        "seed_weight": 0.0001,
         "source": "https://en.wikipedia.org/wiki/Kubera"
       }
     ]
@@ -1031,7 +1031,7 @@
           "कन्हैया",
           "Kishan Kanhaiya"
         ],
-        "seed_weight": 0.2512
+        "seed_weight": 0.3892
       },
       {
         "canonical": "Gopal",
@@ -1042,7 +1042,7 @@
           "Bal Gopal",
           "Laddu Gopal"
         ],
-        "seed_weight": 0.1302
+        "seed_weight": 0.1501
       },
       {
         "canonical": "Govind",
@@ -1052,7 +1052,7 @@
           "Govinda",
           "Gobind"
         ],
-        "seed_weight": 0.1023
+        "seed_weight": 0.1058
       },
       {
         "canonical": "Madhav",
@@ -1062,7 +1062,7 @@
           "Madhava",
           "Madhavan"
         ],
-        "seed_weight": 0.0744
+        "seed_weight": 0.0667
       },
       {
         "canonical": "Shyam",
@@ -1074,7 +1074,7 @@
           "Shyamsundar",
           "घनश्याम"
         ],
-        "seed_weight": 0.0651
+        "seed_weight": 0.0549
       },
       {
         "canonical": "Murari",
@@ -1087,7 +1087,7 @@
           "मुरलीधर",
           "Murli Manohar"
         ],
-        "seed_weight": 0.0558
+        "seed_weight": 0.0439
       },
       {
         "canonical": "Makhan Chor",
@@ -1097,7 +1097,7 @@
           "Navneet Chor",
           "Navaneeta Chora"
         ],
-        "seed_weight": 0.0558
+        "seed_weight": 0.0439
       },
       {
         "canonical": "Keshav",
@@ -1107,7 +1107,7 @@
           "Keshava",
           "Kesava"
         ],
-        "seed_weight": 0.0372
+        "seed_weight": 0.0244
       },
       {
         "canonical": "Mohan",
@@ -1118,7 +1118,7 @@
           "Manmohan",
           "मदन मोहन"
         ],
-        "seed_weight": 0.0372
+        "seed_weight": 0.0244
       },
       {
         "canonical": "Vasudev",
@@ -1128,7 +1128,7 @@
           "Vasudeva",
           "Vaasudev"
         ],
-        "seed_weight": 0.0279
+        "seed_weight": 0.0161
       },
       {
         "canonical": "Dwarkadhish",
@@ -1139,7 +1139,7 @@
           "Dwarakadhish",
           "Dwarkadheesh"
         ],
-        "seed_weight": 0.0205
+        "seed_weight": 0.0103
       },
       {
         "canonical": "Nandlal",
@@ -1155,7 +1155,7 @@
           "Nandakumar",
           "नंदकुमार"
         ],
-        "seed_weight": 0.0186
+        "seed_weight": 0.0089
       },
       {
         "canonical": "Banke Bihari",
@@ -1166,7 +1166,7 @@
           "Bankey Bihari",
           "Kunj Bihari"
         ],
-        "seed_weight": 0.0186,
+        "seed_weight": 0.0089,
         "source": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
       },
       {
@@ -1179,7 +1179,7 @@
           "Girdhari",
           "Govardhandhari"
         ],
-        "seed_weight": 0.0149
+        "seed_weight": 0.0065
       },
       {
         "canonical": "Hari",
@@ -1189,7 +1189,7 @@
           "Shri Hari",
           "Hare"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Jagannath",
@@ -1198,7 +1198,7 @@
           "जगन्नाथ",
           "Jagannatha"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Devakinandan",
@@ -1210,7 +1210,7 @@
           "Devakiputra",
           "Devakiputhra"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Madhusudan",
@@ -1219,7 +1219,7 @@
           "मधुसूदन",
           "Madhusudana"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Parthasarathi",
@@ -1229,7 +1229,7 @@
           "Parthasarathy",
           "Parth Sarathi"
         ],
-        "seed_weight": 0.0047,
+        "seed_weight": 0.0012,
         "fun_fact": "It means 'charioteer of Partha', that is, of Arjuna.",
         "source": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Triplicane"
       },
@@ -1240,7 +1240,7 @@
           "दामोदर",
           "Damodara"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Yogeshwar",
@@ -1250,7 +1250,7 @@
           "Yogeshwara",
           "Yogesh"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Janardan",
@@ -1260,7 +1260,7 @@
           "Janardana",
           "Janardhan"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Hrishikesh",
@@ -1270,7 +1270,7 @@
           "Hrishikesha",
           "Rishikesh"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Achyuta",
@@ -1280,7 +1280,7 @@
           "Achyut",
           "Achyutha"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Ranchhod",
@@ -1292,7 +1292,7 @@
           "Ranchhodray",
           "Ranchhodraiji"
         ],
-        "seed_weight": 0.0026,
+        "seed_weight": 0.0005,
         "fun_fact": "At Dakor in Gujarat he is worshipped as Ranchhod, the one who left the battlefield.",
         "source": "https://en.wikipedia.org/wiki/Ranchhodraiji_Temple"
       },
@@ -1304,7 +1304,7 @@
           "Shreenathji",
           "Srinathji"
         ],
-        "seed_weight": 0.0026,
+        "seed_weight": 0.0005,
         "source": "https://en.wikipedia.org/wiki/Shrinathji"
       },
       {
@@ -1316,7 +1316,7 @@
           "Jagadisa",
           "Jagdeesh"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Purushottam",
@@ -1325,7 +1325,7 @@
           "पुरुषोत्तम",
           "Purushottama"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Manohar",
@@ -1334,7 +1334,7 @@
           "मनोहर",
           "Manohara"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Guruvayurappan",
@@ -1343,7 +1343,7 @@
           "गुरुवायूरप्पन",
           "Guruvayoorappan"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0001,
         "source": "https://en.wikipedia.org/wiki/Guruvayurappan"
       },
       {
@@ -1353,7 +1353,7 @@
           "अनिरुद्ध",
           "Anirudh"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.0001
       }
     ]
   },
@@ -1387,7 +1387,7 @@
           "श्रीराम",
           "Lord Rama"
         ],
-        "seed_weight": 0.2036
+        "seed_weight": 0.2511
       },
       {
         "canonical": "Hanuman",
@@ -1400,7 +1400,7 @@
           "Maruti",
           "बजरंगबली"
         ],
-        "seed_weight": 0.1573
+        "seed_weight": 0.1814
       },
       {
         "canonical": "Sita",
@@ -1414,7 +1414,7 @@
           "Vaidehi",
           "जानकी"
         ],
-        "seed_weight": 0.1388
+        "seed_weight": 0.155
       },
       {
         "canonical": "Ravana",
@@ -1427,7 +1427,7 @@
           "Lankesh",
           "दशानन"
         ],
-        "seed_weight": 0.1295
+        "seed_weight": 0.142
       },
       {
         "canonical": "Lakshmana",
@@ -1438,7 +1438,7 @@
           "Laxman",
           "Lakhan"
         ],
-        "seed_weight": 0.0833
+        "seed_weight": 0.0814
       },
       {
         "canonical": "Bharata",
@@ -1447,7 +1447,7 @@
           "भरत",
           "Bharat"
         ],
-        "seed_weight": 0.0389
+        "seed_weight": 0.0312
       },
       {
         "canonical": "Kumbhakarna",
@@ -1458,7 +1458,7 @@
           "Kumbhakaran",
           "Kumbhkarna"
         ],
-        "seed_weight": 0.0278
+        "seed_weight": 0.0204
       },
       {
         "canonical": "Vibhishana",
@@ -1467,7 +1467,7 @@
           "विभीषण",
           "Vibhishan"
         ],
-        "seed_weight": 0.0241
+        "seed_weight": 0.0171
       },
       {
         "canonical": "Indrajit",
@@ -1480,7 +1480,7 @@
           "मेघनाद",
           "Meghanada"
         ],
-        "seed_weight": 0.0185
+        "seed_weight": 0.0122
       },
       {
         "canonical": "Jatayu",
@@ -1489,7 +1489,7 @@
           "जटायु",
           "Jatayu Pakshi"
         ],
-        "seed_weight": 0.0157
+        "seed_weight": 0.0099
       },
       {
         "canonical": "Sugriva",
@@ -1499,7 +1499,7 @@
           "Sugreev",
           "Sugriv"
         ],
-        "seed_weight": 0.0148
+        "seed_weight": 0.0092
       },
       {
         "canonical": "Dasharatha",
@@ -1509,7 +1509,7 @@
           "Dashrath",
           "Dasharath"
         ],
-        "seed_weight": 0.0148
+        "seed_weight": 0.0092
       },
       {
         "canonical": "Kaikeyi",
@@ -1519,7 +1519,7 @@
           "Kaikayi",
           "Kaikei"
         ],
-        "seed_weight": 0.0111
+        "seed_weight": 0.0064
       },
       {
         "canonical": "Shatrughna",
@@ -1528,7 +1528,7 @@
           "शत्रुघ्न",
           "Shatrughan"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0051
       },
       {
         "canonical": "Shurpanakha",
@@ -1539,7 +1539,7 @@
           "Shoorpnakha",
           "Shurpnakha"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0051
       },
       {
         "canonical": "Vali",
@@ -1550,7 +1550,7 @@
           "Baali",
           "बाली"
         ],
-        "seed_weight": 0.0074
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Manthara",
@@ -1558,7 +1558,7 @@
         "aliases": [
           "मंथरा"
         ],
-        "seed_weight": 0.0074
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Angada",
@@ -1567,7 +1567,7 @@
           "अंगद",
           "Angad"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Shabari",
@@ -1576,7 +1576,7 @@
           "शबरी",
           "Sabari"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Mandodari",
@@ -1584,7 +1584,7 @@
         "aliases": [
           "मंदोदरी"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0027
       },
       {
         "canonical": "Kausalya",
@@ -1594,7 +1594,7 @@
           "Kaushalya",
           "Kousalya"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Jambavan",
@@ -1606,7 +1606,7 @@
           "जामवंत",
           "Jambavantha"
         ],
-        "seed_weight": 0.0046
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Urmila",
@@ -1614,7 +1614,7 @@
         "aliases": [
           "उर्मिला"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Maricha",
@@ -1624,7 +1624,7 @@
           "Marich",
           "Mareech"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Janaka",
@@ -1634,7 +1634,7 @@
           "Janak",
           "Raja Janak"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Sumitra",
@@ -1642,7 +1642,7 @@
         "aliases": [
           "सुमित्रा"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.001
       },
       {
         "canonical": "Lava",
@@ -1652,7 +1652,7 @@
           "Luv",
           "Lav"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.001
       },
       {
         "canonical": "Kusha",
@@ -1661,7 +1661,7 @@
           "कुश",
           "Kush"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.001
       },
       {
         "canonical": "Tataka",
@@ -1672,7 +1672,7 @@
           "Taraka",
           "Tadka"
         ],
-        "seed_weight": 0.0023
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Ahalya",
@@ -1681,7 +1681,7 @@
           "अहल्या",
           "Ahilya"
         ],
-        "seed_weight": 0.0023
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Nala",
@@ -1690,7 +1690,7 @@
           "नल",
           "Nal"
         ],
-        "seed_weight": 0.0019,
+        "seed_weight": 0.0007,
         "fun_fact": "The bridge to Lanka is credited to the vanara Nala.",
         "source": "https://en.wikipedia.org/wiki/Nala_(Ramayana)"
       },
@@ -1702,7 +1702,7 @@
           "Neel",
           "Neela"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Sampati",
@@ -1712,7 +1712,7 @@
           "Sampaati",
           "Sampathi"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0005
       },
       {
         "canonical": "Trijata",
@@ -1720,7 +1720,7 @@
         "aliases": [
           "त्रिजटा"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0003,
         "fun_fact": "Trijata is the kind demoness who comforts Sita in captivity.",
         "source": "https://en.wikipedia.org/wiki/Trijata"
       },
@@ -1732,7 +1732,7 @@
           "Aksha",
           "Akshay Kumar"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Kabandha",
@@ -1741,7 +1741,7 @@
           "कबंध",
           "Kabandh"
         ],
-        "seed_weight": 0.0006
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Mainaka",
@@ -1750,7 +1750,7 @@
           "मैनाक",
           "Mainak"
         ],
-        "seed_weight": 0.0003,
+        "seed_weight": 0.0001,
         "source": "https://en.wikipedia.org/wiki/Mainaka"
       }
     ]
@@ -2124,7 +2124,7 @@
           "Raavan",
           "Dashanan"
         ],
-        "seed_weight": 0.27
+        "seed_weight": 0.3182
       },
       {
         "canonical": "Mahishasura",
@@ -2134,7 +2134,7 @@
           "Mahishasur",
           "Mahisasur"
         ],
-        "seed_weight": 0.14
+        "seed_weight": 0.1505
       },
       {
         "canonical": "Kumbhakarna",
@@ -2145,7 +2145,7 @@
           "Kumbhakaran",
           "Kumbhkarna"
         ],
-        "seed_weight": 0.1
+        "seed_weight": 0.1026
       },
       {
         "canonical": "Hiranyakashipu",
@@ -2157,7 +2157,7 @@
           "हिरण्यकश्यप",
           "Hiranyakashyapa"
         ],
-        "seed_weight": 0.1
+        "seed_weight": 0.1026
       },
       {
         "canonical": "Bhasmasura",
@@ -2166,7 +2166,7 @@
           "भस्मासुर",
           "Bhasmasur"
         ],
-        "seed_weight": 0.05
+        "seed_weight": 0.0465
       },
       {
         "canonical": "Indrajit",
@@ -2178,7 +2178,7 @@
           "मेघनाद",
           "Indrajeet"
         ],
-        "seed_weight": 0.04
+        "seed_weight": 0.0361
       },
       {
         "canonical": "Putana",
@@ -2188,7 +2188,7 @@
           "Pootana",
           "Putna"
         ],
-        "seed_weight": 0.032
+        "seed_weight": 0.028
       },
       {
         "canonical": "Shurpanakha",
@@ -2198,7 +2198,7 @@
           "Surpanakha",
           "Shurpnakha"
         ],
-        "seed_weight": 0.03,
+        "seed_weight": 0.026,
         "source": "https://en.wikipedia.org/wiki/Shurpanakha"
       },
       {
@@ -2208,7 +2208,7 @@
           "हिरण्याक्ष",
           "Hiranyaksh"
         ],
-        "seed_weight": 0.024,
+        "seed_weight": 0.0202,
         "source": "https://en.wikipedia.org/wiki/Hiranyaksha"
       },
       {
@@ -2219,7 +2219,7 @@
           "Raktabeej",
           "Raktabeeja"
         ],
-        "seed_weight": 0.022,
+        "seed_weight": 0.0183,
         "fun_fact": "Every drop of Raktabija's blood that fell became another demon.",
         "source": "https://en.wikipedia.org/wiki/Raktab%C4%ABja"
       },
@@ -2229,7 +2229,7 @@
         "aliases": [
           "होलिका"
         ],
-        "seed_weight": 0.017
+        "seed_weight": 0.0136
       },
       {
         "canonical": "Mahabali",
@@ -2242,7 +2242,7 @@
           "Maveli",
           "King Bali"
         ],
-        "seed_weight": 0.016,
+        "seed_weight": 0.0127,
         "fun_fact": "Kerala's Onam celebrates King Mahabali's yearly return.",
         "source": "https://en.wikipedia.org/wiki/Mahabali"
       },
@@ -2253,7 +2253,7 @@
           "बकासुर",
           "Bakasur"
         ],
-        "seed_weight": 0.016
+        "seed_weight": 0.0127
       },
       {
         "canonical": "Narakasura",
@@ -2263,7 +2263,7 @@
           "Narakasur",
           "Narkasur"
         ],
-        "seed_weight": 0.016
+        "seed_weight": 0.0127
       },
       {
         "canonical": "Tarakasura",
@@ -2274,7 +2274,7 @@
           "Tarkasur",
           "Taraka"
         ],
-        "seed_weight": 0.011
+        "seed_weight": 0.0083
       },
       {
         "canonical": "Vritrasura",
@@ -2285,7 +2285,7 @@
           "Vritrasur",
           "वृत्र"
         ],
-        "seed_weight": 0.008
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Vibhishana",
@@ -2294,7 +2294,7 @@
           "विभीषण",
           "Vibhishan"
         ],
-        "seed_weight": 0.007
+        "seed_weight": 0.0049
       },
       {
         "canonical": "Shumbha",
@@ -2304,7 +2304,7 @@
           "Shumbh",
           "Shumbha Nishumbha"
         ],
-        "seed_weight": 0.006
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Ghatotkacha",
@@ -2313,7 +2313,7 @@
           "घटोत्कच",
           "Ghatotkach"
         ],
-        "seed_weight": 0.006
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Hidimba",
@@ -2324,7 +2324,7 @@
           "Hidimbi",
           "Hidimba Rakshas"
         ],
-        "seed_weight": 0.006
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Tataka",
@@ -2334,7 +2334,7 @@
           "Tadaka",
           "Tadka"
         ],
-        "seed_weight": 0.006
+        "seed_weight": 0.0042
       },
       {
         "canonical": "Swarbhanu",
@@ -2346,7 +2346,7 @@
           "Svarbhanu",
           "राहु"
         ],
-        "seed_weight": 0.005
+        "seed_weight": 0.0034
       },
       {
         "canonical": "Prahlada",
@@ -2356,7 +2356,7 @@
           "Prahlad",
           "Prahalad"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Nishumbha",
@@ -2365,7 +2365,7 @@
           "निशुंभ",
           "Nishumbh"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Maricha",
@@ -2375,7 +2375,7 @@
           "Marich",
           "Mareech"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Chanda",
@@ -2385,7 +2385,7 @@
           "Chand",
           "Chanda Munda"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Jalandhara",
@@ -2395,7 +2395,7 @@
           "Jalandhar",
           "Jalandhar Asur"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Mayasura",
@@ -2406,7 +2406,7 @@
           "Mayasur",
           "Maya Danava"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0017,
         "fun_fact": "Mayasura is the great architect who built the Pandavas' assembly hall.",
         "source": "https://en.wikipedia.org/wiki/Mayasura"
       },
@@ -2417,7 +2417,7 @@
           "मुंड",
           "Mund"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0012
       },
       {
         "canonical": "Andhaka",
@@ -2428,7 +2428,7 @@
           "Andhakasur",
           "अंधकासुर"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0012
       },
       {
         "canonical": "Madhu",
@@ -2437,7 +2437,7 @@
           "मधु",
           "Madhu Kaitabha"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Kaitabha",
@@ -2446,7 +2446,7 @@
           "कैटभ",
           "Kaitabh"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Banasura",
@@ -2456,7 +2456,7 @@
           "Banasur",
           "Bana"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0007
       },
       {
         "canonical": "Aghasura",
@@ -2465,7 +2465,7 @@
           "अघासुर",
           "Aghasur"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0007,
         "source": "https://en.wikipedia.org/wiki/Aghasura"
       },
       {
@@ -2475,7 +2475,7 @@
           "गयासुर",
           "Gayasur"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0005,
         "source": "https://en.wikipedia.org/wiki/Gayasura"
       }
     ]
@@ -2737,7 +2737,7 @@
           "Vishwamitr",
           "Vishvamitr"
         ],
-        "seed_weight": 0.1784
+        "seed_weight": 0.2551
       },
       {
         "canonical": "Valmiki",
@@ -2747,7 +2747,7 @@
           "Maharishi Valmiki",
           "Balmiki"
         ],
-        "seed_weight": 0.1586
+        "seed_weight": 0.2113
       },
       {
         "canonical": "Vyasa",
@@ -2759,7 +2759,7 @@
           "वेदव्यास",
           "Vyas"
         ],
-        "seed_weight": 0.1289
+        "seed_weight": 0.1516
       },
       {
         "canonical": "Vashishtha",
@@ -2771,7 +2771,7 @@
           "Vasistha",
           "वसिष्ठ"
         ],
-        "seed_weight": 0.0991
+        "seed_weight": 0.0996
       },
       {
         "canonical": "Narada",
@@ -2782,7 +2782,7 @@
           "Narad",
           "नारद मुनि"
         ],
-        "seed_weight": 0.0991
+        "seed_weight": 0.0996
       },
       {
         "canonical": "Durvasa",
@@ -2791,7 +2791,7 @@
           "दुर्वासा",
           "Durvasa Muni"
         ],
-        "seed_weight": 0.0793
+        "seed_weight": 0.0697
       },
       {
         "canonical": "Agastya",
@@ -2800,7 +2800,7 @@
           "अगस्त्य",
           "Agastya Muni"
         ],
-        "seed_weight": 0.0446
+        "seed_weight": 0.0278
       },
       {
         "canonical": "Bharadwaja",
@@ -2811,7 +2811,7 @@
           "Bharadvaja",
           "Bhardwaj"
         ],
-        "seed_weight": 0.0317
+        "seed_weight": 0.0161
       },
       {
         "canonical": "Gautama",
@@ -2821,7 +2821,7 @@
           "Gautam Rishi",
           "Gotama"
         ],
-        "seed_weight": 0.0218
+        "seed_weight": 0.0088
       },
       {
         "canonical": "Kashyapa",
@@ -2830,7 +2830,7 @@
           "कश्यप",
           "Kashyap"
         ],
-        "seed_weight": 0.0178
+        "seed_weight": 0.0064
       },
       {
         "canonical": "Parashurama",
@@ -2839,7 +2839,7 @@
           "परशुराम",
           "Parshuram"
         ],
-        "seed_weight": 0.0159
+        "seed_weight": 0.0053
       },
       {
         "canonical": "Atri",
@@ -2848,7 +2848,7 @@
           "अत्रि",
           "Atri Muni"
         ],
-        "seed_weight": 0.0139
+        "seed_weight": 0.0043
       },
       {
         "canonical": "Dadhichi",
@@ -2858,7 +2858,7 @@
           "Dadhich",
           "Dadheechi"
         ],
-        "seed_weight": 0.0119,
+        "seed_weight": 0.0034,
         "fun_fact": "Dadhichi gave up his bones so that Indra's weapon could be made.",
         "source": "https://en.wikipedia.org/wiki/Dadhichi"
       },
@@ -2869,7 +2869,7 @@
           "भृगु",
           "Bhrgu"
         ],
-        "seed_weight": 0.0099
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Jamadagni",
@@ -2878,7 +2878,7 @@
           "जमदग्नि",
           "Jamdagni"
         ],
-        "seed_weight": 0.0079
+        "seed_weight": 0.0017
       },
       {
         "canonical": "Markandeya",
@@ -2887,7 +2887,7 @@
           "मार्कण्डेय",
           "Markandey"
         ],
-        "seed_weight": 0.0059
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Kanva",
@@ -2896,7 +2896,7 @@
           "कण्व",
           "Kanv"
         ],
-        "seed_weight": 0.005
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Gargi",
@@ -2905,7 +2905,7 @@
           "गार्गी",
           "Gargi Vachaknavi"
         ],
-        "seed_weight": 0.005,
+        "seed_weight": 0.0008,
         "source": "https://en.wikipedia.org/wiki/G%C4%81rg%C4%AB_V%C4%81chaknav%C4%AB"
       },
       {
@@ -2915,7 +2915,7 @@
           "याज्ञवल्क्य",
           "Yagyavalkya"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Chyavana",
@@ -2925,7 +2925,7 @@
           "Chyawan",
           "Chyavan"
         ],
-        "seed_weight": 0.004,
+        "seed_weight": 0.0006,
         "fun_fact": "Chyawanprash takes its name from the sage Chyavana.",
         "source": "https://en.wikipedia.org/wiki/Chyavanprash"
       },
@@ -2937,7 +2937,7 @@
           "Angira",
           "Angirasa"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Parashara",
@@ -2946,7 +2946,7 @@
           "पराशर",
           "Parashar"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Kapila",
@@ -2955,7 +2955,7 @@
           "कपिल",
           "Kapil Muni"
         ],
-        "seed_weight": 0.004
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Maitreyi",
@@ -2963,7 +2963,7 @@
         "aliases": [
           "मैत्रेयी"
         ],
-        "seed_weight": 0.0028,
+        "seed_weight": 0.0003,
         "source": "https://en.wikipedia.org/wiki/Maitreyi"
       },
       {
@@ -2973,7 +2973,7 @@
           "पुलस्त्य",
           "Pulasti"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Ashtavakra",
@@ -2981,7 +2981,7 @@
         "aliases": [
           "अष्टावक्र"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Marichi",
@@ -2989,7 +2989,7 @@
         "aliases": [
           "मरीचि"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Lopamudra",
@@ -2997,7 +2997,7 @@
         "aliases": [
           "लोपामुद्रा"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0001,
         "fun_fact": "A hymn of the Rigveda is attributed to Lopamudra, wife of Agastya.",
         "source": "https://en.wikipedia.org/wiki/Lopamudra"
       },
@@ -3008,7 +3008,7 @@
           "शौनक",
           "Shaunak"
         ],
-        "seed_weight": 0.0012,
+        "seed_weight": 0.0001,
         "source": "https://en.wikipedia.org/wiki/Shaunaka"
       },
       {
@@ -3020,7 +3020,7 @@
           "Uddalak",
           "Aruni"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Ghosha",
@@ -3028,7 +3028,7 @@
         "aliases": [
           "घोषा"
         ],
-        "seed_weight": 0.0008
+        "seed_weight": 0.0001
       },
       {
         "canonical": "Apala",
@@ -3036,7 +3036,7 @@
         "aliases": [
           "अपाला"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.0001
       }
     ]
   }

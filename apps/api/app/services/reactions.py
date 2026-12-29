@@ -15,10 +15,10 @@ LINES = {
               "Anmol! {name}, autograph milega?"],
     "lakhon": ["Lakhon mein ek, {name}!", "{name}, yeh kahan se socha? Taaliyan!",
                "Poore Hindustan mein bas tum, {name}!"],
-    "invalid": ["Rukawat ke liye khed hai.", "Signal gul, {name}. Yeh jawab list mein nahi hai.",
+    "invalid": ["Rukawat ke liye khed hai.", "Signal gul, {name}. Yeh is sawaal ka jawab nahi.",
                 "Antenna ghumao, {name}. Yeh nahi chala."],
     "pending": ["Naya jawab! Hum check karenge, {name}.",
-                "{name}, isse hamare panch dekhenge. Sahi hua toh points pakke."],
+                "{name}, isse hamare panch dekhenge. Sahi hua toh points judenge."],
     "timeout": ["Batti gul! Time khatam, {name}.", "Light chali gayi, {name}. Aur time bhi."],
 }
 STREAK = "Lagataar {n} hatke jawab! {name} rukne wala nahi!"

@@ -32,13 +32,14 @@ state and never computes a score, a deadline or a rarity.
    submission for the same position returns the stored result.
 3. After question 10 the session is settled: leaderboard, streak, achievements.
 
-### Checkpoints
+### Checkpoints and points
 
-Points are never taken away for a wrong answer in the daily challenge: a wrong answer scores zero.
-Points after the last checkpoint (questions 3 and 7) are *unbanked*. Leaving early, or not
-finishing before the day closes, pays only what was banked. The rule is a per-mode setting
-(`game_modes.config`): Kaun Hai Hatke sets `miss_ends_run`, so there a miss ends the run on the
-last checkpoint.
+Earned points are never lost, in any mode. A miss scores zero and play continues. Leaving early or
+running past the daily cut-off keeps every point so far. Questions 3 and 7 (`game_modes.config`) are
+milestones: the curtain falls and the player's rank is celebrated.
+
+An answer that is not on a list is not wrong. It waits in the review queue and the player sees
+"Jaanch mein" (being checked).
 
 ### Answer engine
 
@@ -85,8 +86,8 @@ play happens inside, on a dark stage. The host is **Dabba Ji**, a CRT television
 - **3D** cel-shaded with inverted-hull ink outlines, so models look printed like the interface.
 - **Motion** Framer Motion springs for the interface; GSAP timelines for the stage (curtains, lock,
   reveals). Suspense is the exception to snappy: the lock is slow on purpose.
-- **Home to stage** `components/home-world.tsx` is the mounting point for the opening world. It gets
-  `launching` when the player starts and calls `onArrived` when its transition is over.
+- **Name** `apps/web/src/lib/brand.ts` holds the name, tagline and wordmark letters. Everything else
+  reads it. `scripts/make-brand-assets.mjs` redraws the icons and the social card from it.
 
 | Tier | Colour | Stage event | Line |
 | --- | --- | --- | --- |

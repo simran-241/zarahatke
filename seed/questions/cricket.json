@@ -31,7 +31,7 @@
           "धोनी",
           "महेंद्र सिंह धोनी"
         ],
-        "seed_weight": 0.205
+        "seed_weight": 0.2511
       },
       {
         "canonical": "Virat Kohli",
@@ -43,7 +43,7 @@
           "VK",
           "कोहली"
         ],
-        "seed_weight": 0.1677
+        "seed_weight": 0.1966
       },
       {
         "canonical": "Rohit Sharma",
@@ -54,7 +54,7 @@
           "Hitman",
           "रोहित"
         ],
-        "seed_weight": 0.1025
+        "seed_weight": 0.1078
       },
       {
         "canonical": "Sourav Ganguly",
@@ -66,7 +66,7 @@
           "Saurav Ganguly",
           "गांगुली"
         ],
-        "seed_weight": 0.0932
+        "seed_weight": 0.096
       },
       {
         "canonical": "Sachin Tendulkar",
@@ -77,7 +77,7 @@
           "Tendulkar",
           "सचिन"
         ],
-        "seed_weight": 0.0652
+        "seed_weight": 0.0621
       },
       {
         "canonical": "Kapil Dev",
@@ -86,7 +86,7 @@
           "कपिल देव",
           "Kapil"
         ],
-        "seed_weight": 0.0606
+        "seed_weight": 0.0568
       },
       {
         "canonical": "Shubman Gill",
@@ -96,7 +96,7 @@
           "Gill",
           "Shubman"
         ],
-        "seed_weight": 0.0466
+        "seed_weight": 0.0412
       },
       {
         "canonical": "Rahul Dravid",
@@ -106,7 +106,7 @@
           "Dravid",
           "The Wall"
         ],
-        "seed_weight": 0.0419
+        "seed_weight": 0.0362
       },
       {
         "canonical": "Mohammad Azharuddin",
@@ -118,7 +118,7 @@
           "Mohd Azharuddin",
           "अज़हरुद्दीन"
         ],
-        "seed_weight": 0.0298
+        "seed_weight": 0.0239
       },
       {
         "canonical": "Sunil Gavaskar",
@@ -128,7 +128,7 @@
           "Gavaskar",
           "Sunny"
         ],
-        "seed_weight": 0.028
+        "seed_weight": 0.0221
       },
       {
         "canonical": "Anil Kumble",
@@ -138,7 +138,7 @@
           "Kumble",
           "Jumbo"
         ],
-        "seed_weight": 0.0168
+        "seed_weight": 0.0119
       },
       {
         "canonical": "Ajinkya Rahane",
@@ -148,7 +148,7 @@
           "Rahane",
           "Ajinkya"
         ],
-        "seed_weight": 0.0149
+        "seed_weight": 0.0103
       },
       {
         "canonical": "Mansoor Ali Khan Pataudi",
@@ -161,7 +161,7 @@
           "MAK Pataudi",
           "पटौदी"
         ],
-        "seed_weight": 0.0112,
+        "seed_weight": 0.0072,
         "fun_fact": "Pataudi became captain at 21.",
         "source": "https://en.wikipedia.org/wiki/Mansoor_Ali_Khan_Pataudi"
       },
@@ -173,7 +173,7 @@
           "Sehwag",
           "Viru"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0058
       },
       {
         "canonical": "KL Rahul",
@@ -183,7 +183,7 @@
           "Rahul KL",
           "Lokesh Rahul"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Jasprit Bumrah",
@@ -192,7 +192,7 @@
           "जसप्रीत बुमराह",
           "Bumrah"
         ],
-        "seed_weight": 0.0093
+        "seed_weight": 0.0058
       },
       {
         "canonical": "Bishan Singh Bedi",
@@ -202,7 +202,7 @@
           "Bedi",
           "Bishan Bedi"
         ],
-        "seed_weight": 0.0065
+        "seed_weight": 0.0037
       },
       {
         "canonical": "Ajit Wadekar",
@@ -211,7 +211,7 @@
           "अजीत वाडेकर",
           "Wadekar"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Ravi Shastri",
@@ -220,7 +220,7 @@
           "रवि शास्त्री",
           "Shastri"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Lala Amarnath",
@@ -229,7 +229,7 @@
           "लाला अमरनाथ",
           "Amarnath"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0025
       },
       {
         "canonical": "C. K. Nayudu",
@@ -239,7 +239,7 @@
           "Nayudu",
           "Cottari Kanakaiya Nayudu"
         ],
-        "seed_weight": 0.0047,
+        "seed_weight": 0.0025,
         "fun_fact": "C. K. Nayudu led India in its first Test, at Lord's in 1932.",
         "source": "https://en.wikipedia.org/wiki/C._K._Nayudu"
       },
@@ -250,7 +250,7 @@
           "ऋषभ पंत",
           "Pant"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Dilip Vengsarkar",
@@ -259,7 +259,7 @@
           "दिलीप वेंगसरकर",
           "Vengsarkar"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Krishnamachari Srikkanth",
@@ -272,7 +272,7 @@
           "Srikanth",
           "श्रीकांत"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Vijay Hazare",
@@ -281,7 +281,7 @@
           "विजय हजारे",
           "Hazare"
         ],
-        "seed_weight": 0.0037
+        "seed_weight": 0.0019
       },
       {
         "canonical": "Polly Umrigar",
@@ -290,7 +290,7 @@
           "पॉली उमरीगर",
           "Umrigar"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Nari Contractor",
@@ -299,7 +299,7 @@
           "नारी कॉन्ट्रैक्टर",
           "Contractor"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Gundappa Viswanath",
@@ -310,7 +310,7 @@
           "GR Viswanath",
           "Vishwanath"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Vinoo Mankad",
@@ -319,7 +319,7 @@
           "वीनू मांकड़",
           "Mankad"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Chandu Borde",
@@ -328,7 +328,7 @@
           "चंदू बोर्डे",
           "Borde"
         ],
-        "seed_weight": 0.0014
+        "seed_weight": 0.0006
       },
       {
         "canonical": "Srinivasaraghavan Venkataraghavan",
@@ -339,7 +339,7 @@
           "Venkat",
           "S Venkataraghavan"
         ],
-        "seed_weight": 0.0014,
+        "seed_weight": 0.0006,
         "fun_fact": "He later umpired more than 70 Tests.",
         "source": "https://en.wikipedia.org/wiki/Srinivasaraghavan_Venkataraghavan"
       },
@@ -351,7 +351,7 @@
           "Pataudi Sr",
           "Nawab of Pataudi Sr"
         ],
-        "seed_weight": 0.0011,
+        "seed_weight": 0.0004,
         "fun_fact": "He is the only man to have played Tests for both England and India.",
         "source": "https://en.wikipedia.org/wiki/Iftikhar_Ali_Khan_Pataudi"
       },
@@ -364,7 +364,7 @@
           "Maharaja of Vizianagram",
           "Vizianagram"
         ],
-        "seed_weight": 0.0009
+        "seed_weight": 0.0003
       },
       {
         "canonical": "Ghulam Ahmed",
@@ -372,7 +372,7 @@
         "aliases": [
           "ग़ुलाम अहमद"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Hemu Adhikari",
@@ -381,7 +381,7 @@
           "हेमू अधिकारी",
           "Adhikari"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Datta Gaekwad",
@@ -391,7 +391,7 @@
           "Gaekwad",
           "DK Gaekwad"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Pankaj Roy",
@@ -399,7 +399,7 @@
         "aliases": [
           "पंकज रॉय"
         ],
-        "seed_weight": 0.0007
+        "seed_weight": 0.0002
       },
       {
         "canonical": "Gulabrai Ramchand",
@@ -409,7 +409,7 @@
           "Ramchand",
           "GS Ramchand"
         ],
-        "seed_weight": 0.0006
+        "seed_weight": 0.0002
       }
     ]
   },
@@ -442,7 +442,7 @@
           "Chennai",
           "चेन्नई"
         ],
-        "seed_weight": 0.2459
+        "seed_weight": 0.2511
       },
       {
         "canonical": "Mumbai Indians",
@@ -453,7 +453,7 @@
           "Mumbai",
           "मुंबई"
         ],
-        "seed_weight": 0.2065
+        "seed_weight": 0.2097
       },
       {
         "canonical": "Royal Challengers Bengaluru",
@@ -466,7 +466,7 @@
           "Bengaluru",
           "बैंगलोर"
         ],
-        "seed_weight": 0.2065
+        "seed_weight": 0.2097
       },
       {
         "canonical": "Kolkata Knight Riders",
@@ -477,7 +477,7 @@
           "Kolkata",
           "कोलकाता"
         ],
-        "seed_weight": 0.0885
+        "seed_weight": 0.0876
       },
       {
         "canonical": "Sunrisers Hyderabad",
@@ -487,7 +487,7 @@
           "SRH",
           "Sunrisers"
         ],
-        "seed_weight": 0.0443
+        "seed_weight": 0.043
       },
       {
         "canonical": "Rajasthan Royals",
@@ -497,7 +497,7 @@
           "RR",
           "Rajasthan"
         ],
-        "seed_weight": 0.0393
+        "seed_weight": 0.038
       },
       {
         "canonical": "Delhi Capitals",
@@ -508,7 +508,7 @@
           "Delhi",
           "Capitals"
         ],
-        "seed_weight": 0.0315
+        "seed_weight": 0.0302
       },
       {
         "canonical": "Punjab Kings",
@@ -518,7 +518,7 @@
           "PBKS",
           "Punjab"
         ],
-        "seed_weight": 0.0236
+        "seed_weight": 0.0225
       },
       {
         "canonical": "Gujarat Titans",
@@ -528,7 +528,7 @@
           "GT",
           "Titans"
         ],
-        "seed_weight": 0.0216
+        "seed_weight": 0.0205
       },
       {
         "canonical": "Lucknow Super Giants",
@@ -538,7 +538,7 @@
           "LSG",
           "Lucknow"
         ],
-        "seed_weight": 0.0197
+        "seed_weight": 0.0186
       },
       {
         "canonical": "Deccan Chargers",
@@ -547,7 +547,7 @@
           "डेक्कन चार्जर्स",
           "Deccan"
         ],
-        "seed_weight": 0.0118,
+        "seed_weight": 0.011,
         "fun_fact": "Deccan Chargers won the 2009 title.",
         "source": "https://en.wikipedia.org/wiki/Deccan_Chargers"
       },
@@ -559,7 +559,7 @@
           "KXIP",
           "Kings Eleven Punjab"
         ],
-        "seed_weight": 0.0069,
+        "seed_weight": 0.0063,
         "fun_fact": "Kings XI Punjab became Punjab Kings in 2021.",
         "source": "https://en.wikipedia.org/wiki/Punjab_Kings"
       },
@@ -571,7 +571,7 @@
           "DD",
           "Daredevils"
         ],
-        "seed_weight": 0.0059
+        "seed_weight": 0.0054
       },
       {
         "canonical": "Kochi Tuskers Kerala",
@@ -582,7 +582,7 @@
           "KTK",
           "Kochi"
         ],
-        "seed_weight": 0.0059,
+        "seed_weight": 0.0054,
         "fun_fact": "Kochi Tuskers Kerala played only one season, in 2011.",
         "source": "https://en.wikipedia.org/wiki/Kochi_Tuskers_Kerala"
       },
@@ -595,7 +595,7 @@
           "PWI",
           "Sahara Pune Warriors"
         ],
-        "seed_weight": 0.0049
+        "seed_weight": 0.0044
       },
       {
         "canonical": "Rising Pune Supergiant",
@@ -606,7 +606,7 @@
           "Rising Pune Supergiants",
           "Rising Pune"
         ],
-        "seed_weight": 0.0044
+        "seed_weight": 0.004
       },
       {
         "canonical": "Gujarat Lions",
@@ -616,7 +616,7 @@
           "GL",
           "Lions"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0025
       }
     ]
   },
@@ -651,7 +651,7 @@
           "धोनी",
           "Mahendra Dhoni"
         ],
-        "seed_weight": 0.2215
+        "seed_weight": 0.25
       },
       {
         "canonical": "Kapil Dev",
@@ -660,7 +660,7 @@
           "कपिल देव",
           "Kapil"
         ],
-        "seed_weight": 0.2022
+        "seed_weight": 0.2253
       },
       {
         "canonical": "Sachin Tendulkar",
@@ -671,7 +671,7 @@
           "Tendulkar",
           "सचिन"
         ],
-        "seed_weight": 0.1252
+        "seed_weight": 0.1304
       },
       {
         "canonical": "Yuvraj Singh",
@@ -682,7 +682,7 @@
           "Yuvi",
           "युवराज"
         ],
-        "seed_weight": 0.1059
+        "seed_weight": 0.1078
       },
       {
         "canonical": "Gautam Gambhir",
@@ -691,7 +691,7 @@
           "गौतम गंभीर",
           "Gambhir"
         ],
-        "seed_weight": 0.053
+        "seed_weight": 0.049
       },
       {
         "canonical": "Virat Kohli",
@@ -701,7 +701,7 @@
           "Kohli",
           "Virat"
         ],
-        "seed_weight": 0.0433
+        "seed_weight": 0.0389
       },
       {
         "canonical": "Virender Sehwag",
@@ -711,7 +711,7 @@
           "Sehwag",
           "Viru"
         ],
-        "seed_weight": 0.0385
+        "seed_weight": 0.034
       },
       {
         "canonical": "Sunil Gavaskar",
@@ -720,7 +720,7 @@
           "सुनील गावस्कर",
           "Gavaskar"
         ],
-        "seed_weight": 0.0289
+        "seed_weight": 0.0245
       },
       {
         "canonical": "Zaheer Khan",
@@ -730,7 +730,7 @@
           "Zaheer",
           "Zak"
         ],
-        "seed_weight": 0.0231
+        "seed_weight": 0.019
       },
       {
         "canonical": "Mohinder Amarnath",
@@ -741,7 +741,7 @@
           "Amarnath",
           "Mohinder"
         ],
-        "seed_weight": 0.0173,
+        "seed_weight": 0.0137,
         "fun_fact": "Amarnath was player of the match in both the 1983 semi-final and the final.",
         "source": "https://en.wikipedia.org/wiki/Mohinder_Amarnath"
       },
@@ -753,7 +753,7 @@
           "Harbhajan",
           "Bhajji"
         ],
-        "seed_weight": 0.0154
+        "seed_weight": 0.012
       },
       {
         "canonical": "Suresh Raina",
@@ -762,7 +762,7 @@
           "सुरेश रैना",
           "Raina"
         ],
-        "seed_weight": 0.0135
+        "seed_weight": 0.0103
       },
       {
         "canonical": "Ravi Shastri",
@@ -771,7 +771,7 @@
           "रवि शास्त्री",
           "Shastri"
         ],
-        "seed_weight": 0.0087
+        "seed_weight": 0.0062
       },
       {
         "canonical": "Krishnamachari Srikkanth",
@@ -783,7 +783,7 @@
           "K Srikkanth",
           "Srikanth"
         ],
-        "seed_weight": 0.0087
+        "seed_weight": 0.0062
       },
       {
         "canonical": "Madan Lal",
@@ -791,7 +791,7 @@
         "aliases": [
           "मदन लाल"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Roger Binny",
@@ -800,7 +800,7 @@
           "रोजर बिन्नी",
           "Binny"
         ],
-        "seed_weight": 0.0067,
+        "seed_weight": 0.0046,
         "fun_fact": "Roger Binny was the leading wicket-taker of the 1983 World Cup, with 18.",
         "source": "https://en.wikipedia.org/wiki/Roger_Binny"
       },
@@ -812,7 +812,7 @@
           "Ashwin",
           "R Ashwin"
         ],
-        "seed_weight": 0.0067
+        "seed_weight": 0.0046
       },
       {
         "canonical": "Ashish Nehra",
@@ -822,7 +822,7 @@
           "Nehra",
           "Nehra ji"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0039
       },
       {
         "canonical": "S. Sreesanth",
@@ -834,7 +834,7 @@
           "श्रीसंत",
           "Shanthakumaran Sreesanth"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Yusuf Pathan",
@@ -843,7 +843,7 @@
           "यूसुफ़ पठान",
           "Yusuf"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0039
       },
       {
         "canonical": "Syed Kirmani",
@@ -852,7 +852,7 @@
           "सैयद किरमानी",
           "Kirmani"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.0032
       },
       {
         "canonical": "Munaf Patel",
@@ -861,7 +861,7 @@
           "मुनाफ़ पटेल",
           "Munaf"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Dilip Vengsarkar",
@@ -870,7 +870,7 @@
           "दिलीप वेंगसरकर",
           "Vengsarkar"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.0025
       },
       {
         "canonical": "Yashpal Sharma",
@@ -879,7 +879,7 @@
           "यशपाल शर्मा",
           "Yashpal"
         ],
-        "seed_weight": 0.0029
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Sandeep Patil",
@@ -888,7 +888,7 @@
           "संदीप पाटिल",
           "Patil"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Kirti Azad",
@@ -897,7 +897,7 @@
           "कीर्ति आज़ाद",
           "Azad"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Balwinder Sandhu",
@@ -907,7 +907,7 @@
           "Balwinder Singh Sandhu",
           "Sandhu"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Piyush Chawla",
@@ -916,7 +916,7 @@
           "पीयूष चावला",
           "Chawla"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Sunil Valson",
@@ -925,7 +925,7 @@
           "सुनील वाल्सन",
           "Valson"
         ],
-        "seed_weight": 0.001,
+        "seed_weight": 0.0005,
         "fun_fact": "Valson was in the 1983 squad but never played for India.",
         "source": "https://en.wikipedia.org/wiki/Sunil_Valson"
       }
@@ -966,7 +966,7 @@
           "Slips",
           "Third Slip"
         ],
-        "seed_weight": 0.2066
+        "seed_weight": 0.25
       },
       {
         "canonical": "Wicketkeeper",
@@ -976,7 +976,7 @@
           "Keeper",
           "WK"
         ],
-        "seed_weight": 0.1033
+        "seed_weight": 0.1532
       },
       {
         "canonical": "Long On",
@@ -984,7 +984,7 @@
         "aliases": [
           "लॉन्ग ऑन"
         ],
-        "seed_weight": 0.1033
+        "seed_weight": 0.0887
       },
       {
         "canonical": "Cover",
@@ -993,7 +993,7 @@
           "कवर",
           "Covers"
         ],
-        "seed_weight": 0.0939
+        "seed_weight": 0.0806
       },
       {
         "canonical": "Point",
@@ -1001,7 +1001,7 @@
         "aliases": [
           "पॉइंट"
         ],
-        "seed_weight": 0.0845
+        "seed_weight": 0.0726
       },
       {
         "canonical": "Mid On",
@@ -1009,7 +1009,7 @@
         "aliases": [
           "मिड ऑन"
         ],
-        "seed_weight": 0.0657
+        "seed_weight": 0.0565
       },
       {
         "canonical": "Square Leg",
@@ -1017,7 +1017,7 @@
         "aliases": [
           "स्क्वायर लेग"
         ],
-        "seed_weight": 0.047
+        "seed_weight": 0.0403
       },
       {
         "canonical": "Long Off",
@@ -1025,7 +1025,7 @@
         "aliases": [
           "लॉन्ग ऑफ़"
         ],
-        "seed_weight": 0.0423
+        "seed_weight": 0.0363
       },
       {
         "canonical": "Mid Off",
@@ -1033,7 +1033,7 @@
         "aliases": [
           "मिड ऑफ़"
         ],
-        "seed_weight": 0.0376
+        "seed_weight": 0.0323
       },
       {
         "canonical": "Gully",
@@ -1042,7 +1042,7 @@
           "गली",
           "Gali"
         ],
-        "seed_weight": 0.0319
+        "seed_weight": 0.0274
       },
       {
         "canonical": "Mid Wicket",
@@ -1050,7 +1050,7 @@
         "aliases": [
           "मिड विकेट"
         ],
-        "seed_weight": 0.0225
+        "seed_weight": 0.0194
       },
       {
         "canonical": "Fine Leg",
@@ -1058,7 +1058,7 @@
         "aliases": [
           "फ़ाइन लेग"
         ],
-        "seed_weight": 0.0225
+        "seed_weight": 0.0194
       },
       {
         "canonical": "Silly Point",
@@ -1066,7 +1066,7 @@
         "aliases": [
           "सिली पॉइंट"
         ],
-        "seed_weight": 0.0207
+        "seed_weight": 0.0177
       },
       {
         "canonical": "Third Man",
@@ -1075,7 +1075,7 @@
           "थर्ड मैन",
           "Third"
         ],
-        "seed_weight": 0.0169
+        "seed_weight": 0.0145
       },
       {
         "canonical": "Short Leg",
@@ -1084,7 +1084,7 @@
           "शॉर्ट लेग",
           "Forward Short Leg"
         ],
-        "seed_weight": 0.0113
+        "seed_weight": 0.0097
       },
       {
         "canonical": "Extra Cover",
@@ -1092,7 +1092,7 @@
         "aliases": [
           "एक्स्ट्रा कवर"
         ],
-        "seed_weight": 0.0113
+        "seed_weight": 0.0097
       },
       {
         "canonical": "Bowler",
@@ -1101,7 +1101,7 @@
           "गेंदबाज़",
           "Baller"
         ],
-        "seed_weight": 0.0066
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Leg Slip",
@@ -1109,7 +1109,7 @@
         "aliases": [
           "लेग स्लिप"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0048
       },
       {
         "canonical": "Deep Mid Wicket",
@@ -1119,7 +1119,7 @@
           "Cow Corner",
           "काउ कॉर्नर"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0048
       },
       {
         "canonical": "Backward Point",
@@ -1127,7 +1127,7 @@
         "aliases": [
           "बैकवर्ड पॉइंट"
         ],
-        "seed_weight": 0.0056
+        "seed_weight": 0.0048
       },
       {
         "canonical": "Deep Square Leg",
@@ -1135,7 +1135,8 @@
         "aliases": [
           "डीप स्क्वायर लेग"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.004,
+        "source": "https://www.radiotimes.com/tv/sport/cricket/cricket-fielding-positions/"
       },
       {
         "canonical": "Silly Mid On",
@@ -1143,7 +1144,7 @@
         "aliases": [
           "सिली मिड ऑन"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.004
       },
       {
         "canonical": "Silly Mid Off",
@@ -1151,7 +1152,7 @@
         "aliases": [
           "सिली मिड ऑफ़"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0032
       },
       {
         "canonical": "Deep Point",
@@ -1159,7 +1160,8 @@
         "aliases": [
           "डीप पॉइंट"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0023,
+        "source": "https://www.radiotimes.com/tv/sport/cricket/cricket-fielding-positions/"
       },
       {
         "canonical": "Sweeper",
@@ -1170,7 +1172,7 @@
           "Sweeper Cover",
           "Deep Extra Cover"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0023
       },
       {
         "canonical": "Fly Slip",
@@ -1178,7 +1180,7 @@
         "aliases": [
           "फ़्लाई स्लिप"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Leg Gully",
@@ -1186,7 +1188,7 @@
         "aliases": [
           "लेग गली"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0016
       },
       {
         "canonical": "Long Leg",
@@ -1194,7 +1196,8 @@
         "aliases": [
           "लॉन्ग लेग"
         ],
-        "seed_weight": 0.0019
+        "seed_weight": 0.0016,
+        "source": "https://www.radiotimes.com/tv/sport/cricket/cricket-fielding-positions/"
       },
       {
         "canonical": "Long Stop",
@@ -1202,7 +1205,7 @@
         "aliases": [
           "लॉन्ग स्टॉप"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.001
       }
     ]
   },
@@ -1234,7 +1237,7 @@
           "Kolkata",
           "कोलकाता"
         ],
-        "seed_weight": 0.2322
+        "seed_weight": 0.2884
       },
       {
         "canonical": "Wankhede Stadium",
@@ -1245,7 +1248,7 @@
           "Vankhede",
           "वानखेड़े"
         ],
-        "seed_weight": 0.2322
+        "seed_weight": 0.1954
       },
       {
         "canonical": "Narendra Modi Stadium",
@@ -1260,7 +1263,7 @@
           "Sardar Patel Stadium",
           "Ahmedabad"
         ],
-        "seed_weight": 0.1355
+        "seed_weight": 0.1303
       },
       {
         "canonical": "M. Chinnaswamy Stadium",
@@ -1273,7 +1276,7 @@
           "Bangalore",
           "चिन्नास्वामी"
         ],
-        "seed_weight": 0.0871
+        "seed_weight": 0.0837
       },
       {
         "canonical": "M. A. Chidambaram Stadium",
@@ -1285,7 +1288,7 @@
           "Chennai",
           "चेपॉक"
         ],
-        "seed_weight": 0.0677
+        "seed_weight": 0.0651
       },
       {
         "canonical": "Arun Jaitley Stadium",
@@ -1297,7 +1300,7 @@
           "Delhi",
           "फ़िरोज़ शाह कोटला"
         ],
-        "seed_weight": 0.0532
+        "seed_weight": 0.0512
       },
       {
         "canonical": "Inderjit Singh Bindra Stadium",
@@ -1310,7 +1313,7 @@
           "Punjab Cricket Association Stadium",
           "मोहाली"
         ],
-        "seed_weight": 0.0252
+        "seed_weight": 0.0242
       },
       {
         "canonical": "Himachal Pradesh Cricket Association Stadium",
@@ -1323,7 +1326,7 @@
           "Dharamsala",
           "धर्मशाला"
         ],
-        "seed_weight": 0.0232
+        "seed_weight": 0.0223
       },
       {
         "canonical": "Rajiv Gandhi International Cricket Stadium",
@@ -1336,7 +1339,7 @@
           "Uppal Stadium",
           "Rajiv Gandhi International Stadium"
         ],
-        "seed_weight": 0.0194
+        "seed_weight": 0.0186
       },
       {
         "canonical": "Vidarbha Cricket Association Stadium",
@@ -1348,7 +1351,7 @@
           "Nagpur",
           "नागपुर"
         ],
-        "seed_weight": 0.0116
+        "seed_weight": 0.0112
       },
       {
         "canonical": "Green Park",
@@ -1359,7 +1362,7 @@
           "Kanpur",
           "कानपुर"
         ],
-        "seed_weight": 0.0106
+        "seed_weight": 0.0102
       },
       {
         "canonical": "Brabourne Stadium",
@@ -1369,7 +1372,7 @@
           "Brabourne",
           "CCI"
         ],
-        "seed_weight": 0.0097,
+        "seed_weight": 0.0093,
         "fun_fact": "Brabourne is home to the Cricket Club of India.",
         "source": "https://en.wikipedia.org/wiki/Brabourne_Stadium"
       },
@@ -1383,7 +1386,7 @@
           "Gahunje",
           "पुणे"
         ],
-        "seed_weight": 0.0087
+        "seed_weight": 0.0084
       },
       {
         "canonical": "JSCA International Stadium Complex",
@@ -1395,7 +1398,7 @@
           "JSCA Stadium",
           "रांची"
         ],
-        "seed_weight": 0.0087
+        "seed_weight": 0.0084
       },
       {
         "canonical": "Niranjan Shah Stadium",
@@ -1408,7 +1411,7 @@
           "Khandheri",
           "राजकोट"
         ],
-        "seed_weight": 0.0068
+        "seed_weight": 0.0065
       },
       {
         "canonical": "Holkar Stadium",
@@ -1419,7 +1422,7 @@
           "Indore",
           "इंदौर"
         ],
-        "seed_weight": 0.0068
+        "seed_weight": 0.0065
       },
       {
         "canonical": "ACA-VDCA Cricket Stadium",
@@ -1432,7 +1435,7 @@
           "Dr Y S Rajasekhara Reddy Stadium",
           "विशाखापत्तनम"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Sawai Mansingh Stadium",
@@ -1443,7 +1446,7 @@
           "Jaipur",
           "जयपुर"
         ],
-        "seed_weight": 0.0058
+        "seed_weight": 0.0056
       },
       {
         "canonical": "Barabati Stadium",
@@ -1454,7 +1457,7 @@
           "Cuttack",
           "कटक"
         ],
-        "seed_weight": 0.0048
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Barsapara Cricket Stadium",
@@ -1466,7 +1469,7 @@
           "Barsapara",
           "गुवाहाटी"
         ],
-        "seed_weight": 0.0048,
+        "seed_weight": 0.0047,
         "fun_fact": "Barsapara hosted its first Test in November 2025.",
         "source": "https://en.wikipedia.org/wiki/Barsapara_Stadium"
       },
@@ -1478,7 +1481,7 @@
           "Bombay Gymkhana Ground",
           "Gymkhana Ground"
         ],
-        "seed_weight": 0.0027,
+        "seed_weight": 0.0026,
         "fun_fact": "India's first home Test was played at Bombay Gymkhana in 1933.",
         "source": "https://en.wikipedia.org/wiki/Bombay_Gymkhana"
       },
@@ -1490,7 +1493,7 @@
           "LB Stadium",
           "Fateh Maidan"
         ],
-        "seed_weight": 0.0015
+        "seed_weight": 0.0014
       },
       {
         "canonical": "Vidarbha C.A. Ground",
@@ -1500,7 +1503,7 @@
           "VCA Ground",
           "Civil Lines Ground Nagpur"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Nehru Stadium, Chennai",
@@ -1511,7 +1514,7 @@
           "Jawaharlal Nehru Stadium",
           "Nehru Stadium"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0011
       },
       {
         "canonical": "Sector 16 Stadium",
@@ -1522,7 +1525,7 @@
           "Chandigarh",
           "चंडीगढ़"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0011
       },
       {
         "canonical": "K. D. Singh Babu Stadium",
@@ -1530,7 +1533,7 @@
         "aliases": [
           "के.डी. सिंह बाबू स्टेडियम"
         ],
-        "seed_weight": 0.001
+        "seed_weight": 0.0009
       },
       {
         "canonical": "Moti Bagh Stadium",
@@ -1595,7 +1598,7 @@
           "Team India",
           "IND"
         ],
-        "seed_weight": 0.2354
+        "seed_weight": 0.2512
       },
       {
         "canonical": "Australia",
@@ -1604,7 +1607,7 @@
           "ऑस्ट्रेलिया",
           "Aus"
         ],
-        "seed_weight": 0.2059
+        "seed_weight": 0.2174
       },
       {
         "canonical": "Pakistan",
@@ -1613,7 +1616,7 @@
           "पाकिस्तान",
           "Pak"
         ],
-        "seed_weight": 0.1079
+        "seed_weight": 0.1082
       },
       {
         "canonical": "England",
@@ -1622,7 +1625,7 @@
           "इंग्लैंड",
           "Eng"
         ],
-        "seed_weight": 0.0981
+        "seed_weight": 0.0976
       },
       {
         "canonical": "New Zealand",
@@ -1632,7 +1635,7 @@
           "NZ",
           "Kiwis"
         ],
-        "seed_weight": 0.0637
+        "seed_weight": 0.0612
       },
       {
         "canonical": "South Africa",
@@ -1643,7 +1646,7 @@
           "Proteas",
           "साउथ अफ्रीका"
         ],
-        "seed_weight": 0.0637
+        "seed_weight": 0.0612
       },
       {
         "canonical": "Sri Lanka",
@@ -1653,7 +1656,7 @@
           "SL",
           "Shri Lanka"
         ],
-        "seed_weight": 0.049
+        "seed_weight": 0.0461
       },
       {
         "canonical": "West Indies",
@@ -1663,7 +1666,7 @@
           "WI",
           "Windies"
         ],
-        "seed_weight": 0.0392
+        "seed_weight": 0.0362
       },
       {
         "canonical": "Bangladesh",
@@ -1672,7 +1675,7 @@
           "बांग्लादेश",
           "Ban"
         ],
-        "seed_weight": 0.0275
+        "seed_weight": 0.0247
       },
       {
         "canonical": "Afghanistan",
@@ -1681,7 +1684,7 @@
           "अफ़ग़ानिस्तान",
           "Afg"
         ],
-        "seed_weight": 0.0235
+        "seed_weight": 0.0209
       },
       {
         "canonical": "Zimbabwe",
@@ -1690,7 +1693,7 @@
           "ज़िम्बाब्वे",
           "Zim"
         ],
-        "seed_weight": 0.0118
+        "seed_weight": 0.0099
       },
       {
         "canonical": "Kenya",
@@ -1698,7 +1701,7 @@
         "aliases": [
           "केन्या"
         ],
-        "seed_weight": 0.0088,
+        "seed_weight": 0.0072,
         "fun_fact": "Kenya reached the World Cup semi-finals in 2003.",
         "source": "https://en.wikipedia.org/wiki/Kenya_national_cricket_team"
       },
@@ -1709,7 +1712,7 @@
           "आयरलैंड",
           "Ire"
         ],
-        "seed_weight": 0.0088
+        "seed_weight": 0.0072
       },
       {
         "canonical": "Netherlands",
@@ -1720,7 +1723,7 @@
           "Netherland",
           "नीदरलैंड्स"
         ],
-        "seed_weight": 0.0088
+        "seed_weight": 0.0072
       },
       {
         "canonical": "Scotland",
@@ -1728,7 +1731,7 @@
         "aliases": [
           "स्कॉटलैंड"
         ],
-        "seed_weight": 0.0049
+        "seed_weight": 0.0038
       },
       {
         "canonical": "Canada",
@@ -1736,7 +1739,7 @@
         "aliases": [
           "कनाडा"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.003
       },
       {
         "canonical": "UAE",
@@ -1746,7 +1749,7 @@
           "United Arab Emirates",
           "संयुक्त अरब अमीरात"
         ],
-        "seed_weight": 0.0039
+        "seed_weight": 0.003
       },
       {
         "canonical": "Namibia",
@@ -1754,7 +1757,7 @@
         "aliases": [
           "नामीबिया"
         ],
-        "seed_weight": 0.0027
+        "seed_weight": 0.002
       },
       {
         "canonical": "Bermuda",
@@ -1762,7 +1765,7 @@
         "aliases": [
           "बरमूडा"
         ],
-        "seed_weight": 0.0015,
+        "seed_weight": 0.0011,
         "fun_fact": "Bermuda played its only World Cup in 2007.",
         "source": "https://en.wikipedia.org/wiki/Bermuda_national_cricket_team"
       },
@@ -1772,7 +1775,7 @@
         "aliases": [
           "पूर्वी अफ़्रीका"
         ],
-        "seed_weight": 0.0008,
+        "seed_weight": 0.0005,
         "fun_fact": "East Africa, a combined side, played in the first World Cup in 1975.",
         "source": "https://en.wikipedia.org/wiki/East_Africa_cricket_team"
       }
@@ -2128,7 +2131,7 @@
           "Mahi",
           "धोनी"
         ],
-        "seed_weight": 0.35
+        "seed_weight": 0.3052
       },
       {
         "canonical": "Rishabh Pant",
@@ -2139,7 +2142,7 @@
           "Rishab Pant",
           "पंत"
         ],
-        "seed_weight": 0.22
+        "seed_weight": 0.2033
       },
       {
         "canonical": "KL Rahul",
@@ -2148,7 +2151,7 @@
           "केएल राहुल",
           "Lokesh Rahul"
         ],
-        "seed_weight": 0.065
+        "seed_weight": 0.07
       },
       {
         "canonical": "Wriddhiman Saha",
@@ -2157,7 +2160,7 @@
           "ऋद्धिमान साहा",
           "Saha"
         ],
-        "seed_weight": 0.05
+        "seed_weight": 0.0556
       },
       {
         "canonical": "Dinesh Karthik",
@@ -2167,7 +2170,7 @@
           "Karthik",
           "DK"
         ],
-        "seed_weight": 0.05
+        "seed_weight": 0.0556
       },
       {
         "canonical": "Dhruv Jurel",
@@ -2176,7 +2179,7 @@
           "ध्रुव जुरेल",
           "Jurel"
         ],
-        "seed_weight": 0.04
+        "seed_weight": 0.0457
       },
       {
         "canonical": "Parthiv Patel",
@@ -2185,7 +2188,7 @@
           "पार्थिव पटेल",
           "Parthiv"
         ],
-        "seed_weight": 0.032,
+        "seed_weight": 0.0376,
         "fun_fact": "Parthiv Patel was 17 when he made his Test debut.",
         "source": "https://en.wikipedia.org/wiki/Parthiv_Patel"
       },
@@ -2196,7 +2199,7 @@
           "ईशान किशन",
           "Ishan"
         ],
-        "seed_weight": 0.026
+        "seed_weight": 0.0314
       },
       {
         "canonical": "Nayan Mongia",
@@ -2205,7 +2208,7 @@
           "नयन मोंगिया",
           "Mongia"
         ],
-        "seed_weight": 0.02
+        "seed_weight": 0.0249
       },
       {
         "canonical": "Syed Kirmani",
@@ -2214,7 +2217,7 @@
           "सैयद किरमानी",
           "Kirmani"
         ],
-        "seed_weight": 0.018
+        "seed_weight": 0.0227
       },
       {
         "canonical": "Kiran More",
@@ -2223,7 +2226,7 @@
           "किरण मोरे",
           "More"
         ],
-        "seed_weight": 0.013
+        "seed_weight": 0.0171
       },
       {
         "canonical": "KS Bharat",
@@ -2234,7 +2237,7 @@
           "KS Bharath",
           "Kona Srikar Bharat"
         ],
-        "seed_weight": 0.012
+        "seed_weight": 0.016
       },
       {
         "canonical": "Farokh Engineer",
@@ -2244,7 +2247,7 @@
           "Engineer",
           "Farrokh Engineer"
         ],
-        "seed_weight": 0.009
+        "seed_weight": 0.0124
       },
       {
         "canonical": "Deep Dasgupta",
@@ -2253,7 +2256,7 @@
           "दीप दासगुप्ता",
           "Dasgupta"
         ],
-        "seed_weight": 0.005
+        "seed_weight": 0.0074
       },
       {
         "canonical": "Naman Ojha",
@@ -2261,7 +2264,7 @@
         "aliases": [
           "नमन ओझा"
         ],
-        "seed_weight": 0.005
+        "seed_weight": 0.0074
       },
       {
         "canonical": "Ajay Ratra",
@@ -2270,7 +2273,7 @@
           "अजय रात्रा",
           "Ratra"
         ],
-        "seed_weight": 0.004,
+        "seed_weight": 0.0061,
         "fun_fact": "Ratra made an unbeaten 115 against West Indies in Antigua in 2002.",
         "source": "https://en.wikipedia.org/wiki/Ajay_Ratra"
       },
@@ -2281,7 +2284,7 @@
           "सबा करीम",
           "Syed Saba Karim"
         ],
-        "seed_weight": 0.003
+        "seed_weight": 0.0047
       },
       {
         "canonical": "Vijay Dahiya",
@@ -2290,7 +2293,7 @@
           "विजय दहिया",
           "Dahiya"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0045
       },
       {
         "canonical": "M. S. K. Prasad",
@@ -2300,7 +2303,7 @@
           "Mannava Prasad",
           "MSK"
         ],
-        "seed_weight": 0.0028
+        "seed_weight": 0.0045
       },
       {
         "canonical": "Chandrakant Pandit",
@@ -2309,7 +2312,7 @@
           "चंद्रकांत पंडित",
           "Chandu Pandit"
         ],
-        "seed_weight": 0.002
+        "seed_weight": 0.0033
       },
       {
         "canonical": "Sameer Dighe",
@@ -2318,7 +2321,7 @@
           "समीर दिघे",
           "Dighe"
         ],
-        "seed_weight": 0.0015
+        "seed_weight": 0.0026
       },
       {
         "canonical": "Budhi Kunderan",
@@ -2328,7 +2331,7 @@
           "Kunderan",
           "Budhi Kunderam"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Sadanand Viswanath",
@@ -2337,7 +2340,7 @@
           "सदानंद विश्वनाथ",
           "S Viswanath"
         ],
-        "seed_weight": 0.0012
+        "seed_weight": 0.0021
       },
       {
         "canonical": "Naren Tamhane",
@@ -2346,7 +2349,7 @@
           "नरेन तम्हाने",
           "Tamhane"
         ],
-        "seed_weight": 0.001
+        "seed_weight": 0.0018
       },
       {
         "canonical": "Probir Sen",
@@ -2356,7 +2359,7 @@
           "Khokhan Sen",
           "P Sen"
         ],
-        "seed_weight": 0.0006,
+        "seed_weight": 0.0012,
         "fun_fact": "Probir Sen is the only Indian keeper to have stumped Don Bradman, in a 1947-48 tour match.",
         "source": "https://en.wikipedia.org/wiki/Probir_Sen"
       },
@@ -2367,7 +2370,7 @@
           "जनार्दन नवले",
           "Navle"
         ],
-        "seed_weight": 0.0006,
+        "seed_weight": 0.0012,
         "fun_fact": "Navle kept wicket in India's first Test, in 1932.",
         "source": "https://en.wikipedia.org/wiki/Janardan_Navle"
       },
@@ -2379,7 +2382,7 @@
           "PG Joshi",
           "Padmanabh Joshi"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.001
       },
       {
         "canonical": "Bharath Reddy",
@@ -2388,7 +2391,7 @@
           "भरत रेड्डी",
           "Bharat Reddy"
         ],
-        "seed_weight": 0.0005
+        "seed_weight": 0.001
       },
       {
         "canonical": "Dilawar Hussain",
@@ -2396,7 +2399,7 @@
         "aliases": [
           "दिलावर हुसैन"
         ],
-        "seed_weight": 0.0004
+        "seed_weight": 0.0008
       },
       {
         "canonical": "Indrajitsinhji",
@@ -2405,7 +2408,7 @@
           "इंद्रजीतसिंहजी",
           "K S Indrajitsinhji"
         ],
-        "seed_weight": 0.0003
+        "seed_weight": 0.0006
       }
     ]
   },
@@ -2440,7 +2443,7 @@
           "धोनी",
           "Mahendra Dhoni"
         ],
-        "seed_weight": 0.2168
+        "seed_weight": 0.2505
       },
       {
         "canonical": "Rohit Sharma",
@@ -2451,7 +2454,7 @@
           "Hitman",
           "रोहित"
         ],
-        "seed_weight": 0.1603,
+        "seed_weight": 0.177,
         "fun_fact": "Rohit is the only Indian in both the 2007 and 2024 squads.",
         "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
       },
@@ -2463,7 +2466,7 @@
           "Kohli",
           "Virat"
         ],
-        "seed_weight": 0.132
+        "seed_weight": 0.1416
       },
       {
         "canonical": "Yuvraj Singh",
@@ -2473,7 +2476,7 @@
           "Yuvraj",
           "Yuvi"
         ],
-        "seed_weight": 0.0848
+        "seed_weight": 0.0851
       },
       {
         "canonical": "Jasprit Bumrah",
@@ -2482,7 +2485,7 @@
           "जसप्रीत बुमराह",
           "Bumrah"
         ],
-        "seed_weight": 0.066
+        "seed_weight": 0.0638
       },
       {
         "canonical": "Hardik Pandya",
@@ -2492,7 +2495,7 @@
           "Hardik",
           "Pandya"
         ],
-        "seed_weight": 0.0566
+        "seed_weight": 0.0535
       },
       {
         "canonical": "Suryakumar Yadav",
@@ -2502,7 +2505,7 @@
           "Surya",
           "SKY"
         ],
-        "seed_weight": 0.0471
+        "seed_weight": 0.0433
       },
       {
         "canonical": "Joginder Sharma",
@@ -2511,7 +2514,7 @@
           "जोगिंदर शर्मा",
           "Joginder"
         ],
-        "seed_weight": 0.0283
+        "seed_weight": 0.0241
       },
       {
         "canonical": "Gautam Gambhir",
@@ -2520,7 +2523,7 @@
           "गौतम गंभीर",
           "Gambhir"
         ],
-        "seed_weight": 0.0226
+        "seed_weight": 0.0186
       },
       {
         "canonical": "Rishabh Pant",
@@ -2529,7 +2532,7 @@
           "ऋषभ पंत",
           "Pant"
         ],
-        "seed_weight": 0.0207
+        "seed_weight": 0.0168
       },
       {
         "canonical": "Axar Patel",
@@ -2539,7 +2542,7 @@
           "Axar",
           "Akshar Patel"
         ],
-        "seed_weight": 0.017
+        "seed_weight": 0.0134
       },
       {
         "canonical": "Virender Sehwag",
@@ -2548,7 +2551,7 @@
           "वीरेंद्र सहवाग",
           "Sehwag"
         ],
-        "seed_weight": 0.0113
+        "seed_weight": 0.0084
       },
       {
         "canonical": "Ravindra Jadeja",
@@ -2558,7 +2561,7 @@
           "Jadeja",
           "Jaddu"
         ],
-        "seed_weight": 0.0113
+        "seed_weight": 0.0084
       },
       {
         "canonical": "Irfan Pathan",
@@ -2567,7 +2570,7 @@
           "इरफ़ान पठान",
           "Irfan"
         ],
-        "seed_weight": 0.0113
+        "seed_weight": 0.0084
       },
       {
         "canonical": "Arshdeep Singh",
@@ -2576,7 +2579,7 @@
           "अर्शदीप सिंह",
           "Arshdeep"
         ],
-        "seed_weight": 0.0104
+        "seed_weight": 0.0076
       },
       {
         "canonical": "Harbhajan Singh",
@@ -2586,7 +2589,7 @@
           "Harbhajan",
           "Bhajji"
         ],
-        "seed_weight": 0.0094
+        "seed_weight": 0.0068
       },
       {
         "canonical": "S. Sreesanth",
@@ -2598,7 +2601,7 @@
           "Shanthakumaran Sreesanth",
           "श्रीसंत"
         ],
-        "seed_weight": 0.0085
+        "seed_weight": 0.006
       },
       {
         "canonical": "Kuldeep Yadav",
@@ -2607,7 +2610,7 @@
           "कुलदीप यादव",
           "Kuldeep"
         ],
-        "seed_weight": 0.0075
+        "seed_weight": 0.0052
       },
       {
         "canonical": "Robin Uthappa",
@@ -2616,7 +2619,7 @@
           "रॉबिन उथप्पा",
           "Uthappa"
         ],
-        "seed_weight": 0.0066
+        "seed_weight": 0.0045
       },
       {
         "canonical": "Shivam Dube",
@@ -2625,7 +2628,7 @@
           "शिवम दुबे",
           "Dube"
         ],
-        "seed_weight": 0.0066
+        "seed_weight": 0.0045
       },
       {
         "canonical": "RP Singh",
@@ -2634,7 +2637,8 @@
           "आर.पी. सिंह",
           "Rudra Pratap Singh"
         ],
-        "seed_weight": 0.0057
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/R._P._Singh"
       },
       {
         "canonical": "Mohammed Siraj",
@@ -2643,7 +2647,7 @@
           "मोहम्मद सिराज",
           "Siraj"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Sanju Samson",
@@ -2653,7 +2657,7 @@
           "Sanju",
           "Samson"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Yuzvendra Chahal",
@@ -2663,7 +2667,7 @@
           "Chahal",
           "Yuzi"
         ],
-        "seed_weight": 0.0047
+        "seed_weight": 0.0031
       },
       {
         "canonical": "Yashasvi Jaiswal",
@@ -2673,7 +2677,7 @@
           "Jaiswal",
           "Yashasvi"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0024
       },
       {
         "canonical": "Yusuf Pathan",
@@ -2682,7 +2686,7 @@
           "यूसुफ़ पठान",
           "Yusuf"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0024
       },
       {
         "canonical": "Dinesh Karthik",
@@ -2692,7 +2696,7 @@
           "Karthik",
           "DK"
         ],
-        "seed_weight": 0.0038
+        "seed_weight": 0.0024
       },
       {
         "canonical": "Ajit Agarkar",
@@ -2701,7 +2705,7 @@
           "अजीत अगरकर",
           "Agarkar"
         ],
-        "seed_weight": 0.0026
+        "seed_weight": 0.0015
       },
       {
         "canonical": "Piyush Chawla",
@@ -2710,7 +2714,7 @@
           "पीयूष चावला",
           "Chawla"
         ],
-        "seed_weight": 0.0011
+        "seed_weight": 0.0006
       }
     ]
   }

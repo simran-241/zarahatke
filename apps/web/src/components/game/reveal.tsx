@@ -4,7 +4,7 @@ import { LOOKS, outcomeOf } from "@/lib/tiers";
 import type { PollAnswer, Reveal } from "@/lib/types";
 import clsx from "clsx";
 import { motion } from "framer-motion";
-import { Lock } from "lucide-react";
+import { Flag } from "lucide-react";
 import { Icon } from "../art";
 import { Btn, Bubble } from "../ui";
 import { BasisChip, CountUp } from "./parts";
@@ -33,7 +33,7 @@ export function RevealSheet({ reveal, onNext, busy }: { reveal: Reveal; onNext: 
   const title = HEAD[outcome] ?? look.name;
   return (
     <motion.section aria-live="polite" initial={{ y: "102%" }} animate={{ y: 0 }} exit={{ y: "102%" }} transition={{ type: "spring", stiffness: 190, damping: 24, delay: wait }}
-      className="absolute inset-x-0 bottom-0 z-20 mx-auto flex max-h-[66dvh] max-w-2xl flex-col lg:bottom-6 lg:max-h-[62dvh]">
+      className="absolute inset-x-0 bottom-0 z-20 mx-auto flex max-h-[68dvh] max-w-2xl flex-col lg:bottom-6 lg:max-h-[62dvh]">
       <div className="pointer-events-none relative z-10 -mb-5 px-4 text-center">
         <motion.h2 initial={{ scale: 2.6, rotate: -14, opacity: 0 }} animate={{ scale: 1, rotate: -3, opacity: 1 }} transition={{ delay: wait + 0.22, type: "spring", stiffness: 330, damping: 17 }}
           className={clsx("poster print inline-block", title.length > 10 ? "text-[clamp(3rem,14.5vw,5.6rem)]" : "text-[clamp(4.4rem,22vw,8rem)]")}
@@ -42,14 +42,14 @@ export function RevealSheet({ reveal, onNext, busy }: { reveal: Reveal; onNext: 
       <div className="no-bar relative overflow-y-auto rounded-t-[1.8rem] border-[3px] border-b-0 border-ink px-4 pb-3 pt-9 lg:rounded-b-[1.8rem] lg:border-b-[3px]" style={{ background: look.color, color: look.text }}>
         <div className={clsx("halftone absolute inset-0 -z-0", dark && "[--dot:rgb(255_245_220/0.08)]")} aria-hidden />
         <div className="relative grid gap-3">
-          <div className="flex items-end justify-between gap-3">
-            <p className="font-display text-[3.4rem] font-extrabold leading-none"><CountUp to={reveal.points} prefix="+" delay={wait + 0.5} /></p>
-            <div className="pb-1 text-right text-sm font-bold">
-              {reveal.multiplier > 1 && <span className="mr-1 inline-block rotate-3 rounded border-2 border-ink bg-genda px-1.5 text-ink">{points(reveal.base_points)} × {reveal.multiplier}</span>}
-              <span className="block">Total {points(reveal.total)}</span>
+          <div className="flex items-center gap-3">
+            <div className="shrink-0">
+              <p className="font-display text-[3rem] font-extrabold leading-[0.95]"><CountUp to={reveal.points} prefix="+" delay={wait + 0.5} /></p>
+              {reveal.multiplier > 1 && <span className="inline-block -rotate-2 rounded border-2 border-ink bg-genda px-1.5 text-sm font-bold text-ink">{points(reveal.base_points)} × {reveal.multiplier}</span>}
+              <p className="text-sm font-bold">Total {points(reveal.total)}</p>
             </div>
+            <Bubble tail="none" className="min-w-0 flex-1 px-3 py-2 font-display text-[1.05rem] font-extrabold leading-tight">{reveal.reaction}</Bubble>
           </div>
-          <Bubble tail="none" className="font-display text-lg font-extrabold leading-tight">{reveal.reaction}</Bubble>
           {reveal.verdict === "valid" && reveal.share !== null && (
             <div className="rounded-xl border-[3px] border-ink bg-cream p-3 text-ink">
               <div className="flex items-start justify-between gap-2">
@@ -75,7 +75,7 @@ export function RevealSheet({ reveal, onNext, busy }: { reveal: Reveal; onNext: 
       </div>
       <div className="border-x-[3px] border-ink px-4 pb-[max(0.9rem,env(safe-area-inset-bottom))] pt-2 lg:border-0 lg:bg-transparent! lg:pt-4" style={{ background: look.color }}>
         <Btn big tone={outcome === "hatke" ? "yellow" : "lime"} className="w-full" onClick={onNext} disabled={busy} autoFocus>
-          {reveal.last ? "Result dekho" : reveal.checkpoint ? <><Lock size={20} strokeWidth={3} />Points pakke karo</> : "Agla sawaal"}
+          {reveal.last ? "Result dekho" : reveal.checkpoint ? <><Flag size={20} strokeWidth={3} />Checkpoint paar!</> : "Agla sawaal"}
         </Btn>
       </div>
     </motion.section>

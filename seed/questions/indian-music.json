@@ -1,0 +1,4866 @@
+[
+  {
+    "id": "music-ragas",
+    "category": "indian-music",
+    "prompt_en": "Name a raga of Indian classical music.",
+    "prompt_hinglish": "Indian classical music ke kisi raag ka naam batao.",
+    "prompt_hi": "भारतीय शास्त्रीय संगीत के किसी राग का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Look beyond the ten thaats. Dawn ragas, rain ragas and Carnatic ragas are said least often.",
+    "validation_rule": "The answer must be a named raga of Hindustani or Carnatic music; a Carnatic raga counts separately from the Hindustani raga it resembles.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_ragas_in_Hindustani_classical_music",
+      "https://en.wikipedia.org/wiki/Raga"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Yaman",
+        "display_hi": "यमन",
+        "aliases": [
+          "यमन",
+          "Raag Yaman",
+          "Iman",
+          "Eman"
+        ],
+        "seed_weight": 0.25
+      },
+      {
+        "canonical": "Bhairavi",
+        "display_hi": "भैरवी",
+        "aliases": [
+          "भैरवी",
+          "Raag Bhairavi"
+        ],
+        "seed_weight": 0.15
+      },
+      {
+        "canonical": "Malhar",
+        "display_hi": "मल्हार",
+        "aliases": [
+          "मल्हार",
+          "Miyan Ki Malhar",
+          "Raag Malhar",
+          "Miyan Malhar",
+          "Mian Ki Malhar",
+          "मियाँ की मल्हार"
+        ],
+        "seed_weight": 0.095,
+        "source": "https://en.wikipedia.org/wiki/Malhar"
+      },
+      {
+        "canonical": "Deepak",
+        "display_hi": "दीपक",
+        "aliases": [
+          "दीपक",
+          "Raag Deepak",
+          "Dipak"
+        ],
+        "seed_weight": 0.072,
+        "fun_fact": "Legend says Tansen's singing of Deepak could light lamps.",
+        "source": "https://en.wikipedia.org/wiki/Tansen"
+      },
+      {
+        "canonical": "Bhairav",
+        "display_hi": "भैरव",
+        "aliases": [
+          "भैरव",
+          "Raag Bhairav"
+        ],
+        "seed_weight": 0.052
+      },
+      {
+        "canonical": "Darbari",
+        "display_hi": "दरबारी",
+        "aliases": [
+          "दरबारी",
+          "Darbari Kanada",
+          "Raag Darbari",
+          "Darbari Kanhada",
+          "दरबारी कान्हड़ा"
+        ],
+        "seed_weight": 0.042
+      },
+      {
+        "canonical": "Malkauns",
+        "display_hi": "मालकौंस",
+        "aliases": [
+          "मालकौंस",
+          "Raag Malkauns",
+          "Malkosh",
+          "Malkaus"
+        ],
+        "seed_weight": 0.036
+      },
+      {
+        "canonical": "Bhupali",
+        "display_hi": "भूपाली",
+        "aliases": [
+          "भूपाली",
+          "Bhoopali",
+          "Bhoop",
+          "Bhup",
+          "Raag Bhupali",
+          "राग भूप"
+        ],
+        "seed_weight": 0.031,
+        "source": "https://en.wikipedia.org/wiki/Bhoopali"
+      },
+      {
+        "canonical": "Megh",
+        "display_hi": "मेघ",
+        "aliases": [
+          "मेघ",
+          "Megh Malhar",
+          "Raag Megh",
+          "मेघ मल्हार"
+        ],
+        "seed_weight": 0.026,
+        "source": "https://en.wikipedia.org/wiki/Megh_(raga)"
+      },
+      {
+        "canonical": "Des",
+        "display_hi": "देस",
+        "aliases": [
+          "देस",
+          "Desh",
+          "Raag Desh",
+          "देश"
+        ],
+        "seed_weight": 0.023,
+        "source": "https://en.wikipedia.org/wiki/Desh_(raga)"
+      },
+      {
+        "canonical": "Todi",
+        "display_hi": "तोड़ी",
+        "aliases": [
+          "तोड़ी",
+          "Miyan Ki Todi",
+          "Raag Todi"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Bageshri",
+        "display_hi": "बागेश्री",
+        "aliases": [
+          "बागेश्री",
+          "Bageshree",
+          "Raag Bageshri"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Khamaj",
+        "display_hi": "खमाज",
+        "aliases": [
+          "खमाज",
+          "Raag Khamaj",
+          "Khamaaj"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Kafi",
+        "display_hi": "काफ़ी",
+        "aliases": [
+          "काफ़ी",
+          "Raag Kafi",
+          "Kaafi"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Bilawal",
+        "display_hi": "बिलावल",
+        "aliases": [
+          "बिलावल",
+          "Alhaiya Bilawal",
+          "Raag Bilawal"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Pahadi",
+        "display_hi": "पहाड़ी",
+        "aliases": [
+          "पहाड़ी",
+          "Raag Pahadi",
+          "Pahari"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Pahadi"
+      },
+      {
+        "canonical": "Basant",
+        "display_hi": "बसंत",
+        "aliases": [
+          "बसंत",
+          "Raag Basant"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Shivaranjani",
+        "display_hi": "शिवरंजनी",
+        "aliases": [
+          "शिवरंजनी",
+          "Shivranjani",
+          "Raag Shivranjani"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Hamsadhwani",
+        "display_hi": "हंसध्वनि",
+        "aliases": [
+          "हंसध्वनि",
+          "Hansadhwani",
+          "Hamsadhvani"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Bihag",
+        "display_hi": "बिहाग",
+        "aliases": [
+          "बिहाग",
+          "Raag Bihag"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Kedar",
+        "display_hi": "केदार",
+        "aliases": [
+          "केदार",
+          "Raag Kedar",
+          "Kedara"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Durga",
+        "display_hi": "दुर्गा",
+        "aliases": [
+          "दुर्गा",
+          "Raag Durga"
+        ],
+        "seed_weight": 0.0054
+      },
+      {
+        "canonical": "Bhimpalasi",
+        "display_hi": "भीमपलासी",
+        "aliases": [
+          "भीमपलासी",
+          "Raag Bhimpalasi",
+          "Bheempalasi"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Asavari",
+        "display_hi": "आसावरी",
+        "aliases": [
+          "आसावरी",
+          "Raag Asavari",
+          "Asawari"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Ahir Bhairav",
+        "display_hi": "अहीर भैरव",
+        "aliases": [
+          "अहीर भैरव",
+          "Raag Ahir Bhairav"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Hindol",
+        "display_hi": "हिंदोल",
+        "aliases": [
+          "हिंदोल",
+          "Raag Hindol"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Marwa",
+        "display_hi": "मारवा",
+        "aliases": [
+          "मारवा",
+          "Raag Marwa"
+        ],
+        "seed_weight": 0.0036
+      },
+      {
+        "canonical": "Purvi",
+        "display_hi": "पूर्वी",
+        "aliases": [
+          "पूर्वी",
+          "Poorvi",
+          "Raag Purvi"
+        ],
+        "seed_weight": 0.0033,
+        "source": "https://en.wikipedia.org/wiki/Purvi"
+      },
+      {
+        "canonical": "Lalit",
+        "display_hi": "ललित",
+        "aliases": [
+          "ललित",
+          "Raag Lalit"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Lalit_(raga)"
+      },
+      {
+        "canonical": "Bahar",
+        "display_hi": "बहार",
+        "aliases": [
+          "बहार",
+          "Raag Bahar"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Jaunpuri",
+        "display_hi": "जौनपुरी",
+        "aliases": [
+          "जौनपुरी",
+          "Raag Jaunpuri"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Jaijaiwanti",
+        "display_hi": "जयजयवंती",
+        "aliases": [
+          "जयजयवंती",
+          "Jaijaivanti",
+          "Raag Jaijaiwanti"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Puriya Dhanashree",
+        "display_hi": "पूरिया धनाश्री",
+        "aliases": [
+          "पूरिया धनाश्री",
+          "Puriya Dhanashri"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Kirwani",
+        "display_hi": "कीरवानी",
+        "aliases": [
+          "कीरवानी",
+          "Keerwani",
+          "Keeravani",
+          "Raag Kirwani"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Piloo",
+        "display_hi": "पीलू",
+        "aliases": [
+          "पीलू",
+          "Pilu",
+          "Raag Pilu"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Tilak Kamod",
+        "display_hi": "तिलक कामोद",
+        "aliases": [
+          "तिलक कामोद",
+          "Raag Tilak Kamod"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Charukeshi",
+        "display_hi": "चारुकेशी",
+        "aliases": [
+          "चारुकेशी",
+          "Charukesi"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Madhuvanti",
+        "display_hi": "मधुवंती",
+        "aliases": [
+          "मधुवंती",
+          "Madhuwanti"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Kalyani",
+        "display_hi": "कल्याणी",
+        "aliases": [
+          "कल्याणी",
+          "Mechakalyani",
+          "Kalyani Carnatic"
+        ],
+        "seed_weight": 0.0013,
+        "source": "https://en.wikipedia.org/wiki/Kalyani_(raga)"
+      },
+      {
+        "canonical": "Mohanam",
+        "display_hi": "मोहनम",
+        "aliases": [
+          "मोहनम",
+          "Raga Mohanam"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Mohanam"
+      },
+      {
+        "canonical": "Shankarabharanam",
+        "display_hi": "शंकराभरणम",
+        "aliases": [
+          "शंकराभरणम",
+          "Sankarabharanam",
+          "Dheera Shankarabharanam"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Sankarabharanam_(raga)"
+      },
+      {
+        "canonical": "Mayamalavagowla",
+        "display_hi": "मायामालवगौल",
+        "aliases": [
+          "मायामालवगौल",
+          "Mayamalavagaula"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "Carnatic beginners traditionally start their lessons in Mayamalavagowla.",
+        "source": "https://en.wikipedia.org/wiki/Mayamalavagowla"
+      },
+      {
+        "canonical": "Jog",
+        "display_hi": "जोग",
+        "aliases": [
+          "जोग",
+          "Raag Jog"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Patdeep",
+        "display_hi": "पटदीप",
+        "aliases": [
+          "पटदीप",
+          "Raag Patdeep"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Rageshri",
+        "display_hi": "रागेश्री",
+        "aliases": [
+          "रागेश्री",
+          "Rageshree"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Maru Bihag",
+        "display_hi": "मारू बिहाग",
+        "aliases": [
+          "मारू बिहाग",
+          "Raag Maru Bihag"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Hamir",
+        "display_hi": "हमीर",
+        "aliases": [
+          "हमीर",
+          "Hameer",
+          "Raag Hamir"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Multani",
+        "display_hi": "मुल्तानी",
+        "aliases": [
+          "मुल्तानी",
+          "Raag Multani"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Shree",
+        "display_hi": "श्री",
+        "aliases": [
+          "श्री",
+          "Raag Shree",
+          "Shri"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Sohni",
+        "display_hi": "सोहनी",
+        "aliases": [
+          "सोहनी",
+          "Sohani",
+          "Raag Sohni"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Chandrakauns",
+        "display_hi": "चंद्रकौंस",
+        "aliases": [
+          "चंद्रकौंस",
+          "Raag Chandrakauns"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Vrindavani Sarang",
+        "display_hi": "वृंदावनी सारंग",
+        "aliases": [
+          "वृंदावनी सारंग",
+          "Brindabani Sarang",
+          "Vrindavani",
+          "Sarang"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Tilang",
+        "display_hi": "तिलंग",
+        "aliases": [
+          "तिलंग",
+          "Raag Tilang"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Bhatiyar",
+        "display_hi": "भटियार",
+        "aliases": [
+          "भटियार",
+          "Raag Bhatiyar"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Jogiya",
+        "display_hi": "जोगिया",
+        "aliases": [
+          "जोगिया",
+          "Jogia",
+          "Raag Jogiya"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Gorakh Kalyan",
+        "display_hi": "गोरख कल्याण",
+        "aliases": [
+          "गोरख कल्याण",
+          "Raag Gorakh Kalyan"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Bilaskhani Todi",
+        "display_hi": "बिलासख़ानी तोड़ी",
+        "aliases": [
+          "बिलासख़ानी तोड़ी"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "It is named after Bilas Khan, a son of Tansen.",
+        "source": "https://en.wikipedia.org/wiki/Bilaskhani_Todi"
+      },
+      {
+        "canonical": "Malgunji",
+        "display_hi": "मालगुंजी",
+        "aliases": [
+          "मालगुंजी",
+          "Raag Malgunji"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Zeelaf",
+        "display_hi": "ज़ीलफ़",
+        "aliases": [
+          "ज़ीलफ़",
+          "Zilaf",
+          "Raag Zeelaf"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "music-instruments",
+    "category": "indian-music",
+    "prompt_en": "Name a musical instrument used in Indian music.",
+    "prompt_hinglish": "Indian music mein bajne wale kisi saaz ka naam batao.",
+    "prompt_hi": "भारतीय संगीत में बजने वाले किसी वाद्य यंत्र का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Think of temple drums from Kerala, folk strings from Rajasthan and reeds from the North-East.",
+    "validation_rule": "The answer must be a musical instrument that is native to the Indian subcontinent or long established in Indian classical, devotional or folk music, such as the harmonium.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "picture-pandit"
+    ],
+    "picture": {
+      "brief": "Original neo-brutalist still life on a striped durrie: three covered shapes under printed cloth, one long-necked, one drum-shaped and one box-shaped, with a pair of ankle bells and a brass tuning key beside them.",
+      "alt_en": "Three instruments hidden under printed cloth on a striped durrie",
+      "alt_hi": "धारीदार दरी पर छपे हुए कपड़े से ढके तीन वाद्य यंत्र"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_musical_instruments"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Tabla",
+        "display_hi": "तबला",
+        "aliases": [
+          "तबला",
+          "Tabala"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Sitar",
+        "display_hi": "सितार",
+        "aliases": [
+          "सितार",
+          "Sitaar"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Bansuri",
+        "display_hi": "बाँसुरी",
+        "aliases": [
+          "बाँसुरी",
+          "Flute",
+          "Basuri",
+          "Murli",
+          "Venu",
+          "बांसुरी",
+          "मुरली"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Harmonium",
+        "display_hi": "हारमोनियम",
+        "aliases": [
+          "हारमोनियम",
+          "Peti",
+          "Harmoniam"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Dholak",
+        "display_hi": "ढोलक",
+        "aliases": [
+          "ढोलक",
+          "Dholki"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Veena",
+        "display_hi": "वीणा",
+        "aliases": [
+          "वीणा",
+          "Saraswati Veena",
+          "Vina"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Dhol",
+        "display_hi": "ढोल",
+        "aliases": [
+          "ढोल"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Shehnai",
+        "display_hi": "शहनाई",
+        "aliases": [
+          "शहनाई",
+          "Shehnaai",
+          "Sehnai"
+        ],
+        "seed_weight": 0.026,
+        "fun_fact": "Bismillah Khan played the shehnai at Delhi's Red Fort at Independence in August 1947.",
+        "source": "https://en.wikipedia.org/wiki/Bismillah_Khan"
+      },
+      {
+        "canonical": "Sarangi",
+        "display_hi": "सारंगी",
+        "aliases": [
+          "सारंगी"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Sarod",
+        "display_hi": "सरोद",
+        "aliases": [
+          "सरोद",
+          "Sarodh"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Santoor",
+        "display_hi": "संतूर",
+        "aliases": [
+          "संतूर",
+          "Santur"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Mridangam",
+        "display_hi": "मृदंगम",
+        "aliases": [
+          "मृदंगम",
+          "Mridang",
+          "मृदंग"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Tanpura",
+        "display_hi": "तानपूरा",
+        "aliases": [
+          "तानपूरा",
+          "Tambura",
+          "Taanpura"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Pungi",
+        "display_hi": "पुंगी",
+        "aliases": [
+          "पुंगी",
+          "Been",
+          "Bin",
+          "Snake Charmer Been",
+          "बीन"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Damru",
+        "display_hi": "डमरू",
+        "aliases": [
+          "डमरू",
+          "Damaru"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Manjira",
+        "display_hi": "मंजीरा",
+        "aliases": [
+          "मंजीरा",
+          "Manjeera",
+          "Jhanj"
+        ],
+        "seed_weight": 0.0071
+      },
+      {
+        "canonical": "Ektara",
+        "display_hi": "एकतारा",
+        "aliases": [
+          "एकतारा",
+          "Iktara"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Nagara",
+        "display_hi": "नगाड़ा",
+        "aliases": [
+          "नगाड़ा",
+          "Nagada",
+          "Nagaada"
+        ],
+        "seed_weight": 0.0061
+      },
+      {
+        "canonical": "Violin",
+        "display_hi": "वायलिन",
+        "aliases": [
+          "वायलिन",
+          "Behala",
+          "Fiddle"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Pakhavaj",
+        "display_hi": "पखावज",
+        "aliases": [
+          "पखावज",
+          "Pakhawaj"
+        ],
+        "seed_weight": 0.0052
+      },
+      {
+        "canonical": "Shankh",
+        "display_hi": "शंख",
+        "aliases": [
+          "शंख",
+          "Conch",
+          "Shankha"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Ghungroo",
+        "display_hi": "घुँघरू",
+        "aliases": [
+          "घुँघरू",
+          "Ghunghru",
+          "Ghungru"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Dafli",
+        "display_hi": "डफली",
+        "aliases": [
+          "डफली",
+          "Daf",
+          "Duff",
+          "Dafali",
+          "डफ"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Ghatam",
+        "display_hi": "घटम",
+        "aliases": [
+          "घटम"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Tumbi",
+        "display_hi": "तुंबी",
+        "aliases": [
+          "तुंबी",
+          "Toombi"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Khartal",
+        "display_hi": "खड़ताल",
+        "aliases": [
+          "खड़ताल",
+          "Kartal",
+          "Khadtal"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Chimta",
+        "display_hi": "चिमटा",
+        "aliases": [
+          "चिमटा"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Jal Tarang",
+        "display_hi": "जलतरंग",
+        "aliases": [
+          "जलतरंग"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "A jal tarang is a set of bowls tuned with water.",
+        "source": "https://en.wikipedia.org/wiki/Jal_tarang"
+      },
+      {
+        "canonical": "Nadaswaram",
+        "display_hi": "नादस्वरम",
+        "aliases": [
+          "नादस्वरम",
+          "Nagaswaram",
+          "Nadhaswaram"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Morsing",
+        "display_hi": "मोरसिंग",
+        "aliases": [
+          "मोरसिंग",
+          "Morchang",
+          "मोरचंग"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Dilruba",
+        "display_hi": "दिलरुबा",
+        "aliases": [
+          "दिलरुबा"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Algoza",
+        "display_hi": "अलगोज़ा",
+        "aliases": [
+          "अलगोज़ा",
+          "Alghoza",
+          "Algoze"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Swarmandal",
+        "display_hi": "स्वरमंडल",
+        "aliases": [
+          "स्वरमंडल",
+          "Swaramandal"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Chenda",
+        "display_hi": "चेंडा",
+        "aliases": [
+          "चेंडा",
+          "Chenda Melam"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Kanjira",
+        "display_hi": "कंजीरा",
+        "aliases": [
+          "कंजीरा",
+          "Khanjira"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "Surbahar",
+        "display_hi": "सुरबहार",
+        "aliases": [
+          "सुरबहार"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Dhak",
+        "display_hi": "ढाक",
+        "aliases": [
+          "ढाक",
+          "Dhaak"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Mohan Veena",
+        "display_hi": "मोहन वीणा",
+        "aliases": [
+          "मोहन वीणा"
+        ],
+        "seed_weight": 0.0013,
+        "fun_fact": "Vishwa Mohan Bhatt's Mohan Veena is a modified slide guitar.",
+        "source": "https://en.wikipedia.org/wiki/Mohan_veena"
+      },
+      {
+        "canonical": "Esraj",
+        "display_hi": "इसराज",
+        "aliases": [
+          "इसराज",
+          "Israj"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Rudra Veena",
+        "display_hi": "रुद्र वीणा",
+        "aliases": [
+          "रुद्र वीणा"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Bulbul Tarang",
+        "display_hi": "बुलबुल तरंग",
+        "aliases": [
+          "बुलबुल तरंग",
+          "Banjo Bulbul Tarang"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Tasha",
+        "display_hi": "ताशा",
+        "aliases": [
+          "ताशा",
+          "Taasha"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Tutari",
+        "display_hi": "तुतारी",
+        "aliases": [
+          "तुतारी"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Thavil",
+        "display_hi": "तविल",
+        "aliases": [
+          "तविल",
+          "Tavil"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Idakka",
+        "display_hi": "इडक्का",
+        "aliases": [
+          "इडक्का",
+          "Edakka"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Khol",
+        "display_hi": "खोल",
+        "aliases": [
+          "खोल"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Parai",
+        "display_hi": "परई",
+        "aliases": [
+          "परई",
+          "Parai Drum"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Dotara",
+        "display_hi": "दोतारा",
+        "aliases": [
+          "दोतारा",
+          "Dotar",
+          "Dotora"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Pepa",
+        "display_hi": "पेपा",
+        "aliases": [
+          "पेपा",
+          "Pepa Horn"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "Assam's pepa is made from a buffalo horn and played in Bihu music.",
+        "source": "https://en.wikipedia.org/wiki/Pepa_(instrument)"
+      },
+      {
+        "canonical": "Taus",
+        "display_hi": "ताऊस",
+        "aliases": [
+          "ताऊस",
+          "Mayuri Veena"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "Taus means peacock, and the instrument is shaped like one.",
+        "source": "https://en.wikipedia.org/wiki/Taus_(instrument)"
+      },
+      {
+        "canonical": "Ravanahatha",
+        "display_hi": "रावणहत्था",
+        "aliases": [
+          "रावणहत्था",
+          "Ravanhatta",
+          "Ravanahatta",
+          "Ravan Hattha"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Kamaicha",
+        "display_hi": "कमायचा",
+        "aliases": [
+          "कमायचा",
+          "Kamayacha"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Vichitra Veena",
+        "display_hi": "विचित्र वीणा",
+        "aliases": [
+          "विचित्र वीणा"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Pena",
+        "display_hi": "पेना",
+        "aliases": [
+          "पेना",
+          "Pena Manipur"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Udukkai",
+        "display_hi": "उडुक्कै",
+        "aliases": [
+          "उडुक्कै",
+          "Udukai",
+          "Udukku"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Gogona",
+        "display_hi": "गोगोना",
+        "aliases": [
+          "गोगोना"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Tangmuri",
+        "display_hi": "तांगमुरी",
+        "aliases": [
+          "तांगमुरी"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Mizhavu",
+        "display_hi": "मिझावु",
+        "aliases": [
+          "मिझावु",
+          "Mizhav"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Ghumot",
+        "display_hi": "घुमट",
+        "aliases": [
+          "घुमट",
+          "Ghumat"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "music-dances",
+    "category": "indian-music",
+    "prompt_en": "Name a classical or folk dance of India.",
+    "prompt_hinglish": "Bharat ke kisi classical ya folk dance ka naam batao.",
+    "prompt_hi": "भारत के किसी शास्त्रीय या लोक नृत्य का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Everyone starts with the classical eight. Try harvest dances, sword dances and tribal dances.",
+    "validation_rule": "The answer must be a named classical, folk, tribal or ritual dance form that is traditional to some part of India.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Folk_dance_in_India",
+      "https://en.wikipedia.org/wiki/Indian_classical_dance",
+      "https://en.wikipedia.org/wiki/List_of_Indian_dances"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Kathak",
+        "display_hi": "कथक",
+        "aliases": [
+          "कथक",
+          "Kathak Nritya"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Bharatanatyam",
+        "display_hi": "भरतनाट्यम",
+        "aliases": [
+          "भरतनाट्यम",
+          "Bharatnatyam",
+          "Bharathanatyam"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Bhangra",
+        "display_hi": "भांगड़ा",
+        "aliases": [
+          "भांगड़ा",
+          "Bhangda"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Garba",
+        "display_hi": "गरबा",
+        "aliases": [
+          "गरबा"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Kathakali",
+        "display_hi": "कथकली",
+        "aliases": [
+          "कथकली",
+          "Kathakkali"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Odissi",
+        "display_hi": "ओडिसी",
+        "aliases": [
+          "ओडिसी",
+          "Orissi"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Kuchipudi",
+        "display_hi": "कुचिपुड़ी",
+        "aliases": [
+          "कुचिपुड़ी"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Ghoomar",
+        "display_hi": "घूमर",
+        "aliases": [
+          "घूमर",
+          "Ghumar"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Bihu",
+        "display_hi": "बिहू",
+        "aliases": [
+          "बिहू",
+          "Bihu Dance"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Lavani",
+        "display_hi": "लावणी",
+        "aliases": [
+          "लावणी",
+          "Lavni"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Dandiya",
+        "display_hi": "डांडिया",
+        "aliases": [
+          "डांडिया",
+          "Dandiya Raas",
+          "Dandia"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Manipuri",
+        "display_hi": "मणिपुरी",
+        "aliases": [
+          "मणिपुरी",
+          "Manipuri Dance"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Mohiniyattam",
+        "display_hi": "मोहिनीअट्टम",
+        "aliases": [
+          "मोहिनीअट्टम",
+          "Mohiniattam"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Giddha",
+        "display_hi": "गिद्धा",
+        "aliases": [
+          "गिद्धा",
+          "Gidda"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Kalbelia",
+        "display_hi": "कालबेलिया",
+        "aliases": [
+          "कालबेलिया",
+          "Kalbeliya"
+        ],
+        "seed_weight": 0.0077,
+        "fun_fact": "Kalbelia songs and dances joined UNESCO's intangible heritage list in 2010.",
+        "source": "https://en.wikipedia.org/wiki/Folk_dance_in_India"
+      },
+      {
+        "canonical": "Chhau",
+        "display_hi": "छऊ",
+        "aliases": [
+          "छऊ",
+          "Chau",
+          "Chhau Dance"
+        ],
+        "seed_weight": 0.0072
+      },
+      {
+        "canonical": "Sattriya",
+        "display_hi": "सत्रिया",
+        "aliases": [
+          "सत्रिया",
+          "Satriya",
+          "Sattriya Nritya"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Raslila",
+        "display_hi": "रासलीला",
+        "aliases": [
+          "रासलीला",
+          "Raas Lila",
+          "Ras Leela"
+        ],
+        "seed_weight": 0.0062
+      },
+      {
+        "canonical": "Nati",
+        "display_hi": "नाटी",
+        "aliases": [
+          "नाटी",
+          "Naati",
+          "Himachali Nati"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Yakshagana",
+        "display_hi": "यक्षगान",
+        "aliases": [
+          "यक्षगान"
+        ],
+        "seed_weight": 0.0053
+      },
+      {
+        "canonical": "Theyyam",
+        "display_hi": "तेय्यम",
+        "aliases": [
+          "तेय्यम",
+          "Theyam"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Jhumar",
+        "display_hi": "झूमर",
+        "aliases": [
+          "झूमर",
+          "Jhumair",
+          "Jhoomar"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Tera Taali",
+        "display_hi": "तेरह ताली",
+        "aliases": [
+          "तेरह ताली",
+          "Terah Tali",
+          "Tertali"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Karakattam",
+        "display_hi": "करकट्टम",
+        "aliases": [
+          "करकट्टम",
+          "Karagattam"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Fugdi",
+        "display_hi": "फुगड़ी",
+        "aliases": [
+          "फुगड़ी"
+        ],
+        "seed_weight": 0.0036
+      },
+      {
+        "canonical": "Puliyattam",
+        "display_hi": "पुलियाट्टम",
+        "aliases": [
+          "पुलियाट्टम",
+          "Puliyattam Tiger Dance"
+        ],
+        "seed_weight": 0.0034
+      },
+      {
+        "canonical": "Dollu Kunitha",
+        "display_hi": "डोल्लु कुणिता",
+        "aliases": [
+          "डोल्लु कुणिता",
+          "Dollu Kunita"
+        ],
+        "seed_weight": 0.0031
+      },
+      {
+        "canonical": "Kachchhi Ghodi",
+        "display_hi": "कच्छी घोड़ी",
+        "aliases": [
+          "कच्छी घोड़ी",
+          "Kachhi Ghodi",
+          "Kacchi Ghodi"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Panthi",
+        "display_hi": "पंथी",
+        "aliases": [
+          "पंथी",
+          "Panthi Nritya"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Raut Nacha",
+        "display_hi": "राउत नाचा",
+        "aliases": [
+          "राउत नाचा",
+          "Raut Nach"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Domkach",
+        "display_hi": "डोमकच",
+        "aliases": [
+          "डोमकच",
+          "Domkatch"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Matki",
+        "display_hi": "मटकी नृत्य",
+        "aliases": [
+          "मटकी नृत्य",
+          "Matki Dance",
+          "Matki Nach"
+        ],
+        "seed_weight": 0.0021
+      },
+      {
+        "canonical": "Dumhal",
+        "display_hi": "दुमहल",
+        "aliases": [
+          "दुमहल"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Dumhal is danced by men of Kashmir's Wattal tribe in tall conical caps.",
+        "source": "https://en.wikipedia.org/wiki/Folk_dance_in_India"
+      },
+      {
+        "canonical": "Margamkali",
+        "display_hi": "मार्गमकली",
+        "aliases": [
+          "मार्गमकली"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Oppana",
+        "display_hi": "ओप्पना",
+        "aliases": [
+          "ओप्पना"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Thiruvathira",
+        "display_hi": "तिरुवातिरा",
+        "aliases": [
+          "तिरुवातिरा",
+          "Thiruvathira Kali"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "Koli Dance",
+        "display_hi": "कोली नृत्य",
+        "aliases": [
+          "कोली नृत्य",
+          "Koli"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Jat-Jatin",
+        "display_hi": "जट-जटिन",
+        "aliases": [
+          "जट-जटिन"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Jhijhiya",
+        "display_hi": "झिझिया",
+        "aliases": [
+          "झिझिया"
+        ],
+        "seed_weight": 0.0013,
+        "fun_fact": "In Mithila's Jhijhiya, dancers carry pots with lamps inside on their heads.",
+        "source": "https://en.wikipedia.org/wiki/Folk_dance_in_India"
+      },
+      {
+        "canonical": "Ghumura",
+        "display_hi": "घुमुरा",
+        "aliases": [
+          "घुमुरा",
+          "Ghumra"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Bagurumba",
+        "display_hi": "बागुरुम्बा",
+        "aliases": [
+          "बागुरुम्बा",
+          "Bagurumba Bodo Dance"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Ottan Thullal",
+        "display_hi": "ओट्टन तुल्लल",
+        "aliases": [
+          "ओट्टन तुल्लल",
+          "Ottamthullal",
+          "Thullal"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Lambadi",
+        "display_hi": "लंबाडी",
+        "aliases": [
+          "लंबाडी",
+          "Lambani Dance"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Bagha Nacha",
+        "display_hi": "बाघ नाच",
+        "aliases": [
+          "बाघ नाच",
+          "Bagh Nach"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Maruni",
+        "display_hi": "मारुनी",
+        "aliases": [
+          "मारुनी"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Popir",
+        "display_hi": "पोपिर",
+        "aliases": [
+          "पोपिर"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Bardo Chham",
+        "display_hi": "बार्दो छम",
+        "aliases": [
+          "बार्दो छम"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Garadi",
+        "display_hi": "गराडी",
+        "aliases": [
+          "गराडी"
+        ],
+        "seed_weight": 0.0006,
+        "fun_fact": "Puducherry's Garadi is said to recall the monkey army celebrating Rama's victory.",
+        "source": "https://en.wikipedia.org/wiki/Folk_dance_in_India"
+      },
+      {
+        "canonical": "Chang Lo",
+        "display_hi": "चांग लो",
+        "aliases": [
+          "चांग लो",
+          "Sua Lua"
+        ],
+        "seed_weight": 0.0006
+      }
+    ]
+  },
+  {
+    "id": "music-antakshari-ma",
+    "category": "indian-music",
+    "prompt_en": "Antakshari! Name a Hindi film song that starts with the letter M (\"ma\").",
+    "prompt_hinglish": "Antakshari! \"Ma\" akshar se shuru hone wala koi Hindi film gaana batao.",
+    "prompt_hi": "अंताक्षरी! \"म\" से शुरू होने वाला कोई हिंदी फ़िल्मी गाना बताइए।",
+    "difficulty": 1,
+    "hint": "Skip the ones starting with \"Mere\" and \"Main\". Try \"Mo\", \"Mu\" or a girl's name.",
+    "validation_rule": "The answer must be the title or opening words of a song from a Hindi film, and it must begin with the consonant म (M) in any vowel form.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "antakshari",
+      "eklauta"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hindi_film_music",
+      "https://en.wikipedia.org/wiki/Antakshari"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Mere Sapno Ki Rani",
+        "display_hi": "मेरे सपनों की रानी",
+        "aliases": [
+          "मेरे सपनों की रानी",
+          "Mere Sapnon Ki Rani",
+          "Mere Sapno Ki Rani Kab Aayegi Tu"
+        ],
+        "seed_weight": 0.25,
+        "source": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)"
+      },
+      {
+        "canonical": "Mehbooba Mehbooba",
+        "display_hi": "महबूबा महबूबा",
+        "aliases": [
+          "महबूबा महबूबा",
+          "Mehbooba O Mehbooba"
+        ],
+        "seed_weight": 0.15,
+        "source": "https://en.wikipedia.org/wiki/Sholay"
+      },
+      {
+        "canonical": "Munni Badnaam Hui",
+        "display_hi": "मुन्नी बदनाम हुई",
+        "aliases": [
+          "मुन्नी बदनाम हुई",
+          "Munni Badnam Hui",
+          "Munni Badnaam"
+        ],
+        "seed_weight": 0.095,
+        "source": "https://en.wikipedia.org/wiki/Dabangg"
+      },
+      {
+        "canonical": "Mehndi Laga Ke Rakhna",
+        "display_hi": "मेहंदी लगा के रखना",
+        "aliases": [
+          "मेहंदी लगा के रखना",
+          "Mehendi Laga Ke Rakhna"
+        ],
+        "seed_weight": 0.072,
+        "source": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"
+      },
+      {
+        "canonical": "Mera Joota Hai Japani",
+        "display_hi": "मेरा जूता है जापानी",
+        "aliases": [
+          "मेरा जूता है जापानी",
+          "Mera Juta Hai Japani"
+        ],
+        "seed_weight": 0.052,
+        "source": "https://en.wikipedia.org/wiki/Shree_420"
+      },
+      {
+        "canonical": "Main Hoon Na",
+        "display_hi": "मैं हूँ ना",
+        "aliases": [
+          "मैं हूँ ना",
+          "Mai Hoon Na"
+        ],
+        "seed_weight": 0.042,
+        "source": "https://en.wikipedia.org/wiki/Main_Hoon_Na"
+      },
+      {
+        "canonical": "Maahi Ve",
+        "display_hi": "माही वे",
+        "aliases": [
+          "माही वे",
+          "Mahi Ve"
+        ],
+        "seed_weight": 0.036,
+        "source": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho"
+      },
+      {
+        "canonical": "Mere Samne Wali Khidki Mein",
+        "display_hi": "मेरे सामने वाली खिड़की में",
+        "aliases": [
+          "मेरे सामने वाली खिड़की में",
+          "Mere Samne Wali Khidki",
+          "Mere Saamne Wali Khidki"
+        ],
+        "seed_weight": 0.031,
+        "source": "https://en.wikipedia.org/wiki/Padosan"
+      },
+      {
+        "canonical": "Mere Haath Mein",
+        "display_hi": "मेरे हाथ में",
+        "aliases": [
+          "मेरे हाथ में",
+          "Mere Haath Me"
+        ],
+        "seed_weight": 0.026,
+        "source": "https://en.wikipedia.org/wiki/Fanaa_(2006_film)"
+      },
+      {
+        "canonical": "Masakali",
+        "display_hi": "मसकली",
+        "aliases": [
+          "मसकली",
+          "Masakkali",
+          "Masakali Masakali"
+        ],
+        "seed_weight": 0.023,
+        "source": "https://en.wikipedia.org/wiki/Delhi-6"
+      },
+      {
+        "canonical": "Mitwa",
+        "display_hi": "मितवा",
+        "aliases": [
+          "मितवा",
+          "Mitva"
+        ],
+        "seed_weight": 0.02,
+        "source": "https://en.wikipedia.org/wiki/Kabhi_Alvida_Naa_Kehna"
+      },
+      {
+        "canonical": "Mere Dholna",
+        "display_hi": "मेरे ढोलना",
+        "aliases": [
+          "मेरे ढोलना",
+          "Mere Dholna Sun",
+          "Ami Je Tomar"
+        ],
+        "seed_weight": 0.017,
+        "source": "https://en.wikipedia.org/wiki/Bhool_Bhulaiyaa"
+      },
+      {
+        "canonical": "Maa",
+        "display_hi": "माँ",
+        "aliases": [
+          "माँ",
+          "Meri Maa",
+          "Maa Taare Zameen Par"
+        ],
+        "seed_weight": 0.015,
+        "source": "https://en.wikipedia.org/wiki/Taare_Zameen_Par"
+      },
+      {
+        "canonical": "Mauja Hi Mauja",
+        "display_hi": "मौजा ही मौजा",
+        "aliases": [
+          "मौजा ही मौजा",
+          "Mauja Mauja"
+        ],
+        "seed_weight": 0.012,
+        "source": "https://en.wikipedia.org/wiki/Jab_We_Met"
+      },
+      {
+        "canonical": "Moh Moh Ke Dhaage",
+        "display_hi": "मोह मोह के धागे",
+        "aliases": [
+          "मोह मोह के धागे",
+          "Moh Moh Ke Dhage"
+        ],
+        "seed_weight": 0.01,
+        "source": "https://en.wikipedia.org/wiki/Dum_Laga_Ke_Haisha"
+      },
+      {
+        "canonical": "Main Shayar To Nahin",
+        "display_hi": "मैं शायर तो नहीं",
+        "aliases": [
+          "मैं शायर तो नहीं",
+          "Main Shayar Toh Nahi"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Bobby_(1973_film)"
+      },
+      {
+        "canonical": "Mujhse Shaadi Karogi",
+        "display_hi": "मुझसे शादी करोगी",
+        "aliases": [
+          "मुझसे शादी करोगी",
+          "Mujhse Shadi Karogi"
+        ],
+        "seed_weight": 0.0083,
+        "source": "https://en.wikipedia.org/wiki/Mujhse_Shaadi_Karogi"
+      },
+      {
+        "canonical": "Main Zindagi Ka Saath Nibhata Chala Gaya",
+        "display_hi": "मैं ज़िंदगी का साथ निभाता चला गया",
+        "aliases": [
+          "मैं ज़िंदगी का साथ निभाता चला गया",
+          "Main Zindagi Ka Saath",
+          "Mai Zindagi Ka Saath Nibhata Chala Gaya",
+          "Har Fikr Ko Dhuein Mein"
+        ],
+        "seed_weight": 0.0076,
+        "source": "https://en.wikipedia.org/wiki/Hum_Dono_(1961_film)"
+      },
+      {
+        "canonical": "My Name Is Lakhan",
+        "display_hi": "माय नेम इज़ लखन",
+        "aliases": [
+          "माय नेम इज़ लखन",
+          "My Name Is Lakhan One Two Ka Four"
+        ],
+        "seed_weight": 0.007,
+        "source": "https://en.wikipedia.org/wiki/Ram_Lakhan"
+      },
+      {
+        "canonical": "Mohe Rang Do Laal",
+        "display_hi": "मोहे रंग दो लाल",
+        "aliases": [
+          "मोहे रंग दो लाल",
+          "Mohe Rang Do Lal"
+        ],
+        "seed_weight": 0.0064,
+        "source": "https://en.wikipedia.org/wiki/Bajirao_Mastani_(soundtrack)"
+      },
+      {
+        "canonical": "Muskurane",
+        "display_hi": "मुस्कुराने",
+        "aliases": [
+          "मुस्कुराने",
+          "Muskurane Ki Wajah Tum Ho",
+          "Muskurane Ki Wajah"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/CityLights_(2014_film)"
+      },
+      {
+        "canonical": "Mere Naina Sawan Bhadon",
+        "display_hi": "मेरे नैना सावन भादों",
+        "aliases": [
+          "मेरे नैना सावन भादों",
+          "Mere Naina Sawan Bhado"
+        ],
+        "seed_weight": 0.0055,
+        "source": "https://en.wikipedia.org/wiki/Mehbooba_(1976_film)"
+      },
+      {
+        "canonical": "Meri Mehbooba",
+        "display_hi": "मेरी महबूबा",
+        "aliases": [
+          "मेरी महबूबा",
+          "Kisi Roz Tumse Mulaqat Hogi"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Pardes_(1997_film)"
+      },
+      {
+        "canonical": "Main Koi Aisa Geet Gaoon",
+        "display_hi": "मैं कोई ऐसा गीत गाऊँ",
+        "aliases": [
+          "मैं कोई ऐसा गीत गाऊँ",
+          "Main Koi Aisa Geet Gaun"
+        ],
+        "seed_weight": 0.0046,
+        "source": "https://en.wikipedia.org/wiki/Yes_Boss_(film)"
+      },
+      {
+        "canonical": "Manma Emotion Jaage",
+        "display_hi": "मनमा इमोशन जागे",
+        "aliases": [
+          "मनमा इमोशन जागे",
+          "Manma Emotion Jaage Re"
+        ],
+        "seed_weight": 0.0042,
+        "source": "https://en.wikipedia.org/wiki/Dilwale_(2015_film)"
+      },
+      {
+        "canonical": "Matargashti",
+        "display_hi": "मटरगश्ती",
+        "aliases": [
+          "मटरगश्ती",
+          "Matargashti Khuli Sadak"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)"
+      },
+      {
+        "canonical": "Malang",
+        "display_hi": "मलंग",
+        "aliases": [
+          "मलंग",
+          "Malang Malang"
+        ],
+        "seed_weight": 0.0036,
+        "source": "https://en.wikipedia.org/wiki/Dhoom_3_(soundtrack)"
+      },
+      {
+        "canonical": "Milne Hai Mujhse Aayi",
+        "display_hi": "मिलने है मुझसे आई",
+        "aliases": [
+          "मिलने है मुझसे आई",
+          "Milne Hai Mujhse"
+        ],
+        "seed_weight": 0.0033,
+        "source": "https://en.wikipedia.org/wiki/Aashiqui_2_(soundtrack)"
+      },
+      {
+        "canonical": "Mera Dil Bhi Kitna Pagal Hai",
+        "display_hi": "मेरा दिल भी कितना पागल है",
+        "aliases": [
+          "मेरा दिल भी कितना पागल है",
+          "Mera Dil Bhi Kitna Pagal"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Saajan"
+      },
+      {
+        "canonical": "Malhari",
+        "display_hi": "मल्हारी",
+        "aliases": [
+          "मल्हारी"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Bajirao_Mastani_(soundtrack)"
+      },
+      {
+        "canonical": "Musafir Hoon Yaaron",
+        "display_hi": "मुसाफ़िर हूँ यारों",
+        "aliases": [
+          "मुसाफ़िर हूँ यारों",
+          "Musafir Hoon Yaaro"
+        ],
+        "seed_weight": 0.0026,
+        "source": "https://en.wikipedia.org/wiki/Parichay_(1972_film)"
+      },
+      {
+        "canonical": "Mere Desh Ki Dharti",
+        "display_hi": "मेरे देश की धरती",
+        "aliases": [
+          "मेरे देश की धरती"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wikipedia.org/wiki/Upkar"
+      },
+      {
+        "canonical": "Main Agar Kahoon",
+        "display_hi": "मैं अगर कहूँ",
+        "aliases": [
+          "मैं अगर कहूँ",
+          "Main Agar Kahun"
+        ],
+        "seed_weight": 0.0022,
+        "source": "https://en.wikipedia.org/wiki/Om_Shanti_Om"
+      },
+      {
+        "canonical": "Morni Banke",
+        "display_hi": "मोरनी बनके",
+        "aliases": [
+          "मोरनी बनके",
+          "Morni Banke Dance"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Badhaai_Ho"
+      },
+      {
+        "canonical": "Maula Mere Maula",
+        "display_hi": "मौला मेरे मौला",
+        "aliases": [
+          "मौला मेरे मौला",
+          "Maula Mere"
+        ],
+        "seed_weight": 0.0018,
+        "source": "https://en.wikipedia.org/wiki/Anwar_(2007_film)"
+      },
+      {
+        "canonical": "Mashallah",
+        "display_hi": "माशाअल्लाह",
+        "aliases": [
+          "माशाअल्लाह",
+          "Mashallah Mashallah"
+        ],
+        "seed_weight": 0.0017,
+        "source": "https://en.wikipedia.org/wiki/Ek_Tha_Tiger"
+      },
+      {
+        "canonical": "Mera Naam Chin Chin Chu",
+        "display_hi": "मेरा नाम चिन चिन चू",
+        "aliases": [
+          "मेरा नाम चिन चिन चू"
+        ],
+        "seed_weight": 0.0016,
+        "fun_fact": "Geeta Dutt sang it, and Helen danced to it.",
+        "source": "https://en.wikipedia.org/wiki/Howrah_Bridge_(film)"
+      },
+      {
+        "canonical": "Mohe Panghat Pe",
+        "display_hi": "मोहे पनघट पे",
+        "aliases": [
+          "मोहे पनघट पे",
+          "Mohe Panghat Pe Nandlal",
+          "Mohe Panghat Pe Nandlal Chhed Gayo Re"
+        ],
+        "seed_weight": 0.0014,
+        "source": "https://en.wikipedia.org/wiki/Mohe_Panghat_Pe_Nandlal_Chhed_Gayo_Re"
+      },
+      {
+        "canonical": "Mast Magan",
+        "display_hi": "मस्त मगन",
+        "aliases": [
+          "मस्त मगन"
+        ],
+        "seed_weight": 0.0013,
+        "source": "https://en.wikipedia.org/wiki/2_States_(2014_film)"
+      },
+      {
+        "canonical": "Mehndi Hai Rachnewali",
+        "display_hi": "मेहंदी है रचने वाली",
+        "aliases": [
+          "मेहंदी है रचने वाली",
+          "Mehendi Hai Rachne Wali"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Zubeidaa"
+      },
+      {
+        "canonical": "Morni Bagha Ma Bole",
+        "display_hi": "मोरनी बागा मा बोले",
+        "aliases": [
+          "मोरनी बागा मा बोले",
+          "Morni Baga Ma Bole"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Lamhe"
+      },
+      {
+        "canonical": "Mera Piya Ghar Aaya",
+        "display_hi": "मेरा पिया घर आया",
+        "aliases": [
+          "मेरा पिया घर आया",
+          "Mera Piya Ghar Aaya O Ramji"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Yaraana_(1995_film)"
+      },
+      {
+        "canonical": "Mera Kuch Samaan",
+        "display_hi": "मेरा कुछ सामान",
+        "aliases": [
+          "मेरा कुछ सामान",
+          "Mera Kuchh Saamaan"
+        ],
+        "seed_weight": 0.0009,
+        "fun_fact": "It won National Film Awards for both its lyricist Gulzar and its singer Asha Bhosle.",
+        "source": "https://en.wikipedia.org/wiki/Ijaazat"
+      },
+      {
+        "canonical": "Mungda",
+        "display_hi": "मुंगड़ा",
+        "aliases": [
+          "मुंगड़ा",
+          "Mungada"
+        ],
+        "seed_weight": 0.0009,
+        "source": "https://en.wikipedia.org/wiki/Inkaar_(1977_film)"
+      },
+      {
+        "canonical": "Mud Mud Ke Na Dekh",
+        "display_hi": "मुड़ मुड़ के न देख",
+        "aliases": [
+          "मुड़ मुड़ के न देख",
+          "Mudh Mudh Ke Na Dekh"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Shree_420"
+      },
+      {
+        "canonical": "Mere Mehboob Qayamat Hogi",
+        "display_hi": "मेरे महबूब क़यामत होगी",
+        "aliases": [
+          "मेरे महबूब क़यामत होगी",
+          "Mere Mehboob Kayamat Hogi"
+        ],
+        "seed_weight": 0.0007,
+        "source": "https://en.wikipedia.org/wiki/Mr._X_in_Bombay"
+      },
+      {
+        "canonical": "Man Dole Mera Tan Dole",
+        "display_hi": "मन डोले मेरा तन डोले",
+        "aliases": [
+          "मन डोले मेरा तन डोले"
+        ],
+        "seed_weight": 0.0007,
+        "source": "https://en.wikipedia.org/wiki/Nagin_(1954_film)"
+      },
+      {
+        "canonical": "Mere Mehboob Tujhe",
+        "display_hi": "मेरे महबूब तुझे",
+        "aliases": [
+          "मेरे महबूब तुझे",
+          "Mere Mehboob Tujhe Meri Mohabbat Ki Kasam"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Mere_Mehboob"
+      },
+      {
+        "canonical": "Maston Ka Jhund",
+        "display_hi": "मस्तों का झुंड",
+        "aliases": [
+          "मस्तों का झुंड"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Bhaag_Milkha_Bhaag"
+      },
+      {
+        "canonical": "Mohabbat Hai Kya Cheez",
+        "display_hi": "मोहब्बत है क्या चीज़",
+        "aliases": [
+          "मोहब्बत है क्या चीज़",
+          "Mohabbat Hai Kya Chij"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Prem_Rog"
+      },
+      {
+        "canonical": "Maana Ke Hum Yaar Nahin",
+        "display_hi": "माना के हम यार नहीं",
+        "aliases": [
+          "माना के हम यार नहीं",
+          "Mana Ke Hum Yaar Nahi"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Meri_Pyaari_Bindu"
+      },
+      {
+        "canonical": "Mere Piya Gaye Rangoon",
+        "display_hi": "मेरे पिया गए रंगून",
+        "aliases": [
+          "मेरे पिया गए रंगून",
+          "Mere Piya Gaye Rangun"
+        ],
+        "seed_weight": 0.0004,
+        "source": "https://en.wikipedia.org/wiki/Patanga_(1949_film)"
+      },
+      {
+        "canonical": "Mora Gora Ang Lai Le",
+        "display_hi": "मोरा गोरा अंग लै ले",
+        "aliases": [
+          "मोरा गोरा अंग लै ले"
+        ],
+        "seed_weight": 0.0004,
+        "fun_fact": "This was Gulzar's first film song as a lyricist.",
+        "source": "https://en.wikipedia.org/wiki/Bandini_(film)"
+      },
+      {
+        "canonical": "Mast Baharon Ka Main Aashiq",
+        "display_hi": "मस्त बहारों का मैं आशिक़",
+        "aliases": [
+          "मस्त बहारों का मैं आशिक़"
+        ],
+        "seed_weight": 0.0004,
+        "source": "https://en.wikipedia.org/wiki/Farz_(1967_film)"
+      },
+      {
+        "canonical": "Man Kyun Behka",
+        "display_hi": "मन क्यूँ बहका",
+        "aliases": [
+          "मन क्यूँ बहका",
+          "Man Kyon Behka",
+          "Mann Kyun Behka"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://en.wikipedia.org/wiki/Utsav_(1984_film)"
+      },
+      {
+        "canonical": "Mann Ki Lagan",
+        "display_hi": "मन की लगन",
+        "aliases": [
+          "मन की लगन",
+          "Man Ki Lagan"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://en.wikipedia.org/wiki/Paap_(2003_film)"
+      },
+      {
+        "canonical": "Mera Dil Todne Wale",
+        "display_hi": "मेरा दिल तोड़ने वाले",
+        "aliases": [
+          "मेरा दिल तोड़ने वाले",
+          "Mera Dil Todne Waale"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://en.wikipedia.org/wiki/Mela_(1948_film)"
+      }
+    ]
+  },
+  {
+    "id": "music-antakshari-chand",
+    "category": "indian-music",
+    "prompt_en": "Antakshari special! Name a Hindi film song with the moon (\"chand\", \"chanda\", \"chandni\" or \"chandrama\") in its title.",
+    "prompt_hinglish": "Antakshari special! Aisa Hindi film gaana batao jiske title mein \"chand\", \"chanda\", \"chandni\" ya \"chandrama\" aata ho.",
+    "prompt_hi": "अंताक्षरी स्पेशल! ऐसा हिंदी फ़िल्मी गाना बताइए जिसके शीर्षक में \"चाँद\", \"चंदा\", \"चाँदनी\" या \"चंद्रमा\" आता हो।",
+    "difficulty": 2,
+    "hint": "The 1950s are full of moonlit duets. Look for songs from films with Nutan, Geeta Bali or Shyama.",
+    "validation_rule": "The answer must be the title or opening line of a song from a Hindi film, and it must contain the word chand, chanda, chandni or chandrama in any spelling.",
+    "round_types": [
+      "janta-ka-jawab",
+      "antakshari",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hindi_film_music",
+      "https://en.wikipedia.org/wiki/Antakshari"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Chand Sifarish",
+        "display_hi": "चाँद सिफ़ारिश",
+        "aliases": [
+          "चाँद सिफ़ारिश",
+          "Chaand Sifarish",
+          "Chaand Sifaarish"
+        ],
+        "seed_weight": 0.25,
+        "source": "https://en.wikipedia.org/wiki/Fanaa_(2006_film)"
+      },
+      {
+        "canonical": "Chaudhvin Ka Chand Ho",
+        "display_hi": "चौदहवीं का चाँद हो",
+        "aliases": [
+          "चौदहवीं का चाँद हो",
+          "Chaudhvin Ka Chand",
+          "Chaudhvi Ka Chand Ho"
+        ],
+        "seed_weight": 0.15,
+        "source": "https://en.wikipedia.org/wiki/Chaudhvin_Ka_Chand"
+      },
+      {
+        "canonical": "Khoya Khoya Chand",
+        "display_hi": "खोया खोया चाँद",
+        "aliases": [
+          "खोया खोया चाँद",
+          "Khoya Khoya Chand Khula Aasman"
+        ],
+        "seed_weight": 0.095,
+        "source": "https://en.wikipedia.org/wiki/Kala_Bazar"
+      },
+      {
+        "canonical": "Chand Chhupa Badal Mein",
+        "display_hi": "चाँद छुपा बादल में",
+        "aliases": [
+          "चाँद छुपा बादल में",
+          "Chand Chupa Badal Mein"
+        ],
+        "seed_weight": 0.072,
+        "source": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam"
+      },
+      {
+        "canonical": "Gali Mein Aaj Chand Nikla",
+        "display_hi": "गली में आज चाँद निकला",
+        "aliases": [
+          "गली में आज चाँद निकला",
+          "Gali Mein Aaj Chaand Nikla",
+          "Tum Aaye To Aaya Mujhe Yaad",
+          "Aaj Chand Nikla"
+        ],
+        "seed_weight": 0.052,
+        "source": "https://en.wikipedia.org/wiki/Zakhm"
+      },
+      {
+        "canonical": "Chanda Hai Tu Mera Suraj Hai Tu",
+        "display_hi": "चंदा है तू मेरा सूरज है तू",
+        "aliases": [
+          "चंदा है तू मेरा सूरज है तू",
+          "Chanda Hai Tu",
+          "Chanda Hai Tu Mera Suraj"
+        ],
+        "seed_weight": 0.042,
+        "source": "https://en.wikipedia.org/wiki/Aradhana_(1969_film)"
+      },
+      {
+        "canonical": "Chand Mera Dil",
+        "display_hi": "चाँद मेरा दिल",
+        "aliases": [
+          "चाँद मेरा दिल",
+          "Chaand Mera Dil"
+        ],
+        "seed_weight": 0.036,
+        "source": "https://en.wikipedia.org/wiki/Hum_Kisise_Kum_Naheen"
+      },
+      {
+        "canonical": "Chanda Re Chanda Re",
+        "display_hi": "चंदा रे चंदा रे",
+        "aliases": [
+          "चंदा रे चंदा रे",
+          "Chanda Re",
+          "Chanda Re Kabhi To Zameen Par Aa"
+        ],
+        "seed_weight": 0.031,
+        "source": "https://en.wikipedia.org/wiki/Sapnay"
+      },
+      {
+        "canonical": "Chaand Taare",
+        "display_hi": "चाँद तारे",
+        "aliases": [
+          "चाँद तारे",
+          "Chand Taare",
+          "Chand Taare Tod Laoon",
+          "Chand Tare Tod Laun"
+        ],
+        "seed_weight": 0.026,
+        "source": "https://en.wikipedia.org/wiki/Yes_Boss_(film)"
+      },
+      {
+        "canonical": "Chandni O Meri Chandni",
+        "display_hi": "चाँदनी ओ मेरी चाँदनी",
+        "aliases": [
+          "चाँदनी ओ मेरी चाँदनी",
+          "O Meri Chandni"
+        ],
+        "seed_weight": 0.023,
+        "fun_fact": "Sridevi sang on this track herself, along with Jolly Mukherjee.",
+        "source": "https://en.wikipedia.org/wiki/Chandni_(1989_film)"
+      },
+      {
+        "canonical": "Maine Poochha Chand Se",
+        "display_hi": "मैंने पूछा चाँद से",
+        "aliases": [
+          "मैंने पूछा चाँद से",
+          "Maine Pucha Chand Se",
+          "Maine Puchha Chand Se"
+        ],
+        "seed_weight": 0.02,
+        "source": "https://en.wikipedia.org/wiki/Abdullah_(film)"
+      },
+      {
+        "canonical": "Chand Si Mehbooba Ho Meri",
+        "display_hi": "चाँद सी महबूबा हो मेरी",
+        "aliases": [
+          "चाँद सी महबूबा हो मेरी",
+          "Chand Si Mehbooba"
+        ],
+        "seed_weight": 0.017,
+        "source": "https://en.wikipedia.org/wiki/Himalay_Ki_God_Mein"
+      },
+      {
+        "canonical": "Chand Phir Nikla",
+        "display_hi": "चाँद फिर निकला",
+        "aliases": [
+          "चाँद फिर निकला",
+          "Chand Phir Nikla Magar Tum Na Aaye"
+        ],
+        "seed_weight": 0.015,
+        "source": "https://en.wikipedia.org/wiki/Paying_Guest_(1957_film)"
+      },
+      {
+        "canonical": "Chanda Chamke",
+        "display_hi": "चंदा चमके",
+        "aliases": [
+          "चंदा चमके",
+          "Chanda Chamke Cham Cham"
+        ],
+        "seed_weight": 0.012,
+        "source": "https://en.wikipedia.org/wiki/Fanaa_(2006_film)"
+      },
+      {
+        "canonical": "Woh Chand Khila",
+        "display_hi": "वो चाँद खिला",
+        "aliases": [
+          "वो चाँद खिला",
+          "Wo Chand Khila"
+        ],
+        "seed_weight": 0.01,
+        "source": "https://en.wikipedia.org/wiki/Anari_(1959_film)"
+      },
+      {
+        "canonical": "Aaja Sanam Madhur Chandni Mein Hum",
+        "display_hi": "आजा सनम मधुर चाँदनी में हम",
+        "aliases": [
+          "आजा सनम मधुर चाँदनी में हम",
+          "Aaja Sanam Madhur Chandni",
+          "Aaja Sanam"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Chori_Chori_(1956_film)"
+      },
+      {
+        "canonical": "Yeh Raat Yeh Chandni Phir Kahan",
+        "display_hi": "ये रात ये चाँदनी फिर कहाँ",
+        "aliases": [
+          "ये रात ये चाँदनी फिर कहाँ",
+          "Yeh Raat Yeh Chandni"
+        ],
+        "seed_weight": 0.0084,
+        "source": "https://en.wikipedia.org/wiki/Jaal_(1952_film)"
+      },
+      {
+        "canonical": "Chand Sitare",
+        "display_hi": "चाँद सितारे",
+        "aliases": [
+          "चाँद सितारे",
+          "Chaand Sitare"
+        ],
+        "seed_weight": 0.0078,
+        "source": "https://en.wikipedia.org/wiki/Kaho_Naa..._Pyaar_Hai"
+      },
+      {
+        "canonical": "Chandni Raat Hai",
+        "display_hi": "चाँदनी रात है",
+        "aliases": [
+          "चाँदनी रात है"
+        ],
+        "seed_weight": 0.0073,
+        "source": "https://en.wikipedia.org/wiki/Baaghi_(1990_film)"
+      },
+      {
+        "canonical": "Aadha Hai Chandrama Raat Aadhi",
+        "display_hi": "आधा है चंद्रमा रात आधी",
+        "aliases": [
+          "आधा है चंद्रमा रात आधी",
+          "Aadha Hai Chandrama"
+        ],
+        "seed_weight": 0.0068,
+        "source": "https://en.wikipedia.org/wiki/Navrang"
+      },
+      {
+        "canonical": "Tu Chanda Main Chandni",
+        "display_hi": "तू चंदा मैं चाँदनी",
+        "aliases": [
+          "तू चंदा मैं चाँदनी"
+        ],
+        "seed_weight": 0.0063,
+        "source": "https://en.wikipedia.org/wiki/Reshma_Aur_Shera"
+      },
+      {
+        "canonical": "Chand Chura Ke Laya Hoon",
+        "display_hi": "चाँद चुरा के लाया हूँ",
+        "aliases": [
+          "चाँद चुरा के लाया हूँ"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Devata_(1978_film)"
+      },
+      {
+        "canonical": "Na Yeh Chand Hoga",
+        "display_hi": "न ये चाँद होगा",
+        "aliases": [
+          "न ये चाँद होगा",
+          "Na Ye Chand Hoga"
+        ],
+        "seed_weight": 0.0055,
+        "source": "https://en.wikipedia.org/wiki/Shart_(1954_film)"
+      },
+      {
+        "canonical": "O Raat Ke Musafir Chanda Zara Bata De",
+        "display_hi": "ओ रात के मुसाफ़िर चंदा ज़रा बता दे",
+        "aliases": [
+          "ओ रात के मुसाफ़िर चंदा ज़रा बता दे",
+          "O Raat Ke Musafir"
+        ],
+        "seed_weight": 0.0051,
+        "source": "https://en.wikipedia.org/wiki/Miss_Mary_(1957_film)"
+      },
+      {
+        "canonical": "Dheere Dheere Chal Chand Gagan Mein",
+        "display_hi": "धीरे धीरे चल चाँद गगन में",
+        "aliases": [
+          "धीरे धीरे चल चाँद गगन में",
+          "Dheere Dheere Chal Chand"
+        ],
+        "seed_weight": 0.0047,
+        "source": "https://en.wikipedia.org/wiki/Love_Marriage_(1959_film)"
+      },
+      {
+        "canonical": "Chanda O Chanda",
+        "display_hi": "चंदा ओ चंदा",
+        "aliases": [
+          "चंदा ओ चंदा"
+        ],
+        "seed_weight": 0.0044,
+        "source": "https://en.wikipedia.org/wiki/Lakhon_Mein_Ek"
+      },
+      {
+        "canonical": "Chaand Nazar Aa Gaya",
+        "display_hi": "चाँद नज़र आ गया",
+        "aliases": [
+          "चाँद नज़र आ गया",
+          "Chand Nazar Aa Gaya"
+        ],
+        "seed_weight": 0.0041,
+        "source": "https://en.wikipedia.org/wiki/Hero_Hindustani"
+      },
+      {
+        "canonical": "Chand Jaise Mukhde Pe",
+        "display_hi": "चाँद जैसे मुखड़े पे",
+        "aliases": [
+          "चाँद जैसे मुखड़े पे",
+          "Chaand Jaise Mukhde Pe"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wikipedia.org/wiki/Sawan_Ko_Aane_Do"
+      },
+      {
+        "canonical": "Suhani Chandni Raatein",
+        "display_hi": "सुहानी चाँदनी रातें",
+        "aliases": [
+          "सुहानी चाँदनी रातें",
+          "Suhaani Chandni Raatein",
+          "Suhani Chandni Raaten"
+        ],
+        "seed_weight": 0.0036,
+        "source": "https://en.wikipedia.org/wiki/Mukti_(1977_film)"
+      },
+      {
+        "canonical": "Chand Sa Mukhda Kyon Sharmaya",
+        "display_hi": "चाँद सा मुखड़ा क्यों शरमाया",
+        "aliases": [
+          "चाँद सा मुखड़ा क्यों शरमाया",
+          "Chand Sa Mukhda"
+        ],
+        "seed_weight": 0.0033,
+        "source": "https://en.wikipedia.org/wiki/Insan_Jaag_Utha"
+      },
+      {
+        "canonical": "Chandni Raatein Pyar Ki Baatein",
+        "display_hi": "चाँदनी रातें प्यार की बातें",
+        "aliases": [
+          "चाँदनी रातें प्यार की बातें",
+          "Chandni Raatein",
+          "Chandni Raaten Pyar Ki Baaten",
+          "Chandni Raaten"
+        ],
+        "seed_weight": 0.0031,
+        "source": "https://en.wikipedia.org/wiki/Jaal_(1952_film)"
+      },
+      {
+        "canonical": "Chanda Ko Dhoondhne Sabhi Taare Nikal Pade",
+        "display_hi": "चंदा को ढूँढ़ने सभी तारे निकल पड़े",
+        "aliases": [
+          "चंदा को ढूँढ़ने सभी तारे निकल पड़े",
+          "Chanda Ko Dhundne",
+          "Chanda Ko Dhoondhne"
+        ],
+        "seed_weight": 0.0029,
+        "source": "https://en.wikipedia.org/wiki/Jeene_Ki_Raah"
+      },
+      {
+        "canonical": "Dekho Woh Chand Chhup Ke Karta Hai",
+        "display_hi": "देखो वो चाँद छुप के करता है",
+        "aliases": [
+          "देखो वो चाँद छुप के करता है",
+          "Dekho Woh Chand"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Shart_(1954_film)"
+      },
+      {
+        "canonical": "Chanda Re Ja Re Ja Re",
+        "display_hi": "चंदा रे जा रे जा रे",
+        "aliases": [
+          "चंदा रे जा रे जा रे",
+          "Chanda Re Ja Re"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Ziddi_(1948_film)"
+      },
+      {
+        "canonical": "Tu Mera Chand Main Teri Chandni",
+        "display_hi": "तू मेरा चाँद मैं तेरी चाँदनी",
+        "aliases": [
+          "तू मेरा चाँद मैं तेरी चाँदनी",
+          "Tu Mera Chand"
+        ],
+        "seed_weight": 0.0023,
+        "source": "https://en.wikipedia.org/wiki/Dillagi_(1949_film)"
+      },
+      {
+        "canonical": "Chanda Dekhe Chanda",
+        "display_hi": "चंदा देखे चंदा",
+        "aliases": [
+          "चंदा देखे चंदा"
+        ],
+        "seed_weight": 0.0022,
+        "source": "https://en.wikipedia.org/wiki/Jhoothi"
+      },
+      {
+        "canonical": "Chandni Raat Mein Ek Baar",
+        "display_hi": "चाँदनी रात में एक बार",
+        "aliases": [
+          "चाँदनी रात में एक बार",
+          "Chandni Raat Mein"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Dil-e-Nadaan"
+      },
+      {
+        "canonical": "Yeh Chand Koi Deewana Hai",
+        "display_hi": "ये चाँद कोई दीवाना है",
+        "aliases": [
+          "ये चाँद कोई दीवाना है"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wikipedia.org/wiki/Chhupa_Rustam_(2001_film)"
+      },
+      {
+        "canonical": "Chand Jane Kahan Kho Gaya",
+        "display_hi": "चाँद जाने कहाँ खो गया",
+        "aliases": [
+          "चाँद जाने कहाँ खो गया"
+        ],
+        "seed_weight": 0.0018,
+        "source": "https://en.wikipedia.org/wiki/Main_Chup_Rahungi"
+      },
+      {
+        "canonical": "Dekh Chand Ki Or",
+        "display_hi": "देख चाँद की ओर",
+        "aliases": [
+          "देख चाँद की ओर"
+        ],
+        "seed_weight": 0.0016,
+        "source": "https://en.wikipedia.org/wiki/Aag_(1948_film)"
+      }
+    ]
+  },
+  {
+    "id": "music-antakshari-barish",
+    "category": "indian-music",
+    "prompt_en": "Antakshari special! Name a Hindi film song with a rain word in its title: sawan, bhadon, barish, barsaat, barkha, megha, badal, ghata, rimjhim, boond or \"barso\".",
+    "prompt_hinglish": "Antakshari special! Aisa Hindi film gaana batao jiske title mein baarish wala shabd ho: sawan, bhadon, barish, barsaat, barkha, megha, badal, ghata, rimjhim, boond ya \"barso\".",
+    "prompt_hi": "अंताक्षरी स्पेशल! ऐसा हिंदी फ़िल्मी गाना बताइए जिसके शीर्षक में बारिश वाला शब्द हो: सावन, भादों, बारिश, बरसात, बरखा, मेघा, बादल, घटा, रिमझिम, बूँद या \"बरसो\"।",
+    "difficulty": 2,
+    "hint": "Black-and-white films loved the monsoon. Think of Bimal Roy, or songs built on rain ragas.",
+    "validation_rule": "The answer must be the title or opening line of a song from a Hindi film, and it must contain sawan, bhadon, barish, barsaat, barkha, megh, badal, badra, ghata, rimjhim, boond or a form of the verb barasna.",
+    "round_types": [
+      "janta-ka-jawab",
+      "antakshari",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hindi_film_music",
+      "https://en.wikipedia.org/wiki/Antakshari"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Tip Tip Barsa Paani",
+        "display_hi": "टिप टिप बरसा पानी",
+        "aliases": [
+          "टिप टिप बरसा पानी",
+          "Tip Tip Barsa Pani",
+          "Tip Tip"
+        ],
+        "seed_weight": 0.25,
+        "source": "https://en.wikipedia.org/wiki/Mohra"
+      },
+      {
+        "canonical": "Rimjhim Gire Sawan",
+        "display_hi": "रिमझिम गिरे सावन",
+        "aliases": [
+          "रिमझिम गिरे सावन",
+          "Rimjhim Gire Saawan"
+        ],
+        "seed_weight": 0.15,
+        "source": "https://en.wikipedia.org/wiki/Manzil_(1979_film)"
+      },
+      {
+        "canonical": "Barso Re",
+        "display_hi": "बरसो रे",
+        "aliases": [
+          "बरसो रे",
+          "Barso Re Megha",
+          "Barso Re Megha Megha",
+          "Nanna Re"
+        ],
+        "seed_weight": 0.095,
+        "fun_fact": "Shreya Ghoshal won a Filmfare Award for this song.",
+        "source": "https://en.wikipedia.org/wiki/Guru_(soundtrack)"
+      },
+      {
+        "canonical": "Sawan Ka Mahina",
+        "display_hi": "सावन का महीना",
+        "aliases": [
+          "सावन का महीना",
+          "Sawan Ka Mahina Pawan Kare Sor"
+        ],
+        "seed_weight": 0.072,
+        "source": "https://en.wikipedia.org/wiki/Milan_(1967_film)"
+      },
+      {
+        "canonical": "Lagi Aaj Sawan Ki",
+        "display_hi": "लगी आज सावन की",
+        "aliases": [
+          "लगी आज सावन की",
+          "Lagi Aaj Sawan Ki Phir Woh Jhadi Hai"
+        ],
+        "seed_weight": 0.052,
+        "source": "https://en.wikipedia.org/wiki/Chandni_(1989_film)"
+      },
+      {
+        "canonical": "Kabhi Jo Baadal Barse",
+        "display_hi": "कभी जो बादल बरसे",
+        "aliases": [
+          "कभी जो बादल बरसे",
+          "Kabhi Jo Badal Barse"
+        ],
+        "seed_weight": 0.042,
+        "source": "https://en.wikipedia.org/wiki/Kabhi_Jo_Baadal_Barse"
+      },
+      {
+        "canonical": "Sawan Aaya Hai",
+        "display_hi": "सावन आया है",
+        "aliases": [
+          "सावन आया है",
+          "Saawan Aaya Hai"
+        ],
+        "seed_weight": 0.036,
+        "source": "https://en.wikipedia.org/wiki/Creature_3D"
+      },
+      {
+        "canonical": "Baarish",
+        "display_hi": "बारिश",
+        "aliases": [
+          "बारिश",
+          "Barish",
+          "Yeh Mausam Ki Baarish",
+          "Ye Mausam Ki Barish"
+        ],
+        "seed_weight": 0.031,
+        "source": "https://en.wikipedia.org/wiki/Half_Girlfriend_(film)"
+      },
+      {
+        "canonical": "Mere Naina Sawan Bhadon",
+        "display_hi": "मेरे नैना सावन भादों",
+        "aliases": [
+          "मेरे नैना सावन भादों",
+          "Mere Naina Sawan Bhado"
+        ],
+        "seed_weight": 0.026,
+        "source": "https://en.wikipedia.org/wiki/Mehbooba_(1976_film)"
+      },
+      {
+        "canonical": "Zindagi Bhar Nahin Bhoolegi Woh Barsaat Ki Raat",
+        "display_hi": "ज़िंदगी भर नहीं भूलेगी वो बरसात की रात",
+        "aliases": [
+          "ज़िंदगी भर नहीं भूलेगी वो बरसात की रात",
+          "Barsaat Ki Raat",
+          "Zindagi Bhar Nahi Bhulegi"
+        ],
+        "seed_weight": 0.023,
+        "source": "https://en.wikipedia.org/wiki/Barsaat_Ki_Raat"
+      },
+      {
+        "canonical": "Rim Jhim Rim Jhim",
+        "display_hi": "रिमझिम रिमझिम",
+        "aliases": [
+          "रिमझिम रिमझिम",
+          "Rim Jhim Rum Jhum"
+        ],
+        "seed_weight": 0.02,
+        "source": "https://en.wikipedia.org/wiki/1942:_A_Love_Story"
+      },
+      {
+        "canonical": "Barsaat Mein Humse Mile Tum",
+        "display_hi": "बरसात में हमसे मिले तुम",
+        "aliases": [
+          "बरसात में हमसे मिले तुम",
+          "Barsaat Mein",
+          "Barsaat Mein Tak Dhina Dhin"
+        ],
+        "seed_weight": 0.017,
+        "source": "https://en.wikipedia.org/wiki/Barsaat_(1949_film)"
+      },
+      {
+        "canonical": "Badal Pe Paaon Hai",
+        "display_hi": "बादल पे पाँव है",
+        "aliases": [
+          "बादल पे पाँव है",
+          "Badal Pe Paon Hai"
+        ],
+        "seed_weight": 0.015,
+        "source": "https://en.wikipedia.org/wiki/Chak_De!_India_(soundtrack)"
+      },
+      {
+        "canonical": "Badal Yun Garajta Hai",
+        "display_hi": "बादल यूँ गरजता है",
+        "aliases": [
+          "बादल यूँ गरजता है",
+          "Baadal Yun Garajta Hai"
+        ],
+        "seed_weight": 0.012,
+        "source": "https://en.wikipedia.org/wiki/Betaab"
+      },
+      {
+        "canonical": "Aaya Sawan Jhoom Ke",
+        "display_hi": "आया सावन झूम के",
+        "aliases": [
+          "आया सावन झूम के",
+          "Aya Sawan Jhoom Ke"
+        ],
+        "seed_weight": 0.01,
+        "source": "https://en.wikipedia.org/wiki/Aya_Sawan_Jhoom_Ke"
+      },
+      {
+        "canonical": "O Sajna Barkha Bahar Aayi",
+        "display_hi": "ओ सजना बरखा बहार आई",
+        "aliases": [
+          "ओ सजना बरखा बहार आई",
+          "O Sajana Barkha Bahar Aai",
+          "Barkha Bahar Aayi"
+        ],
+        "seed_weight": 0.009,
+        "source": "https://en.wikipedia.org/wiki/Parakh_(1960_film)"
+      },
+      {
+        "canonical": "Kali Ghata Chhaye",
+        "display_hi": "काली घटा छाए",
+        "aliases": [
+          "काली घटा छाए",
+          "Kaali Ghata Chhaye"
+        ],
+        "seed_weight": 0.0084,
+        "source": "https://en.wikipedia.org/wiki/Sujata_(1959_film)"
+      },
+      {
+        "canonical": "Megha Re Megha Re",
+        "display_hi": "मेघा रे मेघा रे",
+        "aliases": [
+          "मेघा रे मेघा रे",
+          "Megha Re Megha",
+          "Megha Re"
+        ],
+        "seed_weight": 0.0079,
+        "source": "https://en.wikipedia.org/wiki/Pyaasa_Sawan"
+      },
+      {
+        "canonical": "Barsaat Ke Mausam Mein",
+        "display_hi": "बरसात के मौसम में",
+        "aliases": [
+          "बरसात के मौसम में",
+          "Barsat Ke Mausam Mein"
+        ],
+        "seed_weight": 0.0074,
+        "source": "https://en.wikipedia.org/wiki/Naajayaz"
+      },
+      {
+        "canonical": "Saawan Barse Tarse Dil",
+        "display_hi": "सावन बरसे तरसे दिल",
+        "aliases": [
+          "सावन बरसे तरसे दिल",
+          "Sawan Barse Tarse Dil"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Dahek"
+      },
+      {
+        "canonical": "Allah Megh De",
+        "display_hi": "अल्लाह मेघ दे",
+        "aliases": [
+          "अल्लाह मेघ दे",
+          "Allah Megh De Paani De"
+        ],
+        "seed_weight": 0.0065,
+        "source": "https://en.wikipedia.org/wiki/Guide_(film)"
+      },
+      {
+        "canonical": "Rimjhim Ke Tarane Leke Aayi Barsaat",
+        "display_hi": "रिमझिम के तराने लेके आई बरसात",
+        "aliases": [
+          "रिमझिम के तराने लेके आई बरसात",
+          "Rim Jhim Ke Tarane"
+        ],
+        "seed_weight": 0.0061,
+        "source": "https://en.wikipedia.org/wiki/Kala_Bazar"
+      },
+      {
+        "canonical": "Megha Chhaye Aadhi Raat",
+        "display_hi": "मेघा छाए आधी रात",
+        "aliases": [
+          "मेघा छाए आधी रात",
+          "Megha Chaye Aadhi Raat"
+        ],
+        "seed_weight": 0.0057,
+        "fun_fact": "It is set in raga Patdeep.",
+        "source": "https://en.wikipedia.org/wiki/Sharmeelee"
+      },
+      {
+        "canonical": "Rim Jhim Ke Geet Sawan Gaye",
+        "display_hi": "रिमझिम के गीत सावन गाए",
+        "aliases": [
+          "रिमझिम के गीत सावन गाए",
+          "Rimjhim Ke Geet Sawan Gaaye"
+        ],
+        "seed_weight": 0.0054,
+        "source": "https://en.wikipedia.org/wiki/Anjaana"
+      },
+      {
+        "canonical": "Sawan Ko Aane Do",
+        "display_hi": "सावन को आने दो",
+        "aliases": [
+          "सावन को आने दो",
+          "Saawan Ko Aane Do"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Sawan_Ko_Aane_Do"
+      },
+      {
+        "canonical": "Hariyala Sawan Dhol Bajata Aaya",
+        "display_hi": "हरियाला सावन ढोल बजाता आया",
+        "aliases": [
+          "हरियाला सावन ढोल बजाता आया",
+          "Hariyala Sawan"
+        ],
+        "seed_weight": 0.0047,
+        "source": "https://en.wikipedia.org/wiki/Do_Bigha_Zamin"
+      },
+      {
+        "canonical": "O Ghata Sanwari",
+        "display_hi": "ओ घटा साँवरी",
+        "aliases": [
+          "ओ घटा साँवरी",
+          "O Ghata Saanwari"
+        ],
+        "seed_weight": 0.0044,
+        "source": "https://en.wikipedia.org/wiki/Abhinetri_(1970_film)"
+      },
+      {
+        "canonical": "Boondon Se Baatein",
+        "display_hi": "बूँदों से बातें",
+        "aliases": [
+          "बूँदों से बातें",
+          "Boondon Se Baaten"
+        ],
+        "seed_weight": 0.0041,
+        "fun_fact": "A. R. Rahman composed it.",
+        "source": "https://en.wikipedia.org/wiki/Thakshak"
+      },
+      {
+        "canonical": "Sawan Ke Jhoole Pade Hai",
+        "display_hi": "सावन के झूले पड़े हैं",
+        "aliases": [
+          "सावन के झूले पड़े हैं",
+          "Sawan Ke Jhoole Pade",
+          "Saawan Ke Jhoole"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Jurmana_(1979_film)"
+      },
+      {
+        "canonical": "Garjat Barsat Sawan Aayo Re",
+        "display_hi": "गरजत बरसत सावन आयो रे",
+        "aliases": [
+          "गरजत बरसत सावन आयो रे",
+          "Garjat Barsat Sawan"
+        ],
+        "seed_weight": 0.0036,
+        "fun_fact": "It is set in raga Gaud Malhar.",
+        "source": "https://en.wikipedia.org/wiki/Barsaat_Ki_Raat"
+      },
+      {
+        "canonical": "Umad Ghumad Kar Aayi Re Ghata",
+        "display_hi": "उमड़ घुमड़ कर आई रे घटा",
+        "aliases": [
+          "उमड़ घुमड़ कर आई रे घटा",
+          "Umad Ghumad Kar Aayi"
+        ],
+        "seed_weight": 0.0034,
+        "source": "https://en.wikipedia.org/wiki/Do_Aankhen_Barah_Haath"
+      },
+      {
+        "canonical": "Kahan Se Aaye Badra",
+        "display_hi": "कहाँ से आए बदरा",
+        "aliases": [
+          "कहाँ से आए बदरा",
+          "Kahaan Se Aaye Badra"
+        ],
+        "seed_weight": 0.0032,
+        "source": "https://en.wikipedia.org/wiki/Chashme_Buddoor_(1981_film)"
+      },
+      {
+        "canonical": "Ghar Aaja Ghir Aaye Badra",
+        "display_hi": "घर आजा घिर आए बदरा",
+        "aliases": [
+          "घर आजा घिर आए बदरा",
+          "Ghar Aaja Ghir Aaye"
+        ],
+        "seed_weight": 0.003,
+        "fun_fact": "The film was R. D. Burman's first as an independent composer.",
+        "source": "https://en.wikipedia.org/wiki/Chhote_Nawab"
+      },
+      {
+        "canonical": "Main Pyaasa Tum Sawan",
+        "display_hi": "मैं प्यासा तुम सावन",
+        "aliases": [
+          "मैं प्यासा तुम सावन",
+          "Main Pyasa Tu Sawan"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Faraar_(1975_film)"
+      },
+      {
+        "canonical": "Rum Jhum Barse Badarwa",
+        "display_hi": "रुमझुम बरसे बदरवा",
+        "aliases": [
+          "रुमझुम बरसे बदरवा",
+          "Rum Jhum Barse Baadarwa"
+        ],
+        "seed_weight": 0.0026,
+        "source": "https://en.wikipedia.org/wiki/Rattan_(film)"
+      },
+      {
+        "canonical": "Sawan Ke Badalo",
+        "display_hi": "सावन के बादलो",
+        "aliases": [
+          "सावन के बादलो",
+          "Sawan Ke Badalon",
+          "Sawan Ke Baadalo"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Rattan_(film)"
+      },
+      {
+        "canonical": "Badal Ghumad Badh Aaye",
+        "display_hi": "बादल घुमड़ बढ़ आए",
+        "aliases": [
+          "बादल घुमड़ बढ़ आए",
+          "Baadal Ghumad Badh Aaye"
+        ],
+        "seed_weight": 0.0023,
+        "source": "https://en.wikipedia.org/wiki/Saaz_(film)"
+      }
+    ]
+  },
+  {
+    "id": "music-rahman-films",
+    "category": "indian-music",
+    "prompt_en": "Name a film with music by A. R. Rahman.",
+    "prompt_hinglish": "Aisi film batao jismein A. R. Rahman ka music ho.",
+    "prompt_hi": "ऐसी फ़िल्म बताइए जिसमें ए. आर. रहमान का संगीत हो।",
+    "difficulty": 1,
+    "hint": "He has scored Hollywood sports dramas, a Persian epic and a Mandarin adventure.",
+    "validation_rule": "The answer must be a released film, in any language, whose songs or background score were composed by A. R. Rahman; a dubbed title counts as the same film, and a single guest song does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla",
+      "antakshari"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Roja",
+        "display_hi": "रोजा",
+        "aliases": [
+          "रोजा",
+          "Roja 1992"
+        ],
+        "seed_weight": 0.25
+      },
+      {
+        "canonical": "Rockstar",
+        "display_hi": "रॉकस्टार",
+        "aliases": [
+          "रॉकस्टार"
+        ],
+        "seed_weight": 0.15
+      },
+      {
+        "canonical": "Lagaan",
+        "display_hi": "लगान",
+        "aliases": [
+          "लगान",
+          "Lagan"
+        ],
+        "seed_weight": 0.095
+      },
+      {
+        "canonical": "Taal",
+        "display_hi": "ताल",
+        "aliases": [
+          "ताल"
+        ],
+        "seed_weight": 0.072
+      },
+      {
+        "canonical": "Dil Se..",
+        "display_hi": "दिल से",
+        "aliases": [
+          "दिल से",
+          "Uyire"
+        ],
+        "seed_weight": 0.052
+      },
+      {
+        "canonical": "Slumdog Millionaire",
+        "display_hi": "स्लमडॉग मिलियनेयर",
+        "aliases": [
+          "स्लमडॉग मिलियनेयर",
+          "Slumdog"
+        ],
+        "seed_weight": 0.042,
+        "fun_fact": "It won Rahman two Academy Awards.",
+        "source": "https://en.wikipedia.org/wiki/A._R._Rahman"
+      },
+      {
+        "canonical": "Bombay",
+        "display_hi": "बॉम्बे",
+        "aliases": [
+          "बॉम्बे",
+          "Bombay 1995"
+        ],
+        "seed_weight": 0.036
+      },
+      {
+        "canonical": "Rangeela",
+        "display_hi": "रंगीला",
+        "aliases": [
+          "रंगीला",
+          "Rangila"
+        ],
+        "seed_weight": 0.031
+      },
+      {
+        "canonical": "Rang De Basanti",
+        "display_hi": "रंग दे बसंती",
+        "aliases": [
+          "रंग दे बसंती",
+          "RDB"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Ramayana: Part 1",
+        "display_hi": "रामायण: पार्ट 1",
+        "aliases": [
+          "रामायण: पार्ट 1",
+          "Ramayana",
+          "Ramayan",
+          "Ramayana Part One"
+        ],
+        "seed_weight": 0.023,
+        "fun_fact": "He shared the score with Hans Zimmer.",
+        "source": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+      },
+      {
+        "canonical": "Jodhaa Akbar",
+        "display_hi": "जोधा अकबर",
+        "aliases": [
+          "जोधा अकबर",
+          "Jodha Akbar"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Guru",
+        "display_hi": "गुरु",
+        "aliases": [
+          "गुरु"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Swades",
+        "display_hi": "स्वदेस",
+        "aliases": [
+          "स्वदेस",
+          "Swadesh"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Tamasha",
+        "display_hi": "तमाशा",
+        "aliases": [
+          "तमाशा"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Delhi-6",
+        "display_hi": "दिल्ली-6",
+        "aliases": [
+          "दिल्ली-6",
+          "Dilli 6"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Chhaava",
+        "display_hi": "छावा",
+        "aliases": [
+          "छावा",
+          "Chhava",
+          "Chava"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Saathiya",
+        "display_hi": "साथिया",
+        "aliases": [
+          "साथिया",
+          "Sathiya"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Raanjhanaa",
+        "display_hi": "राँझणा",
+        "aliases": [
+          "राँझणा",
+          "Ranjhana",
+          "Raanjhana"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Ghajini",
+        "display_hi": "गजनी",
+        "aliases": [
+          "गजनी",
+          "Gajni"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Highway",
+        "display_hi": "हाईवे",
+        "aliases": [
+          "हाईवे"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Jaane Tu... Ya Jaane Na",
+        "display_hi": "जाने तू या जाने ना",
+        "aliases": [
+          "जाने तू या जाने ना",
+          "JTYJN"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Amar Singh Chamkila",
+        "display_hi": "अमर सिंह चमकीला",
+        "aliases": [
+          "अमर सिंह चमकीला",
+          "Chamkila"
+        ],
+        "seed_weight": 0.0054
+      },
+      {
+        "canonical": "Ponniyin Selvan: I",
+        "display_hi": "पोन्नियिन सेल्वन 1",
+        "aliases": [
+          "पोन्नियिन सेल्वन 1",
+          "Ponniyin Selvan",
+          "PS1"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Ponniyin Selvan: II",
+        "display_hi": "पोन्नियिन सेल्वन 2",
+        "aliases": [
+          "पोन्नियिन सेल्वन 2",
+          "PS2",
+          "Ponniyin Selvan 2"
+        ],
+        "seed_weight": 0.0045
+      },
+      {
+        "canonical": "Enthiran",
+        "display_hi": "एंथिरन",
+        "aliases": [
+          "एंथिरन",
+          "Robot",
+          "Endhiran",
+          "रोबोट"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Kadhalan",
+        "display_hi": "कादलन",
+        "aliases": [
+          "कादलन",
+          "Kaadhalan",
+          "Humse Hai Muqabla",
+          "हमसे है मुक़ाबला"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Jab Tak Hai Jaan",
+        "display_hi": "जब तक है जान",
+        "aliases": [
+          "जब तक है जान",
+          "JTHJ"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Dil Bechara",
+        "display_hi": "दिल बेचारा",
+        "aliases": [
+          "दिल बेचारा"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Mohenjo Daro",
+        "display_hi": "मोहेंजो दारो",
+        "aliases": [
+          "मोहेंजो दारो"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Nayak",
+        "display_hi": "नायक",
+        "aliases": [
+          "नायक",
+          "Nayak The Real Hero"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Yuva",
+        "display_hi": "युवा",
+        "aliases": [
+          "युवा",
+          "Aayutha Ezhuthu"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Robot 2.0",
+        "display_hi": "रोबोट 2.0",
+        "aliases": [
+          "रोबोट 2.0",
+          "2.0",
+          "Robot 2",
+          "Enthiran 2",
+          "2 Point 0"
+        ],
+        "seed_weight": 0.0023,
+        "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+      },
+      {
+        "canonical": "Tere Ishk Mein",
+        "display_hi": "तेरे इश्क़ में",
+        "aliases": [
+          "तेरे इश्क़ में",
+          "Tere Ishq Mein"
+        ],
+        "seed_weight": 0.0021
+      },
+      {
+        "canonical": "OK Jaanu",
+        "display_hi": "ओके जानू",
+        "aliases": [
+          "ओके जानू",
+          "Ok Janu"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Indian",
+        "display_hi": "इंडियन",
+        "aliases": [
+          "इंडियन",
+          "Hindustani",
+          "हिंदुस्तानी"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Jeans",
+        "display_hi": "जीन्स",
+        "aliases": [
+          "जीन्स"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "The Legend of Bhagat Singh",
+        "display_hi": "द लीजेंड ऑफ़ भगत सिंह",
+        "aliases": [
+          "द लीजेंड ऑफ़ भगत सिंह",
+          "Legend of Bhagat Singh"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Zubeidaa",
+        "display_hi": "ज़ुबैदा",
+        "aliases": [
+          "ज़ुबैदा",
+          "Zubeida"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Mangal Pandey: The Rising",
+        "display_hi": "मंगल पांडे",
+        "aliases": [
+          "मंगल पांडे",
+          "Mangal Pandey",
+          "The Rising"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Mersal",
+        "display_hi": "मेर्सल",
+        "aliases": [
+          "मेर्सल"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Muthu",
+        "display_hi": "मुथु",
+        "aliases": [
+          "मुथु"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Pukar",
+        "display_hi": "पुकार",
+        "aliases": [
+          "पुकार"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "127 Hours",
+        "display_hi": "127 आवर्स",
+        "aliases": [
+          "127 आवर्स"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Yuvvraaj",
+        "display_hi": "युवराज",
+        "aliases": [
+          "युवराज",
+          "Yuvraaj",
+          "Yuvraj"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Raavan",
+        "display_hi": "रावण",
+        "aliases": [
+          "रावण",
+          "Ravan",
+          "Raavanan"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Alaipayuthey",
+        "display_hi": "अलैपायुदे",
+        "aliases": [
+          "अलैपायुदे"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Vinnaithaandi Varuvaayaa",
+        "display_hi": "विन्नैतांडी वरुवाया",
+        "aliases": [
+          "विन्नैतांडी वरुवाया",
+          "VTV",
+          "Vinnaithandi Varuvaya"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Atrangi Re",
+        "display_hi": "अतरंगी रे",
+        "aliases": [
+          "अतरंगी रे"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Mimi",
+        "display_hi": "मिमी",
+        "aliases": [
+          "मिमी"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Thug Life",
+        "display_hi": "ठग लाइफ़",
+        "aliases": [
+          "ठग लाइफ़"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Bigil",
+        "display_hi": "बिगिल",
+        "aliases": [
+          "बिगिल"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Kisna",
+        "display_hi": "किसना",
+        "aliases": [
+          "किसना",
+          "Kisna The Warrior Poet"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Maidaan",
+        "display_hi": "मैदान",
+        "aliases": [
+          "मैदान",
+          "Maidan"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Aadujeevitham",
+        "display_hi": "आडुजीवितम",
+        "aliases": [
+          "आडुजीवितम",
+          "The Goat Life",
+          "Goat Life"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Water",
+        "display_hi": "वॉटर",
+        "aliases": [
+          "वॉटर"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "99 Songs",
+        "display_hi": "99 सॉन्ग्स",
+        "aliases": [
+          "99 सॉन्ग्स",
+          "Ninety Nine Songs"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "1947 Earth",
+        "display_hi": "1947 अर्थ",
+        "aliases": [
+          "1947 अर्थ",
+          "Earth"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Doli Saja Ke Rakhna",
+        "display_hi": "डोली सजा के रखना",
+        "aliases": [
+          "डोली सजा के रखना"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Ada... A Way of Life",
+        "display_hi": "अदा",
+        "aliases": [
+          "अदा",
+          "Ada"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Peddi",
+        "display_hi": "पेद्दी",
+        "aliases": [
+          "पेद्दी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Iruvar",
+        "display_hi": "इरुवर",
+        "aliases": [
+          "इरुवर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Thakshak",
+        "display_hi": "तक्षक",
+        "aliases": [
+          "तक्षक",
+          "Takshak"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Couples Retreat",
+        "display_hi": "कपल्स रिट्रीट",
+        "aliases": [
+          "कपल्स रिट्रीट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Million Dollar Arm",
+        "display_hi": "मिलियन डॉलर आर्म",
+        "aliases": [
+          "मिलियन डॉलर आर्म"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "This Disney film tells of two Indian lads who tried out for Major League Baseball.",
+        "source": "https://en.wikipedia.org/wiki/Million_Dollar_Arm"
+      },
+      {
+        "canonical": "The Hundred-Foot Journey",
+        "display_hi": "द हंड्रेड-फ़ुट जर्नी",
+        "aliases": [
+          "द हंड्रेड-फ़ुट जर्नी",
+          "Hundred Foot Journey"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Viceroy's House",
+        "display_hi": "वायसरॉयज़ हाउस",
+        "aliases": [
+          "वायसरॉयज़ हाउस",
+          "Partition 1947"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Muhammad: The Messenger of God",
+        "display_hi": "मुहम्मद: द मैसेंजर ऑफ़ गॉड",
+        "aliases": [
+          "मुहम्मद: द मैसेंजर ऑफ़ गॉड"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Yoddha",
+        "display_hi": "योद्धा",
+        "aliases": [
+          "योद्धा",
+          "Yodha"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "This 1992 Malayalam film was among his very first.",
+        "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+      },
+      {
+        "canonical": "Warriors of Heaven and Earth",
+        "display_hi": "वॉरियर्स ऑफ़ हेवन ऐंड अर्थ",
+        "aliases": [
+          "वॉरियर्स ऑफ़ हेवन ऐंड अर्थ"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "It is a Chinese film in Mandarin.",
+        "source": "https://en.wikipedia.org/wiki/A._R._Rahman_discography"
+      },
+      {
+        "canonical": "Pele",
+        "display_hi": "पेले",
+        "aliases": [
+          "पेले",
+          "Pele Birth of a Legend"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Pippa",
+        "display_hi": "पिप्पा",
+        "aliases": [
+          "पिप्पा"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Bombil and Beatrice",
+        "display_hi": "बॉम्बिल ऐंड बिएट्रिस",
+        "aliases": [
+          "बॉम्बिल ऐंड बिएट्रिस"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "music-filmfare-singers",
+    "category": "indian-music",
+    "prompt_en": "Name a singer who has won a Filmfare Award for Best Playback Singer (Hindi).",
+    "prompt_hinglish": "Aise singer ka naam batao jisne Filmfare Best Playback Singer award jeeta ho.",
+    "prompt_hi": "ऐसे गायक या गायिका का नाम बताइए जिसने फ़िल्मफ़ेयर सर्वश्रेष्ठ पार्श्व गायन पुरस्कार जीता हो।",
+    "difficulty": 2,
+    "hint": "A nomination is not enough, and some legends never won. Look at one-time winners of the 1970s and 1980s.",
+    "validation_rule": "The answer must be a singer who won the Filmfare Award for Best Male or Female Playback Singer, or the single combined award given before 1968, at the Hindi-cinema ceremony; nominees do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Male_Playback_Singer",
+      "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Female_Playback_Singer"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Arijit Singh",
+        "display_hi": "अरिजीत सिंह",
+        "aliases": [
+          "अरिजीत सिंह",
+          "Arijit"
+        ],
+        "seed_weight": 0.25
+      },
+      {
+        "canonical": "Lata Mangeshkar",
+        "display_hi": "लता मंगेशकर",
+        "aliases": [
+          "लता मंगेशकर",
+          "Lata",
+          "Lata Didi"
+        ],
+        "seed_weight": 0.15,
+        "fun_fact": "She won the first playback award, in 1959.",
+        "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Female_Playback_Singer"
+      },
+      {
+        "canonical": "Kishore Kumar",
+        "display_hi": "किशोर कुमार",
+        "aliases": [
+          "किशोर कुमार",
+          "Kishore Da",
+          "Kishore"
+        ],
+        "seed_weight": 0.095
+      },
+      {
+        "canonical": "Shreya Ghoshal",
+        "display_hi": "श्रेया घोषाल",
+        "aliases": [
+          "श्रेया घोषाल",
+          "Shreya"
+        ],
+        "seed_weight": 0.072
+      },
+      {
+        "canonical": "Sonu Nigam",
+        "display_hi": "सोनू निगम",
+        "aliases": [
+          "सोनू निगम",
+          "Sonu"
+        ],
+        "seed_weight": 0.052
+      },
+      {
+        "canonical": "Mohammed Rafi",
+        "display_hi": "मोहम्मद रफ़ी",
+        "aliases": [
+          "मोहम्मद रफ़ी",
+          "Rafi",
+          "Mohammad Rafi",
+          "Rafi Sahab"
+        ],
+        "seed_weight": 0.042
+      },
+      {
+        "canonical": "Asha Bhosle",
+        "display_hi": "आशा भोसले",
+        "aliases": [
+          "आशा भोसले",
+          "Asha",
+          "Asha Bhonsle",
+          "Asha Tai"
+        ],
+        "seed_weight": 0.036
+      },
+      {
+        "canonical": "Udit Narayan",
+        "display_hi": "उदित नारायण",
+        "aliases": [
+          "उदित नारायण",
+          "Udit"
+        ],
+        "seed_weight": 0.031
+      },
+      {
+        "canonical": "Kumar Sanu",
+        "display_hi": "कुमार सानू",
+        "aliases": [
+          "कुमार सानू",
+          "Sanu"
+        ],
+        "seed_weight": 0.026,
+        "fun_fact": "He won five years in a row, from 1991 to 1995.",
+        "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Male_Playback_Singer"
+      },
+      {
+        "canonical": "Alka Yagnik",
+        "display_hi": "अलका याग्निक",
+        "aliases": [
+          "अलका याग्निक",
+          "Alka"
+        ],
+        "seed_weight": 0.023
+      },
+      {
+        "canonical": "Mukesh",
+        "display_hi": "मुकेश",
+        "aliases": [
+          "मुकेश"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Sunidhi Chauhan",
+        "display_hi": "सुनिधि चौहान",
+        "aliases": [
+          "सुनिधि चौहान",
+          "Sunidhi"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Mohit Chauhan",
+        "display_hi": "मोहित चौहान",
+        "aliases": [
+          "मोहित चौहान"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Himesh Reshammiya",
+        "display_hi": "हिमेश रेशमिया",
+        "aliases": [
+          "हिमेश रेशमिया",
+          "Himesh"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Kavita Krishnamurthy",
+        "display_hi": "कविता कृष्णमूर्ति",
+        "aliases": [
+          "कविता कृष्णमूर्ति",
+          "Kavita Krishnamurti"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Shaan",
+        "display_hi": "शान",
+        "aliases": [
+          "शान"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Sukhwinder Singh",
+        "display_hi": "सुखविंदर सिंह",
+        "aliases": [
+          "सुखविंदर सिंह",
+          "Sukhwinder"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Rahat Fateh Ali Khan",
+        "display_hi": "राहत फ़तेह अली ख़ान",
+        "aliases": [
+          "राहत फ़तेह अली ख़ान",
+          "Rahat"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Kailash Kher",
+        "display_hi": "कैलाश खेर",
+        "aliases": [
+          "कैलाश खेर"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Anuradha Paudwal",
+        "display_hi": "अनुराधा पौडवाल",
+        "aliases": [
+          "अनुराधा पौडवाल"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Manna Dey",
+        "display_hi": "मन्ना डे",
+        "aliases": [
+          "मन्ना डे"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "B Praak",
+        "display_hi": "बी प्राक",
+        "aliases": [
+          "बी प्राक",
+          "B Prak"
+        ],
+        "seed_weight": 0.0054
+      },
+      {
+        "canonical": "Ayushmann Khurrana",
+        "display_hi": "आयुष्मान ख़ुराना",
+        "aliases": [
+          "आयुष्मान ख़ुराना",
+          "Ayushman Khurana"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Lucky Ali",
+        "display_hi": "लकी अली",
+        "aliases": [
+          "लकी अली"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "S. P. Balasubrahmanyam",
+        "display_hi": "एस.पी. बालासुब्रमण्यम",
+        "aliases": [
+          "एस.पी. बालासुब्रमण्यम",
+          "SPB",
+          "SP Balasubramaniam"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Abhijeet Bhattacharya",
+        "display_hi": "अभिजीत भट्टाचार्य",
+        "aliases": [
+          "अभिजीत भट्टाचार्य",
+          "Abhijeet"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://en.wikipedia.org/wiki/Abhijeet_Bhattacharya"
+      },
+      {
+        "canonical": "Shilpa Rao",
+        "display_hi": "शिल्पा राव",
+        "aliases": [
+          "शिल्पा राव"
+        ],
+        "seed_weight": 0.0036
+      },
+      {
+        "canonical": "Kanika Kapoor",
+        "display_hi": "कनिका कपूर",
+        "aliases": [
+          "कनिका कपूर"
+        ],
+        "seed_weight": 0.0033
+      },
+      {
+        "canonical": "Asees Kaur",
+        "display_hi": "असीस कौर",
+        "aliases": [
+          "असीस कौर"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Monali Thakur",
+        "display_hi": "मोनाली ठाकुर",
+        "aliases": [
+          "मोनाली ठाकुर"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Neha Bhasin",
+        "display_hi": "नेहा भसीन",
+        "aliases": [
+          "नेहा भसीन"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Usha Uthup",
+        "display_hi": "उषा उत्थुप",
+        "aliases": [
+          "उषा उत्थुप"
+        ],
+        "seed_weight": 0.0023,
+        "fun_fact": "At 64, she is the oldest winner of the female award.",
+        "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Female_Playback_Singer"
+      },
+      {
+        "canonical": "Rekha Bhardwaj",
+        "display_hi": "रेखा भारद्वाज",
+        "aliases": [
+          "रेखा भारद्वाज"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Ankit Tiwari",
+        "display_hi": "अंकित तिवारी",
+        "aliases": [
+          "अंकित तिवारी"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Mahendra Kapoor",
+        "display_hi": "महेंद्र कपूर",
+        "aliases": [
+          "महेंद्र कपूर"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "K. J. Yesudas",
+        "display_hi": "के.जे. येसुदास",
+        "aliases": [
+          "के.जे. येसुदास",
+          "Yesudas"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Alisha Chinai",
+        "display_hi": "अलीशा चिनॉय",
+        "aliases": [
+          "अलीशा चिनॉय",
+          "Alisha"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Kunal Ganjawala",
+        "display_hi": "कुणाल गांजावाला",
+        "aliases": [
+          "कुणाल गांजावाला"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Jaspinder Narula",
+        "display_hi": "जसपिंदर नरूला",
+        "aliases": [
+          "जसपिंदर नरूला"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Shalmali Kholgade",
+        "display_hi": "शाल्मली खोलगड़े",
+        "aliases": [
+          "शाल्मली खोलगड़े",
+          "Shalmali"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Mamta Sharma",
+        "display_hi": "ममता शर्मा",
+        "aliases": [
+          "ममता शर्मा"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Amit Kumar",
+        "display_hi": "अमित कुमार",
+        "aliases": [
+          "अमित कुमार"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Kavita Seth",
+        "display_hi": "कविता सेठ",
+        "aliases": [
+          "कविता सेठ"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Madhubanti Bagchi",
+        "display_hi": "मधुबंती बागची",
+        "aliases": [
+          "मधुबंती बागची"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Bhupinder Babbal",
+        "display_hi": "भूपिंदर बब्बल",
+        "aliases": [
+          "भूपिंदर बब्बल"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Ila Arun",
+        "display_hi": "इला अरुण",
+        "aliases": [
+          "इला अरुण"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Nazia Hassan",
+        "display_hi": "नाज़िया हसन",
+        "aliases": [
+          "नाज़िया हसन",
+          "Nazia Hasan"
+        ],
+        "seed_weight": 0.0007,
+        "fun_fact": "She won at 15, the youngest ever in the female category.",
+        "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Female_Playback_Singer"
+      },
+      {
+        "canonical": "Salma Agha",
+        "display_hi": "सलमा आग़ा",
+        "aliases": [
+          "सलमा आग़ा"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Raghav Chaitanya",
+        "display_hi": "राघव चैतन्य",
+        "aliases": [
+          "राघव चैतन्य"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Meghna Mishra",
+        "display_hi": "मेघना मिश्रा",
+        "aliases": [
+          "मेघना मिश्रा"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Vani Jairam",
+        "display_hi": "वाणी जयराम",
+        "aliases": [
+          "वाणी जयराम",
+          "Vani Jayaram"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Hemlata",
+        "display_hi": "हेमलता",
+        "aliases": [
+          "हेमलता"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Narendra Chanchal",
+        "display_hi": "नरेंद्र चंचल",
+        "aliases": [
+          "नरेंद्र चंचल"
+        ],
+        "seed_weight": 0.0004,
+        "fun_fact": "The bhajan singer won for a song in Bobby.",
+        "source": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Male_Playback_Singer"
+      },
+      {
+        "canonical": "Parveen Sultana",
+        "display_hi": "परवीन सुल्ताना",
+        "aliases": [
+          "परवीन सुल्ताना",
+          "Begum Parveen Sultana"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Sulakshana Pandit",
+        "display_hi": "सुलक्षणा पंडित",
+        "aliases": [
+          "सुलक्षणा पंडित"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Preeti Sagar",
+        "display_hi": "प्रीति सागर",
+        "aliases": [
+          "प्रीति सागर"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Sharda",
+        "display_hi": "शारदा",
+        "aliases": [
+          "शारदा",
+          "Sharda Rajan Iyengar"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Sapna Mukherjee",
+        "display_hi": "सपना मुखर्जी",
+        "aliases": [
+          "सपना मुखर्जी"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Aarti Mukherji",
+        "display_hi": "आरती मुखर्जी",
+        "aliases": [
+          "आरती मुखर्जी",
+          "Arati Mukherjee",
+          "Aarti Mukherjee"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Anupama Deshpande",
+        "display_hi": "अनुपमा देशपांडे",
+        "aliases": [
+          "अनुपमा देशपांडे"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "music-indian-bands",
+    "category": "indian-music",
+    "prompt_en": "Name a band or music group from India.",
+    "prompt_hinglish": "Bharat ke kisi music band ya group ka naam batao.",
+    "prompt_hi": "भारत के किसी म्यूज़िक बैंड या समूह का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Look east to Kolkata and Shillong, or south to Kochi. Metal heads have plenty of options too.",
+    "validation_rule": "The answer must be a named music band or group of two or more performers that was formed in India or is based there, in any genre and whether or not it is still active; film composer teams such as Vishal–Shekhar do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "eklauta"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_rock"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Indian Ocean",
+        "display_hi": "इंडियन ओशन",
+        "aliases": [
+          "इंडियन ओशन",
+          "Indian Ocean Band"
+        ],
+        "seed_weight": 0.25,
+        "source": "https://en.wikipedia.org/wiki/Indian_Ocean_(band)"
+      },
+      {
+        "canonical": "The Local Train",
+        "display_hi": "द लोकल ट्रेन",
+        "aliases": [
+          "द लोकल ट्रेन",
+          "Local Train"
+        ],
+        "seed_weight": 0.15,
+        "source": "https://en.wikipedia.org/wiki/The_Local_Train"
+      },
+      {
+        "canonical": "Euphoria",
+        "display_hi": "यूफ़ोरिया",
+        "aliases": [
+          "यूफ़ोरिया",
+          "Euphoria Band",
+          "Palash Sen Band"
+        ],
+        "seed_weight": 0.095,
+        "source": "https://en.wikipedia.org/wiki/Euphoria_(Indian_band)"
+      },
+      {
+        "canonical": "Sanam",
+        "display_hi": "सनम",
+        "aliases": [
+          "सनम",
+          "Sanam Band"
+        ],
+        "seed_weight": 0.072,
+        "source": "https://en.wikipedia.org/wiki/Sanam_(band)"
+      },
+      {
+        "canonical": "Kailasa",
+        "display_hi": "कैलासा",
+        "aliases": [
+          "कैलासा",
+          "Kailasa Band",
+          "Kailash Kher Band"
+        ],
+        "seed_weight": 0.052,
+        "source": "https://en.wikipedia.org/wiki/Kailasa_(band)"
+      },
+      {
+        "canonical": "Bloodywood",
+        "display_hi": "ब्लडीवुड",
+        "aliases": [
+          "ब्लडीवुड"
+        ],
+        "seed_weight": 0.042,
+        "source": "https://en.wikipedia.org/wiki/Bloodywood"
+      },
+      {
+        "canonical": "Agnee",
+        "display_hi": "अग्नि",
+        "aliases": [
+          "अग्नि",
+          "Agnee Band",
+          "Agni"
+        ],
+        "seed_weight": 0.036,
+        "source": "https://en.wikipedia.org/wiki/Agnee_(band)"
+      },
+      {
+        "canonical": "When Chai Met Toast",
+        "display_hi": "वेन चाय मेट टोस्ट",
+        "aliases": [
+          "वेन चाय मेट टोस्ट",
+          "WCMT"
+        ],
+        "seed_weight": 0.031,
+        "source": "https://en.wikipedia.org/wiki/When_Chai_Met_Toast"
+      },
+      {
+        "canonical": "Silk Route",
+        "display_hi": "सिल्क रूट",
+        "aliases": [
+          "सिल्क रूट",
+          "Silk Route Band"
+        ],
+        "seed_weight": 0.026,
+        "fun_fact": "Mohit Chauhan was its lead singer.",
+        "source": "https://en.wikipedia.org/wiki/Silk_Route_(band)"
+      },
+      {
+        "canonical": "Parikrama",
+        "display_hi": "परिक्रमा",
+        "aliases": [
+          "परिक्रमा"
+        ],
+        "seed_weight": 0.023,
+        "source": "https://en.wikipedia.org/wiki/Parikrama_(band)"
+      },
+      {
+        "canonical": "Thaikkudam Bridge",
+        "display_hi": "तैक्कुडम ब्रिज",
+        "aliases": [
+          "तैक्कुडम ब्रिज",
+          "Thaikudam Bridge"
+        ],
+        "seed_weight": 0.02,
+        "source": "https://en.wikipedia.org/wiki/Thaikkudam_Bridge"
+      },
+      {
+        "canonical": "Fossils",
+        "display_hi": "फ़ॉसिल्स",
+        "aliases": [
+          "फ़ॉसिल्स",
+          "Fossils Band"
+        ],
+        "seed_weight": 0.017,
+        "source": "https://en.wikipedia.org/wiki/Fossils_(band)"
+      },
+      {
+        "canonical": "A Band of Boys",
+        "display_hi": "ए बैंड ऑफ़ बॉयज़",
+        "aliases": [
+          "ए बैंड ऑफ़ बॉयज़",
+          "Band of Boys"
+        ],
+        "seed_weight": 0.015,
+        "source": "https://en.wikipedia.org/wiki/A_Band_of_Boys"
+      },
+      {
+        "canonical": "Aasma",
+        "display_hi": "आसमा",
+        "aliases": [
+          "आसमा"
+        ],
+        "seed_weight": 0.012,
+        "source": "https://en.wikipedia.org/wiki/Aasma"
+      },
+      {
+        "canonical": "Avial",
+        "display_hi": "अवियल",
+        "aliases": [
+          "अवियल",
+          "Aviyal"
+        ],
+        "seed_weight": 0.01,
+        "source": "https://en.wikipedia.org/wiki/Avial_(band)"
+      },
+      {
+        "canonical": "Viva",
+        "display_hi": "वीवा",
+        "aliases": [
+          "वीवा",
+          "Viva Band",
+          "Viva Girl Band"
+        ],
+        "seed_weight": 0.009,
+        "fun_fact": "The winners of the 2002 TV talent hunt Coke [V] Popstars formed it.",
+        "source": "https://en.wikipedia.org/wiki/Viva_(band)"
+      },
+      {
+        "canonical": "Colonial Cousins",
+        "display_hi": "कोलोनियल कज़िन्स",
+        "aliases": [
+          "कोलोनियल कज़िन्स",
+          "Hariharan and Leslee Lewis"
+        ],
+        "seed_weight": 0.0083,
+        "source": "https://en.wikipedia.org/wiki/Colonial_Cousins"
+      },
+      {
+        "canonical": "The Raghu Dixit Project",
+        "display_hi": "द रघु दीक्षित प्रोजेक्ट",
+        "aliases": [
+          "द रघु दीक्षित प्रोजेक्ट",
+          "Raghu Dixit Project"
+        ],
+        "seed_weight": 0.0076,
+        "source": "https://en.wikipedia.org/wiki/Raghu_Dixit"
+      },
+      {
+        "canonical": "Pentagram",
+        "display_hi": "पेंटाग्राम",
+        "aliases": [
+          "पेंटाग्राम",
+          "Pentagram India"
+        ],
+        "seed_weight": 0.007,
+        "fun_fact": "Vishal Dadlani, of Vishal–Shekhar, fronts it.",
+        "source": "https://en.wikipedia.org/wiki/Pentagram_(Indian_band)"
+      },
+      {
+        "canonical": "Indus Creed",
+        "display_hi": "इंडस क्रीड",
+        "aliases": [
+          "इंडस क्रीड",
+          "Rock Machine",
+          "रॉक मशीन"
+        ],
+        "seed_weight": 0.0065,
+        "fun_fact": "The group was called Rock Machine until 1993.",
+        "source": "https://en.wikipedia.org/wiki/Indus_Creed"
+      },
+      {
+        "canonical": "Peter Cat Recording Co.",
+        "display_hi": "पीटर कैट रिकॉर्डिंग कंपनी",
+        "aliases": [
+          "पीटर कैट रिकॉर्डिंग कंपनी",
+          "Peter Cat",
+          "PCRC"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/Peter_Cat_Recording_Co."
+      },
+      {
+        "canonical": "Mohiner Ghoraguli",
+        "display_hi": "मोहिनेर घोड़ागुली",
+        "aliases": [
+          "मोहिनेर घोड़ागुली",
+          "Moheener Ghoraguli"
+        ],
+        "seed_weight": 0.0055,
+        "fun_fact": "Formed in 1975, it is often called India's first rock band.",
+        "source": "https://en.wikipedia.org/wiki/Moheener_Ghoraguli"
+      },
+      {
+        "canonical": "Chandrabindoo",
+        "display_hi": "चंद्रबिंदु",
+        "aliases": [
+          "चंद्रबिंदु",
+          "Chandrabindu"
+        ],
+        "seed_weight": 0.0051,
+        "source": "https://en.wikipedia.org/wiki/Chandrabindoo_(band)"
+      },
+      {
+        "canonical": "Bhoomi",
+        "display_hi": "भूमि",
+        "aliases": [
+          "भूमि",
+          "Bhoomi Band"
+        ],
+        "seed_weight": 0.0047,
+        "source": "https://en.wikipedia.org/wiki/Bhoomi_(band)"
+      },
+      {
+        "canonical": "Kabir Cafe",
+        "display_hi": "कबीर कैफ़े",
+        "aliases": [
+          "कबीर कैफ़े"
+        ],
+        "seed_weight": 0.0043,
+        "source": "https://en.wikipedia.org/wiki/Kabir_Cafe"
+      },
+      {
+        "canonical": "Agam",
+        "display_hi": "अगम",
+        "aliases": [
+          "अगम"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Agam_(band)"
+      },
+      {
+        "canonical": "Masala Coffee",
+        "display_hi": "मसाला कॉफ़ी",
+        "aliases": [
+          "मसाला कॉफ़ी",
+          "Masala Coffee Band"
+        ],
+        "seed_weight": 0.0036,
+        "source": "https://en.wikipedia.org/wiki/Masala_Coffee"
+      },
+      {
+        "canonical": "Swarathma",
+        "display_hi": "स्वरात्मा",
+        "aliases": [
+          "स्वरात्मा",
+          "Swaratma"
+        ],
+        "seed_weight": 0.0034,
+        "source": "https://en.wikipedia.org/wiki/Swarathma"
+      },
+      {
+        "canonical": "Motherjane",
+        "display_hi": "मदरजेन",
+        "aliases": [
+          "मदरजेन"
+        ],
+        "seed_weight": 0.0031,
+        "source": "https://en.wikipedia.org/wiki/Motherjane"
+      },
+      {
+        "canonical": "Thermal and a Quarter",
+        "display_hi": "थर्मल ऐंड अ क्वार्टर",
+        "aliases": [
+          "थर्मल ऐंड अ क्वार्टर",
+          "TAAQ"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Thermal_and_a_Quarter"
+      },
+      {
+        "canonical": "Shillong Chamber Choir",
+        "display_hi": "शिलॉन्ग चैंबर क्वायर",
+        "aliases": [
+          "शिलॉन्ग चैंबर क्वायर",
+          "Shillong Choir"
+        ],
+        "seed_weight": 0.0026,
+        "source": "https://en.wikipedia.org/wiki/Shillong_Chamber_Choir"
+      },
+      {
+        "canonical": "Cactus",
+        "display_hi": "कैक्टस",
+        "aliases": [
+          "कैक्टस",
+          "Cactus Bengali Band"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wikipedia.org/wiki/Cactus_(Indian_band)"
+      },
+      {
+        "canonical": "Demonic Resurrection",
+        "display_hi": "डीमॉनिक रेज़रेक्शन",
+        "aliases": [
+          "डीमॉनिक रेज़रेक्शन"
+        ],
+        "seed_weight": 0.0022,
+        "source": "https://en.wikipedia.org/wiki/Demonic_Resurrection"
+      },
+      {
+        "canonical": "Midival Punditz",
+        "display_hi": "मिडिवल पंडित्ज़",
+        "aliases": [
+          "मिडिवल पंडित्ज़",
+          "Medieval Pundits"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Midival_Punditz"
+      },
+      {
+        "canonical": "Bhayanak Maut",
+        "display_hi": "भयानक मौत",
+        "aliases": [
+          "भयानक मौत"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "The metal band took its name from a B-grade Hindi horror film.",
+        "source": "https://en.wikipedia.org/wiki/Bhayanak_Maut"
+      },
+      {
+        "canonical": "Girish and The Chronicles",
+        "display_hi": "गिरीश ऐंड द क्रॉनिकल्स",
+        "aliases": [
+          "गिरीश ऐंड द क्रॉनिकल्स",
+          "GATC"
+        ],
+        "seed_weight": 0.0017,
+        "source": "https://en.wikipedia.org/wiki/Girish_and_The_Chronicles"
+      },
+      {
+        "canonical": "Skyharbor",
+        "display_hi": "स्काईहार्बर",
+        "aliases": [
+          "स्काईहार्बर"
+        ],
+        "seed_weight": 0.0016,
+        "source": "https://en.wikipedia.org/wiki/Skyharbor"
+      },
+      {
+        "canonical": "Kryptos",
+        "display_hi": "क्रिप्टॉस",
+        "aliases": [
+          "क्रिप्टॉस"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Kryptos_(band)"
+      },
+      {
+        "canonical": "Soulmate",
+        "display_hi": "सोलमेट",
+        "aliases": [
+          "सोलमेट",
+          "Soulmate Blues Band"
+        ],
+        "seed_weight": 0.0014,
+        "source": "https://en.wikipedia.org/wiki/Soulmate_(band)"
+      },
+      {
+        "canonical": "Tetseo Sisters",
+        "display_hi": "तेत्सेओ सिस्टर्स",
+        "aliases": [
+          "तेत्सेओ सिस्टर्स"
+        ],
+        "seed_weight": 0.0013,
+        "source": "https://en.wikipedia.org/wiki/Tetseo_Sisters"
+      },
+      {
+        "canonical": "Imphal Talkies and The Howlers",
+        "display_hi": "इंफाल टॉकीज़ ऐंड द हाउलर्स",
+        "aliases": [
+          "इंफाल टॉकीज़ ऐंड द हाउलर्स",
+          "Imphal Talkies"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Imphal_Talkies_and_The_Howlers"
+      },
+      {
+        "canonical": "Advaita",
+        "display_hi": "अद्वैत",
+        "aliases": [
+          "अद्वैत"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wikipedia.org/wiki/Advaita_(band)"
+      },
+      {
+        "canonical": "Underground Authority",
+        "display_hi": "अंडरग्राउंड अथॉरिटी",
+        "aliases": [
+          "अंडरग्राउंड अथॉरिटी"
+        ],
+        "seed_weight": 0.001,
+        "source": "https://en.wikipedia.org/wiki/Underground_Authority"
+      },
+      {
+        "canonical": "Krosswindz",
+        "display_hi": "क्रॉसविंड्ज़",
+        "aliases": [
+          "क्रॉसविंड्ज़",
+          "Crosswinds Kolkata"
+        ],
+        "seed_weight": 0.0009,
+        "source": "https://en.wikipedia.org/wiki/Krosswindz"
+      },
+      {
+        "canonical": "Coshish",
+        "display_hi": "कोशिश",
+        "aliases": [
+          "कोशिश",
+          "Koshish Band"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Coshish"
+      },
+      {
+        "canonical": "Them Clones",
+        "display_hi": "देम क्लोन्स",
+        "aliases": [
+          "देम क्लोन्स"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Them_Clones"
+      },
+      {
+        "canonical": "Mrigya",
+        "display_hi": "मृग्या",
+        "aliases": [
+          "मृग्या"
+        ],
+        "seed_weight": 0.0007,
+        "source": "https://en.wikipedia.org/wiki/Mrigya"
+      },
+      {
+        "canonical": "Lakkhichhara",
+        "display_hi": "लक्खीछाड़ा",
+        "aliases": [
+          "लक्खीछाड़ा",
+          "Lakkhichara"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Lakkhichhara"
+      },
+      {
+        "canonical": "Menwhopause",
+        "display_hi": "मेनहूपॉज़",
+        "aliases": [
+          "मेनहूपॉज़"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Menwhopause"
+      },
+      {
+        "canonical": "The Down Troddence",
+        "display_hi": "द डाउन ट्रॉडेंस",
+        "aliases": [
+          "द डाउन ट्रॉडेंस",
+          "TDT"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/The_Down_Troddence"
+      },
+      {
+        "canonical": "Inner Sanctum",
+        "display_hi": "इनर सैंक्टम",
+        "aliases": [
+          "इनर सैंक्टम"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Inner_Sanctum_(band)"
+      },
+      {
+        "canonical": "Dohar",
+        "display_hi": "दोहार",
+        "aliases": [
+          "दोहार"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Dohar_(band)"
+      },
+      {
+        "canonical": "13AD",
+        "display_hi": "13 एडी",
+        "aliases": [
+          "13 एडी",
+          "Thirteen AD"
+        ],
+        "seed_weight": 0.0004,
+        "source": "https://en.wikipedia.org/wiki/13AD_(band)"
+      }
+    ]
+  }
+]

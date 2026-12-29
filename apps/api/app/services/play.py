@@ -300,30 +300,25 @@ async def _record(conn, session: dict, user: dict, question: dict, text: str, ve
 
     session["score"] += points
     session["answer_ms"] += answer_ms
-    if question["position"] in session["mode"]["checkpoints"]:
-        session["banked_score"] = session["score"]
     await conn.execute(
-        "update game_sessions set score = %s, banked_score = %s, answer_ms = %s where id = %s",
-        (session["score"], session["banked_score"], session["answer_ms"], session["id"]),
+        "update game_sessions set score = %s, answer_ms = %s where id = %s",
+        (session["score"], session["answer_ms"], session["id"]),
     )
     if question["position"] >= session["total_questions"]:
         await _finish(conn, session, user, "completed")
 
 
 async def _finish(conn, session: dict, user: dict, status: str) -> None:
-    if status == "completed":
-        session["banked_score"] = session["score"]
-    else:
-        session["score"] = session["banked_score"]
+    """Every earned point counts, however the game ended."""
+    if status != "completed":
         await conn.execute(
             "update session_questions set state = 'timeout' where session_id = %s and state = 'live'",
             (session["id"],),
         )
     session["status"], session["finished_at"] = status, now()
     await conn.execute(
-        "update game_sessions set status = %s, score = %s, banked_score = %s, finished_at = %s "
-        "where id = %s",
-        (status, session["score"], session["banked_score"], session["finished_at"], session["id"]),
+        "update game_sessions set status = %s, finished_at = %s where id = %s",
+        (status, session["finished_at"], session["id"]),
     )
     await progress.on_finish(conn, session, user)
 
@@ -334,7 +329,7 @@ async def leave(conn, session: dict, user: dict) -> None:
 
 
 async def settle_abandoned(conn) -> None:
-    """Close games whose day has ended, so their banked points reach the leaderboards."""
+    """Close games whose day has ended, so their points reach the leaderboards."""
     rows = await many(
         conn,
         "select s.id as sid, u.* from game_sessions s join users u on u.id = s.user_id "
@@ -561,7 +556,6 @@ async def view(conn, session: dict, user: dict, reveal: int | None = None) -> di
         "seconds": session["mode"]["seconds"],
         "checkpoints": session["mode"]["checkpoints"],
         "score": session["score"],
-        "banked": session["banked_score"],
         "rank": await _rank(conn, session["score"]),
         "answered": subs,
         "lifelines": [{k: l[k] for k in ("slug", "used", "position")} for l in lifelines],

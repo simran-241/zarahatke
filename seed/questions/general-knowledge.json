@@ -1,0 +1,4458 @@
+[
+  {
+    "id": "gk-eighth-schedule-languages",
+    "category": "general-knowledge",
+    "prompt_en": "Name one of the 22 languages in the Eighth Schedule of the Indian Constitution.",
+    "prompt_hinglish": "Indian Constitution ki 8th Schedule mein 22 languages hain. Koi ek batao.",
+    "prompt_hi": "भारतीय संविधान की आठवीं अनुसूची में 22 भाषाएँ हैं। कोई एक बताइए।",
+    "difficulty": 1,
+    "hint": "Four languages joined only with the 92nd Amendment. Think of the north-east, Jammu, Mithila and tribal eastern India.",
+    "validation_rule": "The answer must be one of the 22 languages now listed in the Eighth Schedule; English and dialects outside the list do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Hindi",
+        "display_hi": "हिंदी",
+        "aliases": [
+          "हिंदी",
+          "Hindi Bhasha"
+        ],
+        "seed_weight": 0.2775
+      },
+      {
+        "canonical": "Tamil",
+        "display_hi": "तमिल",
+        "aliases": [
+          "तमिल",
+          "Tamizh"
+        ],
+        "seed_weight": 0.1586
+      },
+      {
+        "canonical": "Bengali",
+        "display_hi": "बांग्ला",
+        "aliases": [
+          "बांग्ला",
+          "Bangla",
+          "Bengla",
+          "बंगाली"
+        ],
+        "seed_weight": 0.109
+      },
+      {
+        "canonical": "Marathi",
+        "display_hi": "मराठी",
+        "aliases": [
+          "मराठी"
+        ],
+        "seed_weight": 0.0842
+      },
+      {
+        "canonical": "Punjabi",
+        "display_hi": "पंजाबी",
+        "aliases": [
+          "पंजाबी",
+          "Panjabi"
+        ],
+        "seed_weight": 0.0595
+      },
+      {
+        "canonical": "Telugu",
+        "display_hi": "तेलुगु",
+        "aliases": [
+          "तेलुगु",
+          "Telegu"
+        ],
+        "seed_weight": 0.0595
+      },
+      {
+        "canonical": "Sanskrit",
+        "display_hi": "संस्कृत",
+        "aliases": [
+          "संस्कृत",
+          "Samskrit"
+        ],
+        "seed_weight": 0.0496
+      },
+      {
+        "canonical": "Gujarati",
+        "display_hi": "गुजराती",
+        "aliases": [
+          "गुजराती"
+        ],
+        "seed_weight": 0.0396
+      },
+      {
+        "canonical": "Urdu",
+        "display_hi": "उर्दू",
+        "aliases": [
+          "उर्दू"
+        ],
+        "seed_weight": 0.0317
+      },
+      {
+        "canonical": "Malayalam",
+        "display_hi": "मलयालम",
+        "aliases": [
+          "मलयालम"
+        ],
+        "seed_weight": 0.0238
+      },
+      {
+        "canonical": "Kannada",
+        "display_hi": "कन्नड़",
+        "aliases": [
+          "कन्नड़",
+          "Kannad"
+        ],
+        "seed_weight": 0.0218
+      },
+      {
+        "canonical": "Odia",
+        "display_hi": "ओड़िया",
+        "aliases": [
+          "ओड़िया",
+          "Oriya",
+          "उड़िया"
+        ],
+        "seed_weight": 0.0119
+      },
+      {
+        "canonical": "Assamese",
+        "display_hi": "असमिया",
+        "aliases": [
+          "असमिया",
+          "Asamiya",
+          "Axomiya",
+          "Assami"
+        ],
+        "seed_weight": 0.0109
+      },
+      {
+        "canonical": "Kashmiri",
+        "display_hi": "कश्मीरी",
+        "aliases": [
+          "कश्मीरी",
+          "Koshur"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Maithili",
+        "display_hi": "मैथिली",
+        "aliases": [
+          "मैथिली",
+          "Mythili",
+          "Maithli"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Sindhi",
+        "display_hi": "सिंधी",
+        "aliases": [
+          "सिंधी"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "Sindhi was added in 1967, by the 21st Amendment.",
+        "source": "https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India"
+      },
+      {
+        "canonical": "Konkani",
+        "display_hi": "कोंकणी",
+        "aliases": [
+          "कोंकणी",
+          "Kokni"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Nepali",
+        "display_hi": "नेपाली",
+        "aliases": [
+          "नेपाली",
+          "Gorkhali"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Manipuri",
+        "display_hi": "मणिपुरी",
+        "aliases": [
+          "मणिपुरी",
+          "Meitei",
+          "Meiteilon",
+          "मैतेई"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Dogri",
+        "display_hi": "डोगरी",
+        "aliases": [
+          "डोगरी"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Santali",
+        "display_hi": "संथाली",
+        "aliases": [
+          "संथाली",
+          "Santhali"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Santali has its own script, Ol Chiki, created by Raghunath Murmu in 1925.",
+        "source": "https://en.wikipedia.org/wiki/Ol_Chiki_script"
+      },
+      {
+        "canonical": "Bodo",
+        "display_hi": "बोडो",
+        "aliases": [
+          "बोडो",
+          "Boro"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Bodo, Dogri, Maithili and Santali were added together through the 92nd Amendment.",
+        "source": "https://en.wikipedia.org/wiki/Ninety-second_Amendment_of_the_Constitution_of_India"
+      }
+    ]
+  },
+  {
+    "id": "gk-presidents-and-prime-ministers",
+    "category": "general-knowledge",
+    "prompt_en": "Name a person who has been President or Prime Minister of India, acting terms included.",
+    "prompt_hinglish": "Aisa koi naam batao jo India ke President ya Prime Minister reh chuke hain. Acting bhi chalega.",
+    "prompt_hi": "ऐसा कोई नाम बताइए जो भारत के राष्ट्रपति या प्रधानमंत्री रहे हों। कार्यवाहक भी मान्य हैं।",
+    "difficulty": 1,
+    "hint": "The acting ones are easy to forget: one stood in twice as Prime Minister, and a Chief Justice stood in as President.",
+    "validation_rule": "The answer must be a person who has held the office of President or Prime Minister of India, including in an acting capacity, up to the date shown; give enough of the name to identify one person.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_India",
+      "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Narendra Modi",
+        "display_hi": "नरेंद्र मोदी",
+        "aliases": [
+          "नरेंद्र मोदी",
+          "Modi",
+          "Modi Ji",
+          "PM Modi",
+          "Narendra Damodardas Modi"
+        ],
+        "seed_weight": 0.2836
+      },
+      {
+        "canonical": "A. P. J. Abdul Kalam",
+        "display_hi": "ए.पी.जे. अब्दुल कलाम",
+        "aliases": [
+          "ए.पी.जे. अब्दुल कलाम",
+          "Abdul Kalam",
+          "Kalam",
+          "Dr Kalam",
+          "Kalam Sahab"
+        ],
+        "seed_weight": 0.1662
+      },
+      {
+        "canonical": "Jawaharlal Nehru",
+        "display_hi": "जवाहरलाल नेहरू",
+        "aliases": [
+          "जवाहरलाल नेहरू",
+          "Nehru",
+          "Pandit Nehru",
+          "Chacha Nehru"
+        ],
+        "seed_weight": 0.1076
+      },
+      {
+        "canonical": "Indira Gandhi",
+        "display_hi": "इंदिरा गांधी",
+        "aliases": [
+          "इंदिरा गांधी",
+          "Indira",
+          "Mrs Indira Gandhi"
+        ],
+        "seed_weight": 0.088
+      },
+      {
+        "canonical": "Droupadi Murmu",
+        "display_hi": "द्रौपदी मुर्मू",
+        "aliases": [
+          "द्रौपदी मुर्मू",
+          "Draupadi Murmu",
+          "Murmu"
+        ],
+        "seed_weight": 0.0587
+      },
+      {
+        "canonical": "Manmohan Singh",
+        "display_hi": "मनमोहन सिंह",
+        "aliases": [
+          "मनमोहन सिंह",
+          "Dr Manmohan Singh",
+          "Manmohan"
+        ],
+        "seed_weight": 0.0489
+      },
+      {
+        "canonical": "Atal Bihari Vajpayee",
+        "display_hi": "अटल बिहारी वाजपेयी",
+        "aliases": [
+          "अटल बिहारी वाजपेयी",
+          "Vajpayee",
+          "Atal Bihari Bajpai",
+          "Atal Ji",
+          "Vajpayi"
+        ],
+        "seed_weight": 0.0489
+      },
+      {
+        "canonical": "Rajiv Gandhi",
+        "display_hi": "राजीव गांधी",
+        "aliases": [
+          "राजीव गांधी",
+          "Rajeev Gandhi",
+          "Rajiv"
+        ],
+        "seed_weight": 0.0313
+      },
+      {
+        "canonical": "Lal Bahadur Shastri",
+        "display_hi": "लाल बहादुर शास्त्री",
+        "aliases": [
+          "लाल बहादुर शास्त्री",
+          "Shastri",
+          "Shastri Ji"
+        ],
+        "seed_weight": 0.0235
+      },
+      {
+        "canonical": "Rajendra Prasad",
+        "display_hi": "राजेंद्र प्रसाद",
+        "aliases": [
+          "राजेंद्र प्रसाद",
+          "Dr Rajendra Prasad",
+          "Rajendra Babu"
+        ],
+        "seed_weight": 0.0215,
+        "fun_fact": "Rajendra Prasad is the only President of India to have served two full terms.",
+        "source": "https://en.wikipedia.org/wiki/List_of_presidents_of_India"
+      },
+      {
+        "canonical": "Pratibha Patil",
+        "display_hi": "प्रतिभा पाटिल",
+        "aliases": [
+          "प्रतिभा पाटिल",
+          "Pratibha Devisingh Patil"
+        ],
+        "seed_weight": 0.0156
+      },
+      {
+        "canonical": "Ram Nath Kovind",
+        "display_hi": "रामनाथ कोविंद",
+        "aliases": [
+          "रामनाथ कोविंद",
+          "Kovind"
+        ],
+        "seed_weight": 0.0117
+      },
+      {
+        "canonical": "Pranab Mukherjee",
+        "display_hi": "प्रणब मुखर्जी",
+        "aliases": [
+          "प्रणब मुखर्जी",
+          "Pranab Da",
+          "Pranab Mukherji"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Sarvepalli Radhakrishnan",
+        "display_hi": "सर्वपल्ली राधाकृष्णन",
+        "aliases": [
+          "सर्वपल्ली राधाकृष्णन",
+          "Radhakrishnan",
+          "S Radhakrishnan",
+          "Dr Radhakrishnan"
+        ],
+        "seed_weight": 0.0088,
+        "fun_fact": "His birthday, 5 September, is celebrated as Teachers' Day in India.",
+        "source": "https://en.wikipedia.org/wiki/Sarvepalli_Radhakrishnan"
+      },
+      {
+        "canonical": "P. V. Narasimha Rao",
+        "display_hi": "पी.वी. नरसिम्हा राव",
+        "aliases": [
+          "पी.वी. नरसिम्हा राव",
+          "Narasimha Rao",
+          "Narsimha Rao"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Morarji Desai",
+        "display_hi": "मोरारजी देसाई",
+        "aliases": [
+          "मोरारजी देसाई",
+          "Morarji"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "V. P. Singh",
+        "display_hi": "वी.पी. सिंह",
+        "aliases": [
+          "वी.पी. सिंह",
+          "Vishwanath Pratap Singh"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Charan Singh",
+        "display_hi": "चरण सिंह",
+        "aliases": [
+          "चरण सिंह",
+          "Chaudhary Charan Singh",
+          "Choudhary Charan Singh"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "H. D. Deve Gowda",
+        "display_hi": "एच.डी. देवेगौड़ा",
+        "aliases": [
+          "एच.डी. देवेगौड़ा",
+          "Deve Gowda"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Zail Singh",
+        "display_hi": "ज़ैल सिंह",
+        "aliases": [
+          "ज़ैल सिंह",
+          "Giani Zail Singh",
+          "Gyani Zail Singh"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "I. K. Gujral",
+        "display_hi": "आई.के. गुजराल",
+        "aliases": [
+          "आई.के. गुजराल",
+          "Inder Kumar Gujral",
+          "Gujral"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Zakir Husain",
+        "display_hi": "ज़ाकिर हुसैन",
+        "aliases": [
+          "ज़ाकिर हुसैन",
+          "Dr Zakir Husain",
+          "Zakir Hussain"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Chandra Shekhar",
+        "display_hi": "चंद्रशेखर",
+        "aliases": [
+          "चंद्रशेखर"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "V. V. Giri",
+        "display_hi": "वी.वी. गिरि",
+        "aliases": [
+          "वी.वी. गिरि",
+          "Varahagiri Venkata Giri",
+          "Giri"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "K. R. Narayanan",
+        "display_hi": "के.आर. नारायणन",
+        "aliases": [
+          "के.आर. नारायणन",
+          "Kocheril Raman Narayanan"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Gulzarilal Nanda",
+        "display_hi": "गुलज़ारीलाल नंदा",
+        "aliases": [
+          "गुलज़ारीलाल नंदा",
+          "Nanda"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Gulzarilal Nanda was acting Prime Minister twice, for 13 days each time.",
+        "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_India"
+      },
+      {
+        "canonical": "Shankar Dayal Sharma",
+        "display_hi": "शंकर दयाल शर्मा",
+        "aliases": [
+          "शंकर दयाल शर्मा",
+          "Dr Shankar Dayal Sharma"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "R. Venkataraman",
+        "display_hi": "आर. वेंकटरमण",
+        "aliases": [
+          "आर. वेंकटरमण",
+          "Ramaswamy Venkataraman",
+          "Venkataraman"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Fakhruddin Ali Ahmed",
+        "display_hi": "फ़ख़रुद्दीन अली अहमद",
+        "aliases": [
+          "फ़ख़रुद्दीन अली अहमद",
+          "Fakhruddin Ali Ahmad"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Neelam Sanjiva Reddy",
+        "display_hi": "नीलम संजीव रेड्डी",
+        "aliases": [
+          "नीलम संजीव रेड्डी",
+          "Sanjiva Reddy",
+          "Neelam Sanjeeva Reddy"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "B. D. Jatti",
+        "display_hi": "बी.डी. जत्ती",
+        "aliases": [
+          "बी.डी. जत्ती",
+          "Basappa Danappa Jatti",
+          "Jatti"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Mohammad Hidayatullah",
+        "display_hi": "मोहम्मद हिदायतुल्लाह",
+        "aliases": [
+          "मोहम्मद हिदायतुल्लाह",
+          "M Hidayatullah",
+          "Justice Hidayatullah",
+          "Hidayatullah"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "Hidayatullah was Chief Justice of India when he acted as President in 1969.",
+        "source": "https://en.wikipedia.org/wiki/Mohammad_Hidayatullah"
+      }
+    ]
+  },
+  {
+    "id": "gk-festivals-of-india",
+    "category": "general-knowledge",
+    "prompt_en": "Name a festival celebrated in India.",
+    "prompt_hinglish": "India mein manaya jaane wala koi festival batao.",
+    "prompt_hi": "भारत में मनाया जाने वाला कोई त्योहार बताइए।",
+    "difficulty": 1,
+    "hint": "Travel to the hills, the tribal belts and the north-east, where harvest and new year have their own names.",
+    "validation_rule": "The answer must be a religious, harvest, new year or traditional community festival celebrated in India; national days such as Republic Day and one-off events do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_festivals_in_India"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Diwali",
+        "display_hi": "दिवाली",
+        "aliases": [
+          "दिवाली",
+          "Deepawali",
+          "Deepavali",
+          "दीपावली"
+        ],
+        "seed_weight": 0.2674
+      },
+      {
+        "canonical": "Holi",
+        "display_hi": "होली",
+        "aliases": [
+          "होली",
+          "Rang Wali Holi",
+          "Dhulandi",
+          "Dhuleti"
+        ],
+        "seed_weight": 0.1684
+      },
+      {
+        "canonical": "Eid al-Fitr",
+        "display_hi": "ईद-उल-फ़ित्र",
+        "aliases": [
+          "ईद-उल-फ़ित्र",
+          "Eid",
+          "Eid Ul Fitr",
+          "Meethi Eid",
+          "Ramzan Eid",
+          "ईद"
+        ],
+        "seed_weight": 0.0891
+      },
+      {
+        "canonical": "Raksha Bandhan",
+        "display_hi": "रक्षाबंधन",
+        "aliases": [
+          "रक्षाबंधन",
+          "Rakhi",
+          "राखी"
+        ],
+        "seed_weight": 0.0693
+      },
+      {
+        "canonical": "Navaratri",
+        "display_hi": "नवरात्रि",
+        "aliases": [
+          "नवरात्रि",
+          "Navratri",
+          "Navratra",
+          "Garba"
+        ],
+        "seed_weight": 0.0495
+      },
+      {
+        "canonical": "Christmas",
+        "display_hi": "क्रिसमस",
+        "aliases": [
+          "क्रिसमस",
+          "Bada Din",
+          "Xmas",
+          "बड़ा दिन"
+        ],
+        "seed_weight": 0.0396
+      },
+      {
+        "canonical": "Durga Puja",
+        "display_hi": "दुर्गा पूजा",
+        "aliases": [
+          "दुर्गा पूजा",
+          "Durga Pooja",
+          "Pujo",
+          "Durgotsav"
+        ],
+        "seed_weight": 0.0396
+      },
+      {
+        "canonical": "Dussehra",
+        "display_hi": "दशहरा",
+        "aliases": [
+          "दशहरा",
+          "Dasara",
+          "Vijayadashami"
+        ],
+        "seed_weight": 0.0337,
+        "source": "https://en.wikipedia.org/wiki/Vijayadashami"
+      },
+      {
+        "canonical": "Ganesh Chaturthi",
+        "display_hi": "गणेश चतुर्थी",
+        "aliases": [
+          "गणेश चतुर्थी",
+          "Ganpati",
+          "Vinayaka Chaturthi",
+          "Ganeshotsav"
+        ],
+        "seed_weight": 0.0317,
+        "source": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+      },
+      {
+        "canonical": "Onam",
+        "display_hi": "ओणम",
+        "aliases": [
+          "ओणम"
+        ],
+        "seed_weight": 0.0198
+      },
+      {
+        "canonical": "Makar Sankranti",
+        "display_hi": "मकर संक्रांति",
+        "aliases": [
+          "मकर संक्रांति",
+          "Sankranti",
+          "Uttarayan",
+          "Khichdi Parv"
+        ],
+        "seed_weight": 0.0178
+      },
+      {
+        "canonical": "Pongal",
+        "display_hi": "पोंगल",
+        "aliases": [
+          "पोंगल",
+          "Thai Pongal"
+        ],
+        "seed_weight": 0.0149
+      },
+      {
+        "canonical": "Janmashtami",
+        "display_hi": "जन्माष्टमी",
+        "aliases": [
+          "जन्माष्टमी",
+          "Krishna Janmashtami",
+          "Gokulashtami",
+          "Dahi Handi"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Lohri",
+        "display_hi": "लोहड़ी",
+        "aliases": [
+          "लोहड़ी",
+          "Lohdi"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Chhath",
+        "display_hi": "छठ",
+        "aliases": [
+          "छठ",
+          "Chhath Puja",
+          "Chhat Puja",
+          "छठ पूजा"
+        ],
+        "seed_weight": 0.0129
+      },
+      {
+        "canonical": "Maha Shivaratri",
+        "display_hi": "महाशिवरात्रि",
+        "aliases": [
+          "महाशिवरात्रि",
+          "Shivratri",
+          "Mahashivratri",
+          "Shivaratri"
+        ],
+        "seed_weight": 0.0099
+      },
+      {
+        "canonical": "Baisakhi",
+        "display_hi": "बैसाखी",
+        "aliases": [
+          "बैसाखी",
+          "Vaisakhi"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Eid al-Adha",
+        "display_hi": "ईद-उल-अज़हा",
+        "aliases": [
+          "ईद-उल-अज़हा",
+          "Bakrid",
+          "Bakra Eid",
+          "Eid Ul Adha",
+          "Bakr Eid"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Eid_al-Adha"
+      },
+      {
+        "canonical": "Karva Chauth",
+        "display_hi": "करवा चौथ",
+        "aliases": [
+          "करवा चौथ",
+          "Karwa Chauth"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Bhai Dooj",
+        "display_hi": "भाई दूज",
+        "aliases": [
+          "भाई दूज",
+          "Bhaiya Dooj",
+          "Bhau Beej",
+          "Bhai Phonta",
+          "Bhai Tika"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Vasant Panchami",
+        "display_hi": "वसंत पंचमी",
+        "aliases": [
+          "वसंत पंचमी",
+          "Basant Panchami",
+          "Saraswati Puja"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Ram Navami",
+        "display_hi": "राम नवमी",
+        "aliases": [
+          "राम नवमी",
+          "Rama Navami"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Guru Nanak Jayanti",
+        "display_hi": "गुरु नानक जयंती",
+        "aliases": [
+          "गुरु नानक जयंती",
+          "Gurpurab",
+          "Guru Nanak Gurpurab",
+          "Guru Parv"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
+      },
+      {
+        "canonical": "Bihu",
+        "display_hi": "बिहू",
+        "aliases": [
+          "बिहू",
+          "Rongali Bihu",
+          "Bohag Bihu",
+          "Magh Bihu"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Buddha Purnima",
+        "display_hi": "बुद्ध पूर्णिमा",
+        "aliases": [
+          "बुद्ध पूर्णिमा",
+          "Vesak",
+          "Buddha Jayanti"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Vesak"
+      },
+      {
+        "canonical": "Gudi Padwa",
+        "display_hi": "गुड़ी पड़वा",
+        "aliases": [
+          "गुड़ी पड़वा",
+          "Gudhi Padwa"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Gudi_Padwa"
+      },
+      {
+        "canonical": "Ugadi",
+        "display_hi": "उगादी",
+        "aliases": [
+          "उगादी",
+          "Yugadi"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Teej",
+        "display_hi": "तीज",
+        "aliases": [
+          "तीज",
+          "Hariyali Teej",
+          "Hartalika Teej"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Teej"
+      },
+      {
+        "canonical": "Rath Yatra",
+        "display_hi": "रथ यात्रा",
+        "aliases": [
+          "रथ यात्रा",
+          "Jagannath Rath Yatra",
+          "Ratha Yatra"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)"
+      },
+      {
+        "canonical": "Easter",
+        "display_hi": "ईस्टर",
+        "aliases": [
+          "ईस्टर",
+          "Easter Sunday"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Mahavir Jayanti",
+        "display_hi": "महावीर जयंती",
+        "aliases": [
+          "महावीर जयंती",
+          "Mahavir Janma Kalyanak"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Mahavir_Janma_Kalyanak"
+      },
+      {
+        "canonical": "Muharram",
+        "display_hi": "मुहर्रम",
+        "aliases": [
+          "मुहर्रम",
+          "Ashura",
+          "Moharram"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Ashura"
+      },
+      {
+        "canonical": "Hornbill Festival",
+        "display_hi": "हॉर्नबिल फ़ेस्टिवल",
+        "aliases": [
+          "हॉर्नबिल फ़ेस्टिवल",
+          "Hornbill"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "Nagaland holds the Hornbill Festival every year from 1 to 10 December.",
+        "source": "https://en.wikipedia.org/wiki/Hornbill_Festival"
+      },
+      {
+        "canonical": "Vishu",
+        "display_hi": "विशु",
+        "aliases": [
+          "विशु"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Navroz",
+        "display_hi": "नवरोज़",
+        "aliases": [
+          "नवरोज़",
+          "Nowruz",
+          "Parsi New Year",
+          "Pateti",
+          "Navroze"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Nowruz"
+      },
+      {
+        "canonical": "Gangaur",
+        "display_hi": "गणगौर",
+        "aliases": [
+          "गणगौर"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Gangaur"
+      },
+      {
+        "canonical": "Thrissur Pooram",
+        "display_hi": "त्रिशूर पूरम",
+        "aliases": [
+          "त्रिशूर पूरम",
+          "Pooram"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Thrissur_Pooram"
+      },
+      {
+        "canonical": "Losar",
+        "display_hi": "लोसर",
+        "aliases": [
+          "लोसर",
+          "Ladakhi Losar",
+          "Tibetan New Year"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Losar"
+      },
+      {
+        "canonical": "Bathukamma",
+        "display_hi": "बतुकम्मा",
+        "aliases": [
+          "बतुकम्मा",
+          "Batukamma"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Bathukamma"
+      },
+      {
+        "canonical": "Hola Mohalla",
+        "display_hi": "होला मोहल्ला",
+        "aliases": [
+          "होला मोहल्ला",
+          "Holla Mohalla"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Bonalu",
+        "display_hi": "बोनालु",
+        "aliases": [
+          "बोनालु",
+          "Bonal"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Bonalu"
+      },
+      {
+        "canonical": "Cheti Chand",
+        "display_hi": "चेटी चंड",
+        "aliases": [
+          "चेटी चंड",
+          "Jhulelal Jayanti"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Pola",
+        "display_hi": "पोला",
+        "aliases": [
+          "पोला",
+          "Bail Pola"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Nuakhai",
+        "display_hi": "नुआखाई",
+        "aliases": [
+          "नुआखाई",
+          "Nuakhai Juhar"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Hemis Festival",
+        "display_hi": "हेमिस फ़ेस्टिवल",
+        "aliases": [
+          "हेमिस फ़ेस्टिवल",
+          "Hemis",
+          "Hemis Tsechu"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Hemis_Monastery"
+      },
+      {
+        "canonical": "Sarhul",
+        "display_hi": "सरहुल",
+        "aliases": [
+          "सरहुल"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Sarhul"
+      },
+      {
+        "canonical": "Wangala",
+        "display_hi": "वांगला",
+        "aliases": [
+          "वांगला",
+          "Hundred Drums Festival"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "Wangala, the harvest festival of the Garos, is also called the Hundred Drums Festival.",
+        "source": "https://en.wikipedia.org/wiki/Wangala"
+      },
+      {
+        "canonical": "Chapchar Kut",
+        "display_hi": "चपचार कुट",
+        "aliases": [
+          "चपचार कुट"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://en.wikipedia.org/wiki/Chapchar_Kut"
+      },
+      {
+        "canonical": "Sekrenyi",
+        "display_hi": "सेक्रेनी",
+        "aliases": [
+          "सेक्रेनी",
+          "Sekrenyi Festival"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://en.wikipedia.org/wiki/Sekrenyi"
+      },
+      {
+        "canonical": "Behdienkhlam",
+        "display_hi": "बेहदीनखलम",
+        "aliases": [
+          "बेहदीनखलम",
+          "Behdeinkhlam"
+        ],
+        "seed_weight": 0.0001
+      }
+    ]
+  },
+  {
+    "id": "gk-banks-in-india",
+    "category": "general-knowledge",
+    "prompt_en": "Name a commercial bank operating in India right now (the RBI and cooperative banks don't count).",
+    "prompt_hinglish": "India mein abhi chal rahe kisi commercial bank ka naam batao (RBI aur cooperative bank nahi chalenge).",
+    "prompt_hi": "भारत में इस समय चल रहे किसी वाणिज्यिक बैंक का नाम बताइए (आरबीआई और सहकारी बैंक मान्य नहीं हैं)।",
+    "difficulty": 1,
+    "hint": "Small finance banks, payments banks, gramin banks and foreign banks with a branch here all count.",
+    "validation_rule": "The answer must be a public, private, small finance, payments, regional rural or foreign bank with a banking presence in India on the date shown; banks already merged into others (such as Allahabad Bank or Dena Bank), cooperative banks and the Reserve Bank of India do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_banks_in_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "State Bank of India",
+        "display_hi": "भारतीय स्टेट बैंक",
+        "aliases": [
+          "भारतीय स्टेट बैंक",
+          "SBI",
+          "State Bank",
+          "एसबीआई"
+        ],
+        "seed_weight": 0.3119
+      },
+      {
+        "canonical": "HDFC Bank",
+        "display_hi": "एचडीएफ़सी बैंक",
+        "aliases": [
+          "एचडीएफ़सी बैंक",
+          "HDFC"
+        ],
+        "seed_weight": 0.1559
+      },
+      {
+        "canonical": "Punjab National Bank",
+        "display_hi": "पंजाब नेशनल बैंक",
+        "aliases": [
+          "पंजाब नेशनल बैंक",
+          "PNB"
+        ],
+        "seed_weight": 0.1072
+      },
+      {
+        "canonical": "ICICI Bank",
+        "display_hi": "आईसीआईसीआई बैंक",
+        "aliases": [
+          "आईसीआईसीआई बैंक",
+          "ICICI"
+        ],
+        "seed_weight": 0.0877
+      },
+      {
+        "canonical": "Axis Bank",
+        "display_hi": "एक्सिस बैंक",
+        "aliases": [
+          "एक्सिस बैंक",
+          "Axis"
+        ],
+        "seed_weight": 0.0487
+      },
+      {
+        "canonical": "Bank of Baroda",
+        "display_hi": "बैंक ऑफ़ बड़ौदा",
+        "aliases": [
+          "बैंक ऑफ़ बड़ौदा",
+          "BOB",
+          "Baroda Bank"
+        ],
+        "seed_weight": 0.0487
+      },
+      {
+        "canonical": "Kotak Mahindra Bank",
+        "display_hi": "कोटक महिंद्रा बैंक",
+        "aliases": [
+          "कोटक महिंद्रा बैंक",
+          "Kotak",
+          "Kotak Bank",
+          "Kotak Mahindra"
+        ],
+        "seed_weight": 0.0351
+      },
+      {
+        "canonical": "Canara Bank",
+        "display_hi": "केनरा बैंक",
+        "aliases": [
+          "केनरा बैंक",
+          "Canara"
+        ],
+        "seed_weight": 0.0234
+      },
+      {
+        "canonical": "Bank of India",
+        "display_hi": "बैंक ऑफ़ इंडिया",
+        "aliases": [
+          "बैंक ऑफ़ इंडिया",
+          "BOI"
+        ],
+        "seed_weight": 0.0195
+      },
+      {
+        "canonical": "Union Bank of India",
+        "display_hi": "यूनियन बैंक ऑफ़ इंडिया",
+        "aliases": [
+          "यूनियन बैंक ऑफ़ इंडिया",
+          "Union Bank",
+          "UBI"
+        ],
+        "seed_weight": 0.0166
+      },
+      {
+        "canonical": "Yes Bank",
+        "display_hi": "यस बैंक",
+        "aliases": [
+          "यस बैंक"
+        ],
+        "seed_weight": 0.0136
+      },
+      {
+        "canonical": "Central Bank of India",
+        "display_hi": "सेंट्रल बैंक ऑफ़ इंडिया",
+        "aliases": [
+          "सेंट्रल बैंक ऑफ़ इंडिया",
+          "Central Bank",
+          "CBI Bank"
+        ],
+        "seed_weight": 0.0107
+      },
+      {
+        "canonical": "IndusInd Bank",
+        "display_hi": "इंडसइंड बैंक",
+        "aliases": [
+          "इंडसइंड बैंक",
+          "IndusInd",
+          "Indusland Bank"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Indian Bank",
+        "display_hi": "इंडियन बैंक",
+        "aliases": [
+          "इंडियन बैंक"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "IDBI Bank",
+        "display_hi": "आईडीबीआई बैंक",
+        "aliases": [
+          "आईडीबीआई बैंक",
+          "IDBI"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "IDFC First Bank",
+        "display_hi": "आईडीएफ़सी फ़र्स्ट बैंक",
+        "aliases": [
+          "आईडीएफ़सी फ़र्स्ट बैंक",
+          "IDFC",
+          "IDFC Bank"
+        ],
+        "seed_weight": 0.0058
+      },
+      {
+        "canonical": "Citibank",
+        "display_hi": "सिटीबैंक",
+        "aliases": [
+          "सिटीबैंक",
+          "Citi"
+        ],
+        "seed_weight": 0.0039,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "UCO Bank",
+        "display_hi": "यूको बैंक",
+        "aliases": [
+          "यूको बैंक",
+          "UCO"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Bandhan Bank",
+        "display_hi": "बंधन बैंक",
+        "aliases": [
+          "बंधन बैंक",
+          "Bandhan"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Federal Bank",
+        "display_hi": "फ़ेडरल बैंक",
+        "aliases": [
+          "फ़ेडरल बैंक"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Indian Overseas Bank",
+        "display_hi": "इंडियन ओवरसीज़ बैंक",
+        "aliases": [
+          "इंडियन ओवरसीज़ बैंक",
+          "IOB"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Bank of Maharashtra",
+        "display_hi": "बैंक ऑफ़ महाराष्ट्र",
+        "aliases": [
+          "बैंक ऑफ़ महाराष्ट्र",
+          "Maharashtra Bank",
+          "BOM"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "India Post Payments Bank",
+        "display_hi": "इंडिया पोस्ट पेमेंट्स बैंक",
+        "aliases": [
+          "इंडिया पोस्ट पेमेंट्स बैंक",
+          "IPPB",
+          "Post Office Bank",
+          "India Post Bank"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/India_Post_Payments_Bank"
+      },
+      {
+        "canonical": "AU Small Finance Bank",
+        "display_hi": "एयू स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "एयू स्मॉल फ़ाइनेंस बैंक",
+          "AU Bank",
+          "AU"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Airtel Payments Bank",
+        "display_hi": "एयरटेल पेमेंट्स बैंक",
+        "aliases": [
+          "एयरटेल पेमेंट्स बैंक",
+          "Airtel Bank"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wikipedia.org/wiki/Airtel_Payments_Bank"
+      },
+      {
+        "canonical": "RBL Bank",
+        "display_hi": "आरबीएल बैंक",
+        "aliases": [
+          "आरबीएल बैंक",
+          "RBL",
+          "Ratnakar Bank"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Punjab and Sind Bank",
+        "display_hi": "पंजाब एंड सिंध बैंक",
+        "aliases": [
+          "पंजाब एंड सिंध बैंक",
+          "PSB"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "HSBC",
+        "display_hi": "एचएसबीसी",
+        "aliases": [
+          "एचएसबीसी",
+          "HSBC Bank",
+          "Hongkong Bank"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Standard Chartered",
+        "display_hi": "स्टैंडर्ड चार्टर्ड",
+        "aliases": [
+          "स्टैंडर्ड चार्टर्ड",
+          "Standard Chartered Bank",
+          "SCB"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "South Indian Bank",
+        "display_hi": "साउथ इंडियन बैंक",
+        "aliases": [
+          "साउथ इंडियन बैंक",
+          "SIB"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Karnataka Bank",
+        "display_hi": "कर्नाटक बैंक",
+        "aliases": [
+          "कर्नाटक बैंक"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Jammu & Kashmir Bank",
+        "display_hi": "जम्मू एंड कश्मीर बैंक",
+        "aliases": [
+          "जम्मू एंड कश्मीर बैंक",
+          "J&K Bank",
+          "JK Bank"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "DBS Bank",
+        "display_hi": "डीबीएस बैंक",
+        "aliases": [
+          "डीबीएस बैंक",
+          "DBS",
+          "DBS Bank India"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Bank of America",
+        "display_hi": "बैंक ऑफ़ अमेरिका",
+        "aliases": [
+          "बैंक ऑफ़ अमेरिका",
+          "BofA"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "JPMorgan Chase Bank",
+        "display_hi": "जेपी मॉर्गन चेस बैंक",
+        "aliases": [
+          "जेपी मॉर्गन चेस बैंक",
+          "JP Morgan",
+          "JP Morgan Chase",
+          "Morgan Chase Bank"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Jio Payments Bank",
+        "display_hi": "जियो पेमेंट्स बैंक",
+        "aliases": [
+          "जियो पेमेंट्स बैंक",
+          "Jio Bank",
+          "Jio Payment Bank"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Deutsche Bank",
+        "display_hi": "डॉयचे बैंक",
+        "aliases": [
+          "डॉयचे बैंक"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Ujjivan Small Finance Bank",
+        "display_hi": "उज्जीवन स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "उज्जीवन स्मॉल फ़ाइनेंस बैंक",
+          "Ujjivan",
+          "Ujjivan Bank"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "American Express Bank",
+        "display_hi": "अमेरिकन एक्सप्रेस बैंक",
+        "aliases": [
+          "अमेरिकन एक्सप्रेस बैंक",
+          "American Express",
+          "Amex",
+          "American Express Banking Corporation"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Karur Vysya Bank",
+        "display_hi": "करूर वैश्य बैंक",
+        "aliases": [
+          "करूर वैश्य बैंक",
+          "KVB",
+          "Karur Vaisya Bank"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "DCB Bank",
+        "display_hi": "डीसीबी बैंक",
+        "aliases": [
+          "डीसीबी बैंक",
+          "DCB",
+          "Development Credit Bank"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Barclays",
+        "display_hi": "बार्कलेज़",
+        "aliases": [
+          "बार्कलेज़",
+          "Barclays Bank"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "City Union Bank",
+        "display_hi": "सिटी यूनियन बैंक",
+        "aliases": [
+          "सिटी यूनियन बैंक",
+          "CUB"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Equitas Small Finance Bank",
+        "display_hi": "इक्विटास स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "इक्विटास स्मॉल फ़ाइनेंस बैंक",
+          "Equitas",
+          "Equitas Bank"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Fino Payments Bank",
+        "display_hi": "फ़िनो पेमेंट्स बैंक",
+        "aliases": [
+          "फ़िनो पेमेंट्स बैंक",
+          "Fino",
+          "Fino Bank"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Nainital Bank",
+        "display_hi": "नैनीताल बैंक",
+        "aliases": [
+          "नैनीताल बैंक"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "Nainital Bank, started in 1922, was founded by freedom fighter Govind Ballabh Pant.",
+        "source": "https://en.wikipedia.org/wiki/Nainital_Bank"
+      },
+      {
+        "canonical": "Slice Small Finance Bank",
+        "display_hi": "स्लाइस स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "स्लाइस स्मॉल फ़ाइनेंस बैंक",
+          "Slice",
+          "Slice Bank"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "ESAF Small Finance Bank",
+        "display_hi": "ईसाफ़ स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "ईसाफ़ स्मॉल फ़ाइनेंस बैंक",
+          "ESAF",
+          "ESAF Bank"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "CSB Bank",
+        "display_hi": "सीएसबी बैंक",
+        "aliases": [
+          "सीएसबी बैंक",
+          "CSB",
+          "Catholic Syrian Bank"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Tamilnad Mercantile Bank",
+        "display_hi": "तमिलनाड मर्केंटाइल बैंक",
+        "aliases": [
+          "तमिलनाड मर्केंटाइल बैंक",
+          "TMB",
+          "Tamilnadu Mercantile Bank"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Dhanlaxmi Bank",
+        "display_hi": "धनलक्ष्मी बैंक",
+        "aliases": [
+          "धनलक्ष्मी बैंक",
+          "Dhanalakshmi Bank"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Jana Small Finance Bank",
+        "display_hi": "जना स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "जना स्मॉल फ़ाइनेंस बैंक",
+          "Jana Bank",
+          "Janalakshmi"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Utkarsh Small Finance Bank",
+        "display_hi": "उत्कर्ष स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "उत्कर्ष स्मॉल फ़ाइनेंस बैंक",
+          "Utkarsh",
+          "Utkarsh Bank"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Emirates NBD Bank",
+        "display_hi": "एमिरेट्स एनबीडी बैंक",
+        "aliases": [
+          "एमिरेट्स एनबीडी बैंक",
+          "Emirates NBD"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Capital Small Finance Bank",
+        "display_hi": "कैपिटल स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "कैपिटल स्मॉल फ़ाइनेंस बैंक",
+          "Capital Bank"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Suryoday Small Finance Bank",
+        "display_hi": "सूर्योदय स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "सूर्योदय स्मॉल फ़ाइनेंस बैंक",
+          "Suryoday",
+          "Suryoday Bank"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "BNP Paribas",
+        "display_hi": "बीएनपी पारिबा",
+        "aliases": [
+          "बीएनपी पारिबा"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "MUFG Bank",
+        "display_hi": "एमयूएफ़जी बैंक",
+        "aliases": [
+          "एमयूएफ़जी बैंक",
+          "MUFG"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Mizuho Bank",
+        "display_hi": "मिज़ुहो बैंक",
+        "aliases": [
+          "मिज़ुहो बैंक",
+          "Mizuho"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Sumitomo Mitsui Banking Corporation",
+        "display_hi": "सुमितोमो मित्सुई बैंकिंग कॉर्पोरेशन",
+        "aliases": [
+          "सुमितोमो मित्सुई बैंकिंग कॉर्पोरेशन",
+          "SMBC",
+          "Sumitomo Mitsui"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Shinhan Bank",
+        "display_hi": "शिनहान बैंक",
+        "aliases": [
+          "शिनहान बैंक",
+          "Shinhan"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Societe Generale",
+        "display_hi": "सोसाइटी जेनरल",
+        "aliases": [
+          "सोसाइटी जेनरल",
+          "SocGen"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Woori Bank",
+        "display_hi": "वूरी बैंक",
+        "aliases": [
+          "वूरी बैंक",
+          "Woori"
+        ],
+        "seed_weight": 0.0002,
+        "source": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm"
+      },
+      {
+        "canonical": "Unity Small Finance Bank",
+        "display_hi": "यूनिटी स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "यूनिटी स्मॉल फ़ाइनेंस बैंक",
+          "Unity Bank"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Shivalik Small Finance Bank",
+        "display_hi": "शिवालिक स्मॉल फ़ाइनेंस बैंक",
+        "aliases": [
+          "शिवालिक स्मॉल फ़ाइनेंस बैंक",
+          "Shivalik Bank"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "SBM Bank India",
+        "display_hi": "एसबीएम बैंक इंडिया",
+        "aliases": [
+          "एसबीएम बैंक इंडिया",
+          "SBM",
+          "SBM Bank",
+          "State Bank of Mauritius"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Sonali Bank",
+        "display_hi": "सोनाली बैंक",
+        "aliases": [
+          "सोनाली बैंक"
+        ],
+        "seed_weight": 0.0001,
+        "fun_fact": "Sonali Bank of Bangladesh runs branches in India.",
+        "source": "https://en.wikipedia.org/wiki/List_of_banks_in_India"
+      },
+      {
+        "canonical": "Doha Bank",
+        "display_hi": "दोहा बैंक",
+        "aliases": [
+          "दोहा बैंक"
+        ],
+        "seed_weight": 0.0001
+      }
+    ]
+  },
+  {
+    "id": "gk-isro-missions-and-satellites",
+    "category": "general-knowledge",
+    "prompt_en": "Name an Indian space mission or satellite, launched or officially planned.",
+    "prompt_hinglish": "India ka koi space mission ya satellite batao, jo launch ho chuka ho ya officially planned ho.",
+    "prompt_hi": "भारत का कोई अंतरिक्ष मिशन या उपग्रह बताइए, जो प्रक्षेपित हो चुका हो या आधिकारिक रूप से नियोजित हो।",
+    "difficulty": 1,
+    "hint": "Think of the 1970s and 1980s, of student-built satellites and of missions still on the drawing board.",
+    "validation_rule": "The answer must be a named spacecraft, satellite, satellite series or mission of ISRO or another Indian institution, launched or officially planned; launch vehicles such as PSLV do not count, and a numbered member is accepted under its series.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_ISRO_missions",
+      "https://en.wikipedia.org/wiki/List_of_Indian_satellites"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Chandrayaan-3",
+        "display_hi": "चंद्रयान-3",
+        "aliases": [
+          "चंद्रयान-3",
+          "Chandrayaan",
+          "Chandrayan 3",
+          "Chandrayaan Teen",
+          "चंद्रयान"
+        ],
+        "seed_weight": 0.2756
+      },
+      {
+        "canonical": "Mangalyaan",
+        "display_hi": "मंगलयान",
+        "aliases": [
+          "मंगलयान",
+          "Mars Orbiter Mission",
+          "MOM",
+          "Mangalyan"
+        ],
+        "seed_weight": 0.187
+      },
+      {
+        "canonical": "Aryabhata",
+        "display_hi": "आर्यभट",
+        "aliases": [
+          "आर्यभट",
+          "Aryabhatta",
+          "आर्यभट्ट"
+        ],
+        "seed_weight": 0.1181
+      },
+      {
+        "canonical": "Gaganyaan",
+        "display_hi": "गगनयान",
+        "aliases": [
+          "गगनयान",
+          "Gaganyan",
+          "Gaganyaan 1"
+        ],
+        "seed_weight": 0.0837
+      },
+      {
+        "canonical": "Chandrayaan-2",
+        "display_hi": "चंद्रयान-2",
+        "aliases": [
+          "चंद्रयान-2",
+          "Chandrayan 2"
+        ],
+        "seed_weight": 0.0591
+      },
+      {
+        "canonical": "Chandrayaan-1",
+        "display_hi": "चंद्रयान-1",
+        "aliases": [
+          "चंद्रयान-1",
+          "Chandrayan 1"
+        ],
+        "seed_weight": 0.0591
+      },
+      {
+        "canonical": "Aditya-L1",
+        "display_hi": "आदित्य-एल1",
+        "aliases": [
+          "आदित्य-एल1",
+          "Aditya",
+          "Surya Mission"
+        ],
+        "seed_weight": 0.0492
+      },
+      {
+        "canonical": "INSAT",
+        "display_hi": "इनसैट",
+        "aliases": [
+          "इनसैट",
+          "INSAT 1B",
+          "INSAT 3D",
+          "INSAT 3DS",
+          "INSAT 1A"
+        ],
+        "seed_weight": 0.0236
+      },
+      {
+        "canonical": "GSAT",
+        "display_hi": "जीसैट",
+        "aliases": [
+          "जीसैट",
+          "GSAT 1",
+          "GSAT 11",
+          "GSAT 30"
+        ],
+        "seed_weight": 0.0118
+      },
+      {
+        "canonical": "Rohini",
+        "display_hi": "रोहिणी",
+        "aliases": [
+          "रोहिणी",
+          "Rohini RS 1",
+          "RS 1",
+          "Rohini Satellite"
+        ],
+        "seed_weight": 0.0108,
+        "fun_fact": "Rohini RS-1 was the first satellite put into orbit by India's own launch vehicle, the SLV.",
+        "source": "https://en.wikipedia.org/wiki/Rohini_(satellite)"
+      },
+      {
+        "canonical": "NISAR",
+        "display_hi": "निसार",
+        "aliases": [
+          "निसार",
+          "NASA ISRO SAR"
+        ],
+        "seed_weight": 0.0089,
+        "fun_fact": "NISAR, launched on 30 July 2025, was built jointly by NASA and ISRO.",
+        "source": "https://en.wikipedia.org/wiki/NISAR_(satellite)"
+      },
+      {
+        "canonical": "Bhaskara",
+        "display_hi": "भास्कर",
+        "aliases": [
+          "भास्कर",
+          "Bhaskara 1",
+          "Bhaskara Sega"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Cartosat",
+        "display_hi": "कार्टोसैट",
+        "aliases": [
+          "कार्टोसैट",
+          "Cartosat 1",
+          "Cartosat 2",
+          "Cartosat 3"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "NavIC",
+        "display_hi": "नाविक",
+        "aliases": [
+          "नाविक",
+          "IRNSS",
+          "IRNSS 1A",
+          "NVS 01",
+          "NVS 02"
+        ],
+        "seed_weight": 0.0069,
+        "fun_fact": "NavIC is India's own regional satellite navigation system.",
+        "source": "https://en.wikipedia.org/wiki/Indian_Regional_Navigation_Satellite_System"
+      },
+      {
+        "canonical": "SpaDeX",
+        "display_hi": "स्पैडेक्स",
+        "aliases": [
+          "स्पैडेक्स",
+          "Space Docking Experiment"
+        ],
+        "seed_weight": 0.0059,
+        "fun_fact": "With SpaDeX, India became the fourth country to dock spacecraft in orbit.",
+        "source": "https://en.wikipedia.org/wiki/SpaDeX"
+      },
+      {
+        "canonical": "AstroSat",
+        "display_hi": "एस्ट्रोसैट",
+        "aliases": [
+          "एस्ट्रोसैट"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Chandrayaan-4",
+        "display_hi": "चंद्रयान-4",
+        "aliases": [
+          "चंद्रयान-4",
+          "Chandrayan 4"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "EDUSAT",
+        "display_hi": "एडुसैट",
+        "aliases": [
+          "एडुसैट",
+          "GSAT 3"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Shukrayaan",
+        "display_hi": "शुक्रयान",
+        "aliases": [
+          "शुक्रयान",
+          "Venus Orbiter Mission",
+          "Shukrayaan 1",
+          "VOM"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Bharatiya Antariksh Station",
+        "display_hi": "भारतीय अंतरिक्ष स्टेशन",
+        "aliases": [
+          "भारतीय अंतरिक्ष स्टेशन",
+          "BAS",
+          "Indian Space Station"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "RISAT",
+        "display_hi": "रीसैट",
+        "aliases": [
+          "रीसैट",
+          "RISAT 1",
+          "RISAT 2"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "IRS",
+        "display_hi": "आईआरएस",
+        "aliases": [
+          "आईआरएस",
+          "IRS 1A",
+          "Indian Remote Sensing Satellite"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Kalpana-1",
+        "display_hi": "कल्पना-1",
+        "aliases": [
+          "कल्पना-1",
+          "Kalpana",
+          "METSAT",
+          "Metsat 1"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "METSAT was renamed Kalpana-1 in memory of the astronaut Kalpana Chawla.",
+        "source": "https://en.wikipedia.org/wiki/Kalpana-1"
+      },
+      {
+        "canonical": "XPoSat",
+        "display_hi": "एक्सपोसैट",
+        "aliases": [
+          "एक्सपोसैट",
+          "X Ray Polarimeter Satellite"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Mangalyaan-2",
+        "display_hi": "मंगलयान-2",
+        "aliases": [
+          "मंगलयान-2",
+          "Mars Lander Mission",
+          "Mars Orbiter Mission 2"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Oceansat",
+        "display_hi": "ओशनसैट",
+        "aliases": [
+          "ओशनसैट",
+          "Oceansat 1",
+          "Oceansat 2"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "APPLE",
+        "display_hi": "एप्पल",
+        "aliases": [
+          "एप्पल",
+          "Apple Satellite",
+          "Ariane Passenger Payload Experiment"
+        ],
+        "seed_weight": 0.0025,
+        "fun_fact": "APPLE, India's first experimental communication satellite, was once carried on a bullock cart.",
+        "source": "https://en.wikipedia.org/wiki/Ariane_Passenger_Payload_Experiment"
+      },
+      {
+        "canonical": "Resourcesat",
+        "display_hi": "रिसोर्ससैट",
+        "aliases": [
+          "रिसोर्ससैट",
+          "Resourcesat 1",
+          "Resourcesat 2"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "LUPEX",
+        "display_hi": "ल्यूपेक्स",
+        "aliases": [
+          "ल्यूपेक्स",
+          "Chandrayaan 5",
+          "Lunar Polar Exploration Mission"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "EOS",
+        "display_hi": "ईओएस",
+        "aliases": [
+          "ईओएस",
+          "EOS 01",
+          "EOS 04",
+          "EOS 08",
+          "Earth Observation Satellite"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "South Asia Satellite",
+        "display_hi": "साउथ एशिया सैटेलाइट",
+        "aliases": [
+          "साउथ एशिया सैटेलाइट",
+          "GSAT 9",
+          "SAARC Satellite"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Megha-Tropiques",
+        "display_hi": "मेघा-ट्रॉपिक्स",
+        "aliases": [
+          "मेघा-ट्रॉपिक्स"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "CMS",
+        "display_hi": "सीएमएस",
+        "aliases": [
+          "सीएमएस",
+          "CMS 01",
+          "CMS 03"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "SARAL",
+        "display_hi": "सरल",
+        "aliases": [
+          "सरल"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "EMISAT",
+        "display_hi": "एमीसैट",
+        "aliases": [
+          "एमीसैट"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Jugnu",
+        "display_hi": "जुगनू",
+        "aliases": [
+          "जुगनू",
+          "IIT Kanpur Satellite"
+        ],
+        "seed_weight": 0.0006,
+        "fun_fact": "Jugnu was a 3 kg satellite built by students of IIT Kanpur.",
+        "source": "https://en.wikipedia.org/wiki/Jugnu_(satellite)"
+      },
+      {
+        "canonical": "HAMSAT",
+        "display_hi": "हैमसैट",
+        "aliases": [
+          "हैमसैट"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Microsat-R",
+        "display_hi": "माइक्रोसैट-आर",
+        "aliases": [
+          "माइक्रोसैट-आर"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "Microsat-R was the target destroyed in India's 2019 anti-satellite test.",
+        "source": "https://en.wikipedia.org/wiki/Mission_Shakti"
+      },
+      {
+        "canonical": "HySIS",
+        "display_hi": "हाइसिस",
+        "aliases": [
+          "हाइसिस"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "SCATSAT-1",
+        "display_hi": "स्कैटसैट-1",
+        "aliases": [
+          "स्कैटसैट-1",
+          "Scatsat"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "AzaadiSAT",
+        "display_hi": "आज़ादीसैट",
+        "aliases": [
+          "आज़ादीसैट"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "YOUTHSAT",
+        "display_hi": "यूथसैट",
+        "aliases": [
+          "यूथसैट"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "ANUSAT",
+        "display_hi": "अनुसैट",
+        "aliases": [
+          "अनुसैट",
+          "Anna University Satellite"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "SROSS",
+        "display_hi": "श्रॉस",
+        "aliases": [
+          "श्रॉस",
+          "Stretched Rohini Satellite",
+          "SROSS C2"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "StudSat",
+        "display_hi": "स्टडसैट",
+        "aliases": [
+          "स्टडसैट",
+          "Student Satellite"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Pratham",
+        "display_hi": "प्रथम",
+        "aliases": [
+          "प्रथम",
+          "IIT Bombay Satellite"
+        ],
+        "seed_weight": 0.0003,
+        "source": "https://en.wikipedia.org/wiki/Pratham_(satellite)"
+      },
+      {
+        "canonical": "SRE-1",
+        "display_hi": "एसआरई-1",
+        "aliases": [
+          "एसआरई-1",
+          "Space Capsule Recovery Experiment",
+          "SRE"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "SathyabamaSat",
+        "display_hi": "सत्यभामासैट",
+        "aliases": [
+          "सत्यभामासैट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Technology Experiment Satellite",
+        "display_hi": "टेक्नोलॉजी एक्सपेरिमेंट सैटेलाइट",
+        "aliases": [
+          "टेक्नोलॉजी एक्सपेरिमेंट सैटेलाइट",
+          "TES"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "gk-state-animals-and-birds",
+    "category": "general-knowledge",
+    "prompt_en": "Name an animal or bird that is an official symbol of an Indian state or union territory.",
+    "prompt_hinglish": "Aisa animal ya bird batao jo India ke kisi state ya union territory ka official symbol ho.",
+    "prompt_hi": "ऐसा कोई पशु या पक्षी बताइए जो भारत के किसी राज्य या केंद्र शासित प्रदेश का राजकीय प्रतीक हो।",
+    "difficulty": 2,
+    "hint": "The tiger and the peacock are national symbols, so look elsewhere: hill pheasants, sea creatures and even a squirrel.",
+    "validation_rule": "The answer must be the officially listed state animal or state bird of an Indian state or union territory; the common family name is accepted where it points to one listed species.",
+    "round_types": [
+      "picture-pandit",
+      "maha-muqabla"
+    ],
+    "picture": {
+      "brief": "A hand-painted jungle classroom: a rhino, a deer with wide antlers and a snow leopard sit at wooden desks while a hornbill teaches and a crane holds the attendance register.",
+      "alt_en": "Painted forest classroom with a rhino, a deer, a snow leopard, a hornbill and a crane",
+      "alt_hi": "जंगल की कक्षा में गैंडा, बारहसिंगा, हिम तेंदुआ, धनेश और सारस का चित्र"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_state_animals",
+      "https://en.wikipedia.org/wiki/List_of_Indian_state_birds"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Asiatic Lion",
+        "display_hi": "एशियाई शेर",
+        "aliases": [
+          "एशियाई शेर",
+          "Lion",
+          "Sher",
+          "Babbar Sher",
+          "Asiatic Sher",
+          "Gir Lion"
+        ],
+        "seed_weight": 0.2537
+      },
+      {
+        "canonical": "One-Horned Rhinoceros",
+        "display_hi": "एक सींग वाला गैंडा",
+        "aliases": [
+          "एक सींग वाला गैंडा",
+          "Rhino",
+          "Rhinoceros",
+          "Gainda",
+          "Ek Seeng Wala Gainda",
+          "गैंडा"
+        ],
+        "seed_weight": 0.1756
+      },
+      {
+        "canonical": "Indian Elephant",
+        "display_hi": "भारतीय हाथी",
+        "aliases": [
+          "भारतीय हाथी",
+          "Elephant",
+          "Hathi",
+          "हाथी"
+        ],
+        "seed_weight": 0.1171
+      },
+      {
+        "canonical": "Blackbuck",
+        "display_hi": "काला हिरण",
+        "aliases": [
+          "काला हिरण",
+          "Kala Hiran",
+          "Krishna Mriga"
+        ],
+        "seed_weight": 0.0781
+      },
+      {
+        "canonical": "House Sparrow",
+        "display_hi": "गौरैया",
+        "aliases": [
+          "गौरैया",
+          "Sparrow",
+          "Gauraiya",
+          "Chidiya"
+        ],
+        "seed_weight": 0.0488
+      },
+      {
+        "canonical": "Snow Leopard",
+        "display_hi": "हिम तेंदुआ",
+        "aliases": [
+          "हिम तेंदुआ",
+          "Him Tendua"
+        ],
+        "seed_weight": 0.0488
+      },
+      {
+        "canonical": "Barasingha",
+        "display_hi": "बारहसिंगा",
+        "aliases": [
+          "बारहसिंगा",
+          "Swamp Deer",
+          "Barasinga"
+        ],
+        "seed_weight": 0.039
+      },
+      {
+        "canonical": "Great Indian Bustard",
+        "display_hi": "गोडावण",
+        "aliases": [
+          "गोडावण",
+          "Godawan",
+          "GIB",
+          "Son Chiraiya"
+        ],
+        "seed_weight": 0.0234
+      },
+      {
+        "canonical": "Hornbill",
+        "display_hi": "धनेश",
+        "aliases": [
+          "धनेश",
+          "Great Hornbill",
+          "Dhanesh"
+        ],
+        "seed_weight": 0.0234
+      },
+      {
+        "canonical": "Sarus Crane",
+        "display_hi": "सारस",
+        "aliases": [
+          "सारस",
+          "Sarus",
+          "Saras",
+          "Crane"
+        ],
+        "seed_weight": 0.0195
+      },
+      {
+        "canonical": "Red Panda",
+        "display_hi": "लाल पांडा",
+        "aliases": [
+          "लाल पांडा",
+          "Lal Panda"
+        ],
+        "seed_weight": 0.0137
+      },
+      {
+        "canonical": "Rose-Ringed Parakeet",
+        "display_hi": "तोता",
+        "aliases": [
+          "तोता",
+          "Parrot",
+          "Tota",
+          "Parakeet",
+          "Rama Chiluka"
+        ],
+        "seed_weight": 0.0127
+      },
+      {
+        "canonical": "Chital",
+        "display_hi": "चीतल",
+        "aliases": [
+          "चीतल",
+          "Spotted Deer",
+          "Cheetal",
+          "Axis Deer"
+        ],
+        "seed_weight": 0.0117
+      },
+      {
+        "canonical": "Koel",
+        "display_hi": "कोयल",
+        "aliases": [
+          "कोयल",
+          "Asian Koel",
+          "Koyal"
+        ],
+        "seed_weight": 0.0117
+      },
+      {
+        "canonical": "Indian Roller",
+        "display_hi": "नीलकंठ",
+        "aliases": [
+          "नीलकंठ",
+          "Neelkanth",
+          "Blue Jay",
+          "Nilkanth"
+        ],
+        "seed_weight": 0.0098
+      },
+      {
+        "canonical": "Nilgai",
+        "display_hi": "नीलगाय",
+        "aliases": [
+          "नीलगाय",
+          "Blue Bull",
+          "Neelgai"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Kingfisher",
+        "display_hi": "किलकिला",
+        "aliases": [
+          "किलकिला",
+          "White Throated Kingfisher",
+          "Ram Chiraiya"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Himalayan Monal",
+        "display_hi": "हिमालयी मोनाल",
+        "aliases": [
+          "हिमालयी मोनाल",
+          "Monal"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Chinkara",
+        "display_hi": "चिंकारा",
+        "aliases": [
+          "चिंकारा",
+          "Indian Gazelle",
+          "Chinkaara"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Greater Flamingo",
+        "display_hi": "राजहंस",
+        "aliases": [
+          "राजहंस",
+          "Flamingo",
+          "Hansawar"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Hangul",
+        "display_hi": "हंगुल",
+        "aliases": [
+          "हंगुल",
+          "Kashmir Stag",
+          "Kashmiri Stag"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Gaur",
+        "display_hi": "गौर",
+        "aliases": [
+          "गौर",
+          "Indian Bison",
+          "Bison",
+          "Gava"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Musk Deer",
+        "display_hi": "कस्तूरी मृग",
+        "aliases": [
+          "कस्तूरी मृग",
+          "Alpine Musk Deer",
+          "Kasturi Mrig",
+          "Kasturi Hiran"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Wild Water Buffalo",
+        "display_hi": "जंगली भैंसा",
+        "aliases": [
+          "जंगली भैंसा",
+          "Wild Buffalo",
+          "Jungli Bhains",
+          "Van Bhainsa"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Hill Myna",
+        "display_hi": "पहाड़ी मैना",
+        "aliases": [
+          "पहाड़ी मैना",
+          "Myna",
+          "Pahadi Maina",
+          "Maina"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Indian Giant Squirrel",
+        "display_hi": "शेकरू",
+        "aliases": [
+          "शेकरू",
+          "Shekru",
+          "Giant Squirrel",
+          "Malabar Giant Squirrel"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Sambar",
+        "display_hi": "सांभर",
+        "aliases": [
+          "सांभर",
+          "Sambar Deer",
+          "Sambhar"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Nilgiri Tahr",
+        "display_hi": "नीलगिरि तहर",
+        "aliases": [
+          "नीलगिरि तहर",
+          "Tahr",
+          "Varaiyaadu"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Baaz",
+        "display_hi": "बाज़",
+        "aliases": [
+          "बाज़",
+          "Northern Goshawk",
+          "Goshawk",
+          "Hawk"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Mithun",
+        "display_hi": "मिथुन",
+        "aliases": [
+          "मिथुन",
+          "Gayal"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Sangai",
+        "display_hi": "संगाई",
+        "aliases": [
+          "संगाई",
+          "Dancing Deer",
+          "Brow Antlered Deer"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "The sangai's natural home is the floating marshes of Keibul Lamjao park in Manipur.",
+        "source": "https://en.wikipedia.org/wiki/Sangai"
+      },
+      {
+        "canonical": "Dugong",
+        "display_hi": "डुगोंग",
+        "aliases": [
+          "डुगोंग",
+          "Sea Cow",
+          "Samudri Gaay"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Clouded Leopard",
+        "display_hi": "धूमिल तेंदुआ",
+        "aliases": [
+          "धूमिल तेंदुआ",
+          "Cloud Leopard"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Fishing Cat",
+        "display_hi": "मछुआ बिल्ली",
+        "aliases": [
+          "मछुआ बिल्ली",
+          "Machhli Bagha",
+          "Mecho Biral"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Indian Palm Squirrel",
+        "display_hi": "गिलहरी",
+        "aliases": [
+          "गिलहरी",
+          "Squirrel",
+          "Gilehri",
+          "Palm Squirrel"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Hariyal",
+        "display_hi": "हरियाल",
+        "aliases": [
+          "हरियाल",
+          "Yellow Footed Green Pigeon",
+          "Green Pigeon"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Indian Grey Mongoose",
+        "display_hi": "नेवला",
+        "aliases": [
+          "नेवला",
+          "Mongoose",
+          "Nevla",
+          "Indian Gray Mongoose"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Indian Paradise Flycatcher",
+        "display_hi": "दूधराज",
+        "aliases": [
+          "दूधराज",
+          "Paradise Flycatcher",
+          "Doodhraj",
+          "Shah Bulbul"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Black Francolin",
+        "display_hi": "काला तीतर",
+        "aliases": [
+          "काला तीतर",
+          "Kala Teetar",
+          "Francolin",
+          "Teetar"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Western Tragopan",
+        "display_hi": "जुजुराना",
+        "aliases": [
+          "जुजुराना",
+          "Jujurana"
+        ],
+        "seed_weight": 0.0006,
+        "fun_fact": "In Himachal the western tragopan is called jujurana, the king of birds.",
+        "source": "https://en.wikipedia.org/wiki/Western_tragopan"
+      },
+      {
+        "canonical": "Black-Necked Crane",
+        "display_hi": "काली गर्दन वाला सारस",
+        "aliases": [
+          "काली गर्दन वाला सारस",
+          "Black Necked Saras"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Emerald Dove",
+        "display_hi": "पन्ना फ़ाख़्ता",
+        "aliases": [
+          "पन्ना फ़ाख़्ता",
+          "Common Emerald Dove",
+          "Maragatha Pura"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Phayre's Langur",
+        "display_hi": "फ़ेयर लंगूर",
+        "aliases": [
+          "फ़ेयर लंगूर",
+          "Phayres Leaf Monkey",
+          "Phayre Langur",
+          "Chashma Bandar"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Himalayan Serow",
+        "display_hi": "हिमालयी सेरो",
+        "aliases": [
+          "हिमालयी सेरो",
+          "Serow",
+          "Saza"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Butterfly Fish",
+        "display_hi": "तितली मछली",
+        "aliases": [
+          "तितली मछली",
+          "Titli Machhli"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Blyth's Tragopan",
+        "display_hi": "ब्लाइथ ट्रैगोपैन",
+        "aliases": [
+          "ब्लाइथ ट्रैगोपैन"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Mrs. Hume's Pheasant",
+        "display_hi": "मिसेज़ ह्यूम फ़ेज़ेंट",
+        "aliases": [
+          "मिसेज़ ह्यूम फ़ेज़ेंट",
+          "Nongin"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Blood Pheasant",
+        "display_hi": "ब्लड फ़ेज़ेंट",
+        "aliases": [
+          "ब्लड फ़ेज़ेंट"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Flame-Throated Bulbul",
+        "display_hi": "फ़्लेम-थ्रोटेड बुलबुल",
+        "aliases": [
+          "फ़्लेम-थ्रोटेड बुलबुल",
+          "Ruby Throated Yellow Bulbul"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Indian Grey Hornbill",
+        "display_hi": "भारतीय धूसर धनेश",
+        "aliases": [
+          "भारतीय धूसर धनेश",
+          "Grey Hornbill"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Kalij Pheasant",
+        "display_hi": "कालिज तीतर",
+        "aliases": [
+          "कालिज तीतर",
+          "Kalij"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "White-Winged Wood Duck",
+        "display_hi": "सफ़ेद पंखों वाली जंगली बत्तख",
+        "aliases": [
+          "सफ़ेद पंखों वाली जंगली बत्तख",
+          "Deo Hans",
+          "White Winged Duck"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Green Imperial Pigeon",
+        "display_hi": "हरा शाही कबूतर",
+        "aliases": [
+          "हरा शाही कबूतर",
+          "Imperial Pigeon"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Andaman Wood Pigeon",
+        "display_hi": "अंडमान वुड पिजन",
+        "aliases": [
+          "अंडमान वुड पिजन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Brown Noddy",
+        "display_hi": "ब्राउन नॉडी",
+        "aliases": [
+          "ब्राउन नॉडी",
+          "Noddy"
+        ],
+        "seed_weight": 0.0001
+      }
+    ]
+  },
+  {
+    "id": "gk-named-trains",
+    "category": "general-knowledge",
+    "prompt_en": "Name an Indian train that has its own name.",
+    "prompt_hinglish": "Indian Railways ki koi aisi train batao jiska apna naam ho.",
+    "prompt_hi": "भारतीय रेल की कोई ऐसी ट्रेन बताइए जिसका अपना नाम हो।",
+    "difficulty": 1,
+    "hint": "Trains named after rivers, temples, poets and movements are waiting on every long route.",
+    "validation_rule": "The answer must be a named passenger train or train category that runs, or has run, on Indian Railways; train numbers and plain route descriptions do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_Railways"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Rajdhani Express",
+        "display_hi": "राजधानी एक्सप्रेस",
+        "aliases": [
+          "राजधानी एक्सप्रेस",
+          "Rajdhani"
+        ],
+        "seed_weight": 0.257,
+        "source": "https://en.wikipedia.org/wiki/Rajdhani_Express"
+      },
+      {
+        "canonical": "Vande Bharat Express",
+        "display_hi": "वंदे भारत एक्सप्रेस",
+        "aliases": [
+          "वंदे भारत एक्सप्रेस",
+          "Vande Bharat",
+          "Train 18"
+        ],
+        "seed_weight": 0.2075,
+        "source": "https://en.wikipedia.org/wiki/Vande_Bharat_Express"
+      },
+      {
+        "canonical": "Shatabdi Express",
+        "display_hi": "शताब्दी एक्सप्रेस",
+        "aliases": [
+          "शताब्दी एक्सप्रेस",
+          "Shatabdi"
+        ],
+        "seed_weight": 0.1384,
+        "source": "https://en.wikipedia.org/wiki/Shatabdi_Express"
+      },
+      {
+        "canonical": "Duronto Express",
+        "display_hi": "दुरंतो एक्सप्रेस",
+        "aliases": [
+          "दुरंतो एक्सप्रेस",
+          "Duronto",
+          "Duranto"
+        ],
+        "seed_weight": 0.0692,
+        "source": "https://en.wikipedia.org/wiki/Duronto_Express"
+      },
+      {
+        "canonical": "Garib Rath",
+        "display_hi": "ग़रीब रथ",
+        "aliases": [
+          "ग़रीब रथ",
+          "Garib Rath Express"
+        ],
+        "seed_weight": 0.0494,
+        "source": "https://en.wikipedia.org/wiki/Garib_Rath_Express"
+      },
+      {
+        "canonical": "Tejas Express",
+        "display_hi": "तेजस एक्सप्रेस",
+        "aliases": [
+          "तेजस एक्सप्रेस",
+          "Tejas"
+        ],
+        "seed_weight": 0.0445,
+        "source": "https://en.wikipedia.org/wiki/Tejas_Express"
+      },
+      {
+        "canonical": "Palace on Wheels",
+        "display_hi": "पैलेस ऑन व्हील्स",
+        "aliases": [
+          "पैलेस ऑन व्हील्स"
+        ],
+        "seed_weight": 0.0198,
+        "source": "https://en.wikipedia.org/wiki/Palace_on_Wheels"
+      },
+      {
+        "canonical": "Jan Shatabdi Express",
+        "display_hi": "जन शताब्दी एक्सप्रेस",
+        "aliases": [
+          "जन शताब्दी एक्सप्रेस",
+          "Jan Shatabdi"
+        ],
+        "seed_weight": 0.0198,
+        "source": "https://en.wikipedia.org/wiki/Jan_Shatabdi_Express"
+      },
+      {
+        "canonical": "Humsafar Express",
+        "display_hi": "हमसफ़र एक्सप्रेस",
+        "aliases": [
+          "हमसफ़र एक्सप्रेस",
+          "Humsafar"
+        ],
+        "seed_weight": 0.0168,
+        "source": "https://en.wikipedia.org/wiki/Humsafar_Express"
+      },
+      {
+        "canonical": "Gatimaan Express",
+        "display_hi": "गतिमान एक्सप्रेस",
+        "aliases": [
+          "गतिमान एक्सप्रेस",
+          "Gatiman Express",
+          "Gatimaan"
+        ],
+        "seed_weight": 0.0148,
+        "source": "https://en.wikipedia.org/wiki/Gatimaan_Express"
+      },
+      {
+        "canonical": "Deccan Queen",
+        "display_hi": "डेक्कन क्वीन",
+        "aliases": [
+          "डेक्कन क्वीन",
+          "Dakkhan Ki Rani",
+          "Deccan Queen Express"
+        ],
+        "seed_weight": 0.0138,
+        "fun_fact": "Deccan Queen began on 1 June 1930, linking Bombay and Poona.",
+        "source": "https://en.wikipedia.org/wiki/Deccan_Queen"
+      },
+      {
+        "canonical": "Samjhauta Express",
+        "display_hi": "समझौता एक्सप्रेस",
+        "aliases": [
+          "समझौता एक्सप्रेस",
+          "Samjhota Express",
+          "Samjhauta"
+        ],
+        "seed_weight": 0.0119,
+        "source": "https://en.wikipedia.org/wiki/Samjhauta_Express"
+      },
+      {
+        "canonical": "Amrit Bharat Express",
+        "display_hi": "अमृत भारत एक्सप्रेस",
+        "aliases": [
+          "अमृत भारत एक्सप्रेस",
+          "Amrit Bharat"
+        ],
+        "seed_weight": 0.0099,
+        "source": "https://en.wikipedia.org/wiki/Amrit_Bharat_Express"
+      },
+      {
+        "canonical": "Taj Express",
+        "display_hi": "ताज एक्सप्रेस",
+        "aliases": [
+          "ताज एक्सप्रेस"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Taj_Express"
+      },
+      {
+        "canonical": "Sampoorna Kranti Express",
+        "display_hi": "संपूर्ण क्रांति एक्सप्रेस",
+        "aliases": [
+          "संपूर्ण क्रांति एक्सप्रेस",
+          "Sampoorna Kranti"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Sampoorna_Kranti_Express"
+      },
+      {
+        "canonical": "Punjab Mail",
+        "display_hi": "पंजाब मेल",
+        "aliases": [
+          "पंजाब मेल"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Punjab_Mail"
+      },
+      {
+        "canonical": "Maharajas' Express",
+        "display_hi": "महाराजा एक्सप्रेस",
+        "aliases": [
+          "महाराजा एक्सप्रेस",
+          "Maharaja Express"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Maharajas'_Express"
+      },
+      {
+        "canonical": "Sampark Kranti Express",
+        "display_hi": "संपर्क क्रांति एक्सप्रेस",
+        "aliases": [
+          "संपर्क क्रांति एक्सप्रेस",
+          "Sampark Kranti"
+        ],
+        "seed_weight": 0.0059,
+        "source": "https://en.wikipedia.org/wiki/Sampark_Kranti_Express"
+      },
+      {
+        "canonical": "Himsagar Express",
+        "display_hi": "हिमसागर एक्सप्रेस",
+        "aliases": [
+          "हिमसागर एक्सप्रेस",
+          "Himsagar"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Himsagar_Express"
+      },
+      {
+        "canonical": "Vivek Express",
+        "display_hi": "विवेक एक्सप्रेस",
+        "aliases": [
+          "विवेक एक्सप्रेस",
+          "Vivek"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "The Dibrugarh–Kanyakumari Vivek Express runs the longest train route in India.",
+        "source": "https://en.wikipedia.org/wiki/Vivek_Express"
+      },
+      {
+        "canonical": "Golden Temple Mail",
+        "display_hi": "गोल्डन टेम्पल मेल",
+        "aliases": [
+          "गोल्डन टेम्पल मेल",
+          "Frontier Mail"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "The Golden Temple Mail was called the Frontier Mail until 1996.",
+        "source": "https://en.wikipedia.org/wiki/Golden_Temple_Mail"
+      },
+      {
+        "canonical": "Coromandel Express",
+        "display_hi": "कोरोमंडल एक्सप्रेस",
+        "aliases": [
+          "कोरोमंडल एक्सप्रेस",
+          "Coromandal Express"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Coromandel_Express"
+      },
+      {
+        "canonical": "Kalka Mail",
+        "display_hi": "कालका मेल",
+        "aliases": [
+          "कालका मेल",
+          "Netaji Express",
+          "Howrah Kalka Mail"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Netaji_Express"
+      },
+      {
+        "canonical": "Gitanjali Express",
+        "display_hi": "गीतांजलि एक्सप्रेस",
+        "aliases": [
+          "गीतांजलि एक्सप्रेस",
+          "Geetanjali Express"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Gitanjali_Express"
+      },
+      {
+        "canonical": "Tamil Nadu Express",
+        "display_hi": "तमिलनाडु एक्सप्रेस",
+        "aliases": [
+          "तमिलनाडु एक्सप्रेस",
+          "TN Express"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Tamil_Nadu_Express"
+      },
+      {
+        "canonical": "Kerala Express",
+        "display_hi": "केरल एक्सप्रेस",
+        "aliases": [
+          "केरल एक्सप्रेस"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Kerala_Express"
+      },
+      {
+        "canonical": "Pushpak Express",
+        "display_hi": "पुष्पक एक्सप्रेस",
+        "aliases": [
+          "पुष्पक एक्सप्रेस"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Pushpak_Express"
+      },
+      {
+        "canonical": "Antyodaya Express",
+        "display_hi": "अंत्योदय एक्सप्रेस",
+        "aliases": [
+          "अंत्योदय एक्सप्रेस",
+          "Antyodaya"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Antyodaya_Express"
+      },
+      {
+        "canonical": "Magadh Express",
+        "display_hi": "मगध एक्सप्रेस",
+        "aliases": [
+          "मगध एक्सप्रेस"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Magadh_Express"
+      },
+      {
+        "canonical": "Poorva Express",
+        "display_hi": "पूर्वा एक्सप्रेस",
+        "aliases": [
+          "पूर्वा एक्सप्रेस",
+          "Purva Express"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Poorva_Express"
+      },
+      {
+        "canonical": "Purushottam Express",
+        "display_hi": "पुरुषोत्तम एक्सप्रेस",
+        "aliases": [
+          "पुरुषोत्तम एक्सप्रेस",
+          "Purushottam"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Purushottam_Express"
+      },
+      {
+        "canonical": "Konkan Kanya Express",
+        "display_hi": "कोंकण कन्या एक्सप्रेस",
+        "aliases": [
+          "कोंकण कन्या एक्सप्रेस",
+          "Konkan Kanya"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Konkan_Kanya_Express"
+      },
+      {
+        "canonical": "Darjeeling Mail",
+        "display_hi": "दार्जिलिंग मेल",
+        "aliases": [
+          "दार्जिलिंग मेल"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Darjeeling_Mail"
+      },
+      {
+        "canonical": "Charminar Express",
+        "display_hi": "चारमीनार एक्सप्रेस",
+        "aliases": [
+          "चारमीनार एक्सप्रेस"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Charminar_Express"
+      },
+      {
+        "canonical": "Deccan Odyssey",
+        "display_hi": "डेक्कन ओडिसी",
+        "aliases": [
+          "डेक्कन ओडिसी"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Deccan_Odyssey"
+      },
+      {
+        "canonical": "Golden Chariot",
+        "display_hi": "गोल्डन चैरियट",
+        "aliases": [
+          "गोल्डन चैरियट",
+          "The Golden Chariot"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Golden_Chariot"
+      },
+      {
+        "canonical": "Brindavan Express",
+        "display_hi": "बृंदावन एक्सप्रेस",
+        "aliases": [
+          "बृंदावन एक्सप्रेस",
+          "Vrindavan Express"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Brindavan_Express"
+      },
+      {
+        "canonical": "Grand Trunk Express",
+        "display_hi": "ग्रैंड ट्रंक एक्सप्रेस",
+        "aliases": [
+          "ग्रैंड ट्रंक एक्सप्रेस",
+          "GT Express"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Grand_Trunk_Express"
+      },
+      {
+        "canonical": "Flying Ranee",
+        "display_hi": "फ़्लाइंग रानी",
+        "aliases": [
+          "फ़्लाइंग रानी",
+          "Flying Rani",
+          "Flying Ranee Express"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Flying_Ranee"
+      },
+      {
+        "canonical": "Maitree Express",
+        "display_hi": "मैत्री एक्सप्रेस",
+        "aliases": [
+          "मैत्री एक्सप्रेस",
+          "Moitree Express"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "The Maitree Express connected Kolkata with Dhaka from 2008.",
+        "source": "https://en.wikipedia.org/wiki/Maitree_Express"
+      },
+      {
+        "canonical": "Thar Express",
+        "display_hi": "थार एक्सप्रेस",
+        "aliases": [
+          "थार एक्सप्रेस"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Thar_Express"
+      },
+      {
+        "canonical": "Fairy Queen",
+        "display_hi": "फ़ेयरी क्वीन",
+        "aliases": [
+          "फ़ेयरी क्वीन",
+          "Fairy Queen Express"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "The Fairy Queen steam engine was built in 1855.",
+        "source": "https://en.wikipedia.org/wiki/Fairy_Queen_(locomotive)"
+      },
+      {
+        "canonical": "Chetak Express",
+        "display_hi": "चेतक एक्सप्रेस",
+        "aliases": [
+          "चेतक एक्सप्रेस"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Chetak_Express"
+      },
+      {
+        "canonical": "Mandovi Express",
+        "display_hi": "मांडवी एक्सप्रेस",
+        "aliases": [
+          "मांडवी एक्सप्रेस",
+          "Mandovi"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Mandovi_Express"
+      },
+      {
+        "canonical": "Navjeevan Express",
+        "display_hi": "नवजीवन एक्सप्रेस",
+        "aliases": [
+          "नवजीवन एक्सप्रेस"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Navjeevan_Express"
+      },
+      {
+        "canonical": "Saraighat Express",
+        "display_hi": "सरायघाट एक्सप्रेस",
+        "aliases": [
+          "सरायघाट एक्सप्रेस"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Saraighat_Express"
+      },
+      {
+        "canonical": "Black Diamond Express",
+        "display_hi": "ब्लैक डायमंड एक्सप्रेस",
+        "aliases": [
+          "ब्लैक डायमंड एक्सप्रेस"
+        ],
+        "seed_weight": 0.0006,
+        "source": "https://en.wikipedia.org/wiki/Black_Diamond_Express"
+      },
+      {
+        "canonical": "Matsyagandha Express",
+        "display_hi": "मत्स्यगंधा एक्सप्रेस",
+        "aliases": [
+          "मत्स्यगंधा एक्सप्रेस",
+          "Matsyagandha"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Matsyagandha_Express"
+      },
+      {
+        "canonical": "Rani Chennamma Express",
+        "display_hi": "रानी चेन्नम्मा एक्सप्रेस",
+        "aliases": [
+          "रानी चेन्नम्मा एक्सप्रेस"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Rani_Chennamma_Express"
+      },
+      {
+        "canonical": "Shaktipunj Express",
+        "display_hi": "शक्तिपुंज एक्सप्रेस",
+        "aliases": [
+          "शक्तिपुंज एक्सप्रेस"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Shaktipunj_Express"
+      }
+    ]
+  },
+  {
+    "id": "gk-metro-cities",
+    "category": "general-knowledge",
+    "prompt_en": "Name an Indian city where you can ride a metro train today.",
+    "prompt_hinglish": "India ka aisa sheher batao jahan aaj metro train chalti hai.",
+    "prompt_hi": "भारत का ऐसा शहर बताइए जहाँ आज मेट्रो ट्रेन चलती है।",
+    "difficulty": 1,
+    "hint": "Several opened only in 2025 and 2026, and satellite towns on big-city lines count too.",
+    "validation_rule": "The answer must be an Indian city or municipal town with at least one metro rail station open to passengers on the date shown; cities where the metro is still being built or planned do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+      "https://en.wikipedia.org/wiki/Delhi_Metro",
+      "https://en.wikipedia.org/wiki/Kolkata_Metro",
+      "https://en.wikipedia.org/wiki/Kochi_Metro",
+      "https://en.wikipedia.org/wiki/Pune_Metro",
+      "https://en.wikipedia.org/wiki/Hyderabad_Metro"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Delhi",
+        "display_hi": "दिल्ली",
+        "aliases": [
+          "दिल्ली",
+          "New Delhi",
+          "Dilli",
+          "नई दिल्ली"
+        ],
+        "seed_weight": 0.3
+      },
+      {
+        "canonical": "Mumbai",
+        "display_hi": "मुंबई",
+        "aliases": [
+          "मुंबई",
+          "Bombay",
+          "Bambai"
+        ],
+        "seed_weight": 0.17
+      },
+      {
+        "canonical": "Kolkata",
+        "display_hi": "कोलकाता",
+        "aliases": [
+          "कोलकाता",
+          "Calcutta"
+        ],
+        "seed_weight": 0.13,
+        "fun_fact": "India's first metro opened in Kolkata on 24 October 1984.",
+        "source": "https://en.wikipedia.org/wiki/Kolkata_Metro"
+      },
+      {
+        "canonical": "Bengaluru",
+        "display_hi": "बेंगलुरु",
+        "aliases": [
+          "बेंगलुरु",
+          "Bangalore",
+          "Namma Metro",
+          "बैंगलोर"
+        ],
+        "seed_weight": 0.1
+      },
+      {
+        "canonical": "Hyderabad",
+        "display_hi": "हैदराबाद",
+        "aliases": [
+          "हैदराबाद"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Chennai",
+        "display_hi": "चेन्नई",
+        "aliases": [
+          "चेन्नई",
+          "Madras"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Lucknow",
+        "display_hi": "लखनऊ",
+        "aliases": [
+          "लखनऊ"
+        ],
+        "seed_weight": 0.03
+      },
+      {
+        "canonical": "Jaipur",
+        "display_hi": "जयपुर",
+        "aliases": [
+          "जयपुर"
+        ],
+        "seed_weight": 0.022
+      },
+      {
+        "canonical": "Pune",
+        "display_hi": "पुणे",
+        "aliases": [
+          "पुणे",
+          "Poona"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Ahmedabad",
+        "display_hi": "अहमदाबाद",
+        "aliases": [
+          "अहमदाबाद",
+          "Amdavad"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Kochi",
+        "display_hi": "कोच्चि",
+        "aliases": [
+          "कोच्चि",
+          "Cochin"
+        ],
+        "seed_weight": 0.013,
+        "fun_fact": "Kochi also has a Water Metro, with electric boats linking its islands.",
+        "source": "https://en.wikipedia.org/wiki/Kochi_Water_Metro"
+      },
+      {
+        "canonical": "Noida",
+        "display_hi": "नोएडा",
+        "aliases": [
+          "नोएडा"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Nagpur",
+        "display_hi": "नागपुर",
+        "aliases": [
+          "नागपुर"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Gurugram",
+        "display_hi": "गुरुग्राम",
+        "aliases": [
+          "गुरुग्राम",
+          "Gurgaon",
+          "गुड़गांव"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Kanpur",
+        "display_hi": "कानपुर",
+        "aliases": [
+          "कानपुर"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Patna",
+        "display_hi": "पटना",
+        "aliases": [
+          "पटना"
+        ],
+        "seed_weight": 0.006,
+        "fun_fact": "Patna's metro opened on 6 October 2025, the first in Bihar.",
+        "source": "https://en.wikipedia.org/wiki/Patna_Metro"
+      },
+      {
+        "canonical": "Agra",
+        "display_hi": "आगरा",
+        "aliases": [
+          "आगरा"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Indore",
+        "display_hi": "इंदौर",
+        "aliases": [
+          "इंदौर"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Bhopal",
+        "display_hi": "भोपाल",
+        "aliases": [
+          "भोपाल",
+          "Bhoj Metro"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India"
+      },
+      {
+        "canonical": "Navi Mumbai",
+        "display_hi": "नवी मुंबई",
+        "aliases": [
+          "नवी मुंबई",
+          "New Mumbai"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Meerut",
+        "display_hi": "मेरठ",
+        "aliases": [
+          "मेरठ"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Ghaziabad",
+        "display_hi": "ग़ाज़ियाबाद",
+        "aliases": [
+          "ग़ाज़ियाबाद"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Faridabad",
+        "display_hi": "फ़रीदाबाद",
+        "aliases": [
+          "फ़रीदाबाद"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Greater Noida",
+        "display_hi": "ग्रेटर नोएडा",
+        "aliases": [
+          "ग्रेटर नोएडा"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Howrah",
+        "display_hi": "हावड़ा",
+        "aliases": [
+          "हावड़ा",
+          "Haora"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "Trains to Howrah run under the Hooghly, in India's first underwater metro tunnel.",
+        "source": "https://en.wikipedia.org/wiki/Kolkata_Metro_Line_2"
+      },
+      {
+        "canonical": "Gandhinagar",
+        "display_hi": "गांधीनगर",
+        "aliases": [
+          "गांधीनगर",
+          "GIFT City"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Ahmedabad_Metro"
+      },
+      {
+        "canonical": "Secunderabad",
+        "display_hi": "सिकंदराबाद",
+        "aliases": [
+          "सिकंदराबाद"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Bahadurgarh",
+        "display_hi": "बहादुरगढ़",
+        "aliases": [
+          "बहादुरगढ़"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Mira-Bhayandar",
+        "display_hi": "मीरा-भायंदर",
+        "aliases": [
+          "मीरा-भायंदर",
+          "Mira Road",
+          "Bhayandar",
+          "Mira Bhayander"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "The metro reached Mira-Bhayandar on 8 April 2026, with the station at Kashigaon.",
+        "source": "https://en.wikipedia.org/wiki/Mumbai_Metro"
+      },
+      {
+        "canonical": "Pimpri-Chinchwad",
+        "display_hi": "पिंपरी-चिंचवड़",
+        "aliases": [
+          "पिंपरी-चिंचवड़",
+          "Pimpri",
+          "Chinchwad",
+          "PCMC"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Ballabhgarh",
+        "display_hi": "बल्लभगढ़",
+        "aliases": [
+          "बल्लभगढ़",
+          "Ballabgarh"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Aluva",
+        "display_hi": "अलुवा",
+        "aliases": [
+          "अलुवा",
+          "Alwaye"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tripunithura",
+        "display_hi": "त्रिपुनितुरा",
+        "aliases": [
+          "त्रिपुनितुरा",
+          "Thrippunithura"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Kalamassery",
+        "display_hi": "कलमश्शेरी",
+        "aliases": [
+          "कलमश्शेरी"
+        ],
+        "seed_weight": 0.0001
+      }
+    ]
+  },
+  {
+    "id": "gk-english-words-from-hindi-urdu",
+    "category": "general-knowledge",
+    "prompt_en": "Name an English word that came from Hindi or Urdu.",
+    "prompt_hinglish": "English ka aisa word batao jo Hindi ya Urdu se aaya hai.",
+    "prompt_hi": "अंग्रेज़ी का ऐसा शब्द बताइए जो हिंदी या उर्दू से आया है।",
+    "difficulty": 2,
+    "hint": "Check the British officer's day: his clothes, bed, boat, drink and slang.",
+    "validation_rule": "The answer must be a word used in English that was borrowed from or through Hindi or Urdu, as recorded in the list or in an English dictionary.",
+    "round_types": [
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_English_words_of_Hindi_or_Urdu_origin"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Jungle",
+        "display_hi": "जंगल",
+        "aliases": [
+          "जंगल",
+          "Jangal"
+        ],
+        "seed_weight": 0.2538
+      },
+      {
+        "canonical": "Guru",
+        "display_hi": "गुरु",
+        "aliases": [
+          "गुरु"
+        ],
+        "seed_weight": 0.1532
+      },
+      {
+        "canonical": "Pyjamas",
+        "display_hi": "पजामा",
+        "aliases": [
+          "पजामा",
+          "Pajama",
+          "Pyjama",
+          "Pajamas"
+        ],
+        "seed_weight": 0.0862
+      },
+      {
+        "canonical": "Shampoo",
+        "display_hi": "शैम्पू",
+        "aliases": [
+          "शैम्पू",
+          "Champi"
+        ],
+        "seed_weight": 0.0718,
+        "fun_fact": "Shampoo comes from chaanpo, \"to press\", from the head-massage word champi.",
+        "source": "https://en.wikipedia.org/wiki/Shampoo"
+      },
+      {
+        "canonical": "Loot",
+        "display_hi": "लूट",
+        "aliases": [
+          "लूट",
+          "Looting"
+        ],
+        "seed_weight": 0.0479
+      },
+      {
+        "canonical": "Bungalow",
+        "display_hi": "बंगला",
+        "aliases": [
+          "बंगला",
+          "Bangla",
+          "Bungalo"
+        ],
+        "seed_weight": 0.0345
+      },
+      {
+        "canonical": "Thug",
+        "display_hi": "ठग",
+        "aliases": [
+          "ठग",
+          "Thag"
+        ],
+        "seed_weight": 0.0345
+      },
+      {
+        "canonical": "Avatar",
+        "display_hi": "अवतार",
+        "aliases": [
+          "अवतार",
+          "Avtar"
+        ],
+        "seed_weight": 0.0287
+      },
+      {
+        "canonical": "Chutney",
+        "display_hi": "चटनी",
+        "aliases": [
+          "चटनी",
+          "Chatni"
+        ],
+        "seed_weight": 0.023
+      },
+      {
+        "canonical": "Yoga",
+        "display_hi": "योग",
+        "aliases": [
+          "योग",
+          "Yog"
+        ],
+        "seed_weight": 0.0192,
+        "source": "https://ahdictionary.com/word/search.html?q=YOGA"
+      },
+      {
+        "canonical": "Khaki",
+        "display_hi": "ख़ाकी",
+        "aliases": [
+          "ख़ाकी",
+          "Khakhi"
+        ],
+        "seed_weight": 0.0172
+      },
+      {
+        "canonical": "Karma",
+        "display_hi": "कर्म",
+        "aliases": [
+          "कर्म"
+        ],
+        "seed_weight": 0.0134
+      },
+      {
+        "canonical": "Samosa",
+        "display_hi": "समोसा",
+        "aliases": [
+          "समोसा",
+          "Samosas"
+        ],
+        "seed_weight": 0.0105,
+        "source": "https://en.wiktionary.org/wiki/samosa"
+      },
+      {
+        "canonical": "Chai",
+        "display_hi": "चाय",
+        "aliases": [
+          "चाय"
+        ],
+        "seed_weight": 0.0105,
+        "source": "https://en.wiktionary.org/wiki/chai"
+      },
+      {
+        "canonical": "Mantra",
+        "display_hi": "मंत्र",
+        "aliases": [
+          "मंत्र",
+          "Mantar"
+        ],
+        "seed_weight": 0.0096
+      },
+      {
+        "canonical": "Sari",
+        "display_hi": "साड़ी",
+        "aliases": [
+          "साड़ी",
+          "Saree"
+        ],
+        "seed_weight": 0.0067,
+        "source": "https://en.wiktionary.org/wiki/sari"
+      },
+      {
+        "canonical": "Bangle",
+        "display_hi": "बैंगल",
+        "aliases": [
+          "बैंगल",
+          "Bangles",
+          "Bangdi"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Veranda",
+        "display_hi": "बरामदा",
+        "aliases": [
+          "बरामदा",
+          "Verandah",
+          "Baramda"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Masala",
+        "display_hi": "मसाला",
+        "aliases": [
+          "मसाला"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Roti",
+        "display_hi": "रोटी",
+        "aliases": [
+          "रोटी"
+        ],
+        "seed_weight": 0.0067
+      },
+      {
+        "canonical": "Pundit",
+        "display_hi": "पंडित",
+        "aliases": [
+          "पंडित",
+          "Pandit"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Maharaja",
+        "display_hi": "महाराजा",
+        "aliases": [
+          "महाराजा",
+          "Maharajah"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Biryani",
+        "display_hi": "बिरयानी",
+        "aliases": [
+          "बिरयानी",
+          "Biriyani"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wiktionary.org/wiki/biryani"
+      },
+      {
+        "canonical": "Paneer",
+        "display_hi": "पनीर",
+        "aliases": [
+          "पनीर"
+        ],
+        "seed_weight": 0.0048,
+        "source": "https://en.wiktionary.org/wiki/paneer"
+      },
+      {
+        "canonical": "Cheetah",
+        "display_hi": "चीता",
+        "aliases": [
+          "चीता",
+          "Cheeta"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Naan",
+        "display_hi": "नान",
+        "aliases": [
+          "नान",
+          "Nan"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wiktionary.org/wiki/naan"
+      },
+      {
+        "canonical": "Ghee",
+        "display_hi": "घी",
+        "aliases": [
+          "घी",
+          "Ghi"
+        ],
+        "seed_weight": 0.0038,
+        "source": "https://en.wiktionary.org/wiki/ghee"
+      },
+      {
+        "canonical": "Bandana",
+        "display_hi": "बंदना",
+        "aliases": [
+          "बंदना",
+          "Bandanna"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Nirvana",
+        "display_hi": "निर्वाण",
+        "aliases": [
+          "निर्वाण"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Dacoit",
+        "display_hi": "डकैत",
+        "aliases": [
+          "डकैत",
+          "Dakait",
+          "Dakoit"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Cot",
+        "display_hi": "कॉट",
+        "aliases": [
+          "कॉट",
+          "Khaat",
+          "Khat"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Lakh",
+        "display_hi": "लाख",
+        "aliases": [
+          "लाख",
+          "Lac"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wiktionary.org/wiki/lakh"
+      },
+      {
+        "canonical": "Crore",
+        "display_hi": "करोड़",
+        "aliases": [
+          "करोड़",
+          "Karod"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wiktionary.org/wiki/crore"
+      },
+      {
+        "canonical": "Kurta",
+        "display_hi": "कुर्ता",
+        "aliases": [
+          "कुर्ता"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wiktionary.org/wiki/kurta"
+      },
+      {
+        "canonical": "Lassi",
+        "display_hi": "लस्सी",
+        "aliases": [
+          "लस्सी"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wiktionary.org/wiki/lassi"
+      },
+      {
+        "canonical": "Coolie",
+        "display_hi": "क़ुली",
+        "aliases": [
+          "क़ुली",
+          "Cooly",
+          "Kuli"
+        ],
+        "seed_weight": 0.0027,
+        "source": "https://en.wiktionary.org/wiki/coolie"
+      },
+      {
+        "canonical": "Garam Masala",
+        "display_hi": "गरम मसाला",
+        "aliases": [
+          "गरम मसाला"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Punch",
+        "display_hi": "पंच",
+        "aliases": [
+          "पंच",
+          "Panch"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Sepoy",
+        "display_hi": "सिपाही",
+        "aliases": [
+          "सिपाही",
+          "Sipahi"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Juggernaut",
+        "display_hi": "जगन्नाथ",
+        "aliases": [
+          "जगन्नाथ",
+          "Jagannath",
+          "Jagarnaut"
+        ],
+        "seed_weight": 0.0027,
+        "fun_fact": "Juggernaut comes from Jagannath, after the giant chariots of the Puri Rath Yatra.",
+        "source": "https://en.wikipedia.org/wiki/Juggernaut"
+      },
+      {
+        "canonical": "Dhoti",
+        "display_hi": "धोती",
+        "aliases": [
+          "धोती"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wiktionary.org/wiki/dhoti"
+      },
+      {
+        "canonical": "Bindi",
+        "display_hi": "बिंदी",
+        "aliases": [
+          "बिंदी"
+        ],
+        "seed_weight": 0.0024,
+        "source": "https://en.wiktionary.org/wiki/bindi"
+      },
+      {
+        "canonical": "Mogul",
+        "display_hi": "मुग़ल",
+        "aliases": [
+          "मुग़ल",
+          "Mughal"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Pukka",
+        "display_hi": "पक्का",
+        "aliases": [
+          "पक्का",
+          "Pucca",
+          "Pakka"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Zamindar",
+        "display_hi": "ज़मींदार",
+        "aliases": [
+          "ज़मींदार"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Chaat",
+        "display_hi": "चाट",
+        "aliases": [
+          "चाट"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Sitar",
+        "display_hi": "सितार",
+        "aliases": [
+          "सितार"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wiktionary.org/wiki/sitar"
+      },
+      {
+        "canonical": "Lathi",
+        "display_hi": "लाठी",
+        "aliases": [
+          "लाठी"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wiktionary.org/wiki/lathi"
+      },
+      {
+        "canonical": "Sahib",
+        "display_hi": "साहब",
+        "aliases": [
+          "साहब",
+          "Saheb",
+          "Sahab"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wiktionary.org/wiki/sahib"
+      },
+      {
+        "canonical": "Tandoori",
+        "display_hi": "तंदूरी",
+        "aliases": [
+          "तंदूरी"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://en.wiktionary.org/wiki/tandoori"
+      },
+      {
+        "canonical": "Dungarees",
+        "display_hi": "डंगरी",
+        "aliases": [
+          "डंगरी",
+          "Dungaree",
+          "Dungri"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Jodhpurs",
+        "display_hi": "जोधपुरी",
+        "aliases": [
+          "जोधपुरी",
+          "Jodhpur",
+          "Jodhpuri Pants"
+        ],
+        "seed_weight": 0.0019,
+        "fun_fact": "The riding trousers are named after the city of Jodhpur.",
+        "source": "https://en.wikipedia.org/wiki/Jodhpurs"
+      },
+      {
+        "canonical": "Raita",
+        "display_hi": "रायता",
+        "aliases": [
+          "रायता"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Aloo",
+        "display_hi": "आलू",
+        "aliases": [
+          "आलू"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Pashmina",
+        "display_hi": "पश्मीना",
+        "aliases": [
+          "पश्मीना"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Swami",
+        "display_hi": "स्वामी",
+        "aliases": [
+          "स्वामी"
+        ],
+        "seed_weight": 0.0014,
+        "source": "https://en.wiktionary.org/wiki/swami"
+      },
+      {
+        "canonical": "Purdah",
+        "display_hi": "पर्दा",
+        "aliases": [
+          "पर्दा",
+          "Parda"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Gymkhana",
+        "display_hi": "जिमखाना",
+        "aliases": [
+          "जिमखाना"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Charpoy",
+        "display_hi": "चारपाई",
+        "aliases": [
+          "चारपाई",
+          "Charpai"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Ganja",
+        "display_hi": "गांजा",
+        "aliases": [
+          "गांजा"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Yaar",
+        "display_hi": "यार",
+        "aliases": [
+          "यार"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Almirah",
+        "display_hi": "अलमारी",
+        "aliases": [
+          "अलमारी",
+          "Almari"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wiktionary.org/wiki/almirah"
+      },
+      {
+        "canonical": "Raj",
+        "display_hi": "राज",
+        "aliases": [
+          "राज",
+          "The Raj"
+        ],
+        "seed_weight": 0.0011,
+        "source": "https://en.wiktionary.org/wiki/raj"
+      },
+      {
+        "canonical": "Dinghy",
+        "display_hi": "डिंगी",
+        "aliases": [
+          "डिंगी",
+          "Dingi"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Toddy",
+        "display_hi": "ताड़ी",
+        "aliases": [
+          "ताड़ी",
+          "Tadi"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Cummerbund",
+        "display_hi": "कमरबंद",
+        "aliases": [
+          "कमरबंद",
+          "Kamarband"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Chit",
+        "display_hi": "चिट",
+        "aliases": [
+          "चिट",
+          "Chitty",
+          "Chitthi"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Cushy",
+        "display_hi": "कुशी",
+        "aliases": [
+          "कुशी",
+          "Khushi"
+        ],
+        "seed_weight": 0.0008,
+        "fun_fact": "Cushy is usually traced to khushi, the Hindi and Urdu word for happiness.",
+        "source": "https://en.wikipedia.org/wiki/List_of_English_words_of_Hindi_or_Urdu_origin"
+      },
+      {
+        "canonical": "Kedgeree",
+        "display_hi": "खिचड़ी",
+        "aliases": [
+          "खिचड़ी",
+          "Khichdi",
+          "Khichri"
+        ],
+        "seed_weight": 0.0005,
+        "fun_fact": "Kedgeree, a British breakfast of rice and smoked fish, grew out of khichdi.",
+        "source": "https://en.wikipedia.org/wiki/Kedgeree"
+      },
+      {
+        "canonical": "Blighty",
+        "display_hi": "ब्लाइटी",
+        "aliases": [
+          "ब्लाइटी",
+          "Vilayati",
+          "Bilayati",
+          "विलायती"
+        ],
+        "seed_weight": 0.0004,
+        "fun_fact": "Blighty, British slang for home, comes from vilayati, meaning foreign.",
+        "source": "https://en.wikipedia.org/wiki/Blighty"
+      },
+      {
+        "canonical": "Gavial",
+        "display_hi": "घड़ियाल",
+        "aliases": [
+          "घड़ियाल",
+          "Gharial",
+          "Ghariyal"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Dekko",
+        "display_hi": "देखो",
+        "aliases": [
+          "देखो",
+          "Dekho"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "\"Have a dekko\", British slang for a look, comes from dekho.",
+        "source": "https://en.wikipedia.org/wiki/List_of_English_words_of_Hindi_or_Urdu_origin"
+      },
+      {
+        "canonical": "Teapoy",
+        "display_hi": "तिपाई",
+        "aliases": [
+          "तिपाई",
+          "Tipai"
+        ],
+        "seed_weight": 0.0002,
+        "fun_fact": "A teapoy is named for its three feet, not for tea.",
+        "source": "https://en.wikipedia.org/wiki/Teapoy"
+      },
+      {
+        "canonical": "Jaconet",
+        "display_hi": "जैकोनेट",
+        "aliases": [
+          "जैकोनेट"
+        ],
+        "seed_weight": 0.0001
+      }
+    ]
+  }
+]

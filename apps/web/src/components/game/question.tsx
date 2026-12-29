@@ -1,6 +1,7 @@
 "use client";
 import { api } from "@/lib/api";
 import { LIFELINE_ICON } from "@/lib/art";
+import { BRAND } from "@/lib/brand";
 import { buzz, sound } from "@/lib/sound";
 import type { Game, Language, Lifeline, LifelineSlug } from "@/lib/types";
 import { useTimer } from "@/lib/use-timer";
@@ -22,7 +23,7 @@ function Call({ game, token, onHangUp }: { game: Game; token: string; onHangUp: 
   const count = replies.length;
   useEffect(() => { if (count) { sound.lifeline(); buzz(60); } }, [count]);
   const share = async () => {
-    const url = `${location.origin}/dost/${token}`, text = "Jaldi! Zara Hatke mein atak gaya hoon. Ek hatke jawab batao:";
+    const url = `${location.origin}/dost/${token}`, text = `Jaldi! ${BRAND.plain} mein atak gaya hoon. Ek hatke jawab batao:`;
     try {
       if (navigator.share) await navigator.share({ text, url });
       else { await navigator.clipboard.writeText(`${text} ${url}`); setCopied(true); }

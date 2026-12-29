@@ -1,5 +1,6 @@
 "use client";
 import { useApi, useMe } from "@/lib/api";
+import { BRAND, TAGLINE } from "@/lib/brand";
 import { points, showNo } from "@/lib/format";
 import { sound } from "@/lib/sound";
 import type { HomeData } from "@/lib/types";
@@ -7,23 +8,21 @@ import clsx from "clsx";
 import { motion } from "framer-motion";
 import { ArrowRight, Play } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useCallback, useState } from "react";
 import { Icon, Wordmark } from "./art";
-import { HomeWorld } from "./home-world";
+import { HeroScene } from "./scenes";
 import { LeaderRows, Podium } from "./leaders";
 import { ModeWall } from "./modes";
 import { RarityDemo } from "./rarity-demo";
 import { Bubble, Bulbs, Countdown, LinkBtn } from "./ui";
 
-function DailyTicket({ data, failed, welcome, onLaunch }: { data?: HomeData; failed: boolean; welcome: boolean; onLaunch: (href: string) => void }) {
+function DailyTicket({ data, failed, welcome }: { data?: HomeData; failed: boolean; welcome: boolean }) {
   const s = data?.session;
   const done = s && s.status !== "active";
   const href = done ? `/results/${s.id}` : welcome ? "/welcome?next=/play" : "/play";
   const cta = done ? "Result dekho" : s ? "Wapas khelo" : "Khelo";
   return (
     <motion.div initial={{ y: 70, rotate: 4, opacity: 0 }} animate={{ y: 0, rotate: -1, opacity: 1 }} transition={{ delay: 0.15, type: "spring", stiffness: 160, damping: 16 }} className="drop-shadow-[6px_7px_0_#21172b]">
-      <Link href={href} onClick={(e) => { sound.curtain(); if (!done && !e.metaKey && !e.ctrlKey && !e.shiftKey) { e.preventDefault(); onLaunch(href); } }} className="ticket group flex w-full items-stretch bg-ink p-[3px] text-ink transition-transform duration-150 hover:-translate-y-1 active:translate-y-1" aria-label={`Aaj Ka Hatke, show number ${data?.number ?? ""}. ${cta}`}>
+      <Link href={href} onClick={() => sound.curtain()} className="ticket group flex w-full items-stretch bg-ink p-[3px] text-ink transition-transform duration-150 hover:-translate-y-1 active:translate-y-1" aria-label={`Aaj Ka Hatke, show number ${data?.number ?? ""}. ${cta}`}>
         <span className="ticket flex w-full items-stretch bg-yellow">
           <span className="min-w-0 flex-1 py-4 pl-7 pr-3">
             <span className="block text-sm font-bold">{failed ? "Show number nahi mila" : `Show no. ${data ? showNo(data.number) : "···"}`}</span>
@@ -43,25 +42,18 @@ function DailyTicket({ data, failed, welcome, onLaunch }: { data?: HomeData; fai
 export function HomeClient() {
   const { data, error, mutate } = useApi<HomeData>("/home");
   const { data: me } = useMe();
-  const router = useRouter();
-  const [launch, setLaunch] = useState<string | null>(null);
-  const arrive = useCallback(() => { if (launch) router.push(launch); }, [launch, router]);
   const streak = data?.streak.current ?? 0;
   return (
     <>
-      <section className="rays relative overflow-hidden border-b-[3px] border-line" style={{ ["--ray-a" as string]: "#bba0ff", ["--ray-b" as string]: "#af91f7", ["--ray-at" as string]: "50% 58%" }}>
-        <div aria-hidden className="halftone absolute inset-x-0 bottom-0 h-2/5 [mask-image:linear-gradient(transparent,#000)]" />
-        <div className="relative mx-auto grid max-w-6xl px-4 pb-9 pt-4 md:min-h-[calc(100dvh-7.5rem)] md:grid-cols-[1.05fr_1fr] md:items-center md:gap-4 md:pb-12">
-          <div className="relative z-10 md:order-1">
-            <h1 className="text-center md:text-left"><Wordmark className="text-[clamp(6.4rem,37vw,10rem)] md:text-[clamp(8rem,15.5vw,13.5rem)]" /></h1>
-            <Bubble tail="none" className="mt-7 hidden w-fit -rotate-1 font-display text-2xl font-extrabold leading-tight md:block">Sahi toh sab sochte hain,<br />tum zara hatke socho!</Bubble>
-            <div className="mt-8 hidden max-w-lg md:block"><DailyTicket data={data} failed={Boolean(error)} welcome={!me?.onboarded} onLaunch={setLaunch} /></div>
-          </div>
-          <div className="relative -mt-1 h-[min(38dvh,21rem)] md:order-2 md:mt-0 md:h-[min(76dvh,42rem)]">
-            <HomeWorld launching={Boolean(launch)} onArrived={arrive} />
-            <div className="absolute left-0 top-0 max-w-[9.4rem] -rotate-3 md:hidden"><Bubble tail="right" className="px-3 py-2 font-display text-[0.95rem] font-extrabold leading-tight">Sahi toh sab sochte hain, tum zara hatke socho!</Bubble></div>
-          </div>
-          <div className="relative z-10 -mt-3 md:hidden"><DailyTicket data={data} failed={Boolean(error)} welcome={!me?.onboarded} onLaunch={setLaunch} /></div>
+      {/* The room goes full screen from inside this section, so no parent of it may clip or transform. */}
+      <section className="relative h-[calc(100dvh-8rem-env(safe-area-inset-bottom))] min-h-[35rem] border-b-[3px] border-line bg-lavender md:h-[calc(100dvh-7.2rem)]">
+        <div aria-hidden className="rays absolute inset-0" style={{ ["--ray-a" as string]: "#bba0ff", ["--ray-b" as string]: "#af91f7", ["--ray-at" as string]: "50% 58%" }} />
+        <div className="absolute inset-x-0 bottom-[8.2rem] top-[clamp(8rem,38vw,11rem)] md:bottom-4 md:left-[46%] md:top-4"><HeroScene /></div>
+        <div className="pointer-events-none relative z-10 mx-auto flex h-full max-w-6xl flex-col px-4 pb-5 pt-4 md:justify-center [&_a]:pointer-events-auto">
+          <h1 className="text-center md:text-left"><Wordmark className="text-[clamp(6rem,35vw,10rem)] md:text-[clamp(8rem,15.5vw,13.5rem)]" /></h1>
+          <Bubble tail="none" className="mt-7 hidden w-fit -rotate-1 font-display text-2xl font-extrabold leading-tight md:block">{BRAND.tagline[0]}<br />{BRAND.tagline[1]}</Bubble>
+          <div className="mt-2 w-[8.6rem] -rotate-3 md:hidden"><Bubble tail="right" className="px-3 py-2 font-display text-[0.95rem] font-extrabold leading-tight">{TAGLINE}</Bubble></div>
+          <div className="mt-auto w-full max-w-lg md:mt-8"><DailyTicket data={data} failed={Boolean(error)} welcome={!me?.onboarded} /></div>
         </div>
       </section>
 

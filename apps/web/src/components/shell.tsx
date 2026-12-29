@@ -1,4 +1,5 @@
 "use client";
+import { BRAND } from "@/lib/brand";
 import { useSettings, useIsNight } from "@/lib/settings";
 import { useMe } from "@/lib/api";
 import { sound } from "@/lib/sound";
@@ -53,7 +54,7 @@ export function Shell({ children }: { children: ReactNode }) {
       {!full && (
         <header className="sticky top-0 z-40 border-b-[3px] border-line bg-page">
           <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4">
-            <Link href="/" aria-label="Zara Hatke! ghar"><Wordmark walking={false} className="text-[2.1rem]" /></Link>
+            <Link href="/" aria-label={`${BRAND.name} ghar`}><Wordmark walking={false} className="text-[2.1rem]" /></Link>
             <nav aria-label="Main" className="ml-6 hidden gap-1 md:flex">
               {TABS.map((t) => (
                 <Link key={t.href} href={t.href} aria-current={path === t.href ? "page" : undefined}

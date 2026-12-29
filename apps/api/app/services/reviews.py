@@ -92,15 +92,8 @@ async def _credit(conn, sub: dict, answer_id) -> None:
         "join game_modes m on m.slug = s.mode_slug join daily_challenges c on c.id = s.challenge_id "
         "where s.id = %s for update of s", sub["session_id"],
     )
-    done = (await one(conn, "select count(*) as n from submissions where session_id = %s",
-                      session["id"]))["n"]
-    passed = [c for c in session["mode"]["checkpoints"] if c <= done]
-    banked = session["status"] == "completed" or bool(passed and sub["position"] <= passed[-1])
-    if session["status"] in ("left", "expired") and not banked:
-        return
     await conn.execute(
-        "update game_sessions set score = score + %s, banked_score = banked_score + %s "
-        "where id = %s", (points, points if banked else 0, session["id"]),
+        "update game_sessions set score = score + %s where id = %s", (points, session["id"]),
     )
     if session["status"] != "active":
         session["score"] += points

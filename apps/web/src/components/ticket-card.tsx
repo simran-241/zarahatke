@@ -28,7 +28,7 @@ export function TicketCard({ card }: { card: Scorecard }) {
         </ol>
       </div>
       <dl className="ticket relative grid grid-cols-3 gap-2 border-x-[3px] border-b-[3px] border-t-[3px] border-dashed border-ink bg-pink px-5 py-3.5 [border-bottom-style:solid] [border-inline-style:solid]">
-        {facts.map(([k, v]) => <div key={k} className="min-w-0"><dt className="text-xs font-bold">{k}</dt><dd className="truncate font-display text-xl font-extrabold">{v}</dd></div>)}
+        {facts.map(([k, v]) => <div key={k} className="min-w-0"><dt className="text-xs font-bold">{k}</dt><dd className="font-display text-lg leading-tight break-words font-extrabold">{v}</dd></div>)}
       </dl>
     </article>
   );

@@ -1,0 +1,4904 @@
+[
+  {
+    "id": "toon-indian-shows",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name an animated TV or streaming show made in India.",
+    "prompt_hinglish": "India mein bana koi cartoon ya animated show batao.",
+    "prompt_hi": "भारत में बना कोई कार्टून या एनिमेटेड शो बताइए।",
+    "difficulty": 1,
+    "hint": "Doordarshan and Bengali channels had their own cartoons. Streaming has a few big epics too.",
+    "validation_rule": "The answer must be an animated series produced or co-produced by an Indian studio or broadcaster; feature films and dubbed foreign shows do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_animated_television_series"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Chhota Bheem",
+        "display_hi": "छोटा भीम",
+        "aliases": [
+          "छोटा भीम",
+          "Chota Bheem"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Motu Patlu",
+        "display_hi": "मोटू पतलू",
+        "aliases": [
+          "मोटू पतलू",
+          "Motu aur Patlu"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Little Singham",
+        "display_hi": "लिटिल सिंघम",
+        "aliases": [
+          "लिटिल सिंघम"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Shiva",
+        "display_hi": "शिवा",
+        "aliases": [
+          "शिवा",
+          "Shiva Cartoon"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Mighty Raju",
+        "display_hi": "माइटी राजू",
+        "aliases": [
+          "माइटी राजू"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Pakdam Pakdai",
+        "display_hi": "पकड़म पकड़ाई",
+        "aliases": [
+          "पकड़म पकड़ाई",
+          "Rat-a-Tat",
+          "Pakdam Pakdaai"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Roll No 21",
+        "display_hi": "रोल नंबर 21",
+        "aliases": [
+          "रोल नंबर 21",
+          "Roll Number 21",
+          "Kris Roll No 21"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Rudra: Boom Chik Chik Boom",
+        "display_hi": "रुद्र: बूम चिक चिक बूम",
+        "aliases": [
+          "रुद्र: बूम चिक चिक बूम",
+          "Rudra"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "The Adventures of Tenali Raman",
+        "display_hi": "द एडवेंचर्स ऑफ़ तेनाली रमन",
+        "aliases": [
+          "द एडवेंचर्स ऑफ़ तेनाली रमन",
+          "Tenali Raman",
+          "Tenali Raman Cartoon"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Little Krishna",
+        "display_hi": "लिटिल कृष्णा",
+        "aliases": [
+          "लिटिल कृष्णा"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Chacha Chaudhary",
+        "display_hi": "चाचा चौधरी",
+        "aliases": [
+          "चाचा चौधरी",
+          "Chacha Choudhary"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Keymon Ache",
+        "display_hi": "कीमॉन आचे",
+        "aliases": [
+          "कीमॉन आचे",
+          "Keymon",
+          "Keymon Ache Nani in Space Adventure"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Honey Bunny Ka Jholmaal",
+        "display_hi": "हनी बनी का झोलमाल",
+        "aliases": [
+          "हनी बनी का झोलमाल",
+          "Honey Bunny",
+          "Sab Jholmaal Hai",
+          "Honey Bunny Ka Jholmal"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Bandbudh Aur Budbak",
+        "display_hi": "बंदबुध और बुड़बक",
+        "aliases": [
+          "बंदबुध और बुड़बक",
+          "Bandbudh",
+          "Budbak"
+        ],
+        "seed_weight": 0.0083,
+        "source": "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Cartoon_Network_(India)"
+      },
+      {
+        "canonical": "The Legend of Hanuman",
+        "display_hi": "द लीजेंड ऑफ़ हनुमान",
+        "aliases": [
+          "द लीजेंड ऑफ़ हनुमान",
+          "Legend of Hanuman"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Mighty Little Bheem",
+        "display_hi": "माइटी लिटिल भीम",
+        "aliases": [
+          "माइटी लिटिल भीम"
+        ],
+        "seed_weight": 0.0071,
+        "fun_fact": "This Netflix show follows Bheem as a toddler.",
+        "source": "https://en.wikipedia.org/wiki/Mighty_Little_Bheem"
+      },
+      {
+        "canonical": "Lamput",
+        "display_hi": "लैमपुट",
+        "aliases": [
+          "लैमपुट",
+          "Lamput Cartoon"
+        ],
+        "seed_weight": 0.0066,
+        "source": "https://en.wikipedia.org/wiki/Lamput"
+      },
+      {
+        "canonical": "Kid Krrish",
+        "display_hi": "किड कृष",
+        "aliases": [
+          "किड कृष",
+          "Kid Krish"
+        ],
+        "seed_weight": 0.0061
+      },
+      {
+        "canonical": "Super Bheem",
+        "display_hi": "सुपर भीम",
+        "aliases": [
+          "सुपर भीम"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Krishna Balram",
+        "display_hi": "कृष्णा बलराम",
+        "aliases": [
+          "कृष्णा बलराम",
+          "Krishna aur Balram"
+        ],
+        "seed_weight": 0.0052
+      },
+      {
+        "canonical": "Eena Meena Deeka",
+        "display_hi": "ईना मीना डीका",
+        "aliases": [
+          "ईना मीना डीका",
+          "Eena Mina Deeka"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Chacha Bhatija",
+        "display_hi": "चाचा भतीजा",
+        "aliases": [
+          "चाचा भतीजा"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "ViR: The Robot Boy",
+        "display_hi": "वीर: द रोबोट बॉय",
+        "aliases": [
+          "वीर: द रोबोट बॉय",
+          "ViR"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Gattu Battu",
+        "display_hi": "गट्टू बट्टू",
+        "aliases": [
+          "गट्टू बट्टू"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Shaktimaan: The Animated Series",
+        "display_hi": "शक्तिमान: द एनिमेटेड सीरीज़",
+        "aliases": [
+          "शक्तिमान: द एनिमेटेड सीरीज़",
+          "Shaktimaan Animated",
+          "Shaktiman Cartoon"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Smashing Simmba",
+        "display_hi": "स्मैशिंग सिंबा",
+        "aliases": [
+          "स्मैशिंग सिंबा",
+          "Simmba Cartoon"
+        ],
+        "seed_weight": 0.0033
+      },
+      {
+        "canonical": "Selfie With Bajrangi",
+        "display_hi": "सेल्फ़ी विद बजरंगी",
+        "aliases": [
+          "सेल्फ़ी विद बजरंगी"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Taarak Mehta Kka Chhota Chashmah",
+        "display_hi": "तारक मेहता का छोटा चश्मा",
+        "aliases": [
+          "तारक मेहता का छोटा चश्मा",
+          "Taarak Mehta Ka Chhota Chashma"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Baahubali: The Lost Legends",
+        "display_hi": "बाहुबली: द लॉस्ट लीजेंड्स",
+        "aliases": [
+          "बाहुबली: द लॉस्ट लीजेंड्स",
+          "Baahubali Lost Legends",
+          "Bahubali Cartoon"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Kumbh Karan",
+        "display_hi": "कुंभ करण",
+        "aliases": [
+          "कुंभ करण",
+          "Kumbh Karan Cartoon"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Golmaal Jr.",
+        "display_hi": "गोलमाल जूनियर",
+        "aliases": [
+          "गोलमाल जूनियर",
+          "Golmaal Junior"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Titoo",
+        "display_hi": "टीटू",
+        "aliases": [
+          "टीटू",
+          "Titoo Har Jawab Ka Sawaal Hu"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Simple Samosa",
+        "display_hi": "सिंपल समोसा",
+        "aliases": [
+          "सिंपल समोसा"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Fukrey Boyzzz",
+        "display_hi": "फुकरे बॉयज़",
+        "aliases": [
+          "फुकरे बॉयज़",
+          "Fukrey Boys"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Luv Kushh",
+        "display_hi": "लव कुश",
+        "aliases": [
+          "लव कुश",
+          "Luv Kush"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "Inspector Chingum",
+        "display_hi": "इंस्पेक्टर चिंगम",
+        "aliases": [
+          "इंस्पेक्टर चिंगम"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Guru Aur Bhole",
+        "display_hi": "गुरु और भोले",
+        "aliases": [
+          "गुरु और भोले",
+          "Guru Bhole"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Arjun – Prince of Bali",
+        "display_hi": "अर्जुन: प्रिंस ऑफ़ बाली",
+        "aliases": [
+          "अर्जुन: प्रिंस ऑफ़ बाली"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Krish Trish and Baltiboy",
+        "display_hi": "कृष तृष और बाल्टीबॉय",
+        "aliases": [
+          "कृष तृष और बाल्टीबॉय"
+        ],
+        "seed_weight": 0.0012,
+        "fun_fact": "Each region's folk tale is drawn in a folk art style of that region.",
+        "source": "https://en.wikipedia.org/wiki/Krish,_Trish_and_Baltiboy"
+      },
+      {
+        "canonical": "Kisna",
+        "display_hi": "किसना",
+        "aliases": [
+          "किसना",
+          "Kisna Cartoon"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Tik Tak Tail",
+        "display_hi": "टिक टैक टेल",
+        "aliases": [
+          "टिक टैक टेल"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Paap-O-Meter",
+        "display_hi": "पाप-ओ-मीटर",
+        "aliases": [
+          "पाप-ओ-मीटर"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Andy Pirki",
+        "display_hi": "एंडी पिरकी",
+        "aliases": [
+          "एंडी पिरकी"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Oye Golu",
+        "display_hi": "ओए गोलू",
+        "aliases": [
+          "ओए गोलू"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Chorr Police",
+        "display_hi": "चोर पुलिस",
+        "aliases": [
+          "चोर पुलिस",
+          "Chor Police"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Suppandi Suppandi! The Animated Series",
+        "display_hi": "सुप्पंदी सुप्पंदी!",
+        "aliases": [
+          "सुप्पंदी सुप्पंदी!",
+          "Suppandi Suppandi",
+          "Suppandi Cartoon"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "The New Adventures of Hanuman",
+        "display_hi": "द न्यू एडवेंचर्स ऑफ़ हनुमान",
+        "aliases": [
+          "द न्यू एडवेंचर्स ऑफ़ हनुमान",
+          "New Adventures of Hanuman"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Gopal Bhar",
+        "display_hi": "गोपाल भांड़",
+        "aliases": [
+          "गोपाल भांड़",
+          "Gopal Bhand"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Bantul the Great",
+        "display_hi": "बाँटुल द ग्रेट",
+        "aliases": [
+          "बाँटुल द ग्रेट",
+          "Batul the Great"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Thakurmar Jhuli",
+        "display_hi": "ठाकुरमार झूली",
+        "aliases": [
+          "ठाकुरमार झूली",
+          "Thakumar Jhuli"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "J Bole Toh Jadoo",
+        "display_hi": "जे बोले तो जादू",
+        "aliases": [
+          "जे बोले तो जादू",
+          "J Bole To Jadoo"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Ghayab Aya",
+        "display_hi": "ग़ायब आया",
+        "aliases": [
+          "ग़ायब आया",
+          "Ghayab Aaya"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "P5 – Pandavas 5",
+        "display_hi": "पी5: पांडवाज़ 5",
+        "aliases": [
+          "पी5: पांडवाज़ 5",
+          "Pandavas 5",
+          "P5"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Ekans",
+        "display_hi": "एकांस",
+        "aliases": [
+          "एकांस",
+          "Ekans Snakes Awake"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Vartmaan",
+        "display_hi": "वर्तमान",
+        "aliases": [
+          "वर्तमान",
+          "Vartman"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Raju The Rickshaw",
+        "display_hi": "राजू द रिक्शा",
+        "aliases": [
+          "राजू द रिक्शा",
+          "Raju Rickshaw"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Lok Gatha",
+        "display_hi": "लोक गाथा",
+        "aliases": [
+          "लोक गाथा"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "toon-cartoon-network",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name an animated show that has aired on Cartoon Network India.",
+    "prompt_hinglish": "Cartoon Network India par aaya koi animated show batao.",
+    "prompt_hi": "कार्टून नेटवर्क इंडिया पर आया कोई एनिमेटेड शो बताइए।",
+    "difficulty": 1,
+    "hint": "Remember the odd originals that ran for a season or two, and the anime and action slots.",
+    "validation_rule": "The answer must be an animated series listed as broadcast on Cartoon Network's Indian channel at any time; versions and sequels of one franchise count as one answer unless listed under a different name.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "eklauta",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Cartoon_Network_(India)"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Tom and Jerry",
+        "display_hi": "टॉम ऐंड जेरी",
+        "aliases": [
+          "टॉम ऐंड जेरी",
+          "The Tom and Jerry Show",
+          "Tom and Jerry Tales"
+        ],
+        "seed_weight": 0.25
+      },
+      {
+        "canonical": "Ben 10",
+        "display_hi": "बेन 10",
+        "aliases": [
+          "बेन 10",
+          "Ben Ten",
+          "Ben 10 Alien Force",
+          "Ben 10 Ultimate Alien",
+          "Ben 10 Omniverse"
+        ],
+        "seed_weight": 0.15
+      },
+      {
+        "canonical": "The Powerpuff Girls",
+        "display_hi": "द पावरपफ़ गर्ल्स",
+        "aliases": [
+          "द पावरपफ़ गर्ल्स",
+          "Powerpuff Girls"
+        ],
+        "seed_weight": 0.095
+      },
+      {
+        "canonical": "Scooby-Doo",
+        "display_hi": "स्कूबी-डू",
+        "aliases": [
+          "स्कूबी-डू",
+          "Scooby Doo Where Are You",
+          "What's New Scooby Doo"
+        ],
+        "seed_weight": 0.072
+      },
+      {
+        "canonical": "Dexter's Laboratory",
+        "display_hi": "डेक्सटर्स लेबोरेटरी",
+        "aliases": [
+          "डेक्सटर्स लेबोरेटरी",
+          "Dexter",
+          "Dexter's Lab",
+          "Dexter Laboratory"
+        ],
+        "seed_weight": 0.052
+      },
+      {
+        "canonical": "Johnny Bravo",
+        "display_hi": "जॉनी ब्रावो",
+        "aliases": [
+          "जॉनी ब्रावो"
+        ],
+        "seed_weight": 0.042
+      },
+      {
+        "canonical": "Dragon Ball Z",
+        "display_hi": "ड्रैगन बॉल ज़ी",
+        "aliases": [
+          "ड्रैगन बॉल ज़ी",
+          "Dragon Ball",
+          "DBZ",
+          "Dragon Ball Super",
+          "Dragon Ball GT"
+        ],
+        "seed_weight": 0.036
+      },
+      {
+        "canonical": "Pokémon",
+        "display_hi": "पोकेमॉन",
+        "aliases": [
+          "पोकेमॉन"
+        ],
+        "seed_weight": 0.031
+      },
+      {
+        "canonical": "Courage the Cowardly Dog",
+        "display_hi": "करेज द काउअर्डली डॉग",
+        "aliases": [
+          "करेज द काउअर्डली डॉग",
+          "Courage",
+          "Courage Cowardly Dog",
+          "Himmatwala Kutta Courage"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Popeye",
+        "display_hi": "पॉपाय",
+        "aliases": [
+          "पॉपाय",
+          "Popeye the Sailor",
+          "Popeye The Sailor Man",
+          "The Popeye Show"
+        ],
+        "seed_weight": 0.023
+      },
+      {
+        "canonical": "Samurai Jack",
+        "display_hi": "समुराई जैक",
+        "aliases": [
+          "समुराई जैक"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "The Flintstones",
+        "display_hi": "द फ़्लिंटस्टोन्स",
+        "aliases": [
+          "द फ़्लिंटस्टोन्स",
+          "Flintstones"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Looney Tunes",
+        "display_hi": "लूनी ट्यून्स",
+        "aliases": [
+          "लूनी ट्यून्स",
+          "The Looney Tunes Show",
+          "Bugs Bunny Show"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "SWAT Kats",
+        "display_hi": "स्वॉट कैट्स",
+        "aliases": [
+          "स्वॉट कैट्स",
+          "SWAT Kats The Radical Squadron",
+          "Swat Cats"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Ed, Edd n Eddy",
+        "display_hi": "एड, एड ऐंड एडी",
+        "aliases": [
+          "एड, एड ऐंड एडी",
+          "Ed Edd and Eddy",
+          "Ed Edd Eddy"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Beyblade",
+        "display_hi": "बेब्लेड",
+        "aliases": [
+          "बेब्लेड",
+          "Bay Blade",
+          "Beyblade Metal Fusion"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "The Jetsons",
+        "display_hi": "द जेटसन्स",
+        "aliases": [
+          "द जेटसन्स",
+          "Jetsons"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Teen Titans",
+        "display_hi": "टीन टाइटन्स",
+        "aliases": [
+          "टीन टाइटन्स",
+          "Teen Titans Go"
+        ],
+        "seed_weight": 0.0076
+      },
+      {
+        "canonical": "Captain Planet and the Planeteers",
+        "display_hi": "कैप्टन प्लैनेट",
+        "aliases": [
+          "कैप्टन प्लैनेट",
+          "Captain Planet"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Cow and Chicken",
+        "display_hi": "काउ ऐंड चिकन",
+        "aliases": [
+          "काउ ऐंड चिकन"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Codename: Kids Next Door",
+        "display_hi": "कोडनेम: किड्स नेक्स्ट डोर",
+        "aliases": [
+          "कोडनेम: किड्स नेक्स्ट डोर",
+          "Kids Next Door",
+          "KND"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Justice League",
+        "display_hi": "जस्टिस लीग",
+        "aliases": [
+          "जस्टिस लीग",
+          "Justice League Unlimited"
+        ],
+        "seed_weight": 0.0054
+      },
+      {
+        "canonical": "Roll No 21",
+        "display_hi": "रोल नंबर 21",
+        "aliases": [
+          "रोल नंबर 21",
+          "Roll Number 21"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Mr. Bean: The Animated Series",
+        "display_hi": "मिस्टर बीन: एनिमेटेड सीरीज़",
+        "aliases": [
+          "मिस्टर बीन: एनिमेटेड सीरीज़",
+          "Mr Bean",
+          "Mr Bean Cartoon"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Richie Rich",
+        "display_hi": "रिची रिच",
+        "aliases": [
+          "रिची रिच"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Oggy and the Cockroaches",
+        "display_hi": "ऑगी ऐंड द कॉकरोचेस",
+        "aliases": [
+          "ऑगी ऐंड द कॉकरोचेस",
+          "Oggy",
+          "Oggy aur Cockroaches"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Jackie Chan Adventures",
+        "display_hi": "जैकी चैन एडवेंचर्स",
+        "aliases": [
+          "जैकी चैन एडवेंचर्स",
+          "Jackie Chan"
+        ],
+        "seed_weight": 0.0036
+      },
+      {
+        "canonical": "The Addams Family",
+        "display_hi": "द ऐडम्स फ़ैमिली",
+        "aliases": [
+          "द ऐडम्स फ़ैमिली",
+          "Addams Family"
+        ],
+        "seed_weight": 0.0033
+      },
+      {
+        "canonical": "Naruto",
+        "display_hi": "नारुतो",
+        "aliases": [
+          "नारुतो"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Adventure Time",
+        "display_hi": "एडवेंचर टाइम",
+        "aliases": [
+          "एडवेंचर टाइम"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Johnny Test",
+        "display_hi": "जॉनी टेस्ट",
+        "aliases": [
+          "जॉनी टेस्ट"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Lamput",
+        "display_hi": "लैमपुट",
+        "aliases": [
+          "लैमपुट"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Foster's Home for Imaginary Friends",
+        "display_hi": "फ़ॉस्टर्स होम फ़ॉर इमैजिनरी फ़्रेंड्स",
+        "aliases": [
+          "फ़ॉस्टर्स होम फ़ॉर इमैजिनरी फ़्रेंड्स",
+          "Foster's Home"
+        ],
+        "seed_weight": 0.0021
+      },
+      {
+        "canonical": "The Grim Adventures of Billy & Mandy",
+        "display_hi": "द ग्रिम एडवेंचर्स ऑफ़ बिली ऐंड मैंडी",
+        "aliases": [
+          "द ग्रिम एडवेंचर्स ऑफ़ बिली ऐंड मैंडी",
+          "Billy and Mandy",
+          "Grim Adventures of Billy and Mandy",
+          "Haddi Mera Buddy"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "We Bare Bears",
+        "display_hi": "वी बेयर बेयर्स",
+        "aliases": [
+          "वी बेयर बेयर्स"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "The Amazing World of Gumball",
+        "display_hi": "द अमेज़िंग वर्ल्ड ऑफ़ गमबॉल",
+        "aliases": [
+          "द अमेज़िंग वर्ल्ड ऑफ़ गमबॉल",
+          "Gumball"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Pinky and the Brain",
+        "display_hi": "पिंकी ऐंड द ब्रेन",
+        "aliases": [
+          "पिंकी ऐंड द ब्रेन",
+          "Pinky and Brain"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "The Yogi Bear Show",
+        "display_hi": "योगी बियर शो",
+        "aliases": [
+          "योगी बियर शो",
+          "Yogi Bear"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Noddy",
+        "display_hi": "नॉडी",
+        "aliases": [
+          "नॉडी",
+          "Make Way for Noddy"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "The Smurfs",
+        "display_hi": "द स्मर्फ़्स",
+        "aliases": [
+          "द स्मर्फ़्स",
+          "Smurfs"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Top Cat",
+        "display_hi": "टॉप कैट",
+        "aliases": [
+          "टॉप कैट"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Jonny Quest",
+        "display_hi": "जॉनी क्वेस्ट",
+        "aliases": [
+          "जॉनी क्वेस्ट",
+          "The Real Adventures of Jonny Quest",
+          "Johnny Quest"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Camp Lazlo",
+        "display_hi": "कैंप लाज़्लो",
+        "aliases": [
+          "कैंप लाज़्लो"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Generator Rex",
+        "display_hi": "जेनरेटर रेक्स",
+        "aliases": [
+          "जेनरेटर रेक्स"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Regular Show",
+        "display_hi": "रेगुलर शो",
+        "aliases": [
+          "रेगुलर शो"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Robotboy",
+        "display_hi": "रोबोटबॉय",
+        "aliases": [
+          "रोबोटबॉय"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Xiaolin Showdown",
+        "display_hi": "शाओलिन शोडाउन",
+        "aliases": [
+          "शाओलिन शोडाउन",
+          "Shaolin Showdown"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Static Shock",
+        "display_hi": "स्टैटिक शॉक",
+        "aliases": [
+          "स्टैटिक शॉक"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "My Gym Partner's a Monkey",
+        "display_hi": "माय जिम पार्टनर्स अ मंकी",
+        "aliases": [
+          "माय जिम पार्टनर्स अ मंकी",
+          "My Gym Partner is a Monkey"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "The Life and Times of Juniper Lee",
+        "display_hi": "द लाइफ़ ऐंड टाइम्स ऑफ़ जुनिपर ली",
+        "aliases": [
+          "द लाइफ़ ऐंड टाइम्स ऑफ़ जुनिपर ली",
+          "Juniper Lee"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Cardcaptor Sakura",
+        "display_hi": "कार्डकैप्टर साकुरा",
+        "aliases": [
+          "कार्डकैप्टर साकुरा",
+          "Cardcaptors"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Code Lyoko",
+        "display_hi": "कोड लियोको",
+        "aliases": [
+          "कोड लियोको"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Time Squad",
+        "display_hi": "टाइम स्क्वॉड",
+        "aliases": [
+          "टाइम स्क्वॉड"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Hi Hi Puffy AmiYumi",
+        "display_hi": "हाय हाय पफ़ी अमीयूमी",
+        "aliases": [
+          "हाय हाय पफ़ी अमीयूमी"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "¡Mucha Lucha!",
+        "display_hi": "मूचा लूचा",
+        "aliases": [
+          "मूचा लूचा"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Mike, Lu & Og",
+        "display_hi": "माइक, लू ऐंड ऑग",
+        "aliases": [
+          "माइक, लू ऐंड ऑग"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Sheep in the Big City",
+        "display_hi": "शीप इन द बिग सिटी",
+        "aliases": [
+          "शीप इन द बिग सिटी"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "It follows a runaway sheep wanted by the army to power a ray gun.",
+        "source": "https://en.wikipedia.org/wiki/Sheep_in_the_Big_City"
+      },
+      {
+        "canonical": "Whatever Happened to... Robot Jones?",
+        "display_hi": "व्हाटएवर हैपंड टू... रोबोट जोन्स?",
+        "aliases": [
+          "व्हाटएवर हैपंड टू... रोबोट जोन्स?",
+          "Robot Jones"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Megas XLR",
+        "display_hi": "मेगास एक्सएलआर",
+        "aliases": [
+          "मेगास एक्सएलआर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "The Perils of Penelope Pitstop",
+        "display_hi": "द पेरिल्स ऑफ़ पेनेलोपी पिटस्टॉप",
+        "aliases": [
+          "द पेरिल्स ऑफ़ पेनेलोपी पिटस्टॉप",
+          "Penelope Pitstop"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Shazzan",
+        "display_hi": "शज़ान",
+        "aliases": [
+          "शज़ान",
+          "Shazan"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "toon-pokemon",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name one of the original 151 Pokémon.",
+    "prompt_hinglish": "Original 151 Pokémon mein se kisi ek ka naam batao.",
+    "prompt_hi": "मूल 151 पोकेमॉन में से किसी एक का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Fossils, fish and bugs from the first games are rarely said. So are middle evolutions.",
+    "validation_rule": "The answer must be a species from Generation I, numbers 1 to 151 in the National Pokédex; the two Nidoran count as one answer.",
+    "round_types": [
+      "janta-ka-jawab",
+      "maha-muqabla",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_generation_I_Pok%C3%A9mon"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Pikachu",
+        "display_hi": "पिकाचू",
+        "aliases": [
+          "पिकाचू"
+        ],
+        "seed_weight": 0.2685
+      },
+      {
+        "canonical": "Charizard",
+        "display_hi": "चारिज़ार्ड",
+        "aliases": [
+          "चारिज़ार्ड"
+        ],
+        "seed_weight": 0.1591
+      },
+      {
+        "canonical": "Bulbasaur",
+        "display_hi": "बल्बासौर",
+        "aliases": [
+          "बल्बासौर",
+          "Bulbasor"
+        ],
+        "seed_weight": 0.1094
+      },
+      {
+        "canonical": "Squirtle",
+        "display_hi": "स्क्वर्टल",
+        "aliases": [
+          "स्क्वर्टल"
+        ],
+        "seed_weight": 0.0795
+      },
+      {
+        "canonical": "Charmander",
+        "display_hi": "चारमैंडर",
+        "aliases": [
+          "चारमैंडर"
+        ],
+        "seed_weight": 0.0597
+      },
+      {
+        "canonical": "Meowth",
+        "display_hi": "म्याउथ",
+        "aliases": [
+          "म्याउथ",
+          "Meow"
+        ],
+        "seed_weight": 0.0447
+      },
+      {
+        "canonical": "Mewtwo",
+        "display_hi": "म्यूटू",
+        "aliases": [
+          "म्यूटू",
+          "Mew 2"
+        ],
+        "seed_weight": 0.0328
+      },
+      {
+        "canonical": "Snorlax",
+        "display_hi": "स्नोरलैक्स",
+        "aliases": [
+          "स्नोरलैक्स"
+        ],
+        "seed_weight": 0.0259
+      },
+      {
+        "canonical": "Jigglypuff",
+        "display_hi": "जिगलीपफ़",
+        "aliases": [
+          "जिगलीपफ़",
+          "Jigglipuff"
+        ],
+        "seed_weight": 0.0199
+      },
+      {
+        "canonical": "Psyduck",
+        "display_hi": "साइडक",
+        "aliases": [
+          "साइडक"
+        ],
+        "seed_weight": 0.0159
+      },
+      {
+        "canonical": "Raichu",
+        "display_hi": "राइचू",
+        "aliases": [
+          "राइचू"
+        ],
+        "seed_weight": 0.0129
+      },
+      {
+        "canonical": "Eevee",
+        "display_hi": "ईवी",
+        "aliases": [
+          "ईवी"
+        ],
+        "seed_weight": 0.0109
+      },
+      {
+        "canonical": "Gengar",
+        "display_hi": "गेंगार",
+        "aliases": [
+          "गेंगार"
+        ],
+        "seed_weight": 0.0089
+      },
+      {
+        "canonical": "Mew",
+        "display_hi": "म्यू",
+        "aliases": [
+          "म्यू"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Onix",
+        "display_hi": "ऑनिक्स",
+        "aliases": [
+          "ऑनिक्स",
+          "Onyx"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Butterfree",
+        "display_hi": "बटरफ़्री",
+        "aliases": [
+          "बटरफ़्री"
+        ],
+        "seed_weight": 0.0071
+      },
+      {
+        "canonical": "Magikarp",
+        "display_hi": "मैजिकार्प",
+        "aliases": [
+          "मैजिकार्प"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Gyarados",
+        "display_hi": "ग्याराडोस",
+        "aliases": [
+          "ग्याराडोस"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Dragonite",
+        "display_hi": "ड्रैगोनाइट",
+        "aliases": [
+          "ड्रैगोनाइट"
+        ],
+        "seed_weight": 0.0055
+      },
+      {
+        "canonical": "Blastoise",
+        "display_hi": "ब्लास्टॉइस",
+        "aliases": [
+          "ब्लास्टॉइस"
+        ],
+        "seed_weight": 0.0051
+      },
+      {
+        "canonical": "Venusaur",
+        "display_hi": "वीनसौर",
+        "aliases": [
+          "वीनसौर"
+        ],
+        "seed_weight": 0.0047
+      },
+      {
+        "canonical": "Pidgeot",
+        "display_hi": "पिजियट",
+        "aliases": [
+          "पिजियट"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Ditto",
+        "display_hi": "डिट्टो",
+        "aliases": [
+          "डिट्टो"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Lapras",
+        "display_hi": "लैप्रस",
+        "aliases": [
+          "लैप्रस"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Articuno",
+        "display_hi": "आर्टिक्यूनो",
+        "aliases": [
+          "आर्टिक्यूनो"
+        ],
+        "seed_weight": 0.0034
+      },
+      {
+        "canonical": "Zapdos",
+        "display_hi": "ज़ैपडॉस",
+        "aliases": [
+          "ज़ैपडॉस"
+        ],
+        "seed_weight": 0.0031
+      },
+      {
+        "canonical": "Moltres",
+        "display_hi": "मॉल्ट्रेस",
+        "aliases": [
+          "मॉल्ट्रेस"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Geodude",
+        "display_hi": "जियोड्यूड",
+        "aliases": [
+          "जियोड्यूड"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Pidgey",
+        "display_hi": "पिजी",
+        "aliases": [
+          "पिजी"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Machamp",
+        "display_hi": "मचैंप",
+        "aliases": [
+          "मचैंप"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Charmeleon",
+        "display_hi": "चारमीलियन",
+        "aliases": [
+          "चारमीलियन"
+        ],
+        "seed_weight": 0.0021
+      },
+      {
+        "canonical": "Ivysaur",
+        "display_hi": "आइवीसौर",
+        "aliases": [
+          "आइवीसौर"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Wartortle",
+        "display_hi": "वॉरटॉर्टल",
+        "aliases": [
+          "वॉरटॉर्टल"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Koffing",
+        "display_hi": "कॉफ़िंग",
+        "aliases": [
+          "कॉफ़िंग"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Ekans",
+        "display_hi": "एकांस",
+        "aliases": [
+          "एकांस"
+        ],
+        "seed_weight": 0.0015,
+        "fun_fact": "Read its name backwards and you get \"snake\".",
+        "source": "https://en.wikipedia.org/wiki/Ekans"
+      },
+      {
+        "canonical": "Arbok",
+        "display_hi": "आर्बोक",
+        "aliases": [
+          "आर्बोक"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Weezing",
+        "display_hi": "वीज़िंग",
+        "aliases": [
+          "वीज़िंग"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Caterpie",
+        "display_hi": "कैटरपी",
+        "aliases": [
+          "कैटरपी"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Metapod",
+        "display_hi": "मेटापॉड",
+        "aliases": [
+          "मेटापॉड"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Pidgeotto",
+        "display_hi": "पिजियोटो",
+        "aliases": [
+          "पिजियोटो"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Rattata",
+        "display_hi": "रट्टाटा",
+        "aliases": [
+          "रट्टाटा"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Zubat",
+        "display_hi": "ज़ुबैट",
+        "aliases": [
+          "ज़ुबैट"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Diglett",
+        "display_hi": "डिग्लेट",
+        "aliases": [
+          "डिग्लेट"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Staryu",
+        "display_hi": "स्टारयू",
+        "aliases": [
+          "स्टारयू"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Starmie",
+        "display_hi": "स्टारमी",
+        "aliases": [
+          "स्टारमी"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Goldeen",
+        "display_hi": "गोल्डीन",
+        "aliases": [
+          "गोल्डीन"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Vulpix",
+        "display_hi": "वल्पिक्स",
+        "aliases": [
+          "वल्पिक्स"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Ninetales",
+        "display_hi": "नाइनटेल्स",
+        "aliases": [
+          "नाइनटेल्स"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Growlithe",
+        "display_hi": "ग्राउलिथ",
+        "aliases": [
+          "ग्राउलिथ"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Arcanine",
+        "display_hi": "आर्कनाइन",
+        "aliases": [
+          "आर्कनाइन"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Alakazam",
+        "display_hi": "अलाकाज़ैम",
+        "aliases": [
+          "अलाकाज़ैम"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Abra",
+        "display_hi": "आब्रा",
+        "aliases": [
+          "आब्रा"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Kadabra",
+        "display_hi": "कडाब्रा",
+        "aliases": [
+          "कडाब्रा"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Haunter",
+        "display_hi": "हॉन्टर",
+        "aliases": [
+          "हॉन्टर"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Gastly",
+        "display_hi": "गैस्टली",
+        "aliases": [
+          "गैस्टली"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Machop",
+        "display_hi": "मचॉप",
+        "aliases": [
+          "मचॉप"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Machoke",
+        "display_hi": "मचोक",
+        "aliases": [
+          "मचोक"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Golem",
+        "display_hi": "गोलेम",
+        "aliases": [
+          "गोलेम"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Graveler",
+        "display_hi": "ग्रैवलर",
+        "aliases": [
+          "ग्रैवलर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Rhydon",
+        "display_hi": "राइडॉन",
+        "aliases": [
+          "राइडॉन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Rhyhorn",
+        "display_hi": "राइहॉर्न",
+        "aliases": [
+          "राइहॉर्न"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Cubone",
+        "display_hi": "क्यूबोन",
+        "aliases": [
+          "क्यूबोन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Marowak",
+        "display_hi": "मारोवैक",
+        "aliases": [
+          "मारोवैक"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Hitmonlee",
+        "display_hi": "हिटमनली",
+        "aliases": [
+          "हिटमनली"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Hitmonchan",
+        "display_hi": "हिटमनचैन",
+        "aliases": [
+          "हिटमनचैन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Lickitung",
+        "display_hi": "लिकिटंग",
+        "aliases": [
+          "लिकिटंग"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Chansey",
+        "display_hi": "चैंसी",
+        "aliases": [
+          "चैंसी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Jynx",
+        "display_hi": "जिंक्स",
+        "aliases": [
+          "जिंक्स"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Electabuzz",
+        "display_hi": "इलेक्टाबज़",
+        "aliases": [
+          "इलेक्टाबज़"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Magmar",
+        "display_hi": "मैगमार",
+        "aliases": [
+          "मैगमार"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Pinsir",
+        "display_hi": "पिंसर",
+        "aliases": [
+          "पिंसर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Scyther",
+        "display_hi": "साइथर",
+        "aliases": [
+          "साइथर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tauros",
+        "display_hi": "टॉरोस",
+        "aliases": [
+          "टॉरोस"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Vaporeon",
+        "display_hi": "वेपोरियन",
+        "aliases": [
+          "वेपोरियन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Jolteon",
+        "display_hi": "जोल्टियन",
+        "aliases": [
+          "जोल्टियन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Flareon",
+        "display_hi": "फ़्लेरियन",
+        "aliases": [
+          "फ़्लेरियन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Porygon",
+        "display_hi": "पोरिगॉन",
+        "aliases": [
+          "पोरिगॉन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Aerodactyl",
+        "display_hi": "एयरोडैक्टिल",
+        "aliases": [
+          "एयरोडैक्टिल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dratini",
+        "display_hi": "ड्राटिनी",
+        "aliases": [
+          "ड्राटिनी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dragonair",
+        "display_hi": "ड्रैगनएयर",
+        "aliases": [
+          "ड्रैगनएयर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Muk",
+        "display_hi": "मक",
+        "aliases": [
+          "मक"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Grimer",
+        "display_hi": "ग्राइमर",
+        "aliases": [
+          "ग्राइमर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Voltorb",
+        "display_hi": "वोल्टोर्ब",
+        "aliases": [
+          "वोल्टोर्ब"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Electrode",
+        "display_hi": "इलेक्ट्रोड",
+        "aliases": [
+          "इलेक्ट्रोड"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Magnemite",
+        "display_hi": "मैग्नेमाइट",
+        "aliases": [
+          "मैग्नेमाइट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Magneton",
+        "display_hi": "मैग्नेटॉन",
+        "aliases": [
+          "मैग्नेटॉन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Clefairy",
+        "display_hi": "क्लेफ़ेरी",
+        "aliases": [
+          "क्लेफ़ेरी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Clefable",
+        "display_hi": "क्लेफ़ेबल",
+        "aliases": [
+          "क्लेफ़ेबल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Wigglytuff",
+        "display_hi": "विगलीटफ़",
+        "aliases": [
+          "विगलीटफ़"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Oddish",
+        "display_hi": "ऑडिश",
+        "aliases": [
+          "ऑडिश"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Gloom",
+        "display_hi": "ग्लूम",
+        "aliases": [
+          "ग्लूम"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Vileplume",
+        "display_hi": "वाइलप्लूम",
+        "aliases": [
+          "वाइलप्लूम"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Bellsprout",
+        "display_hi": "बेलस्प्राउट",
+        "aliases": [
+          "बेलस्प्राउट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Weepinbell",
+        "display_hi": "वीपिनबेल",
+        "aliases": [
+          "वीपिनबेल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Victreebel",
+        "display_hi": "विक्ट्रीबेल",
+        "aliases": [
+          "विक्ट्रीबेल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tentacool",
+        "display_hi": "टेंटाकूल",
+        "aliases": [
+          "टेंटाकूल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tentacruel",
+        "display_hi": "टेंटाक्रुएल",
+        "aliases": [
+          "टेंटाक्रुएल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Slowpoke",
+        "display_hi": "स्लोपोक",
+        "aliases": [
+          "स्लोपोक"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Slowbro",
+        "display_hi": "स्लोब्रो",
+        "aliases": [
+          "स्लोब्रो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Mankey",
+        "display_hi": "मैंकी",
+        "aliases": [
+          "मैंकी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Primeape",
+        "display_hi": "प्राइमेप",
+        "aliases": [
+          "प्राइमेप"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Persian",
+        "display_hi": "पर्शियन",
+        "aliases": [
+          "पर्शियन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Golduck",
+        "display_hi": "गोल्डक",
+        "aliases": [
+          "गोल्डक"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Poliwag",
+        "display_hi": "पोलीवैग",
+        "aliases": [
+          "पोलीवैग"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Poliwhirl",
+        "display_hi": "पोलीव्हर्ल",
+        "aliases": [
+          "पोलीव्हर्ल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Poliwrath",
+        "display_hi": "पोलीरैथ",
+        "aliases": [
+          "पोलीरैथ"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Ponyta",
+        "display_hi": "पोनीटा",
+        "aliases": [
+          "पोनीटा"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Rapidash",
+        "display_hi": "रैपिडैश",
+        "aliases": [
+          "रैपिडैश"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Farfetch'd",
+        "display_hi": "फ़ारफ़ेच्ड",
+        "aliases": [
+          "फ़ारफ़ेच्ड",
+          "Farfetched"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Mr. Mime",
+        "display_hi": "मिस्टर माइम",
+        "aliases": [
+          "मिस्टर माइम",
+          "Mister Mime"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Beedrill",
+        "display_hi": "बीड्रिल",
+        "aliases": [
+          "बीड्रिल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Weedle",
+        "display_hi": "वीडल",
+        "aliases": [
+          "वीडल"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Kakuna",
+        "display_hi": "ककूना",
+        "aliases": [
+          "ककूना"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Raticate",
+        "display_hi": "रैटिकेट",
+        "aliases": [
+          "रैटिकेट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Spearow",
+        "display_hi": "स्पीयरो",
+        "aliases": [
+          "स्पीयरो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Fearow",
+        "display_hi": "फ़ीरो",
+        "aliases": [
+          "फ़ीरो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Sandshrew",
+        "display_hi": "सैंडश्रू",
+        "aliases": [
+          "सैंडश्रू"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Sandslash",
+        "display_hi": "सैंडस्लैश",
+        "aliases": [
+          "सैंडस्लैश"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nidoran",
+        "display_hi": "निडोरान",
+        "aliases": [
+          "निडोरान",
+          "Nidoran Male",
+          "Nidoran Female"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nidoking",
+        "display_hi": "निडोकिंग",
+        "aliases": [
+          "निडोकिंग"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nidoqueen",
+        "display_hi": "निडोक्वीन",
+        "aliases": [
+          "निडोक्वीन"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nidorino",
+        "display_hi": "निडोरिनो",
+        "aliases": [
+          "निडोरिनो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Nidorina",
+        "display_hi": "निडोरिना",
+        "aliases": [
+          "निडोरिना"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Golbat",
+        "display_hi": "गोल्बैट",
+        "aliases": [
+          "गोल्बैट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Paras",
+        "display_hi": "पारस",
+        "aliases": [
+          "पारस"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Parasect",
+        "display_hi": "पैरासेक्ट",
+        "aliases": [
+          "पैरासेक्ट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Venonat",
+        "display_hi": "वेनोनैट",
+        "aliases": [
+          "वेनोनैट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Venomoth",
+        "display_hi": "वेनोमॉथ",
+        "aliases": [
+          "वेनोमॉथ"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dugtrio",
+        "display_hi": "डगट्रियो",
+        "aliases": [
+          "डगट्रियो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Krabby",
+        "display_hi": "क्रैबी",
+        "aliases": [
+          "क्रैबी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Kingler",
+        "display_hi": "किंगलर",
+        "aliases": [
+          "किंगलर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Horsea",
+        "display_hi": "हॉर्सी",
+        "aliases": [
+          "हॉर्सी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Seadra",
+        "display_hi": "सीड्रा",
+        "aliases": [
+          "सीड्रा"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Seaking",
+        "display_hi": "सीकिंग",
+        "aliases": [
+          "सीकिंग"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Seel",
+        "display_hi": "सील",
+        "aliases": [
+          "सील"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dewgong",
+        "display_hi": "ड्यूगॉन्ग",
+        "aliases": [
+          "ड्यूगॉन्ग"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Shellder",
+        "display_hi": "शेल्डर",
+        "aliases": [
+          "शेल्डर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Cloyster",
+        "display_hi": "क्लॉयस्टर",
+        "aliases": [
+          "क्लॉयस्टर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Drowzee",
+        "display_hi": "ड्राउज़ी",
+        "aliases": [
+          "ड्राउज़ी"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Hypno",
+        "display_hi": "हिप्नो",
+        "aliases": [
+          "हिप्नो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Exeggcute",
+        "display_hi": "एक्ज़ेगक्यूट",
+        "aliases": [
+          "एक्ज़ेगक्यूट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Exeggutor",
+        "display_hi": "एक्ज़ेगुटर",
+        "aliases": [
+          "एक्ज़ेगुटर"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Doduo",
+        "display_hi": "डोडुओ",
+        "aliases": [
+          "डोडुओ"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Dodrio",
+        "display_hi": "डोड्रियो",
+        "aliases": [
+          "डोड्रियो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Tangela",
+        "display_hi": "टैंजेला",
+        "aliases": [
+          "टैंजेला"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Kangaskhan",
+        "display_hi": "कंगासखान",
+        "aliases": [
+          "कंगासखान"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Omanyte",
+        "display_hi": "ओमानाइट",
+        "aliases": [
+          "ओमानाइट"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Omastar",
+        "display_hi": "ओमास्टार",
+        "aliases": [
+          "ओमास्टार"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Kabuto",
+        "display_hi": "काबुटो",
+        "aliases": [
+          "काबुटो"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Kabutops",
+        "display_hi": "काबुटोप्स",
+        "aliases": [
+          "काबुटोप्स"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "toon-bheem",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name a character from the cartoon Chhota Bheem.",
+    "prompt_hinglish": "Chhota Bheem cartoon ke kisi character ka naam batao.",
+    "prompt_hi": "कार्टून छोटा भीम के किसी पात्र का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Think of the villains from the movies, and the bandits, inventors and witches around Dholakpur.",
+    "validation_rule": "The answer must be a named character from the Chhota Bheem series, its specials or its films, including gods who appear as guests; the twins Dholu and Bholu count as one answer.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chhota_Bheem"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Chhota Bheem",
+        "display_hi": "छोटा भीम",
+        "aliases": [
+          "छोटा भीम",
+          "Bheem",
+          "Bhim",
+          "Chota Bheem"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Chutki",
+        "display_hi": "चुटकी",
+        "aliases": [
+          "चुटकी"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Kalia",
+        "display_hi": "कालिया",
+        "aliases": [
+          "कालिया",
+          "Kaliya",
+          "Kalia Pehelwan"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Raju",
+        "display_hi": "राजू",
+        "aliases": [
+          "राजू"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Jaggu",
+        "display_hi": "जग्गू",
+        "aliases": [
+          "जग्गू",
+          "Jaggu Bandar",
+          "Jaggu Monkey"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Dholu and Bholu",
+        "display_hi": "ढोलू और भोलू",
+        "aliases": [
+          "ढोलू और भोलू",
+          "Dholu",
+          "Bholu",
+          "Dholu Bholu"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Indumati",
+        "display_hi": "इंदुमती",
+        "aliases": [
+          "इंदुमती",
+          "Rajkumari Indumati",
+          "Princess Indumati"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Raja Indraverma",
+        "display_hi": "राजा इंद्रवर्मा",
+        "aliases": [
+          "राजा इंद्रवर्मा",
+          "Indravarma",
+          "Raja Indravarma",
+          "Raja",
+          "King Indravarma",
+          "Indraverma"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Tuntun Mausi",
+        "display_hi": "टुनटुन मौसी",
+        "aliases": [
+          "टुनटुन मौसी",
+          "Tuntun"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Kirmada",
+        "display_hi": "किरमाडा",
+        "aliases": [
+          "किरमाडा",
+          "Kirmaada"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Krishna",
+        "display_hi": "कृष्णा",
+        "aliases": [
+          "कृष्णा",
+          "Kanha",
+          "Kanhaiya"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Daku Mangal Singh",
+        "display_hi": "डाकू मंगल सिंह",
+        "aliases": [
+          "डाकू मंगल सिंह",
+          "Mangal Singh"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Professor Dhoomketu",
+        "display_hi": "प्रोफ़ेसर धूमकेतु",
+        "aliases": [
+          "प्रोफ़ेसर धूमकेतु",
+          "Dhoomketu",
+          "Prof Dhoomketu"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Dhooni Baba",
+        "display_hi": "धूनी बाबा",
+        "aliases": [
+          "धूनी बाबा",
+          "Dhuni Baba",
+          "Sadhu Baba"
+        ],
+        "seed_weight": 0.0088
+      },
+      {
+        "canonical": "Damyaan",
+        "display_hi": "दमयान",
+        "aliases": [
+          "दमयान",
+          "Damyan"
+        ],
+        "seed_weight": 0.0086,
+        "source": "https://en.wikipedia.org/wiki/Chhota_Bheem_and_the_Curse_of_Damyaan_(2024_film)"
+      },
+      {
+        "canonical": "Shivani",
+        "display_hi": "शिवानी",
+        "aliases": [
+          "शिवानी"
+        ],
+        "seed_weight": 0.0084
+      },
+      {
+        "canonical": "Hanuman",
+        "display_hi": "हनुमान",
+        "aliases": [
+          "हनुमान",
+          "Bajrangbali"
+        ],
+        "seed_weight": 0.0082
+      },
+      {
+        "canonical": "Ganesha",
+        "display_hi": "गणेश",
+        "aliases": [
+          "गणेश",
+          "Ganesh",
+          "Bal Ganesh"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Kichak",
+        "display_hi": "कीचक",
+        "aliases": [
+          "कीचक",
+          "Keechak"
+        ],
+        "seed_weight": 0.0079
+      },
+      {
+        "canonical": "Chhota Manu",
+        "display_hi": "छोटा मनु",
+        "aliases": [
+          "छोटा मनु",
+          "Manu",
+          "Chota Manu"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Acchi Jadugarni",
+        "display_hi": "अच्छी जादूगरनी",
+        "aliases": [
+          "अच्छी जादूगरनी",
+          "Achhi Jadugarni",
+          "Good Witch"
+        ],
+        "seed_weight": 0.0075
+      },
+      {
+        "canonical": "Buri Jadugarni",
+        "display_hi": "बुरी जादूगरनी",
+        "aliases": [
+          "बुरी जादूगरनी",
+          "Evil Witch",
+          "Bad Witch"
+        ],
+        "seed_weight": 0.0074
+      },
+      {
+        "canonical": "Zimbara",
+        "display_hi": "ज़िंबारा",
+        "aliases": [
+          "ज़िंबारा",
+          "Jimbara"
+        ],
+        "seed_weight": 0.0072
+      },
+      {
+        "canonical": "Avi Chacha",
+        "display_hi": "अवि चाचा",
+        "aliases": [
+          "अवि चाचा"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Dabbu",
+        "display_hi": "डब्बू",
+        "aliases": [
+          "डब्बू",
+          "Pehalwan Dabbu"
+        ],
+        "seed_weight": 0.0069
+      },
+      {
+        "canonical": "Abhimanyu",
+        "display_hi": "अभिमन्यु",
+        "aliases": [
+          "अभिमन्यु",
+          "Bheem Ke Papa"
+        ],
+        "seed_weight": 0.0067,
+        "fun_fact": "He is Bheem's father.",
+        "source": "https://en.wikipedia.org/wiki/Chhota_Bheem"
+      },
+      {
+        "canonical": "Mayandri",
+        "display_hi": "मायांद्री",
+        "aliases": [
+          "मायांद्री"
+        ],
+        "seed_weight": 0.0066,
+        "fun_fact": "Mayandri and Zimbara are Kirmada's siblings.",
+        "source": "https://en.wikipedia.org/wiki/Chhota_Bheem"
+      }
+    ]
+  },
+  {
+    "id": "toon-looney",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name a Looney Tunes character.",
+    "prompt_hinglish": "Looney Tunes ke kisi character ka naam batao.",
+    "prompt_hi": "लूनी ट्यून्स के किसी पात्र का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "The black-and-white 1930s shorts had stars before the famous rabbit arrived.",
+    "validation_rule": "The answer must be a named character from the Looney Tunes or Merrie Melodies cartoons or their later shows; pairs always seen together may count as one answer.",
+    "round_types": [
+      "janta-ka-jawab",
+      "eklauta",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Bugs Bunny",
+        "display_hi": "बग्स बनी",
+        "aliases": [
+          "बग्स बनी",
+          "Bugs"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Tweety",
+        "display_hi": "ट्वीटी",
+        "aliases": [
+          "ट्वीटी",
+          "Tweety Bird"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Daffy Duck",
+        "display_hi": "डैफ़ी डक",
+        "aliases": [
+          "डैफ़ी डक",
+          "Daffy"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Road Runner",
+        "display_hi": "रोड रनर",
+        "aliases": [
+          "रोड रनर",
+          "Beep Beep"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Sylvester",
+        "display_hi": "सिल्वेस्टर",
+        "aliases": [
+          "सिल्वेस्टर",
+          "Sylvester Cat",
+          "Sylvester the Cat"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Tasmanian Devil",
+        "display_hi": "टैज़मेनियन डेविल",
+        "aliases": [
+          "टैज़मेनियन डेविल",
+          "Taz"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Porky Pig",
+        "display_hi": "पोर्की पिग",
+        "aliases": [
+          "पोर्की पिग",
+          "Porky"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Wile E. Coyote",
+        "display_hi": "वाइल ई. कायोटी",
+        "aliases": [
+          "वाइल ई. कायोटी",
+          "Coyote",
+          "Willy Coyote"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Elmer Fudd",
+        "display_hi": "एल्मर फ़ड",
+        "aliases": [
+          "एल्मर फ़ड",
+          "Elmer"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Speedy Gonzales",
+        "display_hi": "स्पीडी गोंज़ालेस",
+        "aliases": [
+          "स्पीडी गोंज़ालेस",
+          "Speedy Gonzalez",
+          "Speedy"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Lola Bunny",
+        "display_hi": "लोला बनी",
+        "aliases": [
+          "लोला बनी",
+          "Lola"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Granny",
+        "display_hi": "ग्रैनी",
+        "aliases": [
+          "ग्रैनी",
+          "Tweety Ki Dadi"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Yosemite Sam",
+        "display_hi": "योसेमिटी सैम",
+        "aliases": [
+          "योसेमिटी सैम",
+          "Yosemity Sam"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Marvin the Martian",
+        "display_hi": "मार्विन द मार्शियन",
+        "aliases": [
+          "मार्विन द मार्शियन",
+          "Marvin"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Pepé Le Pew",
+        "display_hi": "पेपे ले प्यू",
+        "aliases": [
+          "पेपे ले प्यू",
+          "Pepe"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Foghorn Leghorn",
+        "display_hi": "फ़ॉगहॉर्न लेगहॉर्न",
+        "aliases": [
+          "फ़ॉगहॉर्न लेगहॉर्न",
+          "Foghorn"
+        ],
+        "seed_weight": 0.0072
+      },
+      {
+        "canonical": "Hector the Bulldog",
+        "display_hi": "हेक्टर द बुलडॉग",
+        "aliases": [
+          "हेक्टर द बुलडॉग",
+          "Hector"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Petunia Pig",
+        "display_hi": "पेटूनिया पिग",
+        "aliases": [
+          "पेटूनिया पिग",
+          "Petunia"
+        ],
+        "seed_weight": 0.0061
+      },
+      {
+        "canonical": "Gossamer",
+        "display_hi": "गॉसमर",
+        "aliases": [
+          "गॉसमर"
+        ],
+        "seed_weight": 0.0057
+      },
+      {
+        "canonical": "Witch Hazel",
+        "display_hi": "विच हेज़ल",
+        "aliases": [
+          "विच हेज़ल"
+        ],
+        "seed_weight": 0.0053
+      },
+      {
+        "canonical": "Penelope Pussycat",
+        "display_hi": "पेनेलोपी पुसीकैट",
+        "aliases": [
+          "पेनेलोपी पुसीकैट",
+          "Penelope"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Michigan J. Frog",
+        "display_hi": "मिशिगन जे. फ़्रॉग",
+        "aliases": [
+          "मिशिगन जे. फ़्रॉग",
+          "Michigan Frog"
+        ],
+        "seed_weight": 0.0045
+      },
+      {
+        "canonical": "Barnyard Dawg",
+        "display_hi": "बार्नयार्ड डॉग",
+        "aliases": [
+          "बार्नयार्ड डॉग"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Henery Hawk",
+        "display_hi": "हेनरी हॉक",
+        "aliases": [
+          "हेनरी हॉक",
+          "Henry Hawk"
+        ],
+        "seed_weight": 0.0039
+      },
+      {
+        "canonical": "Miss Prissy",
+        "display_hi": "मिस प्रिसी",
+        "aliases": [
+          "मिस प्रिसी",
+          "Prissy"
+        ],
+        "seed_weight": 0.0036
+      },
+      {
+        "canonical": "Sam Sheepdog",
+        "display_hi": "सैम शीपडॉग",
+        "aliases": [
+          "सैम शीपडॉग"
+        ],
+        "seed_weight": 0.0033
+      },
+      {
+        "canonical": "Ralph Wolf",
+        "display_hi": "राल्फ़ वुल्फ़",
+        "aliases": [
+          "राल्फ़ वुल्फ़"
+        ],
+        "seed_weight": 0.0031
+      },
+      {
+        "canonical": "Marc Antony",
+        "display_hi": "मार्क ऐंटनी",
+        "aliases": [
+          "मार्क ऐंटनी",
+          "Marc Anthony"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Pussyfoot",
+        "display_hi": "पुसीफ़ुट",
+        "aliases": [
+          "पुसीफ़ुट"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Slowpoke Rodriguez",
+        "display_hi": "स्लोपोक रोड्रिगेज़",
+        "aliases": [
+          "स्लोपोक रोड्रिगेज़"
+        ],
+        "seed_weight": 0.0025,
+        "fun_fact": "He is Speedy Gonzales's cousin, and the slowest mouse in Mexico.",
+        "source": "https://en.wikipedia.org/wiki/Slowpoke_Rodriguez"
+      },
+      {
+        "canonical": "Beaky Buzzard",
+        "display_hi": "बीकी बज़र्ड",
+        "aliases": [
+          "बीकी बज़र्ड"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Cecil Turtle",
+        "display_hi": "सेसिल टर्टल",
+        "aliases": [
+          "सेसिल टर्टल"
+        ],
+        "seed_weight": 0.0021,
+        "fun_fact": "Cecil beat Bugs Bunny in their races.",
+        "source": "https://en.wikipedia.org/wiki/Cecil_Turtle"
+      },
+      {
+        "canonical": "Pete Puma",
+        "display_hi": "पीट प्यूमा",
+        "aliases": [
+          "पीट प्यूमा"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "K-9",
+        "display_hi": "के-9",
+        "aliases": [
+          "के-9"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Goofy Gophers",
+        "display_hi": "गूफ़ी गोफ़र्स",
+        "aliases": [
+          "गूफ़ी गोफ़र्स",
+          "Mac and Tosh"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Hubie and Bertie",
+        "display_hi": "ह्यूबी और बर्टी",
+        "aliases": [
+          "ह्यूबी और बर्टी",
+          "Hubie",
+          "Bertie"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Hubie_and_Bertie"
+      },
+      {
+        "canonical": "Claude Cat",
+        "display_hi": "क्लॉड कैट",
+        "aliases": [
+          "क्लॉड कैट"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Rocky and Mugsy",
+        "display_hi": "रॉकी और मगसी",
+        "aliases": [
+          "रॉकी और मगसी",
+          "Rocky",
+          "Mugsy"
+        ],
+        "seed_weight": 0.0013,
+        "source": "https://en.wikipedia.org/wiki/Rocky_and_Mugsy"
+      },
+      {
+        "canonical": "Charlie Dog",
+        "display_hi": "चार्ली डॉग",
+        "aliases": [
+          "चार्ली डॉग"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Melissa Duck",
+        "display_hi": "मेलिसा डक",
+        "aliases": [
+          "मेलिसा डक"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Playboy Penguin",
+        "display_hi": "प्लेबॉय पेंगुइन",
+        "aliases": [
+          "प्लेबॉय पेंगुइन"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Sniffles",
+        "display_hi": "स्निफ़ल्स",
+        "aliases": [
+          "स्निफ़ल्स",
+          "Sniffles the Mouse"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Bosko",
+        "display_hi": "बॉस्को",
+        "aliases": [
+          "बॉस्को"
+        ],
+        "seed_weight": 0.0009,
+        "fun_fact": "Bosko starred in the very first Looney Tunes short in 1930.",
+        "source": "https://en.wikipedia.org/wiki/Bosko"
+      },
+      {
+        "canonical": "Buddy",
+        "display_hi": "बडी",
+        "aliases": [
+          "बडी"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Foxy",
+        "display_hi": "फ़ॉक्सी",
+        "aliases": [
+          "फ़ॉक्सी"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Yoyo Dodo",
+        "display_hi": "योयो डोडो",
+        "aliases": [
+          "योयो डोडो",
+          "Yoyo Dodo Bird"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Nasty Canasta",
+        "display_hi": "नैस्टी कनास्टा",
+        "aliases": [
+          "नैस्टी कनास्टा"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Blacque Jacque Shellacque",
+        "display_hi": "ब्लैक जैक शेलैक",
+        "aliases": [
+          "ब्लैक जैक शेलैक"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Gabby Goat",
+        "display_hi": "गैबी गोट",
+        "aliases": [
+          "गैबी गोट"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Cool Cat",
+        "display_hi": "कूल कैट",
+        "aliases": [
+          "कूल कैट"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Merlin the Magic Mouse",
+        "display_hi": "मर्लिन द मैजिक माउस",
+        "aliases": [
+          "मर्लिन द मैजिक माउस"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "toon-anime",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name a Japanese anime series that has aired on Indian TV.",
+    "prompt_hinglish": "Indian TV par aaya koi Japanese anime series batao.",
+    "prompt_hi": "भारतीय टीवी पर आई किसी जापानी ऐनिमे सीरीज़ का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Doordarshan had one in the 1990s. Animax and Hungama ran many short-lived ones.",
+    "validation_rule": "The answer must be a Japanese-made or Japanese co-produced animated series that was broadcast on a television channel in India; streaming-only titles do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anime_in_India",
+      "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Hungama_TV",
+      "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Cartoon_Network_(India)",
+      "https://en.wikipedia.org/wiki/Animax_India"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Doraemon",
+        "display_hi": "डोरेमोन",
+        "aliases": [
+          "डोरेमोन",
+          "Doremon"
+        ],
+        "seed_weight": 0.2901
+      },
+      {
+        "canonical": "Crayon Shin-chan",
+        "display_hi": "क्रेयॉन शिन-चैन",
+        "aliases": [
+          "क्रेयॉन शिन-चैन",
+          "Shin-chan",
+          "Sinchan",
+          "शिनचैन"
+        ],
+        "seed_weight": 0.1501
+      },
+      {
+        "canonical": "Pokémon",
+        "display_hi": "पोकेमॉन",
+        "aliases": [
+          "पोकेमॉन"
+        ],
+        "seed_weight": 0.09
+      },
+      {
+        "canonical": "Dragon Ball Z",
+        "display_hi": "ड्रैगन बॉल ज़ी",
+        "aliases": [
+          "ड्रैगन बॉल ज़ी",
+          "Dragon Ball",
+          "DBZ",
+          "Dragon Ball Super"
+        ],
+        "seed_weight": 0.066
+      },
+      {
+        "canonical": "Naruto",
+        "display_hi": "नारुतो",
+        "aliases": [
+          "नारुतो",
+          "Naruto Shippuden"
+        ],
+        "seed_weight": 0.0459
+      },
+      {
+        "canonical": "Ninja Hattori",
+        "display_hi": "निंजा हातोड़ी",
+        "aliases": [
+          "निंजा हातोड़ी",
+          "Ninja Hattori-kun",
+          "Hattori",
+          "Ninja Hatori"
+        ],
+        "seed_weight": 0.0361
+      },
+      {
+        "canonical": "Beyblade",
+        "display_hi": "बेब्लेड",
+        "aliases": [
+          "बेब्लेड",
+          "Bay Blade",
+          "Beyblade Burst"
+        ],
+        "seed_weight": 0.0304
+      },
+      {
+        "canonical": "Perman",
+        "display_hi": "परमैन",
+        "aliases": [
+          "परमैन",
+          "Parman",
+          "Pa-Man"
+        ],
+        "seed_weight": 0.0257
+      },
+      {
+        "canonical": "Kiteretsu",
+        "display_hi": "कितरेत्सु",
+        "aliases": [
+          "कितरेत्सु",
+          "Kiteretsu Daihyakka"
+        ],
+        "seed_weight": 0.021
+      },
+      {
+        "canonical": "Hagemaru",
+        "display_hi": "हागेमारु",
+        "aliases": [
+          "हागेमारु",
+          "Hagemaru-kun"
+        ],
+        "seed_weight": 0.0184
+      },
+      {
+        "canonical": "Death Note",
+        "display_hi": "डेथ नोट",
+        "aliases": [
+          "डेथ नोट"
+        ],
+        "seed_weight": 0.0175,
+        "source": "https://animax.fandom.com/wiki/Animax_India"
+      },
+      {
+        "canonical": "One Piece",
+        "display_hi": "वन पीस",
+        "aliases": [
+          "वन पीस"
+        ],
+        "seed_weight": 0.0157
+      },
+      {
+        "canonical": "Demon Slayer",
+        "display_hi": "डीमन स्लेयर",
+        "aliases": [
+          "डीमन स्लेयर",
+          "Demon Slayer: Kimetsu no Yaiba",
+          "Kimetsu no Yaiba"
+        ],
+        "seed_weight": 0.014,
+        "source": "https://www.animenewsnetwork.com/news/2024-03-02/sony-yay-launches-anime-booth-channel-on-airtel-digital-tv/.208183"
+      },
+      {
+        "canonical": "Yu-Gi-Oh!",
+        "display_hi": "यू-गी-ओह!",
+        "aliases": [
+          "यू-गी-ओह!"
+        ],
+        "seed_weight": 0.0131
+      },
+      {
+        "canonical": "Digimon",
+        "display_hi": "डिजिमॉन",
+        "aliases": [
+          "डिजिमॉन",
+          "Digimon Adventure"
+        ],
+        "seed_weight": 0.0114
+      },
+      {
+        "canonical": "Jujutsu Kaisen",
+        "display_hi": "जुजुत्सु काइसेन",
+        "aliases": [
+          "जुजुत्सु काइसेन",
+          "JJK"
+        ],
+        "seed_weight": 0.0106,
+        "source": "https://en.wikipedia.org/wiki/Anime_in_India"
+      },
+      {
+        "canonical": "The Jungle Book",
+        "display_hi": "द जंगल बुक",
+        "aliases": [
+          "द जंगल बुक",
+          "Jungle Book",
+          "Mowgli",
+          "Jungle Book Shonen Mowgli"
+        ],
+        "seed_weight": 0.0089,
+        "fun_fact": "Its Hindi title song was written by Gulzar.",
+        "source": "https://en.wikipedia.org/wiki/Anime_in_India"
+      },
+      {
+        "canonical": "Bleach",
+        "display_hi": "ब्लीच",
+        "aliases": [
+          "ब्लीच"
+        ],
+        "seed_weight": 0.0081,
+        "source": "https://animax.fandom.com/wiki/Animax_India"
+      },
+      {
+        "canonical": "Bakugan Battle Brawlers",
+        "display_hi": "बाकुगन बैटल ब्रॉलर्स",
+        "aliases": [
+          "बाकुगन बैटल ब्रॉलर्स",
+          "Bakugan"
+        ],
+        "seed_weight": 0.0073
+      },
+      {
+        "canonical": "Fullmetal Alchemist",
+        "display_hi": "फ़ुलमेटल अल्केमिस्ट",
+        "aliases": [
+          "फ़ुलमेटल अल्केमिस्ट",
+          "FMA"
+        ],
+        "seed_weight": 0.0064,
+        "source": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist_(TV_series)"
+      },
+      {
+        "canonical": "Obocchama-kun",
+        "display_hi": "ओबोचामा-कुन",
+        "aliases": [
+          "ओबोचामा-कुन",
+          "Obochama Kun",
+          "Bochama"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "My Hero Academia",
+        "display_hi": "माय हीरो एकेडेमिया",
+        "aliases": [
+          "माय हीरो एकेडेमिया",
+          "MHA",
+          "Boku no Hero Academia"
+        ],
+        "seed_weight": 0.0059
+      },
+      {
+        "canonical": "Cardcaptor Sakura",
+        "display_hi": "कार्डकैप्टर साकुरा",
+        "aliases": [
+          "कार्डकैप्टर साकुरा",
+          "Cardcaptors"
+        ],
+        "seed_weight": 0.0055
+      },
+      {
+        "canonical": "Detective Conan",
+        "display_hi": "डिटेक्टिव कोनन",
+        "aliases": [
+          "डिटेक्टिव कोनन",
+          "Case Closed"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Hunter × Hunter",
+        "display_hi": "हंटर × हंटर",
+        "aliases": [
+          "हंटर × हंटर",
+          "Hunter x Hunter",
+          "HxH"
+        ],
+        "seed_weight": 0.0046
+      },
+      {
+        "canonical": "Suraj: The Rising Star",
+        "display_hi": "सूरज: द राइज़िंग स्टार",
+        "aliases": [
+          "सूरज: द राइज़िंग स्टार",
+          "Suraj"
+        ],
+        "seed_weight": 0.0042,
+        "fun_fact": "This Indo-Japanese cricket series retells the baseball classic Star of the Giants.",
+        "source": "https://en.wikipedia.org/wiki/Suraj:_The_Rising_Star"
+      },
+      {
+        "canonical": "Inuyasha",
+        "display_hi": "इनुयाशा",
+        "aliases": [
+          "इनुयाशा"
+        ],
+        "seed_weight": 0.0041,
+        "source": "https://animax.fandom.com/wiki/Animax_India"
+      },
+      {
+        "canonical": "Black Clover",
+        "display_hi": "ब्लैक क्लोवर",
+        "aliases": [
+          "ब्लैक क्लोवर"
+        ],
+        "seed_weight": 0.0041,
+        "source": "https://www.animenewsnetwork.com/news/2024-03-02/sony-yay-launches-anime-booth-channel-on-airtel-digital-tv/.208183"
+      },
+      {
+        "canonical": "Powerpuff Girls Z",
+        "display_hi": "पावरपफ़ गर्ल्स ज़ी",
+        "aliases": [
+          "पावरपफ़ गर्ल्स ज़ी"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Inazuma Eleven",
+        "display_hi": "इनाज़ुमा इलेवन",
+        "aliases": [
+          "इनाज़ुमा इलेवन"
+        ],
+        "seed_weight": 0.0036
+      },
+      {
+        "canonical": "Super Shiro",
+        "display_hi": "सुपर शीरो",
+        "aliases": [
+          "सुपर शीरो"
+        ],
+        "seed_weight": 0.0033
+      },
+      {
+        "canonical": "Duel Masters",
+        "display_hi": "ड्युअल मास्टर्स",
+        "aliases": [
+          "ड्युअल मास्टर्स"
+        ],
+        "seed_weight": 0.0031
+      },
+      {
+        "canonical": "Astro Boy",
+        "display_hi": "ऐस्ट्रो बॉय",
+        "aliases": [
+          "ऐस्ट्रो बॉय"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Heidi",
+        "display_hi": "हाइडी",
+        "aliases": [
+          "हाइडी",
+          "Heidi Girl of the Alps"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Ultra B",
+        "display_hi": "अल्ट्रा बी",
+        "aliases": [
+          "अल्ट्रा बी"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Blue Dragon",
+        "display_hi": "ब्लू ड्रैगन",
+        "aliases": [
+          "ब्लू ड्रैगन"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Yo-kai Watch",
+        "display_hi": "यो-काई वॉच",
+        "aliases": [
+          "यो-काई वॉच"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Sergeant Keroro",
+        "display_hi": "सार्जेंट केरोरो",
+        "aliases": [
+          "सार्जेंट केरोरो",
+          "Sgt. Frog",
+          "Keroro"
+        ],
+        "seed_weight": 0.0019,
+        "source": "https://www.animenewsnetwork.com/news/2024-03-02/sony-yay-launches-anime-booth-channel-on-airtel-digital-tv/.208183"
+      },
+      {
+        "canonical": "Zatch Bell!",
+        "display_hi": "ज़ैच बेल!",
+        "aliases": [
+          "ज़ैच बेल!"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Battle B-Daman",
+        "display_hi": "बैटल बी-डामन",
+        "aliases": [
+          "बैटल बी-डामन",
+          "B-Daman"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Capeta",
+        "display_hi": "कापेता",
+        "aliases": [
+          "कापेता"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "KochiKame",
+        "display_hi": "कोचिकामे",
+        "aliases": [
+          "कोचिकामे"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Kiba",
+        "display_hi": "कीबा",
+        "aliases": [
+          "कीबा"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "The Melancholy of Haruhi Suzumiya",
+        "display_hi": "द मेलांकली ऑफ़ हारुही सुज़ुमिया",
+        "aliases": [
+          "द मेलांकली ऑफ़ हारुही सुज़ुमिया",
+          "Haruhi Suzumiya"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Animax_India"
+      },
+      {
+        "canonical": "Kaiketsu Zorori",
+        "display_hi": "काइकेत्सु ज़ोरोरी",
+        "aliases": [
+          "काइकेत्सु ज़ोरोरी",
+          "Zorori"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Bobobo-bo Bo-bobo",
+        "display_hi": "बोबोबो-बो बो-बोबो",
+        "aliases": [
+          "बोबोबो-बो बो-बोबो",
+          "Bobobo"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Ninja Robots",
+        "display_hi": "निंजा रोबोट्स",
+        "aliases": [
+          "निंजा रोबोट्स",
+          "Ninja Senshi Tobikage"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Tensai Bakabon",
+        "display_hi": "तेनसाई बाकाबोन",
+        "aliases": [
+          "तेनसाई बाकाबोन",
+          "Bakabon"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Ghost Sweeper Mikami",
+        "display_hi": "घोस्ट स्वीपर मिकामी",
+        "aliases": [
+          "घोस्ट स्वीपर मिकामी"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "You're Under Arrest",
+        "display_hi": "यू आर अंडर अरेस्ट",
+        "aliases": [
+          "यू आर अंडर अरेस्ट"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Gigant Big Shot Tsukasa",
+        "display_hi": "जाइगैंट बिग शॉट सुकासा",
+        "aliases": [
+          "जाइगैंट बिग शॉट सुकासा"
+        ],
+        "seed_weight": 0.0008
+      }
+    ]
+  },
+  {
+    "id": "toon-comics",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name a character from Indian comics.",
+    "prompt_hinglish": "Indian comics ke kisi character ka naam batao.",
+    "prompt_hi": "भारतीय कॉमिक्स के किसी पात्र का नाम बताइए।",
+    "difficulty": 2,
+    "hint": "Raj Comics had dozens of heroes. Tinkle and Bengali comics hide some gems too.",
+    "validation_rule": "The answer must be a named character created for an Indian comic book, magazine or newspaper strip; figures from mythology or history retold in comics do not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_comics",
+      "https://en.wikipedia.org/wiki/List_of_Indian_comics",
+      "https://en.wikipedia.org/wiki/Diamond_Comics",
+      "https://en.wikipedia.org/wiki/Raj_Comics",
+      "https://en.wikipedia.org/wiki/Tinkle"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Chacha Chaudhary",
+        "display_hi": "चाचा चौधरी",
+        "aliases": [
+          "चाचा चौधरी",
+          "Chacha Choudhary",
+          "Chacha Chaudhry"
+        ],
+        "seed_weight": 0.25
+      },
+      {
+        "canonical": "Nagraj",
+        "display_hi": "नागराज",
+        "aliases": [
+          "नागराज",
+          "Naagraj"
+        ],
+        "seed_weight": 0.15
+      },
+      {
+        "canonical": "Suppandi",
+        "display_hi": "सुप्पंदी",
+        "aliases": [
+          "सुप्पंदी",
+          "Supandi"
+        ],
+        "seed_weight": 0.095
+      },
+      {
+        "canonical": "Sabu",
+        "display_hi": "साबू",
+        "aliases": [
+          "साबू"
+        ],
+        "seed_weight": 0.072
+      },
+      {
+        "canonical": "Super Commando Dhruva",
+        "display_hi": "सुपर कमांडो ध्रुव",
+        "aliases": [
+          "सुपर कमांडो ध्रुव",
+          "Dhruva",
+          "Super Commando Dhruv",
+          "Dhruv",
+          "SCD"
+        ],
+        "seed_weight": 0.052
+      },
+      {
+        "canonical": "Shikari Shambu",
+        "display_hi": "शिकारी शंभू",
+        "aliases": [
+          "शिकारी शंभू",
+          "Shambu"
+        ],
+        "seed_weight": 0.042
+      },
+      {
+        "canonical": "Motu Patlu",
+        "display_hi": "मोटू पतलू",
+        "aliases": [
+          "मोटू पतलू",
+          "Motu",
+          "Patlu"
+        ],
+        "seed_weight": 0.036,
+        "fun_fact": "They ran in the Hindi magazine Lotpot long before the TV show.",
+        "source": "https://en.wikipedia.org/wiki/Motu_Patlu"
+      },
+      {
+        "canonical": "Doga",
+        "display_hi": "डोगा",
+        "aliases": [
+          "डोगा"
+        ],
+        "seed_weight": 0.031
+      },
+      {
+        "canonical": "Billoo",
+        "display_hi": "बिल्लू",
+        "aliases": [
+          "बिल्लू",
+          "Billu"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Pinki",
+        "display_hi": "पिंकी",
+        "aliases": [
+          "पिंकी",
+          "Pinky"
+        ],
+        "seed_weight": 0.023
+      },
+      {
+        "canonical": "Tantri the Mantri",
+        "display_hi": "तंत्री द मंत्री",
+        "aliases": [
+          "तंत्री द मंत्री",
+          "Tantri",
+          "Tantri Mantri"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Bankelal",
+        "display_hi": "बांकेलाल",
+        "aliases": [
+          "बांकेलाल",
+          "Bankelaal"
+        ],
+        "seed_weight": 0.017
+      },
+      {
+        "canonical": "Bahadur",
+        "display_hi": "बहादुर",
+        "aliases": [
+          "बहादुर"
+        ],
+        "seed_weight": 0.015,
+        "fun_fact": "Bahadur (comics)"
+      },
+      {
+        "canonical": "Raman",
+        "display_hi": "रमन",
+        "aliases": [
+          "रमन",
+          "Raman Diamond Comics"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Shrimati Ji",
+        "display_hi": "श्रीमती जी",
+        "aliases": [
+          "श्रीमती जी"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Kalia the Crow",
+        "display_hi": "कालिया कौआ",
+        "aliases": [
+          "कालिया कौआ",
+          "Kalia",
+          "Kalia Crow"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Parmanu",
+        "display_hi": "परमाणु",
+        "aliases": [
+          "परमाणु",
+          "Parmaanu"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Kapish",
+        "display_hi": "कपीश",
+        "aliases": [
+          "कपीश",
+          "Kapish the Monkey"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Bhokal",
+        "display_hi": "भोकाल",
+        "aliases": [
+          "भोकाल"
+        ],
+        "seed_weight": 0.0071
+      },
+      {
+        "canonical": "Tauji",
+        "display_hi": "ताऊजी",
+        "aliases": [
+          "ताऊजी"
+        ],
+        "seed_weight": 0.0065
+      },
+      {
+        "canonical": "Fauladi Singh",
+        "display_hi": "फ़ौलादी सिंह",
+        "aliases": [
+          "फ़ौलादी सिंह",
+          "Faulaadi Singh"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Raka",
+        "display_hi": "राका",
+        "aliases": [
+          "राका"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Detective Moochhwala",
+        "display_hi": "डिटेक्टिव मूँछवाला",
+        "aliases": [
+          "डिटेक्टिव मूँछवाला",
+          "Moochhwala",
+          "Detective Moochwala"
+        ],
+        "seed_weight": 0.0052,
+        "source": "https://en.wikipedia.org/wiki/Ajit_Ninan"
+      },
+      {
+        "canonical": "Tiranga",
+        "display_hi": "तिरंगा",
+        "aliases": [
+          "तिरंगा"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Bheriya",
+        "display_hi": "भेड़िया",
+        "aliases": [
+          "भेड़िया",
+          "Bhediya"
+        ],
+        "seed_weight": 0.0044
+      },
+      {
+        "canonical": "Super Indian",
+        "display_hi": "सुपर इंडियन",
+        "aliases": [
+          "सुपर इंडियन"
+        ],
+        "seed_weight": 0.0041
+      },
+      {
+        "canonical": "Inspector Steel",
+        "display_hi": "इंस्पेक्टर स्टील",
+        "aliases": [
+          "इंस्पेक्टर स्टील"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Batul the Great",
+        "display_hi": "बाटुल द ग्रेट",
+        "aliases": [
+          "बाटुल द ग्रेट",
+          "Bantul the Great",
+          "Bantul"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Handa Bhonda",
+        "display_hi": "हांदा भोंदा",
+        "aliases": [
+          "हांदा भोंदा",
+          "Handa Bhonda Comics"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Nonte Phonte",
+        "display_hi": "नोंटे फोंटे",
+        "aliases": [
+          "नोंटे फोंटे",
+          "Nante Fante"
+        ],
+        "seed_weight": 0.0029
+      },
+      {
+        "canonical": "Shakti",
+        "display_hi": "शक्ति",
+        "aliases": [
+          "शक्ति"
+        ],
+        "seed_weight": 0.0027
+      },
+      {
+        "canonical": "Kobi",
+        "display_hi": "कोबी",
+        "aliases": [
+          "कोबी",
+          "Kobi and Bheriya"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Anthony",
+        "display_hi": "एंथोनी",
+        "aliases": [
+          "एंथोनी"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Mahabali Shaka",
+        "display_hi": "महाबली शाका",
+        "aliases": [
+          "महाबली शाका",
+          "Shaka"
+        ],
+        "seed_weight": 0.0021
+      },
+      {
+        "canonical": "Rajan-Iqbal",
+        "display_hi": "राजन-इक़बाल",
+        "aliases": [
+          "राजन-इक़बाल"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Lamboo-Motu",
+        "display_hi": "लंबू-मोटू",
+        "aliases": [
+          "लंबू-मोटू",
+          "Lambu Motu"
+        ],
+        "seed_weight": 0.0018
+      },
+      {
+        "canonical": "Fighter Toads",
+        "display_hi": "फ़ाइटर टोड्स",
+        "aliases": [
+          "फ़ाइटर टोड्स"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Gamraj",
+        "display_hi": "गमराज",
+        "aliases": [
+          "गमराज"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "Chacha-Bhatija",
+        "display_hi": "चाचा-भतीजा",
+        "aliases": [
+          "चाचा-भतीजा"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Mama-Bhanja",
+        "display_hi": "मामा-भांजा",
+        "aliases": [
+          "मामा-भांजा"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Channi Chachi",
+        "display_hi": "चन्नी चाची",
+        "aliases": [
+          "चन्नी चाची"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Ashwaraj",
+        "display_hi": "अश्वराज",
+        "aliases": [
+          "अश्वराज"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Gojo",
+        "display_hi": "गोजो",
+        "aliases": [
+          "गोजो"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Tilismdev",
+        "display_hi": "तिलिस्मदेव",
+        "aliases": [
+          "तिलिस्मदेव"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Yoddha",
+        "display_hi": "योद्धा",
+        "aliases": [
+          "योद्धा",
+          "Yodha"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Butterfingers",
+        "display_hi": "बटरफ़िंगर्स",
+        "aliases": [
+          "बटरफ़िंगर्स"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Agniputra",
+        "display_hi": "अग्निपुत्र",
+        "aliases": [
+          "अग्निपुत्र",
+          "Agniputra Abhay"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "WingStar",
+        "display_hi": "विंगस्टार",
+        "aliases": [
+          "विंगस्टार"
+        ],
+        "seed_weight": 0.0007
+      }
+    ]
+  },
+  {
+    "id": "toon-jungle-book",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name a character from The Jungle Book.",
+    "prompt_hinglish": "The Jungle Book ke kisi character ka naam batao.",
+    "prompt_hi": "द जंगल बुक के किसी पात्र का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Kipling's two books include stories with no Mowgli in them. Seals, elephants and a mongoose live there.",
+    "validation_rule": "The answer must be a named character from Rudyard Kipling's The Jungle Book or The Second Jungle Book, or from a film or TV adaptation of them.",
+    "round_types": [
+      "janta-ka-jawab",
+      "eklauta",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_The_Jungle_Book_characters"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Mowgli",
+        "display_hi": "मोगली",
+        "aliases": [
+          "मोगली",
+          "Mogli"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Bagheera",
+        "display_hi": "बघीरा",
+        "aliases": [
+          "बघीरा",
+          "Baghira",
+          "Bagira"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Sher Khan",
+        "display_hi": "शेर ख़ान",
+        "aliases": [
+          "शेर ख़ान",
+          "Shere Khan"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Baloo",
+        "display_hi": "बालू",
+        "aliases": [
+          "बालू",
+          "Bhalu",
+          "Balu"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Kaa",
+        "display_hi": "का",
+        "aliases": [
+          "का",
+          "Ka",
+          "Kaa Snake"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "King Louie",
+        "display_hi": "किंग लुई",
+        "aliases": [
+          "किंग लुई",
+          "Louie"
+        ],
+        "seed_weight": 0.045,
+        "fun_fact": "He was made up for Disney's 1967 film and is not in Kipling's books.",
+        "source": "https://en.wikipedia.org/wiki/King_Louie"
+      },
+      {
+        "canonical": "Akela",
+        "display_hi": "अकेला",
+        "aliases": [
+          "अकेला"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Raksha",
+        "display_hi": "रक्षा",
+        "aliases": [
+          "रक्षा",
+          "Mother Wolf"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Rikki-Tikki-Tavi",
+        "display_hi": "रिक्की-टिक्की-टावी",
+        "aliases": [
+          "रिक्की-टिक्की-टावी",
+          "Rikki Tikki"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Hathi",
+        "display_hi": "हाथी",
+        "aliases": [
+          "हाथी",
+          "Colonel Hathi"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Tabaqui",
+        "display_hi": "तबाक़ी",
+        "aliases": [
+          "तबाक़ी",
+          "Tabaki"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Shanti",
+        "display_hi": "शांति",
+        "aliases": [
+          "शांति"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Rama",
+        "display_hi": "रामा",
+        "aliases": [
+          "रामा",
+          "Rama Buffalo"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Nag",
+        "display_hi": "नाग",
+        "aliases": [
+          "नाग"
+        ],
+        "seed_weight": 0.0084
+      },
+      {
+        "canonical": "Nagaina",
+        "display_hi": "नागिना",
+        "aliases": [
+          "नागिना",
+          "Nagini"
+        ],
+        "seed_weight": 0.0078
+      },
+      {
+        "canonical": "Grey Brother",
+        "display_hi": "ग्रे ब्रदर",
+        "aliases": [
+          "ग्रे ब्रदर",
+          "Gray Brother"
+        ],
+        "seed_weight": 0.0073
+      },
+      {
+        "canonical": "Bandar-log",
+        "display_hi": "बंदर-लोग",
+        "aliases": [
+          "बंदर-लोग"
+        ],
+        "seed_weight": 0.0068
+      },
+      {
+        "canonical": "Messua",
+        "display_hi": "मेसुआ",
+        "aliases": [
+          "मेसुआ"
+        ],
+        "seed_weight": 0.0064
+      },
+      {
+        "canonical": "Buldeo",
+        "display_hi": "बुलदेव",
+        "aliases": [
+          "बुलदेव",
+          "Baldeo",
+          "Buldev"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Chil",
+        "display_hi": "चील",
+        "aliases": [
+          "चील",
+          "Rann the Kite"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Ikki",
+        "display_hi": "इक्की",
+        "aliases": [
+          "इक्की",
+          "Sahi",
+          "Ikki the Porcupine"
+        ],
+        "seed_weight": 0.0052
+      },
+      {
+        "canonical": "Mang",
+        "display_hi": "मंग",
+        "aliases": [
+          "मंग",
+          "Mang the Bat"
+        ],
+        "seed_weight": 0.0049
+      },
+      {
+        "canonical": "Jacala",
+        "display_hi": "जकाला",
+        "aliases": [
+          "जकाला",
+          "Mugger of Mugger Ghaut"
+        ],
+        "seed_weight": 0.0045
+      },
+      {
+        "canonical": "Ranjan",
+        "display_hi": "रंजन",
+        "aliases": [
+          "रंजन"
+        ],
+        "seed_weight": 0.0042
+      },
+      {
+        "canonical": "Mysa",
+        "display_hi": "मायसा",
+        "aliases": [
+          "मायसा"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Toomai",
+        "display_hi": "तूमाई",
+        "aliases": [
+          "तूमाई",
+          "Little Toomai",
+          "Toomai of the Elephants"
+        ],
+        "seed_weight": 0.0037
+      },
+      {
+        "canonical": "Kala Nag",
+        "display_hi": "काला नाग",
+        "aliases": [
+          "काला नाग"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Kotick",
+        "display_hi": "कोटिक",
+        "aliases": [
+          "कोटिक",
+          "White Seal"
+        ],
+        "seed_weight": 0.0032
+      },
+      {
+        "canonical": "Darzee",
+        "display_hi": "दर्ज़ी",
+        "aliases": [
+          "दर्ज़ी",
+          "Darzee the Tailorbird"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Chuchundra",
+        "display_hi": "छुछुंदर",
+        "aliases": [
+          "छुछुंदर"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Karait",
+        "display_hi": "करैत",
+        "aliases": [
+          "करैत"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Thuu",
+        "display_hi": "थू",
+        "aliases": [
+          "थू",
+          "White Hood"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Won-Tolla",
+        "display_hi": "वॉन-टोला",
+        "aliases": [
+          "वॉन-टोला"
+        ],
+        "seed_weight": 0.0023
+      },
+      {
+        "canonical": "Purun Bhagat",
+        "display_hi": "पूरन भगत",
+        "aliases": [
+          "पूरन भगत",
+          "Sir Purun Dass"
+        ],
+        "seed_weight": 0.0021
+      },
+      {
+        "canonical": "Phao",
+        "display_hi": "फाओ",
+        "aliases": [
+          "फाओ"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Ferao",
+        "display_hi": "फेराओ",
+        "aliases": [
+          "फेराओ"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Sea Catch",
+        "display_hi": "सी कैच",
+        "aliases": [
+          "सी कैच"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Sea Vitch",
+        "display_hi": "सी विच",
+        "aliases": [
+          "सी विच"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "Matkah",
+        "display_hi": "मटका",
+        "aliases": [
+          "मटका"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Two-Tails",
+        "display_hi": "टू-टेल्स",
+        "aliases": [
+          "टू-टेल्स"
+        ],
+        "seed_weight": 0.0014
+      }
+    ]
+  },
+  {
+    "id": "toon-dogs",
+    "category": "childhood-cartoons",
+    "prompt_en": "Name a dog from an animated show or film.",
+    "prompt_hinglish": "Kisi cartoon show ya animated film ke kutte ka naam batao.",
+    "prompt_hi": "किसी कार्टून शो या एनिमेटेड फ़िल्म के कुत्ते का नाम बताइए।",
+    "difficulty": 1,
+    "hint": "Anime, clay animation and old Hanna-Barbera shows are full of dogs that few people name.",
+    "validation_rule": "The answer must be a named dog, or a dog-like character stated to be a dog, that appears in an animated TV show, short or film.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "eklauta",
+      "picture-pandit",
+      "bachpan-ki-yaadein"
+    ],
+    "picture": {
+      "brief": "Original neo-brutalist scene of a living-room floor: a chewed TV remote, a bone-shaped biscuit, muddy paw prints leading to an old boxy television with a plain striped screen, and a wagging tail just visible behind it. No recognisable character.",
+      "alt_en": "Muddy paw prints lead to an old television with a tail wagging behind it",
+      "alt_hi": "कीचड़ भरे पंजों के निशान एक पुराने टीवी तक जाते हैं, जिसके पीछे एक पूँछ हिल रही है"
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_fictional_dogs_in_animation"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Scooby-Doo",
+        "display_hi": "स्कूबी-डू",
+        "aliases": [
+          "स्कूबी-डू",
+          "Scooby"
+        ],
+        "seed_weight": 0.27
+      },
+      {
+        "canonical": "Courage",
+        "display_hi": "करेज",
+        "aliases": [
+          "करेज",
+          "Courage the Cowardly Dog"
+        ],
+        "seed_weight": 0.16
+      },
+      {
+        "canonical": "Pluto",
+        "display_hi": "प्लूटो",
+        "aliases": [
+          "प्लूटो"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Shiro",
+        "display_hi": "शीरो",
+        "aliases": [
+          "शीरो",
+          "Shinchan's Dog",
+          "Shiro Shinchan"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Goofy",
+        "display_hi": "गूफ़ी",
+        "aliases": [
+          "गूफ़ी"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Spike",
+        "display_hi": "स्पाइक",
+        "aliases": [
+          "स्पाइक",
+          "Spike Bulldog",
+          "Tom and Jerry Dog"
+        ],
+        "seed_weight": 0.045
+      },
+      {
+        "canonical": "Snoopy",
+        "display_hi": "स्नूपी",
+        "aliases": [
+          "स्नूपी"
+        ],
+        "seed_weight": 0.033
+      },
+      {
+        "canonical": "Scrappy-Doo",
+        "display_hi": "स्क्रैपी-डू",
+        "aliases": [
+          "स्क्रैपी-डू",
+          "Scrappy"
+        ],
+        "seed_weight": 0.026
+      },
+      {
+        "canonical": "Bluey",
+        "display_hi": "ब्लूई",
+        "aliases": [
+          "ब्लूई",
+          "Bluey Heeler"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Chase",
+        "display_hi": "चेज़",
+        "aliases": [
+          "चेज़",
+          "Chase Paw Patrol"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Jake",
+        "display_hi": "जेक",
+        "aliases": [
+          "जेक",
+          "Jake the Dog"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Brian Griffin",
+        "display_hi": "ब्रायन ग्रिफ़िन",
+        "aliases": [
+          "ब्रायन ग्रिफ़िन",
+          "Brian"
+        ],
+        "seed_weight": 0.011
+      },
+      {
+        "canonical": "Snowy",
+        "display_hi": "स्नोई",
+        "aliases": [
+          "स्नोई",
+          "Milou"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Muttley",
+        "display_hi": "मटली",
+        "aliases": [
+          "मटली",
+          "Mutley"
+        ],
+        "seed_weight": 0.0083
+      },
+      {
+        "canonical": "Droopy",
+        "display_hi": "ड्रूपी",
+        "aliases": [
+          "ड्रूपी",
+          "Droopy Dog"
+        ],
+        "seed_weight": 0.0077
+      },
+      {
+        "canonical": "Marshall",
+        "display_hi": "मार्शल",
+        "aliases": [
+          "मार्शल"
+        ],
+        "seed_weight": 0.0071
+      },
+      {
+        "canonical": "Bolt",
+        "display_hi": "बोल्ट",
+        "aliases": [
+          "बोल्ट"
+        ],
+        "seed_weight": 0.0066
+      },
+      {
+        "canonical": "Pongo",
+        "display_hi": "पोंगो",
+        "aliases": [
+          "पोंगो"
+        ],
+        "seed_weight": 0.0061
+      },
+      {
+        "canonical": "Dug",
+        "display_hi": "डग",
+        "aliases": [
+          "डग"
+        ],
+        "seed_weight": 0.0056
+      },
+      {
+        "canonical": "Lady",
+        "display_hi": "लेडी",
+        "aliases": [
+          "लेडी"
+        ],
+        "seed_weight": 0.0052
+      },
+      {
+        "canonical": "Tramp",
+        "display_hi": "ट्रैंप",
+        "aliases": [
+          "ट्रैंप"
+        ],
+        "seed_weight": 0.0048
+      },
+      {
+        "canonical": "Odie",
+        "display_hi": "ओडी",
+        "aliases": [
+          "ओडी"
+        ],
+        "seed_weight": 0.0045
+      },
+      {
+        "canonical": "Shishimaru",
+        "display_hi": "शिशिमारू",
+        "aliases": [
+          "शिशिमारू",
+          "Ninja Hattori Dog"
+        ],
+        "seed_weight": 0.0041,
+        "fun_fact": "He is the ninja dog of Ninja Hattori.",
+        "source": "https://en.wikipedia.org/wiki/List_of_fictional_dogs_in_animation"
+      },
+      {
+        "canonical": "Akamaru",
+        "display_hi": "अकामारु",
+        "aliases": [
+          "अकामारु"
+        ],
+        "seed_weight": 0.0038
+      },
+      {
+        "canonical": "Astro",
+        "display_hi": "ऐस्ट्रो",
+        "aliases": [
+          "ऐस्ट्रो"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Brain",
+        "display_hi": "ब्रेन",
+        "aliases": [
+          "ब्रेन"
+        ],
+        "seed_weight": 0.0033
+      },
+      {
+        "canonical": "Santa's Little Helper",
+        "display_hi": "सांटाज़ लिटिल हेल्पर",
+        "aliases": [
+          "सांटाज़ लिटिल हेल्पर",
+          "Simpsons Dog"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Bingo",
+        "display_hi": "बिंगो",
+        "aliases": [
+          "बिंगो",
+          "Bingo Heeler"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Skye",
+        "display_hi": "स्काई",
+        "aliases": [
+          "स्काई"
+        ],
+        "seed_weight": 0.0026
+      },
+      {
+        "canonical": "Rubble",
+        "display_hi": "रबल",
+        "aliases": [
+          "रबल"
+        ],
+        "seed_weight": 0.0024
+      },
+      {
+        "canonical": "Clifford",
+        "display_hi": "क्लिफ़र्ड",
+        "aliases": [
+          "क्लिफ़र्ड",
+          "Clifford the Big Red Dog"
+        ],
+        "seed_weight": 0.0022
+      },
+      {
+        "canonical": "Gromit",
+        "display_hi": "ग्रोमिट",
+        "aliases": [
+          "ग्रोमिट"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Blue",
+        "display_hi": "ब्लू",
+        "aliases": [
+          "ब्लू",
+          "Blue's Clues Dog"
+        ],
+        "seed_weight": 0.0019
+      },
+      {
+        "canonical": "Huckleberry Hound",
+        "display_hi": "हकलबेरी हाउंड",
+        "aliases": [
+          "हकलबेरी हाउंड"
+        ],
+        "seed_weight": 0.0017
+      },
+      {
+        "canonical": "Perdita",
+        "display_hi": "पर्डीटा",
+        "aliases": [
+          "पर्डीटा"
+        ],
+        "seed_weight": 0.0016
+      },
+      {
+        "canonical": "Dogmatix",
+        "display_hi": "डॉगमैटिक्स",
+        "aliases": [
+          "डॉगमैटिक्स",
+          "Idefix"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Bitzer",
+        "display_hi": "बिट्ज़र",
+        "aliases": [
+          "बिट्ज़र"
+        ],
+        "seed_weight": 0.0014
+      },
+      {
+        "canonical": "Hong Kong Phooey",
+        "display_hi": "हॉन्ग कॉन्ग फ़ूई",
+        "aliases": [
+          "हॉन्ग कॉन्ग फ़ूई"
+        ],
+        "seed_weight": 0.0013
+      },
+      {
+        "canonical": "Balto",
+        "display_hi": "बाल्टो",
+        "aliases": [
+          "बाल्टो"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Dynomutt",
+        "display_hi": "डायनोमट",
+        "aliases": [
+          "डायनोमट"
+        ],
+        "seed_weight": 0.0011
+      },
+      {
+        "canonical": "Kipper",
+        "display_hi": "किपर",
+        "aliases": [
+          "किपर"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Bandit",
+        "display_hi": "बैंडिट",
+        "aliases": [
+          "बैंडिट"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Mr. Peabody",
+        "display_hi": "मिस्टर पीबॉडी",
+        "aliases": [
+          "मिस्टर पीबॉडी",
+          "Peabody"
+        ],
+        "seed_weight": 0.0009
+      },
+      {
+        "canonical": "Dukey",
+        "display_hi": "ड्यूकी",
+        "aliases": [
+          "ड्यूकी",
+          "Dukey Test"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Augie Doggie",
+        "display_hi": "ऑगी डॉगी",
+        "aliases": [
+          "ऑगी डॉगी"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Doggie Daddy",
+        "display_hi": "डॉगी डैडी",
+        "aliases": [
+          "डॉगी डैडी"
+        ],
+        "seed_weight": 0.0007
+      },
+      {
+        "canonical": "Porkchop",
+        "display_hi": "पोर्कचॉप",
+        "aliases": [
+          "पोर्कचॉप"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Goddard",
+        "display_hi": "गोडार्ड",
+        "aliases": [
+          "गोडार्ड"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Deputy Dawg",
+        "display_hi": "डेप्युटी डॉग",
+        "aliases": [
+          "डेप्युटी डॉग"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Ein",
+        "display_hi": "आइन",
+        "aliases": [
+          "आइन"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Iggy",
+        "display_hi": "इग्गी",
+        "aliases": [
+          "इग्गी"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Black Hayate",
+        "display_hi": "ब्लैक हयाते",
+        "aliases": [
+          "ब्लैक हयाते",
+          "Hayate"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Buttons",
+        "display_hi": "बटन्स",
+        "aliases": [
+          "बटन्स"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Bimbo",
+        "display_hi": "बिंबो",
+        "aliases": [
+          "बिंबो"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Fu Dog",
+        "display_hi": "फू डॉग",
+        "aliases": [
+          "फू डॉग"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Josef",
+        "display_hi": "योसेफ़",
+        "aliases": [
+          "योसेफ़",
+          "Heidi's Dog"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  }
+]

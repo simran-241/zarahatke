@@ -1,6 +1,7 @@
 "use client";
 import { useApi, useMe } from "@/lib/api";
 import { points, shareText, showNo } from "@/lib/format";
+import { BRAND } from "@/lib/brand";
 import { drawScorecard, saveBlob, type CardFormat } from "@/lib/scorecard";
 import { buzz, sound } from "@/lib/sound";
 import { LOOKS, outcomeOf } from "@/lib/tiers";
@@ -24,7 +25,7 @@ export function ResultsClient({ id }: { id: string }) {
   if (!data) return <Loading label="Ticket chhap raha hai" />;
   const { card } = data;
   const link = `${typeof location === "undefined" ? "" : location.origin}/s/${card.share_code}`;
-  const file = (f: CardFormat) => `zara-hatke-${showNo(card.number)}-${f}.png`;
+  const file = (f: CardFormat) => `${BRAND.slug}-${showNo(card.number)}-${f}.png`;
   const act = async (name: string, fn: () => Promise<string | void>) => {
     setWorking(name); setNote(null);
     try { setNote((await fn()) ?? null); }
@@ -52,7 +53,7 @@ export function ResultsClient({ id }: { id: string }) {
             <motion.div initial={{ y: -90, opacity: 0, rotate: 5 }} animate={{ y: 0, opacity: 1, rotate: -1 }} transition={{ type: "spring", stiffness: 130, damping: 15 }}><TicketCard card={card} /></motion.div>
           </div>
           <div className="text-ink lg:pt-28">
-            <p className="font-display text-2xl font-extrabold leading-tight">{cut ? `Beech mein ruk gaye, isliye sirf pakke ${points(card.score)} points mile.` : best?.points ? `Sabse bada jawab: ${best.canonical} (+${points(best.points)})` : "Aaj ka din thoda phika tha. Kal phir aana!"}</p>
+            <p className="font-display text-2xl font-extrabold leading-tight">{cut ? `Beech mein ruk gaye, par ${points(card.score)} points tumhare.` : best?.points ? `Sabse bada jawab: ${best.canonical} (+${points(best.points)})` : "Aaj ka din thoda phika tha. Kal phir aana!"}</p>
             <div className="mt-4 grid gap-3">
               <Btn big onClick={share} disabled={!!working}><Share2 strokeWidth={3} />{working === "share" ? "Ruko zara…" : "Dosto ko dikhao"}</Btn>
               <div className="grid grid-cols-2 gap-3">
@@ -73,10 +74,10 @@ export function ResultsClient({ id }: { id: string }) {
         {data.earned.length > 0 && (
           <section>
             <h2 className="text-4xl">Naye tamge</h2>
-            <ul className="mt-4 flex flex-wrap gap-4">
+            <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {data.earned.map((a, i) => (
                 <motion.li key={a.slug} initial={{ scale: 0, rotate: -60 }} whileInView={{ scale: 1, rotate: i % 2 ? 3 : -3 }} viewport={{ once: true }} transition={{ delay: i * 0.1, type: "spring" }}
-                  className="flex w-full items-center gap-3 rounded-2xl border-[3px] border-line bg-paper p-3 sm:w-72"><Icon name={a.icon} size={54} /><span><b className="font-display text-lg">{a.name}</b><span className="block text-sm text-soft">{a.description}</span></span></motion.li>
+                  className="flex flex-col items-start gap-1.5 rounded-2xl border-[3px] border-line bg-paper p-3 sm:flex-row sm:items-center sm:gap-3"><Icon name={a.icon} size={54} /><span><b className="font-display text-lg">{a.name}</b><span className="block text-sm text-soft">{a.description}</span></span></motion.li>
               ))}
             </ul>
           </section>

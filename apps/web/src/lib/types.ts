@@ -46,7 +46,7 @@ export interface Reveal {
 }
 export interface Game {
   id: string; status: "active" | "completed" | "left" | "expired"; number: number;
-  total_questions: number; seconds: number; checkpoints: number[]; score: number; banked: number; rank: Rank;
+  total_questions: number; seconds: number; checkpoints: number[]; score: number; rank: Rank;
   answered: { position: number; verdict: "valid" | Miss; tier: Tier | null; points: number }[];
   lifelines: { slug: LifelineSlug; used: boolean; position: number | null }[];
   live: LiveQuestion | null; reveal: Reveal | null; share_code: string | null; server_now: string;

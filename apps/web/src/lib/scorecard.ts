@@ -1,5 +1,6 @@
 "use client";
 import { dabbaSvg, ICONS, svgDocument } from "./art";
+import { BRAND } from "./brand";
 import { points, showNo } from "./format";
 import { LOOKS } from "./tiers";
 import type { Scorecard } from "./types";
@@ -61,15 +62,14 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
   c.fillStyle = "rgb(33 23 43 / 0.2)";
   for (let y = 0; y < H; y += 22) for (let x = (y / 22) % 2 ? 11 : 0; x < W; x += 22) { const r = Math.max(0, Math.abs(y - H / 2) / (H / 2) - 0.45) * 13; if (r > 0.5) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } }
 
-  // Wordmark: the T steps out of the queue.
+  // Wordmark: one letter steps out of the queue.
   const wordmark = (x: number, y: number, s: number) => {
     c.save(); c.translate(x, y);
-    c.save(); c.rotate(-0.05); text("ZARA", s * 0.05, -s * 0.74, s * 0.46, { color: CREAM, stroke: s * 0.09, shadow: s * 0.03, stretch: "condensed" }); c.restore();
+    c.save(); c.rotate(-0.05); text(BRAND.wordmark.top.toUpperCase(), s * 0.05, -s * 0.74, s * 0.46, { color: CREAM, stroke: s * 0.09, shadow: s * 0.03, stretch: "condensed" }); c.restore();
     let at = 0;
-    for (const [letter, color] of [["H", YELLOW], ["A", YELLOW], ["T", LIME], ["K", YELLOW], ["E", YELLOW], ["!", PINK]]) {
+    for (const { char, color, walks: out = false, leans } of BRAND.wordmark.letters) {
       c.font = `800 ${s}px ${display}`; if ("fontStretch" in c) c.fontStretch = "condensed";
-      const w = c.measureText(letter).width;
-      const out = letter === "T";
+      const w = c.measureText(char).width;
       if (out) {
         at += s * 0.05;
         c.strokeStyle = INK; c.lineWidth = s * 0.055; c.lineCap = "round";
@@ -78,8 +78,8 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
           c.fillStyle = RANI; c.beginPath(); c.ellipse(at + w * (dx + foot * 0.17), s * 0.03, s * 0.075, s * 0.04, 0, 0, 7); c.fill(); c.lineWidth = s * 0.025; c.stroke(); c.lineWidth = s * 0.055;
         }
       }
-      c.save(); c.translate(at + w / 2, out ? -s * 0.15 : 0); if (out) c.rotate(0.13); if (letter === "!") c.rotate(0.1);
-      text(letter, -w / 2, 0, s, { color, stroke: s * 0.1, shadow: s * 0.035, stretch: "condensed" }); c.restore();
+      c.save(); c.translate(at + w / 2, out ? -s * 0.15 : 0); if (out) c.rotate(0.13); if (leans) c.rotate(0.1);
+      text(char, -w / 2, 0, s, { color, stroke: s * 0.1, shadow: s * 0.035, stretch: "condensed" }); c.restore();
       at += w + s * (out ? 0.05 : -0.005);
     }
     c.restore();
@@ -143,9 +143,9 @@ export async function drawScorecard(card: Scorecard, format: CardFormat): Promis
 
   if (story) {
     c.save(); c.translate(W / 2, 1742); c.rotate(-0.025); box(-440, -62, 880, 124, 22, YELLOW, 7, 9);
-    text("Tum kitna hatke soch sakte ho?", 0, 19, 56, { align: "center", stretch: "condensed", max: 810 }); c.restore();
+    text(BRAND.challenge, 0, 19, 56, { align: "center", stretch: "condensed", max: 810 }); c.restore();
     text(location.host, W / 2, 1862, 36, { font: body, weight: 700, align: "center" });
-  } else text(`Tum kitna hatke soch sakte ho?  ${location.host}`, W / 2, 1040, 32, { font: body, weight: 700, align: "center", max: 940 });
+  } else text(`${BRAND.challenge}  ${location.host}`, W / 2, 1040, 32, { font: body, weight: 700, align: "center", max: 940 });
 
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("no image"))), "image/png"));
 }

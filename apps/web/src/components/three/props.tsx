@@ -1,4 +1,5 @@
 "use client";
+import { BRAND } from "@/lib/brand";
 import { RoundedBox } from "@react-three/drei";
 import { useFrame } from "@react-three/fiber";
 import { useMemo, useRef, type ReactNode } from "react";
@@ -151,7 +152,7 @@ function ticketFace(text: string[], base: string) {
   const t = new CanvasTexture(canvas); t.colorSpace = SRGBColorSpace; t.anisotropy = 4;
   return t;
 }
-export function Ticket({ gold = false, text = ["ZARA", "HATKE!"] }: { gold?: boolean; text?: string[] }) {
+export function Ticket({ gold = false, text = BRAND.name.toUpperCase().split(" ") }: { gold?: boolean; text?: string[] }) {
   const label = text.join("|");
   const [geometry, face] = useMemo(() => {
     const s = new Shape();

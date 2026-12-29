@@ -7,7 +7,7 @@ import gsap from "gsap";
 import { useMemo, useRef, type RefObject } from "react";
 import {
   AdditiveBlending, AmbientLight, CanvasTexture, Color, DirectionalLight, DoubleSide, Group, MathUtils, Mesh, MeshBasicMaterial,
-  PerspectiveCamera, PlaneGeometry, SRGBColorSpace,
+  PerspectiveCamera, PlaneGeometry, RepeatWrapping, SRGBColorSpace,
 } from "three";
 import { Dabba } from "./dabba";
 import { Particles } from "./particles";
@@ -121,13 +121,23 @@ function Curtains({ state }: { state: "closed" | "open" }) {
       .to(c, { open: state === "open" ? 1 : 0, duration: state === "open" ? 1.35 : 0.95, ease: state === "open" ? "power3.inOut" : "bounce.out" })
       .fromTo(c, { sway: 1 }, { sway: 0, duration: 1.6, ease: "elastic.out(1, 0.25)" }, "<0.5");
   }, [state]);
+  const folds = useThree(({ size }) => Math.max(6, Math.round((size.width / size.height) * 14)));
   const geometry = useMemo(() => {
-    const g = new PlaneGeometry(1, 16, 60, 1);
+    const g = new PlaneGeometry(1, 16, folds * 8, 1);
     const p = g.attributes.position;
-    for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin((p.getX(i) + 0.5) * Math.PI * 14) * 0.13);
+    for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin((p.getX(i) + 0.5) * Math.PI * 2 * folds) * 0.13);
     g.computeVertexNormals();
     return g;
-  }, []);
+  }, [folds]);
+  const velvet = useMemo(() => {
+    const canvas = document.createElement("canvas");
+    canvas.width = 64; canvas.height = 4;
+    const c = canvas.getContext("2d")!;
+    ([["#e23d74", 0, 64], ["#b8285a", 34, 22], ["#7d1840", 48, 7], ["#f4608f", 10, 7]] as const).forEach(([color, x, w]) => { c.fillStyle = color; c.fillRect(x, 0, w, 4); });
+    const t = new CanvasTexture(canvas);
+    t.colorSpace = SRGBColorSpace; t.wrapS = RepeatWrapping; t.repeat.x = folds;
+    return t;
+  }, [folds]);
   useFrame(({ camera, size }) => {
     const { open, sway } = cloth.current;
     const cam = camera as PerspectiveCamera;
@@ -143,8 +153,8 @@ function Curtains({ state }: { state: "closed" | "open" }) {
   });
   return (
     <group position={[0, 0, 2.2]}>
-      <mesh ref={left} geometry={geometry} position={[0, 1, 0]}><meshToonMaterial color="#e23d74" side={DoubleSide} /></mesh>
-      <mesh ref={right} geometry={geometry} position={[0, 1, 0]}><meshToonMaterial color="#e23d74" side={DoubleSide} /></mesh>
+      <mesh ref={left} geometry={geometry} position={[0, 1, 0]}><meshToonMaterial map={velvet} side={DoubleSide} /></mesh>
+      <mesh ref={right} geometry={geometry} position={[0, 1, 0]}><meshToonMaterial map={velvet} side={DoubleSide} /></mesh>
       <group ref={top} position={[0, 5.55, 0.25]}>
         {Array.from({ length: 9 }, (_, i) => (
           <mesh key={i} position={[(i - 4) * 1.22, 0, i % 2 ? 0.05 : 0]} rotation={[0, 0, Math.PI]}><circleGeometry args={[0.68, 20, 0, Math.PI]} /><meshToonMaterial color={i % 2 ? "#ffcf48" : "#c22c60"} side={DoubleSide} /><Ink w={0.03} /></mesh>
@@ -327,6 +337,35 @@ function Host({ state }: { state: ShowState }) {
   return <group ref={ref}><Dabba mood={state.mood} talking={state.talking} crowned={state.act?.outcome === "lakhon"} position={[0, 0.03, 0]} /></group>;
 }
 
+/** The edge of the stage and the front row, watching in the dark. */
+function Pit({ width }: { width: number }) {
+  const heads = useRef<Group>(null);
+  const row = useMemo(() => {
+    const n = Math.min(26, Math.ceil(width / 0.95));
+    return Array.from({ length: n }, (_, i) => ({ x: (i - (n - 1) / 2) * 0.95, y: Math.sin(i * 2.4) * 0.12, bun: i % 3 === 1 }));
+  }, [width]);
+  useFrame(({ clock }) => heads.current!.children.forEach((h, i) => { h.position.y = row[i].y + Math.abs(Math.sin(clock.elapsedTime * 1.6 + i * 1.9)) * 0.07; h.rotation.z = Math.sin(clock.elapsedTime * 0.9 + i) * 0.05; }));
+  return (
+    <group position={[0, 0, 3.1]}>
+      <mesh position={[0, -8.6, 0]}><planeGeometry args={[80, 16]} /><meshBasicMaterial color="#341b52" /></mesh>
+      <mesh position={[0, -0.62, 0.02]}><planeGeometry args={[80, 0.16]} /><meshBasicMaterial color="#ffcf48" /></mesh>
+      <mesh position={[0, -0.76, 0.02]}><planeGeometry args={[80, 0.1]} /><meshBasicMaterial color="#e23d74" /></mesh>
+      <group position={[0, -1.75, 0.5]}>
+        <group ref={heads}>
+          {row.map(({ x, bun }, i) => (
+            <group key={i} position={[x, 0, 0]}>
+              <mesh><sphereGeometry args={[0.33, 14, 10]} /><meshBasicMaterial color="#170b26" /></mesh>
+              <mesh position={[0, -0.72, 0]} scale={[1, 1.1, 0.4]}><sphereGeometry args={[0.52, 14, 10]} /><meshBasicMaterial color="#170b26" /></mesh>
+              {bun && <mesh position={[0.05, 0.36, 0]}><sphereGeometry args={[0.15, 10, 8]} /><meshBasicMaterial color="#170b26" /></mesh>}
+            </group>
+          ))}
+        </group>
+        <mesh position={[0, -7.9, 0.1]}><planeGeometry args={[80, 14]} /><meshBasicMaterial color="#170b26" /></mesh>
+      </group>
+    </group>
+  );
+}
+
 function Set() {
   const wall = useMemo(wallTexture, []);
   const { size } = useThree();
@@ -337,6 +376,7 @@ function Set() {
       <Arch />
       <mesh position={[0, -0.42, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[14 * wide, 48]} /><Toon color="#2a1542" /></mesh>
       <group scale={[1.22, 0.8, 1.22]}><Podium radius={2.2} /></group>
+      <Pit width={9 * wide} />
     </>
   );
 }

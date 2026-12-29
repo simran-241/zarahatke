@@ -5,7 +5,7 @@ import { LOOKS, outcomeOf } from "@/lib/tiers";
 import type { Basis, Game, PollAnswer, Rank } from "@/lib/types";
 import clsx from "clsx";
 import { animate, motion } from "framer-motion";
-import { Lock } from "lucide-react";
+import { Flag } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "../art";
 
@@ -30,12 +30,12 @@ export function FilmStrip({ game }: { game: Game }) {
     <ol className="flex w-full gap-[3px]" aria-label={`${game.answered.length} of ${game.total_questions} sawaal ho gaye`}>
       {Array.from({ length: game.total_questions }, (_, i) => {
         const n = i + 1, a = done.get(n), look = a && LOOKS[outcomeOf(a)], live = game.live?.position === n;
-        const safe = game.checkpoints.includes(n);
+        const milestone = game.checkpoints.includes(n);
         return (
-          <li key={n} className={clsx("relative grid h-7 flex-1 place-items-center rounded-[5px] border-2 border-ink text-[0.7rem] font-bold leading-none", live ? "bg-cream text-ink" : !a && "bg-white/12 text-cream/70")}
+          <li key={n} className={clsx("relative grid h-7 flex-1 place-items-center rounded-[5px] border-2 border-ink text-[0.7rem] font-bold leading-none", live ? "bg-cream text-ink" : !a && "bg-[#3b2752] text-cream")}
             style={look ? { background: look.color, color: look.text } : undefined} title={look?.name}>
             {look ? <Icon name={look.icon} size={17} label={look.name} /> : n}
-            {safe && <i aria-hidden className="absolute -bottom-2 left-1/2 size-0 -translate-x-1/2 border-x-[5px] border-b-[6px] border-x-transparent border-b-yellow" />}
+            {milestone && <i aria-hidden className="absolute -bottom-2 left-1/2 size-0 -translate-x-1/2 border-x-[5px] border-b-[6px] border-x-transparent border-b-yellow" />}
           </li>
         );
       })}
@@ -89,26 +89,26 @@ export function Poll({ answers, basis }: { answers: PollAnswer[]; basis: Basis }
   );
 }
 
-export function Ladder({ game, ranks }: { game: Game; ranks: Rank[] }) {
+export function Ladder({ game, ranks, brief }: { game: Game; ranks: Rank[]; brief?: boolean }) {
   const done = new Map(game.answered.map((a) => [a.position, a]));
   let running = 0;
   const rungs = Array.from({ length: game.total_questions }, (_, i) => {
     const a = done.get(i + 1);
     running += a?.points ?? 0;
-    return { n: i + 1, a, total: a ? running : null, safe: game.checkpoints.includes(i + 1) };
+    return { n: i + 1, a, total: a ? running : null, milestone: game.checkpoints.includes(i + 1) };
   }).reverse();
   const next = ranks.find((r) => r.min_score > game.score);
   const from = game.rank.min_score, width = next ? ((game.score - from) / (next.min_score - from)) * 100 : 100;
   return (
     <div>
-      <div className="mb-4 rounded-xl border-[3px] border-ink bg-yellow p-3 text-ink">
+      <div className={clsx("rounded-xl border-[3px] border-ink bg-yellow p-3 text-ink", !brief && "mb-4")}>
         <p className="text-xs font-bold">Abhi ki padvi</p>
         <p className="poster text-3xl">{game.rank.name}</p>
         <div className="mt-2 h-4 overflow-hidden rounded-full border-[3px] border-ink bg-cream"><motion.i className="block h-full bg-rani" initial={{ width: 0 }} animate={{ width: `${width}%` }} /></div>
         <p className="mt-1.5 text-xs font-bold">{next ? `${points(next.min_score - game.score)} aur, phir ${next.name}` : "Isse upar kuch nahi!"}</p>
       </div>
-      <ol className="grid gap-1" reversed>
-        {rungs.map(({ n, a, total, safe }) => {
+      {!brief && <><ol className="grid gap-1" reversed>
+        {rungs.map(({ n, a, total, milestone }) => {
           const live = game.live?.position === n || (!game.live && game.answered.length + 1 === n && game.status === "active");
           const look = a && LOOKS[outcomeOf(a)];
           return (
@@ -117,13 +117,13 @@ export function Ladder({ game, ranks }: { game: Game; ranks: Rank[] }) {
               <span className="w-5 text-right tabular-nums">{n}</span>
               {look ? <Icon name={look.icon} size={22} label={look.name} /> : <span aria-hidden className="grid w-[22px] place-items-center"><i className="size-2 rotate-45 bg-current opacity-60" /></span>}
               <span className="flex-1 truncate">{look?.name ?? (live ? "Abhi yahan" : "")}</span>
-              {safe && <span className="inline-flex items-center gap-1 rounded bg-yellow px-1.5 text-xs text-ink"><Lock size={11} strokeWidth={3} />Pakka</span>}
+              {milestone && <span className="inline-flex items-center gap-1 rounded bg-yellow px-1.5 text-xs text-ink"><Flag size={11} strokeWidth={3} />Padaav</span>}
               {total !== null && <span className="tabular-nums">{points(total)}</span>}
             </li>
           );
         })}
       </ol>
-      <p className="mt-3 text-xs text-soft">Sawaal 3 aur 7 ke baad points pakke ho jaate hain. Beech mein game chhoda toh sirf pakke points milenge: abhi {points(game.banked)}.</p>
+      <p className="mt-3 text-xs text-cream/80">Sawaal 3 aur 7 bade padaav hain. Jo points kamaye, woh har haal mein tumhare.</p></>}
     </div>
   );
 }

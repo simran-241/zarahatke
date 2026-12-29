@@ -1,0 +1,2939 @@
+[
+  {
+    "id": "meme-hera-pheri-characters",
+    "category": "desi-memes",
+    "prompt_en": "Half of Indian memes come from here: name a character from Hera Pheri or Phir Hera Pheri.",
+    "prompt_hinglish": "Aadhe desi memes yahin se aate hain: Hera Pheri ya Phir Hera Pheri ka koi character batao.",
+    "prompt_hi": "आधे देसी मीम्स यहीं से आते हैं: हेरा फेरी या फिर हेरा फेरी का कोई किरदार बताइए।",
+    "difficulty": 1,
+    "hint": "Look past the three tenants, at the kidnappers, the scrap dealer and the drug gang in the sequel.",
+    "validation_rule": "The answer must be a named or clearly identified character in the film Hera Pheri (2000) or Phir Hera Pheri (2006); an actor's name alone does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)",
+      "https://en.wikipedia.org/wiki/Phir_Hera_Pheri"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Baburao Ganpatrao Apte",
+        "display_hi": "बाबूराव गणपतराव आप्टे",
+        "aliases": [
+          "बाबूराव गणपतराव आप्टे",
+          "Babu Bhaiya",
+          "Baburao",
+          "Baburao Apte",
+          "Babu Bhai",
+          "बाबू भैया"
+        ],
+        "seed_weight": 0.3398
+      },
+      {
+        "canonical": "Raju",
+        "display_hi": "राजू",
+        "aliases": [
+          "राजू",
+          "Raju Bhai"
+        ],
+        "seed_weight": 0.2098
+      },
+      {
+        "canonical": "Shyam",
+        "display_hi": "श्याम",
+        "aliases": [
+          "श्याम",
+          "Ghanshyam",
+          "Shyam Bhai"
+        ],
+        "seed_weight": 0.1299
+      },
+      {
+        "canonical": "Kachra Seth",
+        "display_hi": "कचरा सेठ",
+        "aliases": [
+          "कचरा सेठ",
+          "Kachara Seth",
+          "Kachra"
+        ],
+        "seed_weight": 0.0699
+      },
+      {
+        "canonical": "Kabira",
+        "display_hi": "कबीरा",
+        "aliases": [
+          "कबीरा",
+          "Kabeera",
+          "Kabira Speaking",
+          "Gangster Kabira"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Totla Seth",
+        "display_hi": "तोतला सेठ",
+        "aliases": [
+          "तोतला सेठ",
+          "Tiwari",
+          "Tiwari Seth",
+          "Totla Tiwari",
+          "तिवारी"
+        ],
+        "seed_weight": 0.04
+      },
+      {
+        "canonical": "Anuradha Panikar",
+        "display_hi": "अनुराधा पणिकर",
+        "aliases": [
+          "अनुराधा पणिकर",
+          "Anuradha",
+          "Anuradha Shivshankar Panikar",
+          "Anuradha Panicker"
+        ],
+        "seed_weight": 0.03
+      },
+      {
+        "canonical": "Khadak Singh",
+        "display_hi": "खड़क सिंह",
+        "aliases": [
+          "खड़क सिंह",
+          "Kharak Singh",
+          "Khadag Singh"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Pappu",
+        "display_hi": "पप्पू",
+        "aliases": [
+          "पप्पू",
+          "Pappu Patekar"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Devi Prasad",
+        "display_hi": "देवी प्रसाद",
+        "aliases": [
+          "देवी प्रसाद",
+          "Seth Devi Prasad"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Munna Bhai",
+        "display_hi": "मुन्ना भाई",
+        "aliases": [
+          "मुन्ना भाई"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Anuradha Munjal",
+        "display_hi": "अनुराधा मुंजाल",
+        "aliases": [
+          "अनुराधा मुंजाल",
+          "Anu",
+          "Anu Munjal"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Anjali",
+        "display_hi": "अंजलि",
+        "aliases": [
+          "अंजलि",
+          "Anjali Patekar"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Chhota Chetan",
+        "display_hi": "छोटा चेतन",
+        "aliases": [
+          "छोटा चेतन",
+          "Chota Chetan"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Rinku",
+        "display_hi": "रिंकू",
+        "aliases": [
+          "रिंकू"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Raju's Mother",
+        "display_hi": "राजू की माँ",
+        "aliases": [
+          "राजू की माँ",
+          "Savitri Devi",
+          "Raju Ki Maa",
+          "Raju Ki Mummy"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Naanji Bhai",
+        "display_hi": "नानजी भाई",
+        "aliases": [
+          "नानजी भाई",
+          "Nanji Bhai"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Bank Manager",
+        "display_hi": "बैंक मैनेजर",
+        "aliases": [
+          "बैंक मैनेजर"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Chaman Jhinga",
+        "display_hi": "चमन झिंगा",
+        "aliases": [
+          "चमन झिंगा",
+          "Jhinga"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Parsi Gun Collector",
+        "display_hi": "पारसी गन कलेक्टर",
+        "aliases": [
+          "पारसी गन कलेक्टर",
+          "Gun Collector",
+          "Bandook Wala Parsi"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Peter",
+        "display_hi": "पीटर",
+        "aliases": [
+          "पीटर"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Banno",
+        "display_hi": "बन्नो",
+        "aliases": [
+          "बन्नो"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Kaanji",
+        "display_hi": "कांजी",
+        "aliases": [
+          "कांजी",
+          "Kanji"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Commissioner Prakash",
+        "display_hi": "कमिश्नर प्रकाश",
+        "aliases": [
+          "कमिश्नर प्रकाश",
+          "Police Commissioner",
+          "Police Commissioner Prakash"
+        ],
+        "seed_weight": 0.0005
+      }
+    ]
+  },
+  {
+    "id": "meme-tmkoc-characters",
+    "category": "desi-memes",
+    "prompt_en": "Name a character from the Gokuldham world of Taarak Mehta Ka Ooltah Chashmah.",
+    "prompt_hinglish": "Gokuldham Society ki duniya se koi character batao (Taarak Mehta Ka Ooltah Chashmah).",
+    "prompt_hi": "गोकुलधाम सोसाइटी की दुनिया से कोई किरदार बताइए (तारक मेहता का उल्टा चश्मा)।",
+    "difficulty": 1,
+    "hint": "Step out of the society: reporters, policemen, bosses and Ahmedabad friends.",
+    "validation_rule": "The answer must be a character who has appeared in the TV serial Taarak Mehta Ka Ooltah Chashmah; an actor's name alone does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Jethalal",
+        "display_hi": "जेठालाल",
+        "aliases": [
+          "जेठालाल",
+          "Jethalal Gada",
+          "Jetha",
+          "Jethiya",
+          "Jethalal Champaklal Gada"
+        ],
+        "seed_weight": 0.2987
+      },
+      {
+        "canonical": "Daya",
+        "display_hi": "दया",
+        "aliases": [
+          "दया",
+          "Daya Bhabhi",
+          "Dayaben",
+          "Daya Gada",
+          "दयाबेन"
+        ],
+        "seed_weight": 0.1693
+      },
+      {
+        "canonical": "Popatlal",
+        "display_hi": "पोपटलाल",
+        "aliases": [
+          "पोपटलाल",
+          "Patrakaar Popatlal",
+          "Popat",
+          "Popatlal Pandey"
+        ],
+        "seed_weight": 0.1095
+      },
+      {
+        "canonical": "Tapu",
+        "display_hi": "टप्पू",
+        "aliases": [
+          "टप्पू",
+          "Tappu",
+          "Tipendra",
+          "Tipendra Gada",
+          "Tapudo"
+        ],
+        "seed_weight": 0.0797
+      },
+      {
+        "canonical": "Babita",
+        "display_hi": "बबीता",
+        "aliases": [
+          "बबीता",
+          "Babita Ji",
+          "Babita Iyer",
+          "बबीता जी"
+        ],
+        "seed_weight": 0.0597
+      },
+      {
+        "canonical": "Bhide",
+        "display_hi": "भिड़े",
+        "aliases": [
+          "भिड़े",
+          "Atmaram Bhide",
+          "Aatmaram Tukaram Bhide",
+          "Bhide Master",
+          "Aatmaram Bhide"
+        ],
+        "seed_weight": 0.0448
+      },
+      {
+        "canonical": "Champaklal",
+        "display_hi": "चंपकलाल",
+        "aliases": [
+          "चंपकलाल",
+          "Bapuji",
+          "Champak Chacha",
+          "Champaklal Gada",
+          "बापूजी"
+        ],
+        "seed_weight": 0.0339
+      },
+      {
+        "canonical": "Iyer",
+        "display_hi": "अय्यर",
+        "aliases": [
+          "अय्यर",
+          "Krishnan Iyer",
+          "Iyer Bhai",
+          "Ayyar"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Taarak Mehta",
+        "display_hi": "तारक मेहता",
+        "aliases": [
+          "तारक मेहता",
+          "Mehta Sahab",
+          "Tarak Mehta",
+          "Taarak"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Dr. Hathi",
+        "display_hi": "डॉक्टर हाथी",
+        "aliases": [
+          "डॉक्टर हाथी",
+          "Doctor Hathi",
+          "Hansraj Hathi",
+          "Hathi Bhai"
+        ],
+        "seed_weight": 0.0179
+      },
+      {
+        "canonical": "Bagha",
+        "display_hi": "बाघा",
+        "aliases": [
+          "बाघा",
+          "Bageshwar",
+          "Bagheshwar"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Sodhi",
+        "display_hi": "सोढ़ी",
+        "aliases": [
+          "सोढ़ी",
+          "Roshan Singh Sodhi",
+          "Sodhi Paaji"
+        ],
+        "seed_weight": 0.0139
+      },
+      {
+        "canonical": "Nattu Kaka",
+        "display_hi": "नट्टू काका",
+        "aliases": [
+          "नट्टू काका",
+          "Natukaka",
+          "Natwarlal Undhaiwala",
+          "Nattu"
+        ],
+        "seed_weight": 0.0119
+      },
+      {
+        "canonical": "Goli",
+        "display_hi": "गोली",
+        "aliases": [
+          "गोली",
+          "Goli Hathi",
+          "Gulab Kumar"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Sundar",
+        "display_hi": "सुंदर",
+        "aliases": [
+          "सुंदर",
+          "Sundarlal",
+          "Sundar Veera",
+          "सुंदरलाल"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Abdul",
+        "display_hi": "अब्दुल",
+        "aliases": [
+          "अब्दुल",
+          "Abdul Bhai"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Sonu",
+        "display_hi": "सोनू",
+        "aliases": [
+          "सोनू",
+          "Sonu Bhide",
+          "Sonalika Bhide"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Bawri",
+        "display_hi": "बावरी",
+        "aliases": [
+          "बावरी",
+          "Bavri",
+          "Bawri Kanpuria"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Anjali Bhabhi",
+        "display_hi": "अंजलि भाभी",
+        "aliases": [
+          "अंजलि भाभी",
+          "Anjali",
+          "Anjali Mehta",
+          "Anjali Taarak Mehta"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Madhavi Bhabhi",
+        "display_hi": "माधवी भाभी",
+        "aliases": [
+          "माधवी भाभी",
+          "Madhavi",
+          "Madhavi Bhide"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Gogi",
+        "display_hi": "गोगी",
+        "aliases": [
+          "गोगी",
+          "Gurucharan Sodhi",
+          "Gogi Sodhi"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Rita Reporter",
+        "display_hi": "रीटा रिपोर्टर",
+        "aliases": [
+          "रीटा रिपोर्टर",
+          "Rita",
+          "Rita Shrivastav"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Komal Bhabhi",
+        "display_hi": "कोमल भाभी",
+        "aliases": [
+          "कोमल भाभी",
+          "Komal",
+          "Komal Hathi"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Roshan Bhabhi",
+        "display_hi": "रोशन भाभी",
+        "aliases": [
+          "रोशन भाभी",
+          "Roshan",
+          "Roshan Kaur Sodhi",
+          "Mrs Sodhi"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Chalu Pandey",
+        "display_hi": "चालू पांडे",
+        "aliases": [
+          "चालू पांडे",
+          "Inspector Chalu Pandey"
+        ],
+        "seed_weight": 0.0028
+      },
+      {
+        "canonical": "Pinku",
+        "display_hi": "पिंकू",
+        "aliases": [
+          "पिंकू"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Ratan Singh Binjola",
+        "display_hi": "रतन सिंह बिंजोला",
+        "aliases": [
+          "रतन सिंह बिंजोला",
+          "Ratan Singh"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Rupa",
+        "display_hi": "रूपा",
+        "aliases": [
+          "रूपा",
+          "Rupa Binjola",
+          "Rupmati",
+          "Rupa Baditop"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Magan",
+        "display_hi": "मगन",
+        "aliases": [
+          "मगन"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Babulal",
+        "display_hi": "बाबूलाल",
+        "aliases": [
+          "बाबूलाल",
+          "Taarak's Boss",
+          "Mehta Ka Boss"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Bansari",
+        "display_hi": "बंसरी",
+        "aliases": [
+          "बंसरी",
+          "Bansari Binjola"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Veer",
+        "display_hi": "वीर",
+        "aliases": [
+          "वीर",
+          "Veer Binjola"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Baka",
+        "display_hi": "बाका",
+        "aliases": [
+          "बाका"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Bhailu",
+        "display_hi": "भैलू",
+        "aliases": [
+          "भैलू"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Mohanlal",
+        "display_hi": "मोहनलाल",
+        "aliases": [
+          "मोहनलाल",
+          "Matka King",
+          "Matka King Mohanlal"
+        ],
+        "seed_weight": 0.0002
+      },
+      {
+        "canonical": "Shubhankar Banerjee",
+        "display_hi": "शुभंकर बैनर्जी",
+        "aliases": [
+          "शुभंकर बैनर्जी",
+          "Iyer's Boss"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "meme-gangs-of-wasseypur-characters",
+    "category": "desi-memes",
+    "prompt_en": "\"Sabka badla lega re\": name a character from Gangs of Wasseypur, Part 1 or 2.",
+    "prompt_hinglish": "\"Sabka badla lega re\": Gangs of Wasseypur (Part 1 ya 2) ka koi character batao.",
+    "prompt_hi": "\"सबका बदला लेगा रे\": गैंग्स ऑफ़ वासेपुर (भाग 1 या 2) का कोई किरदार बताइए।",
+    "difficulty": 2,
+    "hint": "Someone's nickname is a word from the geometry box. The Qureshi side is less remembered.",
+    "validation_rule": "The answer must be a named character in Gangs of Wasseypur Part 1 or Part 2 (2012); an actor's name alone does not count.",
+    "round_types": [
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur",
+      "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur_%E2%80%93_Part_2"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Faizal Khan",
+        "display_hi": "फ़ैज़ल ख़ान",
+        "aliases": [
+          "फ़ैज़ल ख़ान",
+          "Faizal",
+          "Faisal Khan",
+          "Faisal"
+        ],
+        "seed_weight": 0.34
+      },
+      {
+        "canonical": "Sardar Khan",
+        "display_hi": "सरदार ख़ान",
+        "aliases": [
+          "सरदार ख़ान",
+          "Sardar"
+        ],
+        "seed_weight": 0.22
+      },
+      {
+        "canonical": "Ramadhir Singh",
+        "display_hi": "रामाधीर सिंह",
+        "aliases": [
+          "रामाधीर सिंह",
+          "Ramadheer Singh",
+          "Ramadhir"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "Definite Khan",
+        "display_hi": "डेफ़िनिट ख़ान",
+        "aliases": [
+          "डेफ़िनिट ख़ान",
+          "Definite",
+          "डेफ़िनिट"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Perpendicular",
+        "display_hi": "परपेंडिकुलर",
+        "aliases": [
+          "परपेंडिकुलर",
+          "Perpendicular Khan",
+          "Babua",
+          "Babu Khan"
+        ],
+        "seed_weight": 0.05
+      },
+      {
+        "canonical": "Mohsina",
+        "display_hi": "मोहसिना",
+        "aliases": [
+          "मोहसिना",
+          "Mohsina Hamid"
+        ],
+        "seed_weight": 0.034
+      },
+      {
+        "canonical": "Sultan Qureshi",
+        "display_hi": "सुल्तान क़ुरैशी",
+        "aliases": [
+          "सुल्तान क़ुरैशी",
+          "Sultan"
+        ],
+        "seed_weight": 0.03
+      },
+      {
+        "canonical": "Nagma Khatoon",
+        "display_hi": "नग़मा ख़ातून",
+        "aliases": [
+          "नग़मा ख़ातून",
+          "Nagma"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Durga",
+        "display_hi": "दुर्गा",
+        "aliases": [
+          "दुर्गा",
+          "Bangalan",
+          "Durga Bangalan"
+        ],
+        "seed_weight": 0.014
+      },
+      {
+        "canonical": "Danish Khan",
+        "display_hi": "दानिश ख़ान",
+        "aliases": [
+          "दानिश ख़ान",
+          "Danish"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Shahid Khan",
+        "display_hi": "शाहिद ख़ान",
+        "aliases": [
+          "शाहिद ख़ान",
+          "Shahid"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Tangent",
+        "display_hi": "टैंजेंट",
+        "aliases": [
+          "टैंजेंट"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "J. P. Singh",
+        "display_hi": "जे.पी. सिंह",
+        "aliases": [
+          "जे.पी. सिंह",
+          "JP"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Nasir",
+        "display_hi": "नासिर",
+        "aliases": [
+          "नासिर",
+          "Nasir Ahmed",
+          "Nasir Chacha"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Sultana Daku",
+        "display_hi": "सुल्ताना डाकू",
+        "aliases": [
+          "सुल्ताना डाकू",
+          "Badoor Qureshi",
+          "Badoor"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Shamshad Alam",
+        "display_hi": "शमशाद आलम",
+        "aliases": [
+          "शमशाद आलम",
+          "Shamshad"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Fazlu",
+        "display_hi": "फ़ज़लू",
+        "aliases": [
+          "फ़ज़लू"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Asghar Khan",
+        "display_hi": "असग़र ख़ान",
+        "aliases": [
+          "असग़र ख़ान",
+          "Asgar Khan",
+          "Asghar",
+          "Asgar"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Shama Parveen",
+        "display_hi": "शमा परवीन",
+        "aliases": [
+          "शमा परवीन",
+          "Shama"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Ehsan Qureshi",
+        "display_hi": "एहसान क़ुरैशी",
+        "aliases": [
+          "एहसान क़ुरैशी",
+          "Ehsan"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Iqlakh",
+        "display_hi": "इख़लाक़",
+        "aliases": [
+          "इख़लाक़",
+          "Ikhlaq",
+          "Iklakh"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Guddu",
+        "display_hi": "गुड्डू",
+        "aliases": [
+          "गुड्डू"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Inspector Gopal Singh",
+        "display_hi": "इंस्पेक्टर गोपाल सिंह",
+        "aliases": [
+          "इंस्पेक्टर गोपाल सिंह",
+          "Gopal Singh"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Yadav Ji",
+        "display_hi": "यादव जी",
+        "aliases": [
+          "यादव जी"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Nawab",
+        "display_hi": "नवाब",
+        "aliases": [
+          "नवाब"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "meme-welcome-characters",
+    "category": "desi-memes",
+    "prompt_en": "From the film that gave us Majnu Bhai's painting: name a character from Welcome or Welcome Back.",
+    "prompt_hinglish": "Majnu Bhai ki painting wali duniya se: Welcome ya Welcome Back ka koi character batao.",
+    "prompt_hi": "मजनू भाई की पेंटिंग वाली दुनिया से: वेलकम या वेलकम बैक का कोई किरदार बताइए।",
+    "difficulty": 1,
+    "hint": "The family of the marriage-hunting doctor, the lawyer and the municipal officers are all easy to forget.",
+    "validation_rule": "The answer must be a named character in the film Welcome (2007) or Welcome Back (2015); an actor's name alone does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Welcome_(2007_film)",
+      "https://en.wikipedia.org/wiki/Welcome_Back_(film)"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Majnu Bhai",
+        "display_hi": "मजनू भाई",
+        "aliases": [
+          "मजनू भाई",
+          "Majnu",
+          "Sagar Pandey"
+        ],
+        "seed_weight": 0.33
+      },
+      {
+        "canonical": "Uday Shetty",
+        "display_hi": "उदय शेट्टी",
+        "aliases": [
+          "उदय शेट्टी",
+          "Uday Bhai",
+          "Uday",
+          "Udai Shetty"
+        ],
+        "seed_weight": 0.23
+      },
+      {
+        "canonical": "Dr. Ghungroo",
+        "display_hi": "डॉक्टर घुंघरू",
+        "aliases": [
+          "डॉक्टर घुंघरू",
+          "Ghungroo",
+          "Dayal Ghungroo",
+          "Doctor Ghunghroo",
+          "Dr. Ghunghroo"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "RDX",
+        "display_hi": "आरडीएक्स",
+        "aliases": [
+          "आरडीएक्स",
+          "Ranvir Dhanraj Xaka",
+          "RDX Bhai"
+        ],
+        "seed_weight": 0.08
+      },
+      {
+        "canonical": "Rajiv",
+        "display_hi": "राजीव",
+        "aliases": [
+          "राजीव",
+          "Rajiv Saini",
+          "Rajeev"
+        ],
+        "seed_weight": 0.04
+      },
+      {
+        "canonical": "Sanjana",
+        "display_hi": "संजना",
+        "aliases": [
+          "संजना",
+          "Sanjana Shetty"
+        ],
+        "seed_weight": 0.034
+      },
+      {
+        "canonical": "Lucky",
+        "display_hi": "लकी",
+        "aliases": [
+          "लकी",
+          "Lucky Xaka"
+        ],
+        "seed_weight": 0.02
+      },
+      {
+        "canonical": "Ishika",
+        "display_hi": "इशिका",
+        "aliases": [
+          "इशिका",
+          "Ishika Kanojia"
+        ],
+        "seed_weight": 0.016
+      },
+      {
+        "canonical": "Ballu",
+        "display_hi": "बल्लू",
+        "aliases": [
+          "बल्लू",
+          "Balwish Dey"
+        ],
+        "seed_weight": 0.013
+      },
+      {
+        "canonical": "Wanted Bhai",
+        "display_hi": "वॉन्टेड भाई",
+        "aliases": [
+          "वॉन्टेड भाई",
+          "Wanted"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Ajju Bhai",
+        "display_hi": "अज्जू भाई",
+        "aliases": [
+          "अज्जू भाई",
+          "Ajay Barsi",
+          "Ajju"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Ranjana",
+        "display_hi": "रंजना",
+        "aliases": [
+          "रंजना",
+          "Ranjana Shetty"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Honey",
+        "display_hi": "हनी",
+        "aliases": [
+          "हनी"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Payal Ghungroo",
+        "display_hi": "पायल घुंघरू",
+        "aliases": [
+          "पायल घुंघरू",
+          "Payal",
+          "Mrs Ghungroo",
+          "Niharika Ghungroo"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Maharani Padmavati",
+        "display_hi": "महारानी पद्मावती",
+        "aliases": [
+          "महारानी पद्मावती",
+          "Poonam",
+          "Padmavati",
+          "Maharani"
+        ],
+        "seed_weight": 0.003
+      },
+      {
+        "canonical": "Shankar Shetty",
+        "display_hi": "शंकर शेट्टी",
+        "aliases": [
+          "शंकर शेट्टी",
+          "Uday Ke Papa"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Chandni",
+        "display_hi": "चाँदनी",
+        "aliases": [
+          "चाँदनी",
+          "Rajkumari Chandini",
+          "Babita",
+          "Chandini",
+          "Rajkumari Chandni"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Advocate Harkesh Sahni",
+        "display_hi": "एडवोकेट हरकेश साहनी",
+        "aliases": [
+          "एडवोकेट हरकेश साहनी",
+          "Uday Ka Vakil",
+          "Harkesh Sahni",
+          "Vakeel",
+          "Harikesh Sahni"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Pandit Manilal Shastri",
+        "display_hi": "पंडित मणिलाल शास्त्री",
+        "aliases": [
+          "पंडित मणिलाल शास्त्री",
+          "Panditji",
+          "Manilal Shastri"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Purushottam",
+        "display_hi": "पुरुषोत्तम",
+        "aliases": [
+          "पुरुषोत्तम",
+          "Purushottam Bhan"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Rakesh Kapoor",
+        "display_hi": "राकेश कपूर",
+        "aliases": [
+          "राकेश कपूर",
+          "Kapoor Sahab"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Badshah Khan",
+        "display_hi": "बादशाह ख़ान",
+        "aliases": [
+          "बादशाह ख़ान"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "Nandan Singh",
+        "display_hi": "नंदन सिंह",
+        "aliases": [
+          "नंदन सिंह"
+        ],
+        "seed_weight": 0.0003
+      }
+    ]
+  },
+  {
+    "id": "meme-panchayat-characters",
+    "category": "desi-memes",
+    "prompt_en": "\"Dekh raha hai Binod\": name a character from the web series Panchayat.",
+    "prompt_hinglish": "\"Dekh raha hai Binod\": web series Panchayat ka koi character batao.",
+    "prompt_hi": "\"देख रहा है बिनोद\": वेब सीरीज़ पंचायत का कोई किरदार बताइए।",
+    "difficulty": 1,
+    "hint": "Officers, in-laws and villagers with one-episode problems all count.",
+    "validation_rule": "The answer must be a character who appears in the web series Panchayat; the character's post (such as Sachiv or Pradhan) is enough, but an actor's name alone does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panchayat_(TV_series)"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Sachiv Ji",
+        "display_hi": "सचिव जी",
+        "aliases": [
+          "सचिव जी",
+          "Abhishek Tripathi",
+          "Sachiv",
+          "Abhishek",
+          "अभिषेक त्रिपाठी"
+        ],
+        "seed_weight": 0.3
+      },
+      {
+        "canonical": "Binod",
+        "display_hi": "बिनोद",
+        "aliases": [
+          "बिनोद",
+          "Vinod"
+        ],
+        "seed_weight": 0.19
+      },
+      {
+        "canonical": "Pradhan Ji",
+        "display_hi": "प्रधान जी",
+        "aliases": [
+          "प्रधान जी",
+          "Brij Bhushan Dubey",
+          "Pradhan",
+          "Dubey Ji",
+          "Pradhan Pati"
+        ],
+        "seed_weight": 0.13
+      },
+      {
+        "canonical": "Rinki",
+        "display_hi": "रिंकी",
+        "aliases": [
+          "रिंकी",
+          "Rinki Dubey",
+          "Rinky"
+        ],
+        "seed_weight": 0.09
+      },
+      {
+        "canonical": "Prahlad",
+        "display_hi": "प्रह्लाद",
+        "aliases": [
+          "प्रह्लाद",
+          "Prahlad Pandey",
+          "Prahlad Cha",
+          "Prahlad Chacha"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Banrakas",
+        "display_hi": "बनराकस",
+        "aliases": [
+          "बनराकस",
+          "Bhushan",
+          "Bhushan Sharma",
+          "भूषण"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Vikas",
+        "display_hi": "विकास",
+        "aliases": [
+          "विकास",
+          "Vikas Shukla"
+        ],
+        "seed_weight": 0.04
+      },
+      {
+        "canonical": "Manju Devi",
+        "display_hi": "मंजू देवी",
+        "aliases": [
+          "मंजू देवी",
+          "Manju",
+          "Pradhanin"
+        ],
+        "seed_weight": 0.03
+      },
+      {
+        "canonical": "Vidhayak Ji",
+        "display_hi": "विधायक जी",
+        "aliases": [
+          "विधायक जी",
+          "MLA",
+          "Vidhayak",
+          "Chandra Kishore Singh",
+          "MLA Chandra Kishore Singh"
+        ],
+        "seed_weight": 0.018
+      },
+      {
+        "canonical": "Kranti Devi",
+        "display_hi": "क्रांति देवी",
+        "aliases": [
+          "क्रांति देवी",
+          "Kranti"
+        ],
+        "seed_weight": 0.014
+      },
+      {
+        "canonical": "Ganesh",
+        "display_hi": "गणेश",
+        "aliases": [
+          "गणेश",
+          "Damaad Ji",
+          "Ganesh Damad"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "Madhav",
+        "display_hi": "माधव",
+        "aliases": [
+          "माधव",
+          "Madhav Jasoos"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Khushboo",
+        "display_hi": "ख़ुशबू",
+        "aliases": [
+          "ख़ुशबू",
+          "Khushboo Shukla",
+          "Vikas Ki Patni"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Amma Ji",
+        "display_hi": "अम्मा जी",
+        "aliases": [
+          "अम्मा जी",
+          "Damyanti Devi",
+          "Amma",
+          "Dadi"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Saansad Ji",
+        "display_hi": "सांसद जी",
+        "aliases": [
+          "सांसद जी",
+          "MP",
+          "Saansad",
+          "Sansad"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Chitra Singh",
+        "display_hi": "चित्रा सिंह",
+        "aliases": [
+          "चित्रा सिंह",
+          "Chitra",
+          "Vidhayak Ki Beti"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Prateek",
+        "display_hi": "प्रतीक",
+        "aliases": [
+          "प्रतीक",
+          "Abhishek Ka Dost"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Chuttan Singh",
+        "display_hi": "छुट्टन सिंह",
+        "aliases": [
+          "छुट्टन सिंह",
+          "Chuttan"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "BDO Sudhir Jaiswal",
+        "display_hi": "बीडीओ सुधीर जायसवाल",
+        "aliases": [
+          "बीडीओ सुधीर जायसवाल",
+          "BDO",
+          "Sudhir Jaiswal",
+          "BDO Sahab"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Parmeshwar",
+        "display_hi": "परमेश्वर",
+        "aliases": [
+          "परमेश्वर"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Siddharth Gupta",
+        "display_hi": "सिद्धार्थ गुप्ता",
+        "aliases": [
+          "सिद्धार्थ गुप्ता",
+          "Siddhu",
+          "Siddharth"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "SI Sanjay Yadav",
+        "display_hi": "दरोगा संजय यादव",
+        "aliases": [
+          "दरोगा संजय यादव",
+          "Sanjay Yadav",
+          "Daroga Ji"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Manju Devi's Father",
+        "display_hi": "मंजू देवी के पिता",
+        "aliases": [
+          "मंजू देवी के पिता",
+          "Rinki Ke Nana",
+          "Nana Ji"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "BDO Virendra Gupta",
+        "display_hi": "बीडीओ वीरेंद्र गुप्ता",
+        "aliases": [
+          "बीडीओ वीरेंद्र गुप्ता",
+          "Virendra Gupta"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Mangal",
+        "display_hi": "मंगल",
+        "aliases": [
+          "मंगल"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Bhindeshwar",
+        "display_hi": "भिंडेश्वर",
+        "aliases": [
+          "भिंडेश्वर"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "Aditya",
+        "display_hi": "आदित्य",
+        "aliases": [
+          "आदित्य"
+        ],
+        "seed_weight": 0.0003
+      },
+      {
+        "canonical": "DSP Rakesh",
+        "display_hi": "डीएसपी राकेश",
+        "aliases": [
+          "डीएसपी राकेश"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "meme-3-idiots-characters",
+    "category": "desi-memes",
+    "prompt_en": "\"All is well\": name a character from 3 Idiots.",
+    "prompt_hinglish": "\"Aal izz well\": 3 Idiots ka koi character batao.",
+    "prompt_hi": "\"ऑल इज़ वेल\": 3 इडियट्स का कोई किरदार बताइए।",
+    "difficulty": 1,
+    "hint": "Hostel helpers, professors and families had small parts but great lines.",
+    "validation_rule": "The answer must be a named or clearly identified character in the film 3 Idiots (2009); an actor's name alone does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "bachpan-ki-yaadein"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/3_Idiots"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "Rancho",
+        "display_hi": "रैंचो",
+        "aliases": [
+          "रैंचो",
+          "Ranchoddas",
+          "Ranchhoddas",
+          "Ranchoddas Chanchad",
+          "Phunsukh Wangdu",
+          "Wangdu",
+          "Chhote",
+          "Ranchoddas Shamaldas Chanchad",
+          "फुनसुख वांगडू"
+        ],
+        "seed_weight": 0.3238
+      },
+      {
+        "canonical": "Chatur",
+        "display_hi": "चतुर",
+        "aliases": [
+          "चतुर",
+          "Silencer",
+          "Chatur Ramalingam",
+          "चतुर रामलिंगम"
+        ],
+        "seed_weight": 0.1794
+      },
+      {
+        "canonical": "Virus",
+        "display_hi": "वायरस",
+        "aliases": [
+          "वायरस",
+          "Viru Sahastrabuddhe",
+          "Veeru Sahastrabuddhe",
+          "Sahastrabuddhe"
+        ],
+        "seed_weight": 0.1395
+      },
+      {
+        "canonical": "Raju Rastogi",
+        "display_hi": "राजू रस्तोगी",
+        "aliases": [
+          "राजू रस्तोगी",
+          "Raju"
+        ],
+        "seed_weight": 0.1096
+      },
+      {
+        "canonical": "Farhan",
+        "display_hi": "फ़रहान",
+        "aliases": [
+          "फ़रहान",
+          "Farhan Qureshi",
+          "Farhanitrate"
+        ],
+        "seed_weight": 0.0897
+      },
+      {
+        "canonical": "Pia",
+        "display_hi": "पिया",
+        "aliases": [
+          "पिया",
+          "Pia Sahastrabuddhe",
+          "Piya"
+        ],
+        "seed_weight": 0.0498
+      },
+      {
+        "canonical": "Millimetre",
+        "display_hi": "मिलीमीटर",
+        "aliases": [
+          "मिलीमीटर",
+          "Millimeter",
+          "Manmohan",
+          "Centimetre",
+          "Centimeter",
+          "MM"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Joy Lobo",
+        "display_hi": "जॉय लोबो",
+        "aliases": [
+          "जॉय लोबो",
+          "Joy"
+        ],
+        "seed_weight": 0.0179
+      },
+      {
+        "canonical": "Suhas",
+        "display_hi": "सुहास",
+        "aliases": [
+          "सुहास",
+          "Suhas Tandon",
+          "Price Tag"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Mona",
+        "display_hi": "मोना",
+        "aliases": [
+          "मोना",
+          "Mona Sahastrabuddhe",
+          "Mona Didi"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Raju's Mother",
+        "display_hi": "राजू की माँ",
+        "aliases": [
+          "राजू की माँ",
+          "Raju Ki Maa",
+          "Raju Ki Mummy",
+          "Mrs Rastogi"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Farhan's Father",
+        "display_hi": "फ़रहान के अब्बा",
+        "aliases": [
+          "फ़रहान के अब्बा",
+          "Farhan Ke Abba",
+          "Farhan Ke Papa",
+          "Mr Qureshi"
+        ],
+        "seed_weight": 0.0035
+      },
+      {
+        "canonical": "Machine Class Professor",
+        "display_hi": "मशीन क्लास वाले प्रोफ़ेसर",
+        "aliases": [
+          "मशीन क्लास वाले प्रोफ़ेसर",
+          "Kehna Kya Chahte Ho Professor",
+          "Machine Professor"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Kammo",
+        "display_hi": "कम्मो",
+        "aliases": [
+          "कम्मो",
+          "Raju Ki Behen"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Govind",
+        "display_hi": "गोविंद",
+        "aliases": [
+          "गोविंद"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Raju's Father",
+        "display_hi": "राजू के पिता",
+        "aliases": [
+          "राजू के पिता",
+          "Raju Ke Papa",
+          "Raju Ke Pitaji",
+          "Raju's Paralysed Father"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Librarian Dubey",
+        "display_hi": "लाइब्रेरियन दुबे",
+        "aliases": [
+          "लाइब्रेरियन दुबे",
+          "Dubey Ji",
+          "Dubey",
+          "Librarian"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Farhan's Mother",
+        "display_hi": "फ़रहान की अम्मी",
+        "aliases": [
+          "फ़रहान की अम्मी",
+          "Farhan Ki Ammi",
+          "Farhan Ki Mummy"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Real Ranchoddas Chanchad",
+        "display_hi": "असली रणछोड़दास चांचड़",
+        "aliases": [
+          "असली रणछोड़दास चांचड़",
+          "Asli Rancho",
+          "Asli Ranchoddas",
+          "Javed Jaffrey Wala Rancho"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Shamaldas Chanchad",
+        "display_hi": "शामलदास चांचड़",
+        "aliases": [
+          "शामलदास चांचड़",
+          "Rancho Ke Papa",
+          "Shamaldas"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "Joy's Father",
+        "display_hi": "जॉय के पिता",
+        "aliases": [
+          "जॉय के पिता",
+          "Joy Ke Papa",
+          "Mr Lobo"
+        ],
+        "seed_weight": 0.0004
+      }
+    ]
+  },
+  {
+    "id": "meme-indian-web-series",
+    "category": "desi-memes",
+    "prompt_en": "Your meme feed runs on their dialogues: name an Indian web series.",
+    "prompt_hinglish": "Jinke dialogues se meme pages chalte hain: koi Indian web series batao.",
+    "prompt_hi": "जिनके डायलॉग से मीम पेज चलते हैं: कोई भारतीय वेब सीरीज़ बताइए।",
+    "difficulty": 1,
+    "hint": "Before the big streaming apps came YouTube originals, around 2014 to 2017.",
+    "validation_rule": "The answer must be a scripted series made in India in any Indian language and first released on the internet or a streaming platform rather than on a TV channel.",
+    "round_types": [
+      "janta-ka-jawab",
+      "jaldi-bol",
+      "maha-muqabla"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Amazon_India_originals",
+      "https://en.wikipedia.org/wiki/List_of_Netflix_India_original_programming",
+      "https://en.wikipedia.org/wiki/List_of_Disney%2B_Hotstar_original_programming",
+      "https://en.wikipedia.org/wiki/The_Viral_Fever"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Mirzapur",
+        "display_hi": "मिर्ज़ापुर",
+        "aliases": [
+          "मिर्ज़ापुर",
+          "Mirzapur Web Series"
+        ],
+        "seed_weight": 0.26
+      },
+      {
+        "canonical": "Panchayat",
+        "display_hi": "पंचायत",
+        "aliases": [
+          "पंचायत"
+        ],
+        "seed_weight": 0.18
+      },
+      {
+        "canonical": "Sacred Games",
+        "display_hi": "सेक्रेड गेम्स",
+        "aliases": [
+          "सेक्रेड गेम्स"
+        ],
+        "seed_weight": 0.11
+      },
+      {
+        "canonical": "The Family Man",
+        "display_hi": "द फ़ैमिली मैन",
+        "aliases": [
+          "द फ़ैमिली मैन",
+          "Family Man"
+        ],
+        "seed_weight": 0.075
+      },
+      {
+        "canonical": "Kota Factory",
+        "display_hi": "कोटा फ़ैक्ट्री",
+        "aliases": [
+          "कोटा फ़ैक्ट्री"
+        ],
+        "seed_weight": 0.06
+      },
+      {
+        "canonical": "Scam 1992",
+        "display_hi": "स्कैम 1992",
+        "aliases": [
+          "स्कैम 1992",
+          "Scam 1992 The Harshad Mehta Story",
+          "Harshad Mehta"
+        ],
+        "seed_weight": 0.045,
+        "source": "https://en.wikipedia.org/wiki/Scam_1992"
+      },
+      {
+        "canonical": "Aspirants",
+        "display_hi": "एस्पिरेंट्स",
+        "aliases": [
+          "एस्पिरेंट्स",
+          "TVF Aspirants"
+        ],
+        "seed_weight": 0.024
+      },
+      {
+        "canonical": "Farzi",
+        "display_hi": "फ़र्ज़ी",
+        "aliases": [
+          "फ़र्ज़ी",
+          "Farji"
+        ],
+        "seed_weight": 0.024
+      },
+      {
+        "canonical": "Asur",
+        "display_hi": "असुर",
+        "aliases": [
+          "असुर"
+        ],
+        "seed_weight": 0.018,
+        "source": "https://en.wikipedia.org/wiki/Asur_(web_series)"
+      },
+      {
+        "canonical": "Paatal Lok",
+        "display_hi": "पाताल लोक",
+        "aliases": [
+          "पाताल लोक",
+          "Patal Lok"
+        ],
+        "seed_weight": 0.015
+      },
+      {
+        "canonical": "Gullak",
+        "display_hi": "गुल्लक",
+        "aliases": [
+          "गुल्लक"
+        ],
+        "seed_weight": 0.014
+      },
+      {
+        "canonical": "Heeramandi",
+        "display_hi": "हीरामंडी",
+        "aliases": [
+          "हीरामंडी",
+          "Hiramandi"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Delhi Crime",
+        "display_hi": "दिल्ली क्राइम",
+        "aliases": [
+          "दिल्ली क्राइम"
+        ],
+        "seed_weight": 0.01
+      },
+      {
+        "canonical": "Aashram",
+        "display_hi": "आश्रम",
+        "aliases": [
+          "आश्रम",
+          "Ashram",
+          "Ek Badnaam Aashram"
+        ],
+        "seed_weight": 0.01,
+        "source": "https://en.wikipedia.org/wiki/Aashram"
+      },
+      {
+        "canonical": "Jamtara",
+        "display_hi": "जामताड़ा",
+        "aliases": [
+          "जामताड़ा",
+          "Jamtara Sabka Number Ayega"
+        ],
+        "seed_weight": 0.007
+      },
+      {
+        "canonical": "Special Ops",
+        "display_hi": "स्पेशल ऑप्स",
+        "aliases": [
+          "स्पेशल ऑप्स",
+          "Special Ops Himmat Singh"
+        ],
+        "seed_weight": 0.006
+      },
+      {
+        "canonical": "TVF Pitchers",
+        "display_hi": "पिचर्स",
+        "aliases": [
+          "पिचर्स",
+          "Pitchers"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/TVF_Pitchers"
+      },
+      {
+        "canonical": "Hostel Daze",
+        "display_hi": "हॉस्टल डेज़",
+        "aliases": [
+          "हॉस्टल डेज़"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Yeh Meri Family",
+        "display_hi": "ये मेरी फ़ैमिली",
+        "aliases": [
+          "ये मेरी फ़ैमिली",
+          "Ye Meri Family"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Permanent Roommates",
+        "display_hi": "परमानेंट रूममेट्स",
+        "aliases": [
+          "परमानेंट रूममेट्स"
+        ],
+        "seed_weight": 0.004,
+        "fun_fact": "Permanent Roommates, launched on YouTube in 2014, was TVF's first web series.",
+        "source": "https://en.wikipedia.org/wiki/Permanent_Roommates"
+      },
+      {
+        "canonical": "Made in Heaven",
+        "display_hi": "मेड इन हेवन",
+        "aliases": [
+          "मेड इन हेवन"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Aarya",
+        "display_hi": "आर्या",
+        "aliases": [
+          "आर्या",
+          "Arya"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Maharani",
+        "display_hi": "महारानी",
+        "aliases": [
+          "महारानी"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Maharani_(2021_TV_series)"
+      },
+      {
+        "canonical": "Criminal Justice",
+        "display_hi": "क्रिमिनल जस्टिस",
+        "aliases": [
+          "क्रिमिनल जस्टिस"
+        ],
+        "seed_weight": 0.004
+      },
+      {
+        "canonical": "Rocket Boys",
+        "display_hi": "रॉकेट बॉयज़",
+        "aliases": [
+          "रॉकेट बॉयज़"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Rocket_Boys_(web_series)"
+      },
+      {
+        "canonical": "Inside Edge",
+        "display_hi": "इनसाइड एज",
+        "aliases": [
+          "इनसाइड एज"
+        ],
+        "seed_weight": 0.0028,
+        "fun_fact": "Inside Edge, in 2017, was Amazon's first Hindi series from India.",
+        "source": "https://en.wikipedia.org/wiki/Inside_Edge_(TV_series)"
+      },
+      {
+        "canonical": "TVF Tripling",
+        "display_hi": "ट्रिपलिंग",
+        "aliases": [
+          "ट्रिपलिंग",
+          "Tripling"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/TVF_Tripling"
+      },
+      {
+        "canonical": "College Romance",
+        "display_hi": "कॉलेज रोमांस",
+        "aliases": [
+          "कॉलेज रोमांस"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/College_Romance"
+      },
+      {
+        "canonical": "Khakee: The Bihar Chapter",
+        "display_hi": "ख़ाकी द बिहार चैप्टर",
+        "aliases": [
+          "ख़ाकी द बिहार चैप्टर",
+          "Khakee",
+          "Khaki",
+          "Khakee Bihar Chapter"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Bandish Bandits",
+        "display_hi": "बंदिश बैंडिट्स",
+        "aliases": [
+          "बंदिश बैंडिट्स"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Cubicles",
+        "display_hi": "क्यूबिकल्स",
+        "aliases": [
+          "क्यूबिकल्स"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Little Things",
+        "display_hi": "लिटिल थिंग्स",
+        "aliases": [
+          "लिटिल थिंग्स"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Little_Things_(TV_series)"
+      },
+      {
+        "canonical": "Kohrra",
+        "display_hi": "कोहरा",
+        "aliases": [
+          "कोहरा",
+          "Kohra"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "The Railway Men",
+        "display_hi": "द रेलवे मेन",
+        "aliases": [
+          "द रेलवे मेन",
+          "Railway Men"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Breathe",
+        "display_hi": "ब्रीद",
+        "aliases": [
+          "ब्रीद"
+        ],
+        "seed_weight": 0.002
+      },
+      {
+        "canonical": "Flames",
+        "display_hi": "फ्लेम्स",
+        "aliases": [
+          "फ्लेम्स"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Guns & Gulaabs",
+        "display_hi": "गन्स एंड गुलाब्स",
+        "aliases": [
+          "गन्स एंड गुलाब्स",
+          "Guns and Gulabs"
+        ],
+        "seed_weight": 0.0015
+      },
+      {
+        "canonical": "Kaala Paani",
+        "display_hi": "काला पानी",
+        "aliases": [
+          "काला पानी",
+          "Kala Pani"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Dahaad",
+        "display_hi": "दहाड़",
+        "aliases": [
+          "दहाड़",
+          "Dahad"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Half CA",
+        "display_hi": "हाफ़ सीए",
+        "aliases": [
+          "हाफ़ सीए"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Jubilee",
+        "display_hi": "जुबली",
+        "aliases": [
+          "जुबली"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Ghoul",
+        "display_hi": "ग़ूल",
+        "aliases": [
+          "ग़ूल"
+        ],
+        "seed_weight": 0.001
+      },
+      {
+        "canonical": "Laakhon Mein Ek",
+        "display_hi": "लाखों में एक",
+        "aliases": [
+          "लाखों में एक",
+          "Lakhon Mein Ek"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Suzhal: The Vortex",
+        "display_hi": "सुड़ल",
+        "aliases": [
+          "सुड़ल",
+          "Suzhal"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Selection Day",
+        "display_hi": "सेलेक्शन डे",
+        "aliases": [
+          "सेलेक्शन डे"
+        ],
+        "seed_weight": 0.0006
+      },
+      {
+        "canonical": "Leila",
+        "display_hi": "लैला",
+        "aliases": [
+          "लैला"
+        ],
+        "seed_weight": 0.0005
+      },
+      {
+        "canonical": "The Forgotten Army",
+        "display_hi": "द फ़ॉरगॉटन आर्मी",
+        "aliases": [
+          "द फ़ॉरगॉटन आर्मी",
+          "Forgotten Army"
+        ],
+        "seed_weight": 0.0004
+      },
+      {
+        "canonical": "ImMature",
+        "display_hi": "इममैच्योर",
+        "aliases": [
+          "इममैच्योर"
+        ],
+        "seed_weight": 0.0004
+      }
+    ]
+  },
+  {
+    "id": "meme-brand-mascots",
+    "category": "desi-memes",
+    "prompt_en": "Name a mascot or ad character that Indians know: of a brand, a public service or a sports event.",
+    "prompt_hinglish": "Indians ke jaane-pehchaane kisi mascot ya ad character ka naam batao: brand, public service ya sports event ka.",
+    "prompt_hi": "भारतीयों के जाने-पहचाने किसी मैस्कॉट या विज्ञापन किरदार का नाम बताइए: ब्रांड, जन-सेवा या खेल आयोजन का।",
+    "difficulty": 2,
+    "hint": "Government campaigns and sports events of 1982, 2010 and 2011 had cuddly faces too.",
+    "validation_rule": "The answer must be a named or commonly identified mascot or fictional advertising character used in India for a brand, public body, campaign or sports event; a celebrity endorser does not count.",
+    "round_types": [
+      "janta-ka-jawab",
+      "picture-pandit",
+      "bachpan-ki-yaadein"
+    ],
+    "picture": {
+      "brief": "An original crowd of invented mascots on a retro shop shutter: a dancing lemon in sunglasses, a moustached teapot, a rubber-band superhero and a shy biscuit, waving under blank signboards. None resembles a real brand character.",
+      "alt_en": "A group of invented funny mascots waving in front of an old shop shutter",
+      "alt_hi": "पुरानी दुकान के शटर के सामने हाथ हिलाते मनगढ़ंत मज़ेदार मैस्कॉट"
+    },
+    "sources": [
+      "https://dsource.in/dcontent/design-india/communication_design-view-all.php?mcat=Mascots+of+India&period=%281947-2011%29+Post-Independence",
+      "https://www.dsource.in/gallery/magic-mascots-india"
+    ],
+    "as_of": "2026-12-29",
+    "answers": [
+      {
+        "canonical": "Amul Girl",
+        "display_hi": "अमूल गर्ल",
+        "aliases": [
+          "अमूल गर्ल",
+          "Amul Butter Girl",
+          "Amul Baby",
+          "Utterly Butterly Girl",
+          "Amul Wali Ladki"
+        ],
+        "seed_weight": 0.3289
+      },
+      {
+        "canonical": "ZooZoo",
+        "display_hi": "ज़ूज़ू",
+        "aliases": [
+          "ज़ूज़ू",
+          "Zoozoos",
+          "Vodafone Zoozoo"
+        ],
+        "seed_weight": 0.1694
+      },
+      {
+        "canonical": "Air India Maharaja",
+        "display_hi": "एयर इंडिया महाराजा",
+        "aliases": [
+          "एयर इंडिया महाराजा",
+          "Maharaja",
+          "Maharajah",
+          "Air India Maharajah"
+        ],
+        "seed_weight": 0.1196
+      },
+      {
+        "canonical": "Nirma Girl",
+        "display_hi": "निरमा गर्ल",
+        "aliases": [
+          "निरमा गर्ल",
+          "Nirma",
+          "Washing Powder Nirma Girl",
+          "Nirma Wali Ladki"
+        ],
+        "seed_weight": 0.0997
+      },
+      {
+        "canonical": "Vodafone Pug",
+        "display_hi": "वोडाफ़ोन पग",
+        "aliases": [
+          "वोडाफ़ोन पग",
+          "Hutch Pug",
+          "Hutch Dog",
+          "Cheeka",
+          "Vodafone Dog",
+          "Hutch Ka Kutta"
+        ],
+        "seed_weight": 0.0598
+      },
+      {
+        "canonical": "Gattu",
+        "display_hi": "गट्टू",
+        "aliases": [
+          "गट्टू",
+          "Asian Paints Gattu",
+          "Asian Paints Boy"
+        ],
+        "seed_weight": 0.0339
+      },
+      {
+        "canonical": "Onida Devil",
+        "display_hi": "ओनिडा डेविल",
+        "aliases": [
+          "ओनिडा डेविल",
+          "Devil",
+          "Onida Shaitan",
+          "Onida Ka Shaitan"
+        ],
+        "seed_weight": 0.0319
+      },
+      {
+        "canonical": "Lijjat Papad Rabbit",
+        "display_hi": "लिज्जत पापड़ ख़रगोश",
+        "aliases": [
+          "लिज्जत पापड़ ख़रगोश",
+          "Lijjat Papad Bunny",
+          "Lijjat Rabbit",
+          "Karram Kurram Rabbit",
+          "Lijjat Bunny"
+        ],
+        "seed_weight": 0.0239
+      },
+      {
+        "canonical": "Fido Dido",
+        "display_hi": "फ़ीडो डीडो",
+        "aliases": [
+          "फ़ीडो डीडो",
+          "7Up Man",
+          "7 Up Fido",
+          "Fido"
+        ],
+        "seed_weight": 0.0179
+      },
+      {
+        "canonical": "Lalitaji",
+        "display_hi": "ललिताजी",
+        "aliases": [
+          "ललिताजी",
+          "Surf Lalitaji"
+        ],
+        "seed_weight": 0.0159
+      },
+      {
+        "canonical": "Bholu",
+        "display_hi": "भोलू",
+        "aliases": [
+          "भोलू",
+          "Bholu The Guard",
+          "Railway Elephant",
+          "Indian Railways Bholu"
+        ],
+        "seed_weight": 0.012,
+        "fun_fact": "Bholu the elephant was unveiled in 2002, for 150 years of Indian Railways.",
+        "source": "https://en.wikipedia.org/wiki/Bholu_(mascot)"
+      },
+      {
+        "canonical": "Appu",
+        "display_hi": "अप्पू",
+        "aliases": [
+          "अप्पू",
+          "Appu Elephant",
+          "Asian Games Appu",
+          "Appu Hathi"
+        ],
+        "seed_weight": 0.012
+      },
+      {
+        "canonical": "Shera",
+        "display_hi": "शेरा",
+        "aliases": [
+          "शेरा",
+          "Shera Tiger",
+          "Commonwealth Games Shera"
+        ],
+        "seed_weight": 0.009
+      },
+      {
+        "canonical": "Boomer Man",
+        "display_hi": "बूमर मैन",
+        "aliases": [
+          "बूमर मैन",
+          "Boomer"
+        ],
+        "seed_weight": 0.008
+      },
+      {
+        "canonical": "Ronald McDonald",
+        "display_hi": "रोनाल्ड मैकडॉनल्ड",
+        "aliases": [
+          "रोनाल्ड मैकडॉनल्ड",
+          "McDonald's Joker",
+          "McDonalds Clown"
+        ],
+        "seed_weight": 0.007,
+        "source": "https://en.wikipedia.org/wiki/Ronald_McDonald"
+      },
+      {
+        "canonical": "Chintamani",
+        "display_hi": "चिंतामणि",
+        "aliases": [
+          "चिंतामणि",
+          "ICICI Chintamani"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Duracell Bunny",
+        "display_hi": "ड्यूरासेल बनी",
+        "aliases": [
+          "ड्यूरासेल बनी",
+          "Duracell Rabbit"
+        ],
+        "seed_weight": 0.005
+      },
+      {
+        "canonical": "Stumpy",
+        "display_hi": "स्टम्पी",
+        "aliases": [
+          "स्टम्पी",
+          "World Cup 2011 Elephant"
+        ],
+        "seed_weight": 0.003,
+        "fun_fact": "Stumpy the elephant was the mascot of the 2011 Cricket World Cup.",
+        "source": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup"
+      },
+      {
+        "canonical": "Pillsbury Doughboy",
+        "display_hi": "पिल्सबरी डफ़बॉय",
+        "aliases": [
+          "पिल्सबरी डफ़बॉय",
+          "Poppin Fresh",
+          "Pillsbury Boy"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Appy Fizz Bottle",
+        "display_hi": "एप्पी फ़िज़ बोतल",
+        "aliases": [
+          "एप्पी फ़िज़ बोतल",
+          "Appy Fizz",
+          "Appy"
+        ],
+        "seed_weight": 0.0025
+      },
+      {
+        "canonical": "Sunfeast Sunny",
+        "display_hi": "सनफ़ीस्ट सनी",
+        "aliases": [
+          "सनफ़ीस्ट सनी",
+          "Sunny",
+          "Sunfeast Sun"
+        ],
+        "seed_weight": 0.0012
+      },
+      {
+        "canonical": "Buladi",
+        "display_hi": "बुलादी",
+        "aliases": [
+          "बुलादी"
+        ],
+        "seed_weight": 0.0008,
+        "fun_fact": "Buladi, a jhola-carrying doll, fronted West Bengal's AIDS-awareness campaign.",
+        "source": "https://dsource.in/dcontent/design-india/communication_design-view-all.php?mcat=Mascots+of+India&period=%281947-2011%29+Post-Independence"
+      },
+      {
+        "canonical": "Jagriti",
+        "display_hi": "जागृति",
+        "aliases": [
+          "जागृति",
+          "Jago Grahak Jago Mascot"
+        ],
+        "seed_weight": 0.0008
+      },
+      {
+        "canonical": "Bhoorsingh the Barasingha",
+        "display_hi": "भूरसिंह बारहसिंगा",
+        "aliases": [
+          "भूरसिंह बारहसिंगा",
+          "Bhoorsingh"
+        ],
+        "seed_weight": 0.0003,
+        "fun_fact": "Kanha was the first tiger reserve in India to introduce an official mascot.",
+        "source": "https://dsource.in/dcontent/design-india/communication_design-view-all.php?mcat=Mascots+of+India&period=%281947-2011%29+Post-Independence"
+      },
+      {
+        "canonical": "Bubble Sharma",
+        "display_hi": "बबल शर्मा",
+        "aliases": [
+          "बबल शर्मा"
+        ],
+        "seed_weight": 0.0002
+      }
+    ]
+  },
+  {
+    "id": "meme-nostalgic-tv-serials",
+    "category": "desi-memes",
+    "prompt_en": "\"Daya, darwaza tod do\" era: name a Hindi TV serial that first aired between 1980 and 2009.",
+    "prompt_hinglish": "\"Daya, darwaza tod do\" wale zamane ka koi Hindi TV serial batao, jo 1980 se 2009 ke beech shuru hua ho.",
+    "prompt_hi": "\"दया, दरवाज़ा तोड़ दो\" वाले ज़माने का कोई हिंदी टीवी धारावाहिक बताइए, जो 1980 से 2009 के बीच शुरू हुआ हो।",
+    "difficulty": 1,
+    "hint": "Everyone goes to 2000s soaps. Doordarshan of the 1980s had lawyers, detectives and street-corner gangs.",
+    "validation_rule": "The answer must be a scripted Hindi-language television series whose first episode aired on an Indian channel between 1 January 1980 and 31 December 2009.",
+    "round_types": [
+      "janta-ka-jawab",
+      "bachpan-ki-yaadein",
+      "jaldi-bol"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_DD_National",
+      "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_StarPlus"
+    ],
+    "as_of": null,
+    "answers": [
+      {
+        "canonical": "CID",
+        "display_hi": "सीआईडी",
+        "aliases": [
+          "सीआईडी",
+          "CID Serial"
+        ],
+        "seed_weight": 0.2561,
+        "source": "https://en.wikipedia.org/wiki/CID_(Indian_TV_series)"
+      },
+      {
+        "canonical": "Kyunki Saas Bhi Kabhi Bahu Thi",
+        "display_hi": "क्योंकि सास भी कभी बहू थी",
+        "aliases": [
+          "क्योंकि सास भी कभी बहू थी",
+          "Kyunki Saas",
+          "KSBKBT",
+          "Tulsi Wala Serial"
+        ],
+        "seed_weight": 0.1539,
+        "source": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi"
+      },
+      {
+        "canonical": "Taarak Mehta Ka Ooltah Chashmah",
+        "display_hi": "तारक मेहता का उल्टा चश्मा",
+        "aliases": [
+          "तारक मेहता का उल्टा चश्मा",
+          "TMKOC",
+          "Tarak Mehta",
+          "Taarak Mehta"
+        ],
+        "seed_weight": 0.0993,
+        "source": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah"
+      },
+      {
+        "canonical": "Shaktimaan",
+        "display_hi": "शक्तिमान",
+        "aliases": [
+          "शक्तिमान",
+          "Shaktiman"
+        ],
+        "seed_weight": 0.0893,
+        "source": "https://en.wikipedia.org/wiki/Shaktimaan"
+      },
+      {
+        "canonical": "Ramayan",
+        "display_hi": "रामायण",
+        "aliases": [
+          "रामायण",
+          "Ramanand Sagar Ramayan",
+          "Ramayana"
+        ],
+        "seed_weight": 0.0695,
+        "source": "https://en.wikipedia.org/wiki/Ramayan_(1987_TV_series)"
+      },
+      {
+        "canonical": "Mahabharat",
+        "display_hi": "महाभारत",
+        "aliases": [
+          "महाभारत",
+          "BR Chopra Mahabharat",
+          "Mahabharata"
+        ],
+        "seed_weight": 0.0496,
+        "source": "https://en.wikipedia.org/wiki/Mahabharat_(1988_TV_series)"
+      },
+      {
+        "canonical": "Sarabhai vs Sarabhai",
+        "display_hi": "साराभाई वर्सेस साराभाई",
+        "aliases": [
+          "साराभाई वर्सेस साराभाई",
+          "Sarabhai"
+        ],
+        "seed_weight": 0.0347,
+        "source": "https://en.wikipedia.org/wiki/Sarabhai_vs_Sarabhai"
+      },
+      {
+        "canonical": "Kasautii Zindagii Kay",
+        "display_hi": "कसौटी ज़िंदगी की",
+        "aliases": [
+          "कसौटी ज़िंदगी की",
+          "Kasauti Zindagi Ki",
+          "KZK"
+        ],
+        "seed_weight": 0.0238,
+        "source": "https://en.wikipedia.org/wiki/Kasautii_Zindagii_Kay_(2001_TV_series)"
+      },
+      {
+        "canonical": "Khichdi",
+        "display_hi": "खिचड़ी",
+        "aliases": [
+          "खिचड़ी",
+          "Khichdi Serial"
+        ],
+        "seed_weight": 0.0218,
+        "source": "https://en.wikipedia.org/wiki/Khichdi_(TV_series)"
+      },
+      {
+        "canonical": "Balika Vadhu",
+        "display_hi": "बालिका वधू",
+        "aliases": [
+          "बालिका वधू",
+          "Anandi Wala Serial"
+        ],
+        "seed_weight": 0.0179,
+        "source": "https://en.wikipedia.org/wiki/Balika_Vadhu"
+      },
+      {
+        "canonical": "Hum Paanch",
+        "display_hi": "हम पाँच",
+        "aliases": [
+          "हम पाँच",
+          "Hum Panch"
+        ],
+        "seed_weight": 0.0159,
+        "source": "https://en.wikipedia.org/wiki/Hum_Paanch_(TV_series)"
+      },
+      {
+        "canonical": "Office Office",
+        "display_hi": "ऑफ़िस ऑफ़िस",
+        "aliases": [
+          "ऑफ़िस ऑफ़िस",
+          "Musaddi Lal"
+        ],
+        "seed_weight": 0.0119,
+        "source": "https://en.wikipedia.org/wiki/Office_Office"
+      },
+      {
+        "canonical": "Kahaani Ghar Ghar Kii",
+        "display_hi": "कहानी घर घर की",
+        "aliases": [
+          "कहानी घर घर की",
+          "Kahani Ghar Ghar Ki"
+        ],
+        "seed_weight": 0.0099,
+        "source": "https://en.wikipedia.org/wiki/Kahaani_Ghar_Ghar_Kii"
+      },
+      {
+        "canonical": "Yeh Rishta Kya Kehlata Hai",
+        "display_hi": "ये रिश्ता क्या कहलाता है",
+        "aliases": [
+          "ये रिश्ता क्या कहलाता है",
+          "YRKKH"
+        ],
+        "seed_weight": 0.0089,
+        "source": "https://en.wikipedia.org/wiki/Yeh_Rishta_Kya_Kehlata_Hai"
+      },
+      {
+        "canonical": "Aahat",
+        "display_hi": "आहट",
+        "aliases": [
+          "आहट",
+          "Aahat Horror Serial"
+        ],
+        "seed_weight": 0.0079,
+        "source": "https://en.wikipedia.org/wiki/Aahat_(TV_series)"
+      },
+      {
+        "canonical": "F.I.R.",
+        "display_hi": "एफ़आईआर",
+        "aliases": [
+          "एफ़आईआर",
+          "Chandramukhi Chautala"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/F.I.R._(TV_series)"
+      },
+      {
+        "canonical": "Malgudi Days",
+        "display_hi": "मालगुडी डेज़",
+        "aliases": [
+          "मालगुडी डेज़",
+          "Malgudi"
+        ],
+        "seed_weight": 0.0069,
+        "source": "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)"
+      },
+      {
+        "canonical": "Pavitra Rishta",
+        "display_hi": "पवित्र रिश्ता",
+        "aliases": [
+          "पवित्र रिश्ता"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/Pavitra_Rishta"
+      },
+      {
+        "canonical": "Son Pari",
+        "display_hi": "सोन परी",
+        "aliases": [
+          "सोन परी"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/Son_Pari"
+      },
+      {
+        "canonical": "Shaka Laka Boom Boom",
+        "display_hi": "शाका लाका बूम बूम",
+        "aliases": [
+          "शाका लाका बूम बूम"
+        ],
+        "seed_weight": 0.006,
+        "source": "https://en.wikipedia.org/wiki/Shaka_Laka_Boom_Boom"
+      },
+      {
+        "canonical": "Dekh Bhai Dekh",
+        "display_hi": "देख भाई देख",
+        "aliases": [
+          "देख भाई देख"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Dekh_Bhai_Dekh"
+      },
+      {
+        "canonical": "Jassi Jaissi Koi Nahin",
+        "display_hi": "जस्सी जैसी कोई नहीं",
+        "aliases": [
+          "जस्सी जैसी कोई नहीं",
+          "Jassi",
+          "Jassi Jaisi Koi Nahi"
+        ],
+        "seed_weight": 0.005,
+        "source": "https://en.wikipedia.org/wiki/Jassi_Jaissi_Koi_Nahin"
+      },
+      {
+        "canonical": "Hum Log",
+        "display_hi": "हम लोग",
+        "aliases": [
+          "हम लोग"
+        ],
+        "seed_weight": 0.005,
+        "fun_fact": "Hum Log, which began in 1984, was India's first television soap opera.",
+        "source": "https://en.wikipedia.org/wiki/Hum_Log_(TV_series)"
+      },
+      {
+        "canonical": "Buniyaad",
+        "display_hi": "बुनियाद",
+        "aliases": [
+          "बुनियाद",
+          "Buniyad"
+        ],
+        "seed_weight": 0.004,
+        "source": "https://en.wikipedia.org/wiki/Buniyaad"
+      },
+      {
+        "canonical": "Fauji",
+        "display_hi": "फ़ौजी",
+        "aliases": [
+          "फ़ौजी",
+          "Fauji Serial"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Fauji_(TV_series)"
+      },
+      {
+        "canonical": "Byomkesh Bakshi",
+        "display_hi": "ब्योमकेश बक्शी",
+        "aliases": [
+          "ब्योमकेश बक्शी",
+          "Vyomkesh Bakshi"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Byomkesh_Bakshi_(TV_series)"
+      },
+      {
+        "canonical": "Chandrakanta",
+        "display_hi": "चंद्रकांता",
+        "aliases": [
+          "चंद्रकांता"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Chandrakanta_(1994_TV_series)"
+      },
+      {
+        "canonical": "Alif Laila",
+        "display_hi": "अलिफ़ लैला",
+        "aliases": [
+          "अलिफ़ लैला"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Alif_Laila"
+      },
+      {
+        "canonical": "Vikram Aur Betaal",
+        "display_hi": "विक्रम और बेताल",
+        "aliases": [
+          "विक्रम और बेताल",
+          "Vikram Betal",
+          "Vikram Aur Betal"
+        ],
+        "seed_weight": 0.003,
+        "source": "https://en.wikipedia.org/wiki/Vikram_Aur_Betaal"
+      },
+      {
+        "canonical": "Shrimaan Shrimati",
+        "display_hi": "श्रीमान श्रीमती",
+        "aliases": [
+          "श्रीमान श्रीमती",
+          "Shriman Shrimati"
+        ],
+        "seed_weight": 0.0028,
+        "source": "https://en.wikipedia.org/wiki/Shrimaan_Shrimati_(TV_series)"
+      },
+      {
+        "canonical": "Tu Tu Main Main",
+        "display_hi": "तू तू मैं मैं",
+        "aliases": [
+          "तू तू मैं मैं",
+          "Tu Tu Mein Mein"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Tu_Tu_Main_Main"
+      },
+      {
+        "canonical": "Zabaan Sambhalke",
+        "display_hi": "ज़बान संभाल के",
+        "aliases": [
+          "ज़बान संभाल के",
+          "Zaban Sambhal Ke"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Zabaan_Sambhalke"
+      },
+      {
+        "canonical": "Hatim",
+        "display_hi": "हातिम",
+        "aliases": [
+          "हातिम",
+          "Hatim Star Plus"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Hatim_(TV_series)"
+      },
+      {
+        "canonical": "Shararat",
+        "display_hi": "शरारत",
+        "aliases": [
+          "शरारत",
+          "Shararat Thoda Jaadu Thodi Nazaakat"
+        ],
+        "seed_weight": 0.0025,
+        "source": "https://en.wikipedia.org/wiki/Shararat_(TV_series)"
+      },
+      {
+        "canonical": "Baa Bahoo Aur Baby",
+        "display_hi": "बा बहू और बेबी",
+        "aliases": [
+          "बा बहू और बेबी",
+          "Ba Bahu Aur Baby"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Baa_Bahoo_Aur_Baby"
+      },
+      {
+        "canonical": "Nukkad",
+        "display_hi": "नुक्कड़",
+        "aliases": [
+          "नुक्कड़"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Nukkad"
+      },
+      {
+        "canonical": "Wagle Ki Duniya",
+        "display_hi": "वागले की दुनिया",
+        "aliases": [
+          "वागले की दुनिया"
+        ],
+        "seed_weight": 0.002,
+        "fun_fact": "The common man of this 1988 serial grew out of R. K. Laxman's characters.",
+        "source": "https://en.wikipedia.org/wiki/Wagle_Ki_Duniya"
+      },
+      {
+        "canonical": "Flop Show",
+        "display_hi": "फ्लॉप शो",
+        "aliases": [
+          "फ्लॉप शो"
+        ],
+        "seed_weight": 0.002,
+        "source": "https://en.wikipedia.org/wiki/Flop_Show"
+      },
+      {
+        "canonical": "Yeh Jo Hai Zindagi",
+        "display_hi": "ये जो है ज़िंदगी",
+        "aliases": [
+          "ये जो है ज़िंदगी"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Yeh_Jo_Hai_Zindagi"
+      },
+      {
+        "canonical": "Karamchand",
+        "display_hi": "करमचंद",
+        "aliases": [
+          "करमचंद",
+          "Karamchand Jasoos"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Karamchand"
+      },
+      {
+        "canonical": "Mungerilal Ke Haseen Sapne",
+        "display_hi": "मुंगेरीलाल के हसीन सपने",
+        "aliases": [
+          "मुंगेरीलाल के हसीन सपने",
+          "Mungerilal"
+        ],
+        "seed_weight": 0.0015,
+        "source": "https://en.wikipedia.org/wiki/Mungerilal_Ke_Haseen_Sapne"
+      },
+      {
+        "canonical": "Circus",
+        "display_hi": "सर्कस",
+        "aliases": [
+          "सर्कस"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Circus_(TV_series)"
+      },
+      {
+        "canonical": "Captain Vyom",
+        "display_hi": "कैप्टन व्योम",
+        "aliases": [
+          "कैप्टन व्योम"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Captain_Vyom"
+      },
+      {
+        "canonical": "Shanti",
+        "display_hi": "शांति",
+        "aliases": [
+          "शांति",
+          "Shanti Ek Aurat Ki Kahani"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Shanti_(TV_series)"
+      },
+      {
+        "canonical": "Hip Hip Hurray",
+        "display_hi": "हिप हिप हुर्रे",
+        "aliases": [
+          "हिप हिप हुर्रे"
+        ],
+        "seed_weight": 0.0012,
+        "source": "https://en.wikipedia.org/wiki/Hip_Hip_Hurray_(TV_series)"
+      },
+      {
+        "canonical": "Bharat Ek Khoj",
+        "display_hi": "भारत एक खोज",
+        "aliases": [
+          "भारत एक खोज"
+        ],
+        "seed_weight": 0.001,
+        "fun_fact": "Shyam Benegal's 53-part serial was based on Nehru's The Discovery of India.",
+        "source": "https://en.wikipedia.org/wiki/Bharat_Ek_Khoj"
+      },
+      {
+        "canonical": "Swabhimaan",
+        "display_hi": "स्वाभिमान",
+        "aliases": [
+          "स्वाभिमान",
+          "Swabhiman"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Swabhimaan"
+      },
+      {
+        "canonical": "Tehkikaat",
+        "display_hi": "तहकीकात",
+        "aliases": [
+          "तहकीकात",
+          "Tehqiqat",
+          "Tahkikaat"
+        ],
+        "seed_weight": 0.0008,
+        "source": "https://en.wikipedia.org/wiki/Tehkikaat"
+      },
+      {
+        "canonical": "Neem Ka Ped",
+        "display_hi": "नीम का पेड़",
+        "aliases": [
+          "नीम का पेड़"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Neem_Ka_Ped"
+      },
+      {
+        "canonical": "Tamas",
+        "display_hi": "तमस",
+        "aliases": [
+          "तमस"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Tamas_(film)"
+      },
+      {
+        "canonical": "Udaan",
+        "display_hi": "उड़ान",
+        "aliases": [
+          "उड़ान"
+        ],
+        "seed_weight": 0.0005,
+        "source": "https://en.wikipedia.org/wiki/Udaan_(1989_TV_series)"
+      }
+    ]
+  }
+]
