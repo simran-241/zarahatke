@@ -1,4 +1,5 @@
 import logging
+import secrets
 from contextlib import asynccontextmanager
 
 from fastapi import Depends, FastAPI, Request
@@ -10,7 +11,7 @@ from .db import close_pool, open_pool, transaction
 from .deps import require_app_header
 from .engine.ai import make_validator
 from .errors import GameError
-from .routes import account, admin, game
+from .routes import account, admin, game, gameshow, practice, rooms
 
 log = logging.getLogger("zara")
 
@@ -33,7 +34,13 @@ app = FastAPI(
 
 @app.middleware("http")
 async def harden(request: Request, call_next):
-    if int(request.headers.get("content-length") or 0) > 16_384:
+    if production and request.url.path != "/api/health":
+        key = settings().api_proxy_secret
+        provided = request.headers.get("x-zara-origin", "")
+        if len(key) < 32 or not secrets.compare_digest(provided.encode(), key.encode()):
+            return JSONResponse({"code": "forbidden"}, 403, headers={"Cache-Control": "no-store"})
+    size = request.headers.get("content-length", "0")
+    if not size.isdecimal() or len(size) > 8 or int(size) > 16_384:
         return JSONResponse({"code": "too_big", "message": "Request too large"}, 413)
     response = await call_next(request)
     response.headers["Cache-Control"] = "no-store"
@@ -53,11 +60,16 @@ async def bad_request(_: Request, exc: RequestValidationError):
 
 @app.exception_handler(Exception)
 async def crash(_: Request, exc: Exception):
-    log.exception("unhandled error", exc_info=exc)
+    if production:
+        log.error("Unhandled API failure: %s", type(exc).__name__)
+    else:
+        log.exception("unhandled error", exc_info=exc)
     return JSONResponse({"code": "server", "message": "Humse gadbad ho gayi. Phir se try karo."}, 500)
 
 
-for router in (account.router, game.router, admin.router):
+for router in (
+    account.router, game.router, gameshow.router, practice.router, rooms.router, admin.router,
+):
     app.include_router(router, prefix="/api", dependencies=[Depends(require_app_header)])
 
 

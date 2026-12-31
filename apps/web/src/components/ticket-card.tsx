@@ -3,11 +3,11 @@ import { LOOKS } from "@/lib/tiers";
 import type { Scorecard } from "@/lib/types";
 import { Icon } from "./art";
 
-export function TicketCard({ card }: { card: Scorecard }) {
+export function TicketCard({ card, en = false }: { card: Scorecard; en?: boolean }) {
   const facts = [
-    ["Streak", `${card.streak} din`],
-    ["Percentile", percentileText(card)],
-    ["Khiladi", card.name],
+    ["Streak", en ? `${card.streak} days` : `${card.streak} din`],
+    ["Percentile", en ? card.percentile === null ? "Not yet available" : `Ahead of ${card.percentile}%` : percentileText(card)],
+    [(en ? "Player" : "Khiladi"), card.name],
   ];
   return (
     <article className="text-ink drop-shadow-[7px_7px_0_#21172b]" aria-label={`Scorecard: ${points(card.score)} points, ${card.rank.name}`}>
@@ -17,12 +17,12 @@ export function TicketCard({ card }: { card: Scorecard }) {
       <div className="border-x-[3px] border-ink bg-cream px-4 pb-4 pt-3">
         <div className="flex items-end justify-between gap-3">
           <div><p className="poster print text-[clamp(4rem,19vw,6.5rem)] text-yellow" style={{ ["--stroke" as string]: "0.1em" }}>{points(card.score)}</p><p className="mt-1 text-sm font-bold">points</p></div>
-          <p className="mb-6 max-w-[46%] rotate-3 rounded-xl border-[3px] border-ink bg-lime px-3 py-2 text-center shadow-[4px_4px_0_#21172b]"><span className="block text-xs font-bold">Padvi</span><span className="poster text-[1.7rem]">{card.rank.name}</span></p>
+          <p className="mb-6 max-w-[46%] rotate-3 rounded-xl border-[3px] border-ink bg-lime px-3 py-2 text-center shadow-[4px_4px_0_#21172b]"><span className="block text-xs font-bold">{en ? "Rank" : "Padvi"}</span><span className="poster text-[1.7rem]">{card.rank.name}</span></p>
         </div>
-        <ol className="mt-3 grid grid-cols-5 gap-2" aria-label="Har sawaal ki rarity">
+        <ol className="mt-3 grid grid-cols-5 gap-2" aria-label={en ? "Rarity per question" : "Har sawaal ki rarity"}>
           {card.tiles.map((t, i) => (
             <li key={i} className="grid aspect-[1.15] place-items-center rounded-lg border-[3px] border-ink" style={{ background: t ? LOOKS[t].color : "#e9ddc4" }}>
-              {t ? <Icon name={LOOKS[t].icon} size={38} label={LOOKS[t].name} /> : <span className="sr-only">Nahi khela</span>}
+              {t ? <Icon name={LOOKS[t].icon} size={38} label={LOOKS[t].name} /> : <span className="sr-only">{en ? "Skipped" : "Nahi khela"}</span>}
             </li>
           ))}
         </ol>

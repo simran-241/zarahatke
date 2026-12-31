@@ -1,4 +1,5 @@
 "use client";
+import { useEnglish } from "@/lib/language";
 import { api, ApiError, ensurePlayer, useApi, useMe } from "@/lib/api";
 import { googleReady, startGoogle } from "@/lib/google";
 import { points, showNo } from "@/lib/format";
@@ -151,6 +152,7 @@ function Choice<T extends string>({ label, value, options, onChange }: { label: 
 }
 
 export function SettingsScreen() {
+  const en = useEnglish();
   const s = useSettings();
   const { data: me, mutate } = useMe();
   const router = useRouter();
@@ -159,21 +161,21 @@ export function SettingsScreen() {
   const set = (patch: Partial<Settings>) => s.set(patch);
   return (
     <>
-      <PageHead title="Settings" hindi="नॉब घुमाओ" tone="bg-pink" />
+      <PageHead title="Settings" hindi={en ? "Preferences" : "नॉब घुमाओ"} tone="bg-pink" />
       <Body><div className="divide-y-[3px] divide-line/25">
-        <Row title="Late Night Adda" note="Andhere mein aankhon ko aaram."><Choice label="Theme" value={s.theme} options={[["auto", "Phone jaisa"], ["day", "Din"], ["night", "Raat"]]} onChange={(theme) => set({ theme })} /></Row>
+        <Row title={en ? "Theme" : "Late Night Adda"} note={en ? "Choose a theme for low light." : "Andhere mein aankhon ko aaram."}><Choice label="Theme" value={s.theme} options={[["auto", (en ? "System" : "Phone jaisa")], ["day", (en ? "Day" : "Din")], ["night", (en ? "Night" : "Raat")]]} onChange={(theme) => set({ theme })} /></Row>
         <Row title="Sound effects"><Switch label="Sound effects" on={s.effects} onChange={(effects) => set({ effects })} /></Row>
-        <Row title="Background sangeet" note="Sawaal ke peeche ka tanpura."><Switch label="Background sangeet" on={s.music} onChange={(music) => set({ music })} /></Row>
-        <Row title="Awaaz kitni"><input type="range" min={0} max={1} step={0.05} value={s.volume} aria-label="Volume" onChange={(e) => set({ volume: Number(e.target.value) })} onPointerUp={() => sound.pick()} className="h-11 w-52 accent-rani" /></Row>
-        <Row title="Vibration" note="Jin phones mein support hai."><Switch label="Vibration" on={s.haptics} onChange={(haptics) => set({ haptics })} /></Row>
-        <Row title="Animation" note="Kam karne par parde aur camera shaant rahenge."><Choice label="Animation" value={s.motion} options={[["auto", "Phone jaisa"], ["reduced", "Kam"], ["full", "Poora"]]} onChange={(motion) => set({ motion })} /></Row>
-        <Row title="3D graphics" note="Phone garam ho raha hai? Halka chuno."><Choice label="Graphics" value={s.graphics} options={[["auto", "3D"], ["lite", "Halka"]]} onChange={(graphics) => set({ graphics })} /></Row>
-        <Row title="Sawaal ki bhasha"><div className="w-72 max-w-full"><LanguagePicker value={me?.language ?? "hinglish"} onChange={async (language) => { try { await ensurePlayer(); await mutate(await api<Me>("/me", { method: "PATCH", body: { preferences: { language } } }), false); } catch (e) { setProblem((e as ApiError).message); } }} /></div></Row>
-        {me && <Row title="Sab mita do" note="Naam, scores, streak aur tamge hamesha ke liye hat jayenge."><Btn tone="paper" onClick={() => setWipe(true)}>Account delete karo</Btn></Row>}
+        <Row title={en ? "Background music" : "Background sangeet"} note={en ? "Play the tanpura during questions." : "Sawaal ke peeche ka tanpura."}><Switch label={en ? "Background music" : "Background sangeet"} on={s.music} onChange={(music) => set({ music })} /></Row>
+        <Row title={en ? "Volume" : "Awaaz kitni"}><input type="range" min={0} max={1} step={0.05} value={s.volume} aria-label="Volume" onChange={(e) => set({ volume: Number(e.target.value) })} onPointerUp={() => sound.pick()} className="h-11 w-52 accent-rani" /></Row>
+        <Row title="Vibration" note={en ? "On supported phones." : "Jin phones mein support hai."}><Switch label="Vibration" on={s.haptics} onChange={(haptics) => set({ haptics })} /></Row>
+        <Row title="Animation" note={en ? "Reduce curtain and camera motion." : "Kam karne par parde aur camera shaant rahenge."}><Choice label="Animation" value={s.motion} options={[["auto", (en ? "System" : "Phone jaisa")], ["reduced", (en ? "Reduced" : "Kam")], ["full", (en ? "Full" : "Poora")]]} onChange={(motion) => set({ motion })} /></Row>
+        <Row title="3D graphics" note={en ? "Choose Lite to reduce device load." : "Phone garam ho raha hai? Halka chuno."}><Choice label="Graphics" value={s.graphics} options={[["auto", "3D"], ["lite", (en ? "Lite" : "Halka")]]} onChange={(graphics) => set({ graphics })} /></Row>
+        <Row title={en ? "Language" : "Sawaal ki bhasha"}><div className="w-72 max-w-full"><LanguagePicker value={me?.language ?? "hinglish"} onChange={async (language) => { try { await ensurePlayer(); await mutate(await api<Me>("/me", { method: "PATCH", body: { preferences: { language } } }), false); } catch (e) { setProblem((e as ApiError).message); } }} /></div></Row>
+        {me && <Row title={en ? "Delete all data" : "Sab mita do"} note={en ? "Permanently remove your name, scores, streak and medals." : "Naam, scores, streak aur tamge hamesha ke liye hat jayenge."}><Btn tone="paper" onClick={() => setWipe(true)}>{en ? "Delete account" : "Account delete karo"}</Btn></Row>}
       </div>{problem && <p role="alert" className="mt-3 font-bold text-rani">{problem}</p>}</Body>
-      <Sheet open={wipe} onClose={() => setWipe(false)} title="Pakka?">
-        <p>Yeh wapas nahi aayega. Tumhari poori history mit jayegi.</p>
-        <div className="mt-5 grid gap-3"><Btn onClick={() => setWipe(false)}>Rehne do</Btn><Btn tone="pink" onClick={async () => { try { await api("/me", { method: "DELETE" }); await mutateAll(() => true, undefined, { revalidate: true }); router.push("/"); } catch (e) { setProblem((e as ApiError).message); setWipe(false); } }}>Haan, delete karo</Btn></div>
+      <Sheet open={wipe} onClose={() => setWipe(false)} title={en ? "Are you sure?" : "Pakka?"}>
+        <p>{en ? "This permanently erases your history." : "Yeh wapas nahi aayega. Tumhari poori history mit jayegi."}</p>
+        <div className="mt-5 grid gap-3"><Btn onClick={() => setWipe(false)}>{en ? "Cancel" : "Rehne do"}</Btn><Btn tone="pink" onClick={async () => { try { await api("/me", { method: "DELETE" }); await mutateAll(() => true, undefined, { revalidate: true }); router.push("/"); } catch (e) { setProblem((e as ApiError).message); setWipe(false); } }}>{en ? "Yes, delete" : "Haan, delete karo"}</Btn></div>
       </Sheet>
     </>
   );

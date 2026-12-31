@@ -27,6 +27,7 @@ class Settings(BaseSettings):
     ai_timeout_seconds: float = 6.0
     ai_min_confidence: float = 0.85
     admin_token: str = ""
+    api_proxy_secret: str = ""
 
     @property
     def secure_cookies(self) -> bool:

@@ -1,4 +1,5 @@
 "use client";
+import { useEnglish } from "@/lib/language";
 import { BRAND } from "@/lib/brand";
 import { useSettings, useIsNight } from "@/lib/settings";
 import { useMe } from "@/lib/api";
@@ -12,19 +13,20 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { Icon, Wordmark } from "./art";
 
 const TABS = [
-  { href: "/", label: "Ghar", icon: House },
-  { href: "/khel", label: "Khel", icon: Clapperboard },
-  { href: "/leaderboard", label: "Sitare", icon: Trophy },
-  { href: "/profile", label: "Main", icon: UserRound },
+  { href: "/", label: "Ghar", english: "Home", icon: House },
+  { href: "/khel", label: "Khel", english: "Games", icon: Clapperboard },
+  { href: "/leaderboard", label: "Sitare", english: "Leaders", icon: Trophy },
+  { href: "/profile", label: "Main", english: "Profile", icon: UserRound },
 ];
 /** Screens that fill the hall and bring their own controls. */
-const FULL = ["/play", "/welcome", "/dost"];
+const FULL = ["/play", "/gameshow", "/welcome", "/dost"];
 
 export function SoundToggle({ className }: { className?: string }) {
+  const en = useEnglish();
   const { effects, music, set } = useSettings();
   const on = effects || music;
   return (
-    <button type="button" aria-pressed={on} aria-label={on ? "Awaaz band karo" : "Awaaz chalu karo"}
+    <button type="button" aria-pressed={on} aria-label={on ? (en ? "Mute" : "Awaaz band karo") : (en ? "Unmute" : "Awaaz chalu karo")}
       onClick={() => { set({ effects: !on, music: !on }); if (on) sound.stopDrone(); else sound.pick(); }}
       className={clsx("press press-sm box grid size-11 place-items-center rounded-full bg-paper text-fg", className)}>
       {on ? <Volume2 size={20} strokeWidth={2.6} /> : <VolumeX size={20} strokeWidth={2.6} />}
@@ -33,11 +35,13 @@ export function SoundToggle({ className }: { className?: string }) {
 }
 
 export function Shell({ children }: { children: ReactNode }) {
+  const en = useEnglish();
   const path = usePathname();
   const { data: me } = useMe();
   const night = useIsNight();
   const motionSetting = useSettings((s) => s.motion);
   const full = FULL.some((p) => path.startsWith(p));
+  useEffect(() => { document.documentElement.lang = me?.language === "en" ? "en-IN" : me?.language === "hi" ? "hi" : "hi-Latn"; }, [me?.language]);
   const seen = useRef(false);
   const first = !seen.current;
 
@@ -50,7 +54,7 @@ export function Shell({ children }: { children: ReactNode }) {
 
   return (
     <MotionConfig reducedMotion={motionSetting === "auto" ? "user" : motionSetting === "reduced" ? "always" : "never"}>
-      <a href="#main" className="sr-only z-[80] bg-lime p-3 font-bold text-ink focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Seedha khel par jao</a>
+      <a href="#main" className="sr-only z-[80] bg-lime p-3 font-bold text-ink focus:not-sr-only focus:fixed focus:left-3 focus:top-3">{en ? "Skip to game" : "Seedha khel par jao"}</a>
       {!full && (
         <header className="sticky top-0 z-40 border-b-[3px] border-line bg-page">
           <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4">
@@ -58,7 +62,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <nav aria-label="Main" className="ml-6 hidden gap-1 md:flex">
               {TABS.map((t) => (
                 <Link key={t.href} href={t.href} aria-current={path === t.href ? "page" : undefined}
-                  className="rounded-lg border-[3px] border-transparent px-3 py-1.5 font-bold hover:border-line aria-[current=page]:border-line aria-[current=page]:bg-yellow aria-[current=page]:text-ink">{t.label}</Link>
+                  className="rounded-lg border-[3px] border-transparent px-3 py-1.5 font-bold hover:border-line aria-[current=page]:border-line aria-[current=page]:bg-yellow aria-[current=page]:text-ink">{en ? t.english : t.label}</Link>
               ))}
             </nav>
             <div className="ml-auto flex items-center gap-2">
@@ -77,7 +81,7 @@ export function Shell({ children }: { children: ReactNode }) {
       {!full && (
         <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 border-t-[3px] border-line bg-paper pb-[env(safe-area-inset-bottom)] md:hidden">
           <ul className="grid grid-cols-4">
-            {TABS.map(({ href, label, icon: I }) => {
+            {TABS.map(({ href, label, english, icon: I }) => {
               const here = path === href;
               return (
                 <li key={href}>
@@ -86,7 +90,7 @@ export function Shell({ children }: { children: ReactNode }) {
                     <span className={clsx("grid h-8 w-12 place-items-center rounded-full border-[3px] transition-transform", here ? "-translate-y-1 -rotate-3 border-ink bg-lime text-ink" : "border-transparent")}>
                       <I size={21} strokeWidth={2.6} />
                     </span>
-                    {label}
+                    {en ? english : label}
                   </Link>
                 </li>
               );

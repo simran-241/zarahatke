@@ -36,6 +36,7 @@ async def freeze_snapshot(conn, question_id) -> str:
         "where a.question_id = %s and a.active",
         question_id,
     )
+    entries = []
     for r in rows:
         # Answers found through review carry no estimate, so they stay provisional until real
         # players give them a frequency.
@@ -45,9 +46,10 @@ async def freeze_snapshot(conn, question_id) -> str:
         else:
             share = config.share(r["seed"], r["n"], players)
             (tier, points), provisional = config.tier_for(share), False
-        await conn.execute(
-            "insert into scoring_snapshot_entries values (%s, %s, %s, %s, %s, %s)",
-            (snapshot["id"], r["id"], share, tier, points, provisional),
+        entries.append((snapshot["id"], r["id"], share, tier, points, provisional))
+    async with conn.cursor() as cursor:
+        await cursor.executemany(
+            "insert into scoring_snapshot_entries values (%s, %s, %s, %s, %s, %s)", entries,
         )
     return snapshot["id"]
 

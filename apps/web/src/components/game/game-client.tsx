@@ -1,4 +1,5 @@
 "use client";
+import { useEnglish } from "@/lib/language";
 import { api, ApiError, ensurePlayer, useApi } from "@/lib/api";
 import type { Mood } from "@/lib/art";
 import { points } from "@/lib/format";
@@ -29,6 +30,7 @@ const MOOD: Record<Outcome, Mood> = {
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export function GameClient() {
+  const en = useEnglish();
   const router = useRouter();
   const still = useStill();
   const { data: config, error: configError } = useApi<GameConfig>("/config");
@@ -153,7 +155,7 @@ export function GameClient() {
   }, [phase, outcome, game]);
 
   if (fatal || configError) return <div className="hall min-h-dvh bg-page text-fg"><Trouble message={fatal ?? configError?.message} retry={load} /></div>;
-  if (phase === "loading" || !config) return <div className="hall min-h-dvh bg-page text-fg"><Loading label="Hall ki batti bujh rahi hai" /></div>;
+  if (phase === "loading" || !config) return <div className="hall min-h-dvh bg-page text-fg"><Loading label={en ? "Getting ready" : "Hall ki batti bujh rahi hai"} /></div>;
 
   return (
     <div className="hall fixed inset-0 overflow-hidden bg-stage-deep text-cream">
@@ -161,7 +163,7 @@ export function GameClient() {
 
       <header className="absolute inset-x-0 top-0 z-30 px-3 pt-[max(0.6rem,env(safe-area-inset-top))] lg:right-80">
         <div className="mx-auto flex max-w-3xl items-center gap-2">
-          <button type="button" aria-label="Game se bahar jao" onClick={() => { sound.tap(); if (game) setSheet("leave"); else router.push("/"); }}
+          <button type="button" aria-label={en ? "Leave game" : "Game se bahar jao"} onClick={() => { sound.tap(); if (game) setSheet("leave"); else router.push("/"); }}
             className="press press-sm grid size-11 shrink-0 place-items-center rounded-full border-[3px] border-ink bg-pink text-ink"><X strokeWidth={3} size={20} /></button>
           {game ? <>
             <p className="flex h-11 items-center rounded-full border-[3px] border-ink bg-ink px-3.5 font-display text-2xl font-extrabold leading-none tabular-nums text-yellow"><span className="sr-only">Score </span>{points(game.score)}</p>
@@ -177,8 +179,8 @@ export function GameClient() {
           {phase === "pick" && <PickLifelines key="pick" lifelines={config.lifelines} onStart={start} busy={busy} />}
           {phase === "ready" && !busy && game && (
             <motion.div key="ready" exit={{ opacity: 0 }} className="absolute inset-x-0 bottom-0 z-20 mx-auto max-w-md p-6 pb-10 text-center">
-              <h1 className="poster print text-7xl text-yellow">Show shuru?</h1>
-              <Btn big className="mt-5 w-full" onClick={() => next(game)}>Sawaal lao</Btn>
+              <h1 className="poster print text-7xl text-yellow">{en ? "Ready?" : "Show shuru?"}</h1>
+              <Btn big className="mt-5 w-full" onClick={() => next(game)}>{en ? "Show question" : "Sawaal lao"}</Btn>
               {trouble && <p role="alert" className="mt-3 font-bold text-pink">{trouble}</p>}
             </motion.div>
           )}
@@ -193,40 +195,40 @@ export function GameClient() {
               className="no-bar absolute inset-x-0 bottom-0 z-20 mx-auto max-h-[70dvh] max-w-md overflow-y-auto px-5 pb-[max(1.2rem,env(safe-area-inset-bottom))]">
               <motion.div initial={{ scale: 2.5, rotate: -20, opacity: 0 }} animate={{ scale: 1, rotate: -4, opacity: 1 }} transition={{ delay: 0.9, type: "spring", stiffness: 300, damping: 16 }} onAnimationStart={() => { setTimeout(() => sound.stamp(), 850); }}
                 className="mx-auto mb-4 mt-4 w-fit rounded-xl border-[6px] border-double border-ink bg-lime px-5 py-3 text-center text-ink">
-                <p className="text-sm font-bold">Checkpoint paar! Sawaal {game.answered.length}</p>
+                <p className="text-sm font-bold">{en ? "Checkpoint reached! Question" : "Checkpoint paar! Sawaal"} {game.answered.length}</p>
                 <p className="poster text-6xl">{points(game.score)}</p>
               </motion.div>
               <Ladder brief game={game} ranks={config.ranks} />
-              <Btn big className="mt-4 w-full" onClick={() => next(game)} disabled={busy} autoFocus>Aage badho</Btn>
+              <Btn big className="mt-4 w-full" onClick={() => next(game)} disabled={busy} autoFocus>{en ? "Continue" : "Aage badho"}</Btn>
               {trouble && <p role="alert" className="mt-2 text-center font-bold text-pink">{trouble}</p>}
             </motion.section>
           )}
         </AnimatePresence>
         {phase === "locking" && !still && (
           <motion.div key="lock" aria-live="assertive" initial={{ scale: 3, opacity: 0, rotate: 12 }} animate={{ scale: 1, opacity: 1, rotate: -5 }} transition={{ type: "spring", stiffness: 320, damping: 18 }}
-            className="pointer-events-none absolute inset-x-0 top-[36%] z-30 text-center"><span className="poster print text-[clamp(3.6rem,17vw,8rem)] text-yellow" style={{ textShadow: "5px 6px 0 #21172b" }}>Lock ho gaya!</span></motion.div>
+            className="pointer-events-none absolute inset-x-0 top-[36%] z-30 text-center"><span className="poster print text-[clamp(3.6rem,17vw,8rem)] text-yellow" style={{ textShadow: "5px 6px 0 #21172b" }}>{en ? "Locked!" : "Lock ho gaya!"}</span></motion.div>
         )}
         {phase === "reveal" && game?.reveal?.rank_up && (
           <motion.p initial={{ x: "-120%", rotate: -4 }} animate={{ x: ["-120%", "0%", "0%", "130%"] }} transition={{ duration: 3.4, times: [0, 0.16, 0.8, 1], delay: 1.6 }}
-            className="pointer-events-none absolute inset-x-0 top-28 z-30 flex items-center justify-center gap-2 border-y-[3px] border-ink bg-rani-deep py-2 font-display text-xl font-extrabold text-cream"><Icon name="crown" size={34} />Nayi padvi: {game.reveal.rank_up.name}</motion.p>
+            className="pointer-events-none absolute inset-x-0 top-28 z-30 flex items-center justify-center gap-2 border-y-[3px] border-ink bg-rani-deep py-2 font-display text-xl font-extrabold text-cream"><Icon name="crown" size={34} />{en ? "New rank:" : "Nayi padvi:"} {game.reveal.rank_up.name}</motion.p>
         )}
       </div>
 
       <aside className="absolute inset-y-0 right-0 hidden w-80 overflow-y-auto border-l-[3px] border-ink bg-stage p-5 lg:block">
-        <h2 className="poster mb-4 text-4xl text-yellow">Inaam ki seedhi</h2>
+        <h2 className="poster mb-4 text-4xl text-yellow">{en ? "Prize ladder" : "Inaam ki seedhi"}</h2>
         {game ? <Ladder game={game} ranks={config.ranks} /> : (
           <ol className="grid gap-2">{[...config.ranks].reverse().map((r) => <li key={r.slug} className="flex justify-between rounded-lg border-[3px] border-ink bg-white/10 px-3 py-2 font-bold"><span>{r.name}</span><span className="tabular-nums text-yellow">{points(r.min_score)}</span></li>)}</ol>
         )}
       </aside>
 
-      <Sheet open={sheet === "ladder"} onClose={() => setSheet(null)} title="Inaam ki seedhi" className="bg-stage! max-h-[88dvh] overflow-y-auto text-cream">{game && <Ladder game={game} ranks={config.ranks} />}</Sheet>
-      <Sheet open={sheet === "leave"} onClose={() => setSheet(null)} title="Beech mein hi?">
-        <p className="font-medium">Tumhare <b>{points(game?.score ?? 0)} points</b> tumhare hi rahenge. Bas baaki sawaal chhoot jayenge, aur aaj dobara nahi khel paoge.</p>
-        <p className="mt-2 text-sm text-soft">Baad mein aana hai? Aaj raat tak yahin se shuru kar sakte ho. Chalu sawaal ki ghadi nahi rukegi.</p>
+      <Sheet open={sheet === "ladder"} onClose={() => setSheet(null)} title={en ? "Prize ladder" : "Inaam ki seedhi"} className="bg-stage! max-h-[88dvh] overflow-y-auto text-cream">{game && <Ladder game={game} ranks={config.ranks} />}</Sheet>
+      <Sheet open={sheet === "leave"} onClose={() => setSheet(null)} title={en ? "Leave the game?" : "Beech mein hi?"}>
+        <p className="font-medium">{en ? "You keep your" : "Tumhare"} <b>{points(game?.score ?? 0)} points</b>{en ? ". Ending now skips the remaining questions. You cannot play again today." : " tumhare hi rahenge. Bas baaki sawaal chhoot jayenge, aur aaj dobara nahi khel paoge."}</p>
+        <p className="mt-2 text-sm text-soft">{en ? "You can resume tonight. The current timer will keep running." : "Baad mein aana hai? Aaj raat tak yahin se shuru kar sakte ho. Chalu sawaal ki ghadi nahi rukegi."}</p>
         <div className="mt-5 grid gap-3">
-          <Btn onClick={() => setSheet(null)}>Khelte raho</Btn>
-          <Btn tone="yellow" onClick={() => { void mutate("/home"); router.push("/"); }}>Baad mein aaunga</Btn>
-          <Btn tone="paper" onClick={leave} disabled={busy}>Game khatam karo</Btn>
+          <Btn onClick={() => setSheet(null)}>{en ? "Keep playing" : "Khelte raho"}</Btn>
+          <Btn tone="yellow" onClick={() => { void mutate("/home"); router.push("/"); }}>{en ? "Come back later" : "Baad mein aaunga"}</Btn>
+          <Btn tone="paper" onClick={leave} disabled={busy}>{en ? "End game" : "Game khatam karo"}</Btn>
         </div>
       </Sheet>
     </div>

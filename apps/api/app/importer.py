@@ -72,31 +72,38 @@ def import_bank(conn: psycopg.Connection, questions: list[dict]) -> int:
             "delete from answer_aliases where question_id = %s and source = 'curated'",
             (question_id,),
         )
-        for a in q["answers"]:
-            (answer_id,) = conn.execute(
-                """
-                insert into answers (question_id, canonical, display_hi, normalized, seed_weight,
-                  fun_fact, source_url)
-                values (%s, %s, %s, %s, %s, %s, %s)
-                on conflict (question_id, normalized) do update set
-                  canonical = excluded.canonical, display_hi = excluded.display_hi,
-                  seed_weight = excluded.seed_weight, fun_fact = excluded.fun_fact,
-                  source_url = excluded.source_url, source = 'curated', active = true
-                returning id
-                """,
-                (question_id, a["canonical"], a["display_hi"], exact_key(a["canonical"]),
-                 a["seed_weight"], a.get("fun_fact"), a.get("source")),
-            ).fetchone()
-            for alias in {exact_key(x): x for x in a["aliases"]}.values():
-                conn.execute(
+        # Two batches per question instead of a network round trip per answer and alias.
+        pending = []
+        with conn.pipeline() as pipeline:
+            for a in q["answers"]:
+                cursor = conn.execute(
                     """
-                    insert into answer_aliases (question_id, answer_id, alias, normalized)
-                    values (%s, %s, %s, %s)
+                    insert into answers (question_id, canonical, display_hi, normalized, seed_weight,
+                      fun_fact, source_url)
+                    values (%s, %s, %s, %s, %s, %s, %s)
                     on conflict (question_id, normalized) do update set
-                      answer_id = excluded.answer_id, alias = excluded.alias, source = 'curated'
+                      canonical = excluded.canonical, display_hi = excluded.display_hi,
+                      seed_weight = excluded.seed_weight, fun_fact = excluded.fun_fact,
+                      source_url = excluded.source_url, source = 'curated', active = true
+                    returning id
                     """,
-                    (question_id, answer_id, alias, exact_key(alias)),
+                    (question_id, a["canonical"], a["display_hi"], exact_key(a["canonical"]),
+                     a["seed_weight"], a.get("fun_fact"), a.get("source")),
                 )
+                pending.append((a, cursor))
+            pipeline.sync()
+            for a, cursor in pending:
+                (answer_id,) = cursor.fetchone()
+                for alias in {exact_key(x): x for x in a["aliases"]}.values():
+                    conn.execute(
+                        """
+                        insert into answer_aliases (question_id, answer_id, alias, normalized)
+                        values (%s, %s, %s, %s)
+                        on conflict (question_id, normalized) do update set
+                          answer_id = excluded.answer_id, alias = excluded.alias, source = 'curated'
+                        """,
+                        (question_id, answer_id, alias, exact_key(alias)),
+                    )
     return len(questions)
 
 

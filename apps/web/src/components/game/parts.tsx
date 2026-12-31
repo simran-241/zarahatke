@@ -1,4 +1,5 @@
 "use client";
+import { useEnglish } from "@/lib/language";
 import { basisLabel, percent, points } from "@/lib/format";
 import { sound } from "@/lib/sound";
 import { LOOKS, outcomeOf } from "@/lib/tiers";
@@ -45,9 +46,10 @@ export function FilmStrip({ game }: { game: Game }) {
 
 const R = 42, LEN = 2 * Math.PI * R;
 export function Dial({ left, total, lead, held }: { left: number; total: number; lead: number; held?: boolean }) {
+  const en = useEnglish();
   const secs = Math.ceil(left / 1000), hot = secs <= 10 && lead === 0 && !held;
   return (
-    <div className={clsx("relative size-[5.5rem] shrink-0", hot && "animate-[bob_0.5s_infinite]")} role="timer" aria-label={`${secs} second bache hain`}>
+    <div className={clsx("relative size-[5.5rem] shrink-0", hot && "animate-[bob_0.5s_infinite]")} role="timer" aria-label={en ? `${secs} seconds left` : `${secs} second bache hain`}>
       <svg viewBox="0 0 100 100" className="size-full -rotate-90">
         <circle cx="50" cy="50" r="48" fill="#21172b" />
         <circle cx="50" cy="50" r={R} fill="none" stroke="#4a2872" strokeWidth="10" />
@@ -56,13 +58,18 @@ export function Dial({ left, total, lead, held }: { left: number; total: number;
         {Array.from({ length: 12 }, (_, i) => <circle key={i} cx={50 + Math.cos((i * Math.PI) / 6) * 33} cy={50 + Math.sin((i * Math.PI) / 6) * 33} r="1.500" fill="#fff5dc" opacity=".5" />)}
       </svg>
       <span className={clsx("absolute inset-0 grid place-items-center font-display text-4xl font-extrabold tabular-nums", hot ? "text-[#ff7fa6]" : "text-cream")}>{secs}</span>
-      {hot && <span className="sr-only" aria-live="assertive">{secs === 10 ? "10 second bache hain" : ""}</span>}
+      {hot && <span className="sr-only" aria-live="assertive">{secs === 10 ? (en ? "10 seconds left" : "10 second bache hain") : ""}</span>}
     </div>
   );
 }
 
 export function BasisChip({ basis, players }: { basis: Basis; players: number }) {
-  const label = basisLabel(basis, players);
+  const en = useEnglish();
+  const label = en ? {
+    seeded: { short: "Estimate", long: "Estimated until enough players answer." },
+    blended: { short: "Mixed", long: `Estimates and answers from ${points(players)} players.` },
+    real: { short: "Actual", long: `Answers from ${points(players)} players.` },
+  }[basis] : basisLabel(basis, players);
   return (
     <details className="group relative inline-block text-left">
       <summary className="inline-flex min-h-7 list-none items-center gap-1 rounded-full border-2 border-ink bg-cream px-2.5 text-xs font-bold text-ink">{label.short}<span aria-hidden className="grid size-4 place-items-center rounded-full bg-ink text-[0.65rem] text-cream">?</span></summary>
@@ -73,10 +80,11 @@ export function BasisChip({ basis, players }: { basis: Basis; players: number })
 
 /** Audience poll. Bars grow like hands going up. */
 export function Poll({ answers, basis }: { answers: PollAnswer[]; basis: Basis }) {
+  const en = useEnglish();
   const top = answers[0]?.share ?? 1;
   return (
     <div className="rounded-xl border-[3px] border-ink bg-yellow p-3 text-ink">
-      <p className="mb-2 flex items-center justify-between gap-2 text-sm font-bold"><span>Janta yeh bol rahi hai. Inse bacho!</span><BasisChip basis={basis} players={0} /></p>
+      <p className="mb-2 flex items-center justify-between gap-2 text-sm font-bold"><span>{en ? "Popular answers to avoid" : "Janta yeh bol rahi hai. Inse bacho!"}</span><BasisChip basis={basis} players={0} /></p>
       <ul className="grid gap-1.5">
         {answers.map((a, i) => (
           <li key={a.name} className="relative flex h-8 items-center justify-between overflow-hidden rounded-md border-2 border-ink bg-cream px-2 text-sm font-bold">
@@ -90,6 +98,7 @@ export function Poll({ answers, basis }: { answers: PollAnswer[]; basis: Basis }
 }
 
 export function Ladder({ game, ranks, brief }: { game: Game; ranks: Rank[]; brief?: boolean }) {
+  const en = useEnglish();
   const done = new Map(game.answered.map((a) => [a.position, a]));
   let running = 0;
   const rungs = Array.from({ length: game.total_questions }, (_, i) => {
@@ -102,10 +111,10 @@ export function Ladder({ game, ranks, brief }: { game: Game; ranks: Rank[]; brie
   return (
     <div>
       <div className={clsx("rounded-xl border-[3px] border-ink bg-yellow p-3 text-ink", !brief && "mb-4")}>
-        <p className="text-xs font-bold">Abhi ki padvi</p>
+        <p className="text-xs font-bold">{en ? "Current rank" : "Abhi ki padvi"}</p>
         <p className="poster text-3xl">{game.rank.name}</p>
         <div className="mt-2 h-4 overflow-hidden rounded-full border-[3px] border-ink bg-cream"><motion.i className="block h-full bg-rani" initial={{ width: 0 }} animate={{ width: `${width}%` }} /></div>
-        <p className="mt-1.5 text-xs font-bold">{next ? `${points(next.min_score - game.score)} aur, phir ${next.name}` : "Isse upar kuch nahi!"}</p>
+        <p className="mt-1.5 text-xs font-bold">{next ? en ? `${points(next.min_score - game.score)} more to reach ${next.name}` : `${points(next.min_score - game.score)} aur, phir ${next.name}` : (en ? "Top rank!" : "Isse upar kuch nahi!")}</p>
       </div>
       {!brief && <><ol className="grid gap-1" reversed>
         {rungs.map(({ n, a, total, milestone }) => {
@@ -116,14 +125,14 @@ export function Ladder({ game, ranks, brief }: { game: Game; ranks: Rank[]; brie
               className={clsx("flex h-9 items-center gap-2 rounded-lg border-[3px] px-2 text-sm font-bold", live ? "border-ink bg-lime text-ink" : a ? "border-ink bg-white/12 text-cream" : "border-transparent text-cream/60")}>
               <span className="w-5 text-right tabular-nums">{n}</span>
               {look ? <Icon name={look.icon} size={22} label={look.name} /> : <span aria-hidden className="grid w-[22px] place-items-center"><i className="size-2 rotate-45 bg-current opacity-60" /></span>}
-              <span className="flex-1 truncate">{look?.name ?? (live ? "Abhi yahan" : "")}</span>
-              {milestone && <span className="inline-flex items-center gap-1 rounded bg-yellow px-1.5 text-xs text-ink"><Flag size={11} strokeWidth={3} />Padaav</span>}
+              <span className="flex-1 truncate">{look?.name ?? (live ? (en ? "You are here" : "Abhi yahan") : "")}</span>
+              {milestone && <span className="inline-flex items-center gap-1 rounded bg-yellow px-1.5 text-xs text-ink"><Flag size={11} strokeWidth={3} />{en ? "Checkpoint" : "Padaav"}</span>}
               {total !== null && <span className="tabular-nums">{points(total)}</span>}
             </li>
           );
         })}
       </ol>
-      <p className="mt-3 text-xs text-cream/80">Sawaal 3 aur 7 bade padaav hain. Jo points kamaye, woh har haal mein tumhare.</p></>}
+      <p className="mt-3 text-xs text-cream/80">{en ? "Questions 3 and 7 are checkpoints. You keep every point you earn." : "Sawaal 3 aur 7 bade padaav hain. Jo points kamaye, woh har haal mein tumhare."}</p></>}
     </div>
   );
 }

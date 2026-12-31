@@ -1,3 +1,4 @@
+import hmac
 import secrets
 import time
 from typing import Annotated
@@ -28,6 +29,11 @@ User = Annotated[dict, Depends(current_user)]
 
 
 def client_ip(request: Request) -> str:
+    cfg = settings()
+    if cfg.environment == "production":
+        # Origin authentication runs first. Avoid storing raw client IPs in rate_limits.
+        source = request.headers.get("x-zara-client", "unknown")[:64]
+        return hmac.digest(cfg.api_proxy_secret.encode(), source.encode(), "sha256").hex()
     forwarded = request.headers.get("x-forwarded-for")
     if settings().trust_proxy and forwarded:
         return forwarded.split(",")[0].strip()

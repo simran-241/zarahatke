@@ -1,7 +1,13 @@
 import type { NextConfig } from "next";
 import path from "node:path";
 
-const api = process.env.API_URL ?? "http://127.0.0.1:8000";
+const api = (process.env.API_URL ?? "http://127.0.0.1:8000").replace(/\/+$/, "");
+if (process.env.VERCEL) {
+  const origin = new URL(api);
+  if (origin.protocol !== "https:" || origin.origin !== api || (process.env.API_PROXY_SECRET?.length ?? 0) < 32) {
+    throw new Error("Configure an HTTPS API_URL origin and a strong API_PROXY_SECRET");
+  }
+}
 
 const config: NextConfig = {
   turbopack: { root: path.join(__dirname, "../..") },
